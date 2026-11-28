@@ -8,7 +8,7 @@
   },
   "themes": [
     {
-      "theme": "MedTech Long '26: Diagnostics & Early Detection",
+      "theme": "MedTech '26: Diagnostics & Early Detection",
       "score_id": "medtech_lab_backdrop",
       "label": "Lab backdrop",
       "pack": "lab_economics",
@@ -147,7 +147,7 @@
         }
       ],
       "notes": "Lab operator frame (sell tests, buy reagents) + early-detection demand: CSTL revenue; EXAS Screening / PubMed liquid biopsy / physician emp via source_pack=diagnostic_platforms. Import kg/value down-weighted so stockpiling noise does not dominate. TX QCEW ticker-local, omitted from theme score.",
-      "theme_slug": "medtech-long-26-diagnostics-early-detection",
+      "theme_slug": "medtech-26-diagnostics-early-detection",
       "signal": {
         "yoy_clip_pct": 12.0,
         "exclude_incomplete_month": true,
@@ -571,8 +571,8 @@
       "notes": "v2: +PCE legal (PCESLS) + corporate profits (CPATAX). No PMs."
     },
     {
-      "theme": "Restaurants '26: Chicken Buyers",
-      "theme_slug": "restaurants-26-chicken-buyers",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
       "score_id": "restaurants_chicken_backdrop",
       "label": "Chicken QSR backdrop",
       "pack": "restaurants_chicken",
@@ -777,13 +777,13 @@
         "yoy_clip_pct": 15.0,
         "exclude_incomplete_month": true,
         "history_smooth_months": 3,
-        "note": "Spend rails + USDC circulating. Fed funds / Kalshi / forums not in score."
+        "note": "Spend rails + USDC + V/MA/PYPL revenue + light total stablecoin. Transcripts / Kalshi / forums / fed funds chart-only."
       },
       "components": [
         {
           "series_key": "retail_sales",
           "metric": "m3_avg_yoy_pct",
-          "weight": 0.3,
+          "weight": 0.18,
           "polarity": 1.0,
           "enabled": true,
           "rationale": "Retail sales rising \u2192 payment network / commerce volume."
@@ -791,7 +791,7 @@
         {
           "series_key": "ecommerce_sales_share",
           "metric": "yoy_pct",
-          "weight": 0.25,
+          "weight": 0.12,
           "polarity": 1.0,
           "enabled": true,
           "rationale": "E-commerce share rising \u2192 digital / agentic checkout rails."
@@ -799,7 +799,7 @@
         {
           "series_key": "usdc_circulating",
           "metric": "m3_avg_yoy_pct",
-          "weight": 0.3,
+          "weight": 0.18,
           "polarity": 1.0,
           "enabled": true,
           "rationale": "USDC circulating rising \u2192 programmable settlement rail adoption."
@@ -807,13 +807,46 @@
         {
           "series_key": "consumer_credit",
           "metric": "m3_avg_yoy_pct",
-          "weight": 0.15,
+          "weight": 0.08,
           "polarity": 1.0,
           "enabled": true,
           "rationale": "Consumer credit rising \u2192 card / spend capacity."
+        },
+        {
+          "series_key": "visa_revenue",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.16,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Visa revenue rising \u2192 incumbent network take on checkout / auth."
+        },
+        {
+          "series_key": "mastercard_revenue",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.12,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Mastercard revenue rising \u2192 network peer confirming card-rail demand."
+        },
+        {
+          "series_key": "paypal_revenue",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.1,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "PayPal revenue rising \u2192 wallet / PYUSD rails for agent checkout."
+        },
+        {
+          "series_key": "stablecoin_circulating_total",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.06,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "crypto_brokerages",
+          "rationale": "Total stablecoin circulating rising \u2192 broader programmable-money rail (light vs USDC)."
         }
       ],
-      "notes": "Forums and Kalshi chart-only. Skip Trends / paid card panels."
+      "notes": "v2 score: macro spend + USDC + card networks (V/MA) + PayPal + light total stablecoin. Transcripts / Kalshi / forums / fed funds / Shop revenue chart-only (Shop YoY too lumpy to weight)."
     },
     {
       "theme": "Restaurants '26: Value Sit Down",
@@ -1989,8 +2022,8 @@
       "notes": "StockX hero premium chart-only until multi-month history. Cotton/rubber PPI + forums chart-only. Shoe/sporting FRED may miss during Fed site maintenance."
     },
     {
-      "theme": "Recreation '24: Cruises",
-      "theme_slug": "recreation-24-cruises",
+      "theme": "Experiences '24: Cruises",
+      "theme_slug": "experiences-24-cruises",
       "score_id": "cruises_backdrop",
       "label": "Cruises backdrop",
       "pack": "cruises",
@@ -2137,8 +2170,8 @@
       "notes": "Openings/Kalshi/forums/BAH awards chart-only. Emp polarity \u22121 (down is bullish for thesis)."
     },
     {
-      "theme": "Drones '25: Ag Drones",
-      "theme_slug": "drones-25-ag-drones",
+      "theme": "AgTech '26: Ag Drones & Aerial Applications",
+      "theme_slug": "agtech-26-ag-drones-aerial-applications",
       "score_id": "ag_drones_backdrop",
       "label": "Ag drones backdrop",
       "pack": "ag_drones",
@@ -2896,8 +2929,8 @@
       "notes": "Kalshi/forums chart-only. SEMCO in stack but score prefers Murata/Yageo/Taiyo (SEMCO dual with substrates)."
     },
     {
-      "theme": "Software '26: Seat-based Pricing",
-      "theme_slug": "software-26-seat-based-pricing",
+      "theme": "Business Models '26: Seat-Based Pricing",
+      "theme_slug": "business-models-26-seat-based-pricing",
       "score_id": "seat_based_pricing_backdrop",
       "label": "Seat-based pricing backdrop",
       "pack": "seat_based_pricing",
@@ -3305,8 +3338,8 @@
       "notes": "Forums + NVD + transcripts + USASpending chart-only. Platform weight modest \u2014 consolidation cuts both ways for pure-plays."
     },
     {
-      "theme": "Agentic Utilities '26: Agent Governance & Zerotrust",
-      "theme_slug": "agentic-utilities-26-agent-governance-zerotrust",
+      "theme": "Agentic Utilities '26: Agent Identity, Governance & Zerotrust",
+      "theme_slug": "agentic-utilities-26-agent-identity-governance-zerotrust",
       "score_id": "agent_governance_zt_backdrop",
       "label": "Agent governance / ZT backdrop",
       "pack": "agent_governance_zt",
@@ -4235,8 +4268,8 @@
       "notes": "Atlas/FROG mix shares + hyperscaler cloud levels / GitHub / SO / transcripts / forums / Kalshi / MSFT Server chart-only. Soft CapEx."
     },
     {
-      "theme": "Ocean Freight '26: VLCCs",
-      "theme_slug": "ocean-freight-26-vlccs",
+      "theme": "Ocean Freight '26: Crude Oil Tankers",
+      "theme_slug": "ocean-freight-26-crude-oil-tankers",
       "score_id": "ocean_freight_vlccs_backdrop",
       "label": "Ocean freight VLCCs backdrop",
       "pack": "ocean_freight_vlccs",
@@ -5076,11 +5109,887 @@
         }
       ],
       "notes": "Forums + wiki + transcripts chart-only. Differs from vuln all-KEV, identity IdP/PAM, and agent_gov NHI/ZT-cloud primary scores."
+    },
+    {
+      "theme": "Beauty '26: Beauty Suppliers & Testers",
+      "theme_slug": "beauty-26-beauty-suppliers-testers",
+      "pack": "beauty_suppliers_testers",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 10,
+        "exclude_incomplete_month": true
+      },
+      "components": [
+        {
+          "series_key": "personal_care_supplier_mix",
+          "metric": "yoy_pct",
+          "weight": 1.5,
+          "polarity": 1,
+          "enabled": true
+        },
+        {
+          "series_key": "fragrance_majors_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.2,
+          "polarity": 1,
+          "enabled": true
+        },
+        {
+          "series_key": "eurofins_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.0,
+          "polarity": 1,
+          "enabled": true
+        },
+        {
+          "series_key": "intercos_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.8,
+          "polarity": 1,
+          "enabled": true
+        },
+        {
+          "series_key": "korea_beauty_odm_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.8,
+          "polarity": 1,
+          "enabled": true
+        },
+        {
+          "series_key": "essential_oil_import_value",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.45,
+          "polarity": 1,
+          "enabled": true
+        },
+        {
+          "series_key": "fragrance_compound_import_value",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.7,
+          "polarity": 1,
+          "enabled": true
+        },
+        {
+          "series_key": "openfda_cosmetic_ae_monthly",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.5,
+          "polarity": 1,
+          "enabled": true,
+          "notes": "AE heat \u2192 testing demand (not brand quality)."
+        },
+        {
+          "series_key": "toilet_preparations_ppi",
+          "metric": "yoy_pct",
+          "weight": 0.4,
+          "polarity": -1,
+          "enabled": true,
+          "source_pack": "beauty_prestige"
+        },
+        {
+          "series_key": "china_beauty_export_value",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.45,
+          "polarity": 1,
+          "enabled": true,
+          "source_pack": "beauty_prestige"
+        },
+        {
+          "series_key": "health_personal_care_retail_sales",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.25,
+          "polarity": 1,
+          "enabled": true,
+          "source_pack": "beauty_prestige"
+        }
+      ]
+    },
+    {
+      "theme": "Hospitals '26: Ambulatory Surgery & Outpatient Migration",
+      "theme_slug": "hospitals-26-ambulatory-surgery-outpatient-migration",
+      "pack": "ambulatory_outpatient",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 10,
+        "exclude_incomplete_month": true
+      },
+      "components": [
+        {
+          "series_key": "thc_ambulatory_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.4,
+          "polarity": 1,
+          "enabled": true
+        },
+        {
+          "series_key": "outpatient_platform_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.1,
+          "polarity": 1,
+          "enabled": true
+        },
+        {
+          "series_key": "medical_facilities_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.35,
+          "polarity": 1,
+          "enabled": true
+        },
+        {
+          "series_key": "outpatient_vs_hospital_employment",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.9,
+          "polarity": 1,
+          "enabled": true
+        },
+        {
+          "series_key": "hospital_vs_physician_cpi",
+          "metric": "yoy_pct",
+          "weight": 0.45,
+          "polarity": 1,
+          "enabled": true
+        },
+        {
+          "series_key": "hospital_vs_outpatient_wage",
+          "metric": "yoy_pct",
+          "weight": 0.4,
+          "polarity": -1,
+          "enabled": true
+        },
+        {
+          "series_key": "nhs_rtt_incomplete",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.35,
+          "polarity": 1,
+          "enabled": true
+        },
+        {
+          "series_key": "spire_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.25,
+          "polarity": 1,
+          "enabled": true
+        },
+        {
+          "series_key": "ramsay_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.25,
+          "polarity": 1,
+          "enabled": true
+        },
+        {
+          "series_key": "cms_ma_penetration",
+          "metric": "yoy_pct",
+          "weight": 0.25,
+          "polarity": 1,
+          "enabled": true,
+          "source_pack": "life_health_distribution"
+        }
+      ]
+    },
+    {
+      "theme": "Business Services '24: Professional Services Consulting",
+      "theme_slug": "business-services-24-professional-services-consulting",
+      "score_id": "professional_services_consulting_backdrop",
+      "label": "Professional services consulting backdrop",
+      "pack": "professional_services_consulting",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 12.0,
+        "exclude_incomplete_month": true,
+        "history_smooth_months": 3,
+        "note": "Specialist utilization + regulated practice growth + 5416 employment + Chapter 11. Staffing names and pyramid totals stay chart-only."
+      },
+      "components": [
+        {
+          "series_key": "hurn_consulting_utilization",
+          "metric": "yoy_pct",
+          "weight": 1.2,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Huron consulting utilization \u2014 thesis watchpoint."
+        },
+        {
+          "series_key": "hurn_healthcare_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.1,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Huron healthcare advisory demand."
+        },
+        {
+          "series_key": "fcn_disputes_restructuring_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.1,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "FTI distress / litigation / economic book."
+        },
+        {
+          "series_key": "fcn_cf_utilization",
+          "metric": "yoy_pct",
+          "weight": 0.9,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "FTI corporate-finance utilization."
+        },
+        {
+          "series_key": "expo_engineering_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.8,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Exponent engineering / scientific demand."
+        },
+        {
+          "series_key": "crai_utilization",
+          "metric": "yoy_pct",
+          "weight": 0.7,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "CRA companywide utilization."
+        },
+        {
+          "series_key": "epam_regulated_verticals_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.6,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "EPAM financial + healthcare vertical mix."
+        },
+        {
+          "series_key": "management_consulting_employment",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.7,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "NAICS 5416 management-consulting employment."
+        },
+        {
+          "series_key": "us_business_chapter11_filings",
+          "metric": "yoy_pct",
+          "weight": 0.5,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Chapter 11 pipeline for restructuring advisory."
+        },
+        {
+          "series_key": "acn_consulting_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.35,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "billable_hours",
+          "rationale": "Reuse ACN consulting growth as pyramid context."
+        }
+      ],
+      "notes": "Staffing (RHI/RGP/KFY/HSII/NSP), forums, Kalshi, and IT-pyramid totals chart-only. Utilization YoY can be jumpy \u2014 smooth 3m."
+    },
+    {
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "score_id": "us_china_tech_decoupling_backdrop",
+      "label": "US-China tech decoupling backdrop",
+      "pack": "us_china_tech_decoupling",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 25.0,
+        "exclude_incomplete_month": true,
+        "history_smooth_months": 3,
+        "note": "Domestic WFE + AI/CPU + Xinchuang + Empyrean + inverted NVDA China + IT/SW GDP; SMIC via source_pack=chinese_foundries."
+      },
+      "components": [
+        {
+          "series_key": "china_wfe_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.22,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Domestic WFE localization book."
+        },
+        {
+          "series_key": "china_ai_cpu_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.2,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Indigenous AI/CPU revenue."
+        },
+        {
+          "series_key": "xinchuang_software_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.15,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Xinchuang software swap."
+        },
+        {
+          "series_key": "empyrean_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.08,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Domestic EDA."
+        },
+        {
+          "series_key": "nvda_china_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": -1.0,
+          "enabled": true,
+          "rationale": "Falling NVDA China = larger domestic vacuum (inverted)."
+        },
+        {
+          "series_key": "china_it_software_gdp_growth",
+          "metric": "raw",
+          "weight": 0.1,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "TE IT/software GDP growth."
+        },
+        {
+          "series_key": "smic_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.13,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "chinese_foundries",
+          "rationale": "Reuse SMIC \u2014 foundry localization pulse."
+        }
+      ],
+      "notes": "Multi-pack: SMIC via chinese_foundries. Forums not in score. FDI/capacity util/PPI chart-only."
+    },
+    {
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "score_id": "data_sovereignty_backdrop",
+      "label": "Data sovereignty backdrop",
+      "pack": "data_sovereignty",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 20.0,
+        "exclude_incomplete_month": true,
+        "history_smooth_months": 3,
+        "note": "HPE infra + NTAP Hybrid Cloud + NTNX subscription + FedRAMP Authorized + PLTR Government (reuse) + IBM Software (reuse); soft USASpending + cyber_resilience. Forums/Kalshi/GitHub/wiki/transcripts chart-only."
+      },
+      "components": [
+        {
+          "series_key": "hpe_infra_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.5,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "HPE Server+Networking+Storage rising \u2192 on-prem / private AI infra demand."
+        },
+        {
+          "series_key": "ntap_hybrid_cloud_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.9,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "NetApp Hybrid Cloud rising \u2192 on-prem/hybrid storage for sovereign estates."
+        },
+        {
+          "series_key": "ntnx_subscription_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.8,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Nutanix subscription rising \u2192 HCI / private-cloud control plane."
+        },
+        {
+          "series_key": "fedramp_authorized_count",
+          "metric": "yoy_pct",
+          "weight": 1.0,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "FedRAMP Authorized stock rising \u2192 US sovereign-cloud compliance runway."
+        },
+        {
+          "series_key": "pltr_government_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.0,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "data_analytics_bi",
+          "rationale": "PLTR Government rising \u2192 federal / classified AI demand."
+        },
+        {
+          "series_key": "ibm_software_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.7,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "open_source_commercialization",
+          "rationale": "IBM Software rising \u2192 OpenShift / watsonx sovereign stack."
+        },
+        {
+          "series_key": "cyber_resilience_saas",
+          "metric": "yoy_pct",
+          "weight": 0.4,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "agent_governance_zt",
+          "rationale": "Cyber-resilience SaaS rising \u2192 DSPM / data-control soft."
+        },
+        {
+          "series_key": "usaspending_sovereign_ai",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.35,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Federal sovereign-AI awards rising \u2192 compliance demand (soft)."
+        }
+      ],
+      "notes": "Forums + Kalshi + GitHub + wiki + transcripts chart-only. Differs from neoclouds GPU-rental and data_security ransomware scores."
+    },
+    {
+      "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
+      "theme_slug": "geopolitical-realignment-26-eucanada-strategic-integration",
+      "score_id": "eu_canada_strategic_integration_backdrop",
+      "label": "EU\u2013Canada strategic integration backdrop",
+      "pack": "eu_canada_strategic_integration",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 20.0,
+        "exclude_incomplete_month": true,
+        "history_smooth_months": 3,
+        "note": "EU primes + Bombardier + MDA + Neo + CAE Products; soft Canada real GDP + USASpending. Kalshi/forums/wiki/transcripts/GPR chart-only."
+      },
+      "components": [
+        {
+          "series_key": "eu_defense_primes_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.2,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Saab+Thales+Airbus rising \u2192 EU industrial capacity."
+        },
+        {
+          "series_key": "bombardier_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.0,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Bombardier rising \u2192 GlobalEye airframe bridge."
+        },
+        {
+          "series_key": "mda_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.0,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "MDA rising \u2192 IRIS\u00b2 / sovereign space node."
+        },
+        {
+          "series_key": "neo_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.9,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Neo rising \u2192 EU magnet / rare-earth platform."
+        },
+        {
+          "series_key": "cae_products_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.8,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "CAE Products rising \u2192 sim/mission workshare."
+        },
+        {
+          "series_key": "canada_real_gdp",
+          "metric": "yoy_pct",
+          "weight": 0.4,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Canada real GDP rising \u2192 capacity for defense/minerals investment (soft)."
+        },
+        {
+          "series_key": "usaspending_eucanada_defense_minerals",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.35,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Federal GlobalEye/IRIS2/minerals awards rising (soft)."
+        },
+        {
+          "series_key": "us_defense_spending",
+          "metric": "yoy_pct",
+          "weight": 0.3,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "dew_defense",
+          "rationale": "US defense spend rising \u2192 soft NATO envelope."
+        }
+      ],
+      "notes": "Kalshi + forums + wiki + transcripts + GPR chart-only. Differs from dew_defense DEW and space_surveillance GEOINT scores."
+    },
+    {
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "score_id": "model_developers_platforms_backdrop",
+      "label": "Model/platform backdrop",
+      "pack": "model_developers_platforms",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 15.0
+      },
+      "components": [
+        {
+          "series_key": "md_platform_cloud_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.4,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Hyperscaler cloud revenue growth \u2014 paid platform demand for models/inference."
+        },
+        {
+          "series_key": "ant_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.2,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Pure-play foundation-model lab revenue."
+        },
+        {
+          "series_key": "baba_ai_cloud_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.9,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "China AI cloud / MaaS platform print."
+        },
+        {
+          "series_key": "md_hyperscaler_capex",
+          "metric": "yoy_pct",
+          "weight": 0.9,
+          "polarity": -1.0,
+          "enabled": true,
+          "rationale": "CapEx intensity \u2014 rising spend pressures FCF/returns (bear)."
+        },
+        {
+          "series_key": "md_hyperscaler_fcf",
+          "metric": "yoy_pct",
+          "weight": 0.7,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Aggregate FCF improving = better funding the AI cycle."
+        },
+        {
+          "series_key": "software_ipp_investment",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.6,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "ai_resilient_software",
+          "rationale": "Macro software investment demand."
+        },
+        {
+          "series_key": "openrouter_total_tokens",
+          "metric": "wma4_yoy_pct",
+          "weight": 0.5,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "ai_resilient_software",
+          "rationale": "Public API token volume \u2014 router demand pulse."
+        },
+        {
+          "series_key": "googl_cloud_share",
+          "metric": "yoy_pct",
+          "weight": 0.4,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Cloud mix shift within Alphabet."
+        }
+      ],
+      "notes": "Positive: cloud/lab revenue + FCF + IPP + OpenRouter. Negative: CapEx intensity. Differs from Anthropic partner recipe.",
+      "summary": "The chip blends hyperscaler cloud growth (Google Cloud + AWS + Microsoft Server/cloud), Anthropic and Alibaba AI Cloud revenue, software IPP investment, and OpenRouter API traffic as positive signals \u2014 with US hyperscaler CapEx intensity flipped negative so the free-cash-flow squeeze shows up when spend outruns monetization. Rising score means platform demand and lab monetization are outpacing CapEx pressure; falling score means the opposite."
+    },
+    {
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "score_id": "political_regimes_backdrop",
+      "label": "Divided-government backdrop",
+      "pack": "political_regimes",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 15.0,
+        "exclude_incomplete_month": true
+      },
+      "components": [
+        {
+          "series_key": "kalshi_house_dem_2028",
+          "metric": "raw",
+          "weight": 2.8,
+          "polarity": 1.0,
+          "enabled": true,
+          "signal_map": "probability_centered",
+          "weight_schedule": [
+            {
+              "date": "2026-11-05",
+              "weight": 2.8
+            },
+            {
+              "date": "2027-07-01",
+              "weight": 2.2
+            },
+            {
+              "date": "2028-01-01",
+              "weight": 1.8
+            },
+            {
+              "date": "2028-09-01",
+              "weight": 1.5
+            }
+          ],
+          "rationale": "Kalshi Dem House control \u2014 thesis core; eases as 2028 Pres ramps."
+        },
+        {
+          "series_key": "kalshi_senate_dem_2028",
+          "metric": "raw",
+          "weight": 2.8,
+          "polarity": 1.0,
+          "enabled": true,
+          "signal_map": "probability_centered",
+          "weight_schedule": [
+            {
+              "date": "2026-11-05",
+              "weight": 2.8
+            },
+            {
+              "date": "2027-07-01",
+              "weight": 2.2
+            },
+            {
+              "date": "2028-01-01",
+              "weight": 1.8
+            },
+            {
+              "date": "2028-09-01",
+              "weight": 1.5
+            }
+          ],
+          "rationale": "Kalshi Dem Senate control \u2014 thesis core; eases as 2028 Pres ramps."
+        },
+        {
+          "series_key": "kalshi_gop_pres_2028",
+          "metric": "raw",
+          "weight": 0.8,
+          "polarity": 1.0,
+          "enabled": true,
+          "signal_map": "probability_centered",
+          "weight_schedule": [
+            {
+              "date": "2026-11-05",
+              "weight": 0.8
+            },
+            {
+              "date": "2027-07-01",
+              "weight": 1.4
+            },
+            {
+              "date": "2028-01-01",
+              "weight": 2.0
+            },
+            {
+              "date": "2028-09-01",
+              "weight": 2.6
+            }
+          ],
+          "rationale": "Kalshi GOP party win 2028 \u2014 light now, ramps into the presidential cycle."
+        },
+        {
+          "series_key": "pr_medicaid_mco_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.35,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "CNC+MOH Medicaid \u2014 light confirmation (one quarter must not bury regime odds)."
+        },
+        {
+          "series_key": "moh_marketplace_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.25,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "ACA Marketplace \u2014 light confirmation."
+        },
+        {
+          "series_key": "cms_medicaid_chip_enrollment",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.3,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Medicaid+CHIP enrollment \u2014 light confirmation."
+        },
+        {
+          "series_key": "hca_medicaid_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.2,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "ambulatory_outpatient",
+          "rationale": "HCA Medicaid \u2014 light confirmation."
+        },
+        {
+          "series_key": "pr_clean_energy_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.35,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Clean-energy OEM \u2014 light IRA confirmation."
+        },
+        {
+          "series_key": "flnc_product_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.15,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "ldes",
+          "rationale": "Fluence Product \u2014 light confirmation."
+        },
+        {
+          "series_key": "pphc_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.25,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "PPHC advocacy \u2014 light confirmation."
+        },
+        {
+          "series_key": "pr_treasury_10y",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.15,
+          "polarity": -1.0,
+          "enabled": true,
+          "rationale": "10Y \u2014 small rates drag."
+        }
+      ],
+      "notes": "Regime-first (~75%+ of weight): Dem House+Senate heavy post-midterms; GOP Pres ramps into 2028. Fundies are light confirmation so a bad earnings week cannot overwrite rising control odds. Forums chart-only.",
+      "summary": "The chip is regime-first: Kalshi Dem House and Senate control (midterms\u21922028) dominate after the midterms and ease as 2028 approaches, while Kalshi GOP party presidential odds start light and ramp into the presidential cycle. Medicaid/Marketplace/enrollment, clean-energy OEM, Fluence, and PPHC are light confirmation only \u2014 so control-odds moves lead the chip \u2014 with a small 10-year yield drag. Rising score means the divided-government path is improving; falling score means that path (or those confirmation prints) is deteriorating."
+    },
+    {
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "score_id": "chinese_ai_compute_backdrop",
+      "label": "Chinese AI compute backdrop",
+      "pack": "chinese_ai_compute",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 25.0,
+        "exclude_incomplete_month": true,
+        "history_smooth_months": 3,
+        "note": "Optics + IDC + BABA AI Cloud + servers + packaging + Montage; domestic AI/CPU + SMIC via source_pack; CapEx + chip-export Kalshi as drag; OpenRouter China tokens as demand pulse."
+      },
+      "components": [
+        {
+          "series_key": "china_ai_optics_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.18,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "800G/1.6T optics \u2014 cluster interconnect demand."
+        },
+        {
+          "series_key": "china_wholesale_idc_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.15,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "GDS+VNET wholesale AIDC leasing."
+        },
+        {
+          "series_key": "baba_ai_cloud_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.14,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Alibaba AI Cloud / MaaS monetization."
+        },
+        {
+          "series_key": "china_ai_server_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "IEIT+Sugon+FII AI server / ODM revenue."
+        },
+        {
+          "series_key": "china_ai_cpu_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.1,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "us_china_tech_decoupling",
+          "rationale": "Reuse Cambricon+Hygon+Loongson \u2014 domestic silicon."
+        },
+        {
+          "series_key": "acmr_advanced_packaging_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.08,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Advanced packaging bridge around lithography caps."
+        },
+        {
+          "series_key": "montage_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.06,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Memory-interface silicon for AI servers."
+        },
+        {
+          "series_key": "smic_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.07,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "chinese_foundries",
+          "rationale": "Reuse SMIC \u2014 foundry localization pulse."
+        },
+        {
+          "series_key": "openrouter_china_tokens",
+          "metric": "wma4_yoy_pct",
+          "weight": 0.05,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "OpenRouter China-lab token YoY \u2014 inference demand."
+        },
+        {
+          "series_key": "china_wholesale_idc_capex",
+          "metric": "yoy_pct",
+          "weight": 0.05,
+          "polarity": -1.0,
+          "enabled": true,
+          "rationale": "IDC CapEx intensity \u2014 FCF drag (bear)."
+        },
+        {
+          "series_key": "kalshi_chip_export_law",
+          "metric": "raw",
+          "weight": 0.05,
+          "polarity": -1.0,
+          "enabled": true,
+          "signal_map": "probability_centered",
+          "rationale": "Higher odds of chip-export law = policy drag."
+        },
+        {
+          "series_key": "kalshi_best_llm_china",
+          "metric": "raw",
+          "weight": 0.05,
+          "polarity": 1.0,
+          "enabled": true,
+          "signal_map": "probability_centered",
+          "rationale": "Odds CN model #1 \u2014 narrative / software confidence."
+        }
+      ],
+      "notes": "Multi-pack: SMIC via chinese_foundries; Cambricon/Hygon stack via us_china_tech_decoupling. Forums/wiki/transcripts chart-only. Differs from foundries (wafer) and decoupling (WFE/Xinchuang) \u2014 this is the compute demand stack (optics\u2192servers\u2192IDC\u2192cloud).",
+      "summary": "Blends domestic AI optics, wholesale IDC, Alibaba AI Cloud, AI servers, packaging, Montage, and reused domestic AI/CPU + SMIC as positives; IDC CapEx intensity and chip-export-law odds as negatives; OpenRouter China tokens and Kalshi CN-LLM#1 as soft demand/narrative confirmation. Rising score = compute stack monetization outrunning CapEx/policy drag."
     }
   ],
   "scores": [
     {
-      "theme": "MedTech Long '26: Diagnostics & Early Detection",
+      "theme": "MedTech '26: Diagnostics & Early Detection",
       "score_id": "medtech_lab_backdrop",
       "label": "Lab backdrop",
       "pack": "lab_economics",
@@ -5219,7 +6128,7 @@
         }
       ],
       "notes": "Lab operator frame (sell tests, buy reagents) + early-detection demand: CSTL revenue; EXAS Screening / PubMed liquid biopsy / physician emp via source_pack=diagnostic_platforms. Import kg/value down-weighted so stockpiling noise does not dominate. TX QCEW ticker-local, omitted from theme score.",
-      "theme_slug": "medtech-long-26-diagnostics-early-detection",
+      "theme_slug": "medtech-26-diagnostics-early-detection",
       "signal": {
         "yoy_clip_pct": 12.0,
         "exclude_incomplete_month": true,
@@ -5643,8 +6552,8 @@
       "notes": "v2: +PCE legal (PCESLS) + corporate profits (CPATAX). No PMs."
     },
     {
-      "theme": "Restaurants '26: Chicken Buyers",
-      "theme_slug": "restaurants-26-chicken-buyers",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
       "score_id": "restaurants_chicken_backdrop",
       "label": "Chicken QSR backdrop",
       "pack": "restaurants_chicken",
@@ -5849,13 +6758,13 @@
         "yoy_clip_pct": 15.0,
         "exclude_incomplete_month": true,
         "history_smooth_months": 3,
-        "note": "Spend rails + USDC circulating. Fed funds / Kalshi / forums not in score."
+        "note": "Spend rails + USDC + V/MA/PYPL revenue + light total stablecoin. Transcripts / Kalshi / forums / fed funds chart-only."
       },
       "components": [
         {
           "series_key": "retail_sales",
           "metric": "m3_avg_yoy_pct",
-          "weight": 0.3,
+          "weight": 0.18,
           "polarity": 1.0,
           "enabled": true,
           "rationale": "Retail sales rising \u2192 payment network / commerce volume."
@@ -5863,7 +6772,7 @@
         {
           "series_key": "ecommerce_sales_share",
           "metric": "yoy_pct",
-          "weight": 0.25,
+          "weight": 0.12,
           "polarity": 1.0,
           "enabled": true,
           "rationale": "E-commerce share rising \u2192 digital / agentic checkout rails."
@@ -5871,7 +6780,7 @@
         {
           "series_key": "usdc_circulating",
           "metric": "m3_avg_yoy_pct",
-          "weight": 0.3,
+          "weight": 0.18,
           "polarity": 1.0,
           "enabled": true,
           "rationale": "USDC circulating rising \u2192 programmable settlement rail adoption."
@@ -5879,13 +6788,46 @@
         {
           "series_key": "consumer_credit",
           "metric": "m3_avg_yoy_pct",
-          "weight": 0.15,
+          "weight": 0.08,
           "polarity": 1.0,
           "enabled": true,
           "rationale": "Consumer credit rising \u2192 card / spend capacity."
+        },
+        {
+          "series_key": "visa_revenue",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.16,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Visa revenue rising \u2192 incumbent network take on checkout / auth."
+        },
+        {
+          "series_key": "mastercard_revenue",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.12,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Mastercard revenue rising \u2192 network peer confirming card-rail demand."
+        },
+        {
+          "series_key": "paypal_revenue",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.1,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "PayPal revenue rising \u2192 wallet / PYUSD rails for agent checkout."
+        },
+        {
+          "series_key": "stablecoin_circulating_total",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.06,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "crypto_brokerages",
+          "rationale": "Total stablecoin circulating rising \u2192 broader programmable-money rail (light vs USDC)."
         }
       ],
-      "notes": "Forums and Kalshi chart-only. Skip Trends / paid card panels."
+      "notes": "v2 score: macro spend + USDC + card networks (V/MA) + PayPal + light total stablecoin. Transcripts / Kalshi / forums / fed funds / Shop revenue chart-only (Shop YoY too lumpy to weight)."
     },
     {
       "theme": "Restaurants '26: Value Sit Down",
@@ -7061,8 +8003,8 @@
       "notes": "StockX hero premium chart-only until multi-month history. Cotton/rubber PPI + forums chart-only. Shoe/sporting FRED may miss during Fed site maintenance."
     },
     {
-      "theme": "Recreation '24: Cruises",
-      "theme_slug": "recreation-24-cruises",
+      "theme": "Experiences '24: Cruises",
+      "theme_slug": "experiences-24-cruises",
       "score_id": "cruises_backdrop",
       "label": "Cruises backdrop",
       "pack": "cruises",
@@ -7209,8 +8151,8 @@
       "notes": "Openings/Kalshi/forums/BAH awards chart-only. Emp polarity \u22121 (down is bullish for thesis)."
     },
     {
-      "theme": "Drones '25: Ag Drones",
-      "theme_slug": "drones-25-ag-drones",
+      "theme": "AgTech '26: Ag Drones & Aerial Applications",
+      "theme_slug": "agtech-26-ag-drones-aerial-applications",
       "score_id": "ag_drones_backdrop",
       "label": "Ag drones backdrop",
       "pack": "ag_drones",
@@ -7968,8 +8910,8 @@
       "notes": "Kalshi/forums chart-only. SEMCO in stack but score prefers Murata/Yageo/Taiyo (SEMCO dual with substrates)."
     },
     {
-      "theme": "Software '26: Seat-based Pricing",
-      "theme_slug": "software-26-seat-based-pricing",
+      "theme": "Business Models '26: Seat-Based Pricing",
+      "theme_slug": "business-models-26-seat-based-pricing",
       "score_id": "seat_based_pricing_backdrop",
       "label": "Seat-based pricing backdrop",
       "pack": "seat_based_pricing",
@@ -8377,8 +9319,8 @@
       "notes": "Forums + NVD + transcripts + USASpending chart-only. Platform weight modest \u2014 consolidation cuts both ways for pure-plays."
     },
     {
-      "theme": "Agentic Utilities '26: Agent Governance & Zerotrust",
-      "theme_slug": "agentic-utilities-26-agent-governance-zerotrust",
+      "theme": "Agentic Utilities '26: Agent Identity, Governance & Zerotrust",
+      "theme_slug": "agentic-utilities-26-agent-identity-governance-zerotrust",
       "score_id": "agent_governance_zt_backdrop",
       "label": "Agent governance / ZT backdrop",
       "pack": "agent_governance_zt",
@@ -8900,6 +9842,172 @@
         }
       ],
       "notes": "Forums + wiki + transcripts chart-only. Differs from vuln all-KEV, identity IdP/PAM, and agent_gov NHI/ZT-cloud primary scores."
+    },
+    {
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "score_id": "data_sovereignty_backdrop",
+      "label": "Data sovereignty backdrop",
+      "pack": "data_sovereignty",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 20.0,
+        "exclude_incomplete_month": true,
+        "history_smooth_months": 3,
+        "note": "HPE infra + NTAP Hybrid Cloud + NTNX subscription + FedRAMP Authorized + PLTR Government (reuse) + IBM Software (reuse); soft USASpending + cyber_resilience. Forums/Kalshi/GitHub/wiki/transcripts chart-only."
+      },
+      "components": [
+        {
+          "series_key": "hpe_infra_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.5,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "HPE Server+Networking+Storage rising \u2192 on-prem / private AI infra demand."
+        },
+        {
+          "series_key": "ntap_hybrid_cloud_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.9,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "NetApp Hybrid Cloud rising \u2192 on-prem/hybrid storage for sovereign estates."
+        },
+        {
+          "series_key": "ntnx_subscription_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.8,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Nutanix subscription rising \u2192 HCI / private-cloud control plane."
+        },
+        {
+          "series_key": "fedramp_authorized_count",
+          "metric": "yoy_pct",
+          "weight": 1.0,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "FedRAMP Authorized stock rising \u2192 US sovereign-cloud compliance runway."
+        },
+        {
+          "series_key": "pltr_government_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.0,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "data_analytics_bi",
+          "rationale": "PLTR Government rising \u2192 federal / classified AI demand."
+        },
+        {
+          "series_key": "ibm_software_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.7,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "open_source_commercialization",
+          "rationale": "IBM Software rising \u2192 OpenShift / watsonx sovereign stack."
+        },
+        {
+          "series_key": "cyber_resilience_saas",
+          "metric": "yoy_pct",
+          "weight": 0.4,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "agent_governance_zt",
+          "rationale": "Cyber-resilience SaaS rising \u2192 DSPM / data-control soft."
+        },
+        {
+          "series_key": "usaspending_sovereign_ai",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.35,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Federal sovereign-AI awards rising \u2192 compliance demand (soft)."
+        }
+      ],
+      "notes": "Forums + Kalshi + GitHub + wiki + transcripts chart-only. Differs from neoclouds GPU-rental and data_security ransomware scores."
+    },
+    {
+      "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
+      "theme_slug": "geopolitical-realignment-26-eucanada-strategic-integration",
+      "score_id": "eu_canada_strategic_integration_backdrop",
+      "label": "EU\u2013Canada strategic integration backdrop",
+      "pack": "eu_canada_strategic_integration",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 20.0,
+        "exclude_incomplete_month": true,
+        "history_smooth_months": 3,
+        "note": "EU primes + Bombardier + MDA + Neo + CAE Products; soft Canada real GDP + USASpending. Kalshi/forums/wiki/transcripts/GPR chart-only."
+      },
+      "components": [
+        {
+          "series_key": "eu_defense_primes_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.2,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Saab+Thales+Airbus rising \u2192 EU industrial capacity."
+        },
+        {
+          "series_key": "bombardier_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.0,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Bombardier rising \u2192 GlobalEye airframe bridge."
+        },
+        {
+          "series_key": "mda_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.0,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "MDA rising \u2192 IRIS\u00b2 / sovereign space node."
+        },
+        {
+          "series_key": "neo_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.9,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Neo rising \u2192 EU magnet / rare-earth platform."
+        },
+        {
+          "series_key": "cae_products_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.8,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "CAE Products rising \u2192 sim/mission workshare."
+        },
+        {
+          "series_key": "canada_real_gdp",
+          "metric": "yoy_pct",
+          "weight": 0.4,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Canada real GDP rising \u2192 capacity for defense/minerals investment (soft)."
+        },
+        {
+          "series_key": "usaspending_eucanada_defense_minerals",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.35,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Federal GlobalEye/IRIS2/minerals awards rising (soft)."
+        },
+        {
+          "series_key": "us_defense_spending",
+          "metric": "yoy_pct",
+          "weight": 0.3,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "dew_defense",
+          "rationale": "US defense spend rising \u2192 soft NATO envelope."
+        }
+      ],
+      "notes": "Kalshi + forums + wiki + transcripts + GPR chart-only. Differs from dew_defense DEW and space_surveillance GEOINT scores."
     }
   ]
 }

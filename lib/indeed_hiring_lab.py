@@ -27,13 +27,13 @@ def fetch_sector_csv(url: str = SECTOR_CSV_URL) -> str:
         return resp.read().decode("utf-8")
 
 
-def points_food_service(
+def points_for_sector(
     *,
-    sector: str = DEFAULT_SECTOR,
+    sector: str,
     variable: str = DEFAULT_VARIABLE,
     url: str = SECTOR_CSV_URL,
 ) -> list[dict[str, float]]:
-    """Return daily SA index points for Food Preparation & Service."""
+    """Return daily SA index points for one ``display_name`` sector."""
     text = fetch_sector_csv(url)
     reader = csv.DictReader(io.StringIO(text))
     pts: list[dict[str, float]] = []
@@ -53,6 +53,16 @@ def points_food_service(
         pts.append({"date": d, "value": v})
     pts.sort(key=lambda p: p["date"])
     return pts
+
+
+def points_food_service(
+    *,
+    sector: str = DEFAULT_SECTOR,
+    variable: str = DEFAULT_VARIABLE,
+    url: str = SECTOR_CSV_URL,
+) -> list[dict[str, float]]:
+    """Return daily SA index points for Food Preparation & Service."""
+    return points_for_sector(sector=sector, variable=variable, url=url)
 
 
 def weekly_last(points: list[dict[str, float]]) -> list[dict[str, float]]:

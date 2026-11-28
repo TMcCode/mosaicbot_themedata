@@ -69,17 +69,21 @@ def fetch_hs6_world_monthly(
     start_year: int,
     end_year: int,
     api_key: str,
+    comm_lvl: str | None = None,
 ) -> tuple[list[dict[str, float]], list[dict[str, float]], str | None]:
-    """World-total (CTY_CODE=-) monthly general import value + qty1 for an HS6 code.
+    """World-total (CTY_CODE=-) monthly general import value + qty1.
 
-    Returns (value_points_usd, qty_points, unit_qy1_or_None).
-    Quantity units are often only reliable at HS10 — callers may fall back.
+    ``comm_lvl`` defaults to HS4 for a 4-digit heading (e.g. 3301) and HS6
+    otherwise. Quantity units are often only reliable at HS10 — callers may
+    fall back to ``fetch_hs10_world_kg_monthly``.
     """
+    code = str(hs6).strip()
+    level = comm_lvl or ("HS4" if len(code) == 4 else "HS6")
     params = {
         "get": "I_COMMODITY,I_COMMODITY_LDESC,COMM_LVL,GEN_VAL_MO,GEN_QY1_MO,UNIT_QY1,YEAR,MONTH",
         "time": f"from {start_year:04d}-01 to {end_year:04d}-12",
-        "I_COMMODITY": hs6,
-        "COMM_LVL": "HS6",
+        "I_COMMODITY": code,
+        "COMM_LVL": level,
         "CTY_CODE": "-",
         "key": api_key,
     }

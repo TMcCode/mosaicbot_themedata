@@ -2555,6 +2555,28 @@
       "description": "Weekly cannabinoid forums (r/CBD + medicalcannabis + biotech)."
     },
     {
+      "id": "gpu_rental",
+      "job": "jobs/gpu_rental.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Mon"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/gpu_rental/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/gpu_rental/latest.json"
+      },
+      "description": "Weekly Ornn H100/B200 spot + Polymarket front-month PIRP (shared GPU rental pack)."
+    },
+    {
       "id": "neoclouds",
       "job": "jobs/neoclouds.py",
       "enabled": true,
@@ -2861,6 +2883,402 @@
         "local_relative": "data/data_security_recovery_forums/latest.json"
       },
       "description": "Weekly data-security forums (Arctic Shift cybersecurity+sysadmin+msp)."
+    },
+    {
+      "id": "beauty_suppliers_testers",
+      "job": "jobs/beauty_suppliers_testers.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Wed"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/beauty_suppliers_testers/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/beauty_suppliers_testers/latest.json"
+      },
+      "description": "Beauty suppliers/testers \u2014 FMP segments + HS 330290 + openFDA + wiki."
+    },
+    {
+      "id": "beauty_suppliers_testers_forums",
+      "job": "jobs/beauty_suppliers_testers_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sun"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/beauty_suppliers_testers_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/beauty_suppliers_testers_forums/latest.json"
+      },
+      "description": "Weekly Arctic Shift suppliers/testers forums. Soft-fail OK."
+    },
+    {
+      "id": "ambulatory_outpatient",
+      "job": "jobs/ambulatory_outpatient.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Thu"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/ambulatory_outpatient/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/ambulatory_outpatient/latest.json"
+      },
+      "description": "Ambulatory surgery / outpatient migration \u2014 Tenet segments, ASC and imaging totals, BLS jobs and wages, CPI gap, NHS RTT."
+    },
+    {
+      "id": "ambulatory_outpatient_forums",
+      "job": "jobs/ambulatory_outpatient_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sun"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/ambulatory_outpatient_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/ambulatory_outpatient_forums/latest.json"
+      },
+      "description": "Weekly Arctic Shift clinician forums. Soft-fail OK."
+    },
+    {
+      "id": "professional_services_consulting",
+      "job": "jobs/professional_services_consulting.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Wed"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/professional_services_consulting/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/professional_services_consulting/latest.json"
+      },
+      "description": "Professional services consulting \u2014 specialist segments, EDGAR utilization, NAICS 5416, bankruptcies, Indeed, Kaufman Hall."
+    },
+    {
+      "id": "professional_services_consulting_forums",
+      "job": "jobs/professional_services_consulting_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sun"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/professional_services_consulting_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/professional_services_consulting_forums/latest.json"
+      },
+      "description": "Weekly Arctic Shift consulting forums \u2014 specialist firms, utilization/bench, outcome/AI, HealthIT advisory. Soft-fail OK."
+    },
+    {
+      "id": "us_china_tech_decoupling",
+      "job": "jobs/us_china_tech_decoupling.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Wed"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/us_china_tech_decoupling/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/us_china_tech_decoupling/latest.json"
+      },
+      "description": "US-China tech decoupling \u2014 domestic WFE/AI/Xinchuang + NVDA China + TE IT/SW GDP. Soft-fail wiki/Kalshi OK."
+    },
+    {
+      "id": "us_china_tech_decoupling_forums",
+      "job": "jobs/us_china_tech_decoupling_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sun"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/us_china_tech_decoupling_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/us_china_tech_decoupling_forums/latest.json"
+      },
+      "description": "Weekly Arctic Shift decoupling forums \u2014 Cambricon/Moore/Loongson/WPS + CUDA-port/Xinchuang on LocalLLaMA+hardware. Soft-fail OK."
+    },
+    {
+      "id": "data_sovereignty",
+      "job": "jobs/data_sovereignty.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Wed"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/data_sovereignty/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/data_sovereignty/latest.json"
+      },
+      "description": "Weekly data sovereignty \u2014 FMP HPE/NTAP/NTNX + FedRAMP + USASpending + Kalshi + GitHub stars."
+    },
+    {
+      "id": "data_sovereignty_forums",
+      "job": "jobs/data_sovereignty_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Wed"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/data_sovereignty_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/data_sovereignty_forums/latest.json"
+      },
+      "description": "Weekly data-sovereignty forums (Arctic Shift sysadmin+cybersecurity+LocalLLaMA)."
+    },
+    {
+      "id": "eu_canada_strategic_integration",
+      "job": "jobs/eu_canada_strategic_integration.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Thu"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/eu_canada_strategic_integration/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/eu_canada_strategic_integration/latest.json"
+      },
+      "description": "Weekly EU\u2013Canada strategic integration \u2014 FMP primes/bridge + CAE annual + FRED Canada FDI/IP + USASpending + Kalshi."
+    },
+    {
+      "id": "eu_canada_strategic_integration_forums",
+      "job": "jobs/eu_canada_strategic_integration_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Thu"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/eu_canada_strategic_integration_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/eu_canada_strategic_integration_forums/latest.json"
+      },
+      "description": "Weekly EU\u2013Canada forums (Arctic Shift canadianforces+EuropeanDefense+CriticalMinerals)."
+    },
+    {
+      "id": "model_developers_platforms",
+      "job": "jobs/model_developers_platforms.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Thu"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/model_developers_platforms/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/model_developers_platforms/latest.json"
+      },
+      "description": "Weekly model developers \u2014 cloud/CapEx/FCF/ANT/BABA + GitHub + Kalshi."
+    },
+    {
+      "id": "model_developers_platforms_forums",
+      "job": "jobs/model_developers_platforms_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Fri"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/model_developers_platforms_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/model_developers_platforms_forums/latest.json"
+      },
+      "description": "Weekly Arctic Shift model-developers forums (LocalLLaMA+ML+OpenAI)."
+    },
+    {
+      "id": "political_regimes",
+      "job": "jobs/political_regimes.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Wed"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/political_regimes/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/political_regimes/latest.json"
+      },
+      "description": "Weekly political regimes \u2014 Medicaid/Marketplace/CMS + clean-energy OEM + advocacy + Kalshi."
+    },
+    {
+      "id": "political_regimes_forums",
+      "job": "jobs/political_regimes_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Thu"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/political_regimes_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/political_regimes_forums/latest.json"
+      },
+      "description": "Weekly Arctic Shift political-regimes forums (healthinsurance+solar+energy)."
+    },
+    {
+      "id": "chinese_ai_compute",
+      "job": "jobs/chinese_ai_compute.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Thu"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/chinese_ai_compute/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/chinese_ai_compute/latest.json"
+      },
+      "description": "Chinese AI Compute \u2014 optics/servers/IDC/packaging/cloud + OpenRouter/Kalshi. Soft-fail wiki/chinadata/GH OK."
+    },
+    {
+      "id": "chinese_ai_compute_forums",
+      "job": "jobs/chinese_ai_compute_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sun"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/chinese_ai_compute_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/chinese_ai_compute_forums/latest.json"
+      },
+      "description": "Chinese AI Compute forums \u2014 LocalLLaMA+semiconductors+hardware Ascend/DeepSeek/Qwen/optics/AIDC lexicon."
     }
   ]
 }

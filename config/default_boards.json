@@ -4,7 +4,7 @@
   "boards": [
     {
       "scope": "theme",
-      "theme": "MedTech Long '26: Diagnostics & Early Detection",
+      "theme": "MedTech '26: Diagnostics & Early Detection",
       "ticker": null,
       "recipes": [
         {
@@ -92,11 +92,11 @@
           "why_it_matters": "Average weekly wages in diagnostic labs confirm whether labor costs are compounding on top of reagent inflation."
         }
       ],
-      "theme_slug": "medtech-long-26-diagnostics-early-detection"
+      "theme_slug": "medtech-26-diagnostics-early-detection"
     },
     {
       "scope": "ticker",
-      "theme": "MedTech Long '26: Diagnostics & Early Detection",
+      "theme": "MedTech '26: Diagnostics & Early Detection",
       "ticker": "CSTL",
       "recipes": [
         {
@@ -135,7 +135,7 @@
           "chart_type": "bar"
         }
       ],
-      "theme_slug": "medtech-long-26-diagnostics-early-detection"
+      "theme_slug": "medtech-26-diagnostics-early-detection"
     },
     {
       "scope": "theme",
@@ -560,6 +560,56 @@
           ],
           "sum_series_key": "hyperscaler_capex",
           "why_it_matters": "Hyperscaler capex by company shows who is funding the AI buildouts that drive 800G/1.6T optical content \u2014 the demand engine for this supercycle."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "H100 rental: Ornn spot vs Polymarket front PIRP",
+          "series_keys": [
+            "ornn_h100_spot",
+            "pm_h100_front_pirp"
+          ],
+          "section": "primary",
+          "why_it_matters": "Ornn spot is the cash H100 rental index; Polymarket front-month PIRP is the rolling implied forward \u2014 together they show level vs expected path (strong GPU-cost backdrop)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "B200 rental: Ornn spot vs Polymarket front PIRP",
+          "series_keys": [
+            "ornn_b200_spot",
+            "pm_b200_front_pirp"
+          ],
+          "section": "primary",
+          "why_it_matters": "Ornn B200 spot vs Polymarket front-month PIRP \u2014 Blackwell rental cash vs forward for this theme's compute-cost / deploy pulse."
+        },
+        {
+          "series_key": "ornn_h100_spot",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Tight/expensive H100 rentals often coincide with GPU deploy cycles that pull optical interconnect demand."
+        },
+        {
+          "series_key": "ornn_b200_spot",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "B200 rental strength is a Blackwell rack-build pulse for transceiver/fiber attach rates."
+        },
+        {
+          "series_key": "pm_h100_front_pirp",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Forward H100 rental odds preview compute-build intensity that feeds optics orders."
+        },
+        {
+          "series_key": "pm_b200_front_pirp",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Forward B200 rental odds preview Blackwell densification \u2014 optics demand lead."
         },
         {
           "series_key": "communications_equipment_new_orders",
@@ -1049,8 +1099,8 @@
     },
     {
       "scope": "theme",
-      "theme": "Restaurants '26: Chicken Buyers",
-      "theme_slug": "restaurants-26-chicken-buyers",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
       "ticker": null,
       "recipes": [
         {
@@ -1167,8 +1217,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Restaurants '26: Chicken Buyers",
-      "theme_slug": "restaurants-26-chicken-buyers",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
       "ticker": "WING",
       "recipes": [
         {
@@ -1213,8 +1263,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Restaurants '26: Chicken Buyers",
-      "theme_slug": "restaurants-26-chicken-buyers",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
       "ticker": "LOCO",
       "recipes": [
         {
@@ -1246,8 +1296,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Restaurants '26: Chicken Buyers",
-      "theme_slug": "restaurants-26-chicken-buyers",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
       "ticker": "YUM",
       "recipes": [
         {
@@ -1284,8 +1334,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Restaurants '26: Chicken Buyers",
-      "theme_slug": "restaurants-26-chicken-buyers",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
       "ticker": "QSR",
       "recipes": [
         {
@@ -2247,381 +2297,6 @@
           "display_name": "Launch vehicle & lander sentiment (weekly)",
           "series_keys": [
             "space_launch_brand_sentiment"
-          ]
-        }
-      ]
-    },
-    {
-      "scope": "theme",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
-      "ticker": null,
-      "recipes": [
-        {
-          "series_key": "retail_sales",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar",
-          "why_it_matters": "US retail sales growth sets the transaction pool that card networks, wallets, and agent checkout rails ultimately monetize."
-        },
-        {
-          "series_key": "ecommerce_sales_share",
-          "metric": "yoy_pct",
-          "chart_type": "bar",
-          "why_it_matters": "Rising e-commerce share expands digital checkout volume where autonomous agents and programmable wallets can insert authentication and routing."
-        },
-        {
-          "series_key": "usdc_circulating",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar",
-          "why_it_matters": "USDC supply growth tracks stablecoin infrastructure agents can use for machine-speed settlement \u2014 both opportunity for new rails and pressure on legacy take rates."
-        },
-        {
-          "series_key": "consumer_credit",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar",
-          "why_it_matters": "Consumer credit outstanding shapes capacity for card-funded agent purchases and risk models incumbents use to price authentication services."
-        },
-        {
-          "series_key": "fed_funds_rate",
-          "metric": "raw",
-          "chart_type": "line",
-          "why_it_matters": "Fed funds drives yield on float and stablecoin reserve economics \u2014 margin input for issuers and networks competing to host agent treasury balances."
-        },
-        {
-          "series_key": "kalshi_bigtech_crypto_pay",
-          "metric": "raw",
-          "chart_type": "line",
-          "why_it_matters": "Market odds on big-tech crypto acceptance track regulatory and product paths for agent commerce outside traditional card rails."
-        },
-        {
-          "chart_type": "stacked_bar",
-          "metric": "raw",
-          "display_name": "Named product talk (weekly)",
-          "series_keys": [
-            "shop_pay_mentions",
-            "usdc_mentions",
-            "pyusd_mentions",
-            "arc_mentions",
-            "ucp_mentions",
-            "x402_mentions",
-            "base_mentions",
-            "smart_cash_mentions",
-            "visa_direct_mentions"
-          ],
-          "sum_series_key": "agentic_named_product_mentions",
-          "why_it_matters": "Named product mentions show which agentic payment stacks practitioners discuss \u2014 Shop Pay, stablecoins, and protocol rails fighting for default checkout."
-        },
-        {
-          "series_key": "agentic_category_mentions",
-          "metric": "raw",
-          "chart_type": "bar",
-          "why_it_matters": "The share of posts on agentic payments and stablecoins measures category heat separate from any one brand \u2014 demand for autonomous commerce infrastructure."
-        },
-        {
-          "chart_type": "stacked_bar",
-          "metric": "raw",
-          "display_name": "Forum talk by community (weekly)",
-          "series_keys": [
-            "fintech_community_posts",
-            "cryptocurrency_community_posts"
-          ],
-          "why_it_matters": "Fintech versus crypto community volume shows where agent-payment experimentation is debated \u2014 incumbent rails versus on-chain execution."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Agentic payments product sentiment (weekly)",
-          "series_keys": [
-            "agentic_brand_sentiment"
-          ],
-          "why_it_matters": "Product sentiment on agentic payment tools flags whether builders trust new rails for production agent spend or still see fraud and compliance gaps."
-        }
-      ]
-    },
-    {
-      "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
-      "ticker": "SHOP",
-      "recipes": [
-        {
-          "series_key": "shop_pay_mentions",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "retail_sales",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "usdc_circulating",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "ecommerce_sales_share",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Agentic payments product sentiment",
-          "series_keys": [
-            "agentic_brand_sentiment"
-          ]
-        }
-      ]
-    },
-    {
-      "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
-      "ticker": "CRCL",
-      "recipes": [
-        {
-          "series_key": "usdc_mentions",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "retail_sales",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "usdc_circulating",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "ecommerce_sales_share",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Agentic payments product sentiment",
-          "series_keys": [
-            "agentic_brand_sentiment"
-          ]
-        }
-      ]
-    },
-    {
-      "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
-      "ticker": "PYPL",
-      "recipes": [
-        {
-          "series_key": "pyusd_mentions",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "retail_sales",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "usdc_circulating",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "ecommerce_sales_share",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Agentic payments product sentiment",
-          "series_keys": [
-            "agentic_brand_sentiment"
-          ]
-        }
-      ]
-    },
-    {
-      "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
-      "ticker": "COIN",
-      "recipes": [
-        {
-          "series_key": "base_mentions",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "retail_sales",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "usdc_circulating",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "ecommerce_sales_share",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Agentic payments product sentiment",
-          "series_keys": [
-            "agentic_brand_sentiment"
-          ]
-        }
-      ]
-    },
-    {
-      "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
-      "ticker": "JPM",
-      "recipes": [
-        {
-          "series_key": "smart_cash_mentions",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "retail_sales",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "usdc_circulating",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "ecommerce_sales_share",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Agentic payments product sentiment",
-          "series_keys": [
-            "agentic_brand_sentiment"
-          ]
-        }
-      ]
-    },
-    {
-      "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
-      "ticker": "V",
-      "recipes": [
-        {
-          "series_key": "visa_direct_mentions",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "retail_sales",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "usdc_circulating",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "ecommerce_sales_share",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Agentic payments product sentiment",
-          "series_keys": [
-            "agentic_brand_sentiment"
-          ]
-        }
-      ]
-    },
-    {
-      "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
-      "ticker": "GOOG",
-      "recipes": [
-        {
-          "series_key": "ucp_mentions",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "retail_sales",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "usdc_circulating",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "ecommerce_sales_share",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Agentic payments product sentiment",
-          "series_keys": [
-            "agentic_brand_sentiment"
-          ]
-        }
-      ]
-    },
-    {
-      "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
-      "ticker": "HOOD",
-      "recipes": [
-        {
-          "series_key": "kalshi_hood_event_contracts_vol",
-          "metric": "raw",
-          "chart_type": "line"
-        },
-        {
-          "series_key": "retail_sales",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "usdc_circulating",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "ecommerce_sales_share",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Agentic payments product sentiment",
-          "series_keys": [
-            "agentic_brand_sentiment"
           ]
         }
       ]
@@ -4720,6 +4395,56 @@
           "why_it_matters": "Hyperscaler capex drives AI accelerator and HBM unit growth; more server buildout means more stacked-memory packages that must pass burn-in, probe, and system-level test."
         },
         {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "H100 rental: Ornn spot vs Polymarket front PIRP",
+          "series_keys": [
+            "ornn_h100_spot",
+            "pm_h100_front_pirp"
+          ],
+          "section": "primary",
+          "why_it_matters": "Ornn spot is the cash H100 rental index; Polymarket front-month PIRP is the rolling implied forward \u2014 together they show level vs expected path (strong GPU-cost backdrop)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "B200 rental: Ornn spot vs Polymarket front PIRP",
+          "series_keys": [
+            "ornn_b200_spot",
+            "pm_b200_front_pirp"
+          ],
+          "section": "primary",
+          "why_it_matters": "Ornn B200 spot vs Polymarket front-month PIRP \u2014 Blackwell rental cash vs forward for this theme's compute-cost / deploy pulse."
+        },
+        {
+          "series_key": "ornn_h100_spot",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "H100 rental levels proxy AI GPU demand that pulls HBM test capacity."
+        },
+        {
+          "series_key": "ornn_b200_spot",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "B200 rental strength is a Blackwell/HBM attach-rate backdrop for tester utilization."
+        },
+        {
+          "series_key": "pm_h100_front_pirp",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Forward H100 PIRP is a soft lead on HBM test demand."
+        },
+        {
+          "series_key": "pm_b200_front_pirp",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Forward B200 PIRP previews Blackwell HBM test intensity."
+        },
+        {
           "series_key": "hbm_tester_capex",
           "metric": "raw",
           "chart_type": "bar",
@@ -4943,6 +4668,56 @@
           "metric": "raw",
           "chart_type": "bar",
           "why_it_matters": "Hyperscaler capex funds AI accelerators that require taller HBM stacks and advanced packaging \u2014 the end demand that pulls bonding, inspection, and OSAT capacity."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "H100 rental: Ornn spot vs Polymarket front PIRP",
+          "series_keys": [
+            "ornn_h100_spot",
+            "pm_h100_front_pirp"
+          ],
+          "section": "primary",
+          "why_it_matters": "Ornn spot is the cash H100 rental index; Polymarket front-month PIRP is the rolling implied forward \u2014 together they show level vs expected path (strong GPU-cost backdrop)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "B200 rental: Ornn spot vs Polymarket front PIRP",
+          "series_keys": [
+            "ornn_b200_spot",
+            "pm_b200_front_pirp"
+          ],
+          "section": "primary",
+          "why_it_matters": "Ornn B200 spot vs Polymarket front-month PIRP \u2014 Blackwell rental cash vs forward for this theme's compute-cost / deploy pulse."
+        },
+        {
+          "series_key": "ornn_h100_spot",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "H100 rental spot proxies AI GPU builds that drive HBM hybrid-bonding / inspection demand."
+        },
+        {
+          "series_key": "ornn_b200_spot",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "B200 rental spot tracks Blackwell HBM stack intensity for bonding/inspection tools."
+        },
+        {
+          "series_key": "pm_h100_front_pirp",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Forward H100 PIRP is a soft demand lead for HBM packaging tool utilization."
+        },
+        {
+          "series_key": "pm_b200_front_pirp",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Forward B200 PIRP previews Blackwell HBM packaging intensity."
         },
         {
           "series_key": "hbm_packaging_capex",
@@ -6037,6 +5812,56 @@
           "why_it_matters": "Hyperscaler CapEx growth is the demand flywheel for AI accelerators \u2014 every CoWoS-limited GPU stack needs more advanced assembly and packaging spend."
         },
         {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "H100 rental: Ornn spot vs Polymarket front PIRP",
+          "series_keys": [
+            "ornn_h100_spot",
+            "pm_h100_front_pirp"
+          ],
+          "section": "primary",
+          "why_it_matters": "Ornn spot is the cash H100 rental index; Polymarket front-month PIRP is the rolling implied forward \u2014 together they show level vs expected path (strong GPU-cost backdrop)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "B200 rental: Ornn spot vs Polymarket front PIRP",
+          "series_keys": [
+            "ornn_b200_spot",
+            "pm_b200_front_pirp"
+          ],
+          "section": "primary",
+          "why_it_matters": "Ornn B200 spot vs Polymarket front-month PIRP \u2014 Blackwell rental cash vs forward for this theme's compute-cost / deploy pulse."
+        },
+        {
+          "series_key": "ornn_h100_spot",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Elevated H100 rentals signal scarce AI silicon \u2014 CoWoS/advanced packaging pull-through."
+        },
+        {
+          "series_key": "ornn_b200_spot",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "B200 rental strength tracks Blackwell packaging demand at TSMC and OSATs."
+        },
+        {
+          "series_key": "pm_h100_front_pirp",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Forward H100 PIRP is a demand envelope for packaging capacity utilization."
+        },
+        {
+          "series_key": "pm_b200_front_pirp",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Forward B200 PIRP previews Blackwell packaging intensity."
+        },
+        {
           "series_key": "hbm_packaging_capex",
           "metric": "yoy_pct",
           "chart_type": "bar",
@@ -6916,8 +6741,8 @@
     },
     {
       "scope": "theme",
-      "theme": "Recreation '24: Cruises",
-      "theme_slug": "recreation-24-cruises",
+      "theme": "Experiences '24: Cruises",
+      "theme_slug": "experiences-24-cruises",
       "ticker": null,
       "recipes": [
         {
@@ -7051,8 +6876,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Recreation '24: Cruises",
-      "theme_slug": "recreation-24-cruises",
+      "theme": "Experiences '24: Cruises",
+      "theme_slug": "experiences-24-cruises",
       "ticker": "CCL",
       "recipes": [
         {
@@ -7089,8 +6914,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Recreation '24: Cruises",
-      "theme_slug": "recreation-24-cruises",
+      "theme": "Experiences '24: Cruises",
+      "theme_slug": "experiences-24-cruises",
       "ticker": "RCL",
       "recipes": [
         {
@@ -7127,8 +6952,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Recreation '24: Cruises",
-      "theme_slug": "recreation-24-cruises",
+      "theme": "Experiences '24: Cruises",
+      "theme_slug": "experiences-24-cruises",
       "ticker": "NCLH",
       "recipes": [
         {
@@ -7165,8 +6990,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Recreation '24: Cruises",
-      "theme_slug": "recreation-24-cruises",
+      "theme": "Experiences '24: Cruises",
+      "theme_slug": "experiences-24-cruises",
       "ticker": "VIK",
       "recipes": [
         {
@@ -7203,8 +7028,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Recreation '24: Cruises",
-      "theme_slug": "recreation-24-cruises",
+      "theme": "Experiences '24: Cruises",
+      "theme_slug": "experiences-24-cruises",
       "ticker": "LIND",
       "recipes": [
         {
@@ -7882,8 +7707,8 @@
     },
     {
       "scope": "theme",
-      "theme": "Drones '25: Ag Drones",
-      "theme_slug": "drones-25-ag-drones",
+      "theme": "AgTech '26: Ag Drones & Aerial Applications",
+      "theme_slug": "agtech-26-ag-drones-aerial-applications",
       "ticker": null,
       "recipes": [
         {
@@ -8052,8 +7877,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Drones '25: Ag Drones",
-      "theme_slug": "drones-25-ag-drones",
+      "theme": "AgTech '26: Ag Drones & Aerial Applications",
+      "theme_slug": "agtech-26-ag-drones-aerial-applications",
       "ticker": "DE",
       "recipes": [
         {
@@ -8075,8 +7900,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Drones '25: Ag Drones",
-      "theme_slug": "drones-25-ag-drones",
+      "theme": "AgTech '26: Ag Drones & Aerial Applications",
+      "theme_slug": "agtech-26-ag-drones-aerial-applications",
       "ticker": "CNH",
       "recipes": [
         {
@@ -8093,8 +7918,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Drones '25: Ag Drones",
-      "theme_slug": "drones-25-ag-drones",
+      "theme": "AgTech '26: Ag Drones & Aerial Applications",
+      "theme_slug": "agtech-26-ag-drones-aerial-applications",
       "ticker": "AGCO",
       "recipes": [
         {
@@ -8106,8 +7931,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Drones '25: Ag Drones",
-      "theme_slug": "drones-25-ag-drones",
+      "theme": "AgTech '26: Ag Drones & Aerial Applications",
+      "theme_slug": "agtech-26-ag-drones-aerial-applications",
       "ticker": "CTVA",
       "recipes": [
         {
@@ -8124,8 +7949,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Drones '25: Ag Drones",
-      "theme_slug": "drones-25-ag-drones",
+      "theme": "AgTech '26: Ag Drones & Aerial Applications",
+      "theme_slug": "agtech-26-ag-drones-aerial-applications",
       "ticker": "TDY",
       "recipes": [
         {
@@ -8142,8 +7967,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Drones '25: Ag Drones",
-      "theme_slug": "drones-25-ag-drones",
+      "theme": "AgTech '26: Ag Drones & Aerial Applications",
+      "theme_slug": "agtech-26-ag-drones-aerial-applications",
       "ticker": "PL",
       "recipes": [
         {
@@ -8160,8 +7985,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Drones '25: Ag Drones",
-      "theme_slug": "drones-25-ag-drones",
+      "theme": "AgTech '26: Ag Drones & Aerial Applications",
+      "theme_slug": "agtech-26-ag-drones-aerial-applications",
       "ticker": "TRMB",
       "recipes": [
         {
@@ -11402,8 +11227,8 @@
     },
     {
       "scope": "theme",
-      "theme": "Software '26: Seat-based Pricing",
-      "theme_slug": "software-26-seat-based-pricing",
+      "theme": "Business Models '26: Seat-Based Pricing",
+      "theme_slug": "business-models-26-seat-based-pricing",
       "ticker": null,
       "recipes": [
         {
@@ -11513,8 +11338,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Software '26: Seat-based Pricing",
-      "theme_slug": "software-26-seat-based-pricing",
+      "theme": "Business Models '26: Seat-Based Pricing",
+      "theme_slug": "business-models-26-seat-based-pricing",
       "ticker": "CRM",
       "recipes": [
         {
@@ -11541,8 +11366,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Software '26: Seat-based Pricing",
-      "theme_slug": "software-26-seat-based-pricing",
+      "theme": "Business Models '26: Seat-Based Pricing",
+      "theme_slug": "business-models-26-seat-based-pricing",
       "ticker": "ADBE",
       "recipes": [
         {
@@ -11564,8 +11389,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Software '26: Seat-based Pricing",
-      "theme_slug": "software-26-seat-based-pricing",
+      "theme": "Business Models '26: Seat-Based Pricing",
+      "theme_slug": "business-models-26-seat-based-pricing",
       "ticker": "TEAM",
       "recipes": [
         {
@@ -11587,8 +11412,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Software '26: Seat-based Pricing",
-      "theme_slug": "software-26-seat-based-pricing",
+      "theme": "Business Models '26: Seat-Based Pricing",
+      "theme_slug": "business-models-26-seat-based-pricing",
       "ticker": "WDAY",
       "recipes": [
         {
@@ -11610,8 +11435,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Software '26: Seat-based Pricing",
-      "theme_slug": "software-26-seat-based-pricing",
+      "theme": "Business Models '26: Seat-Based Pricing",
+      "theme_slug": "business-models-26-seat-based-pricing",
       "ticker": "GTLB",
       "recipes": [
         {
@@ -11633,8 +11458,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Software '26: Seat-based Pricing",
-      "theme_slug": "software-26-seat-based-pricing",
+      "theme": "Business Models '26: Seat-Based Pricing",
+      "theme_slug": "business-models-26-seat-based-pricing",
       "ticker": "MNDY",
       "recipes": [
         {
@@ -11651,8 +11476,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Software '26: Seat-based Pricing",
-      "theme_slug": "software-26-seat-based-pricing",
+      "theme": "Business Models '26: Seat-Based Pricing",
+      "theme_slug": "business-models-26-seat-based-pricing",
       "ticker": "OKTA",
       "recipes": [
         {
@@ -11674,8 +11499,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Software '26: Seat-based Pricing",
-      "theme_slug": "software-26-seat-based-pricing",
+      "theme": "Business Models '26: Seat-Based Pricing",
+      "theme_slug": "business-models-26-seat-based-pricing",
       "ticker": "ZS",
       "recipes": [
         {
@@ -13283,8 +13108,8 @@
     },
     {
       "scope": "theme",
-      "theme": "Agentic Utilities '26: Agent Governance & Zerotrust",
-      "theme_slug": "agentic-utilities-26-agent-governance-zerotrust",
+      "theme": "Agentic Utilities '26: Agent Identity, Governance & Zerotrust",
+      "theme_slug": "agentic-utilities-26-agent-identity-governance-zerotrust",
       "recipes": [
         {
           "series_key": "identity_governance_subscription",
@@ -13390,8 +13215,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agent Governance & Zerotrust",
-      "theme_slug": "agentic-utilities-26-agent-governance-zerotrust",
+      "theme": "Agentic Utilities '26: Agent Identity, Governance & Zerotrust",
+      "theme_slug": "agentic-utilities-26-agent-identity-governance-zerotrust",
       "ticker": "OKTA",
       "recipes": [
         {
@@ -13408,8 +13233,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agent Governance & Zerotrust",
-      "theme_slug": "agentic-utilities-26-agent-governance-zerotrust",
+      "theme": "Agentic Utilities '26: Agent Identity, Governance & Zerotrust",
+      "theme_slug": "agentic-utilities-26-agent-identity-governance-zerotrust",
       "ticker": "SAIL",
       "recipes": [
         {
@@ -13426,8 +13251,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agent Governance & Zerotrust",
-      "theme_slug": "agentic-utilities-26-agent-governance-zerotrust",
+      "theme": "Agentic Utilities '26: Agent Identity, Governance & Zerotrust",
+      "theme_slug": "agentic-utilities-26-agent-identity-governance-zerotrust",
       "ticker": "ZS",
       "recipes": [
         {
@@ -13444,8 +13269,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agent Governance & Zerotrust",
-      "theme_slug": "agentic-utilities-26-agent-governance-zerotrust",
+      "theme": "Agentic Utilities '26: Agent Identity, Governance & Zerotrust",
+      "theme_slug": "agentic-utilities-26-agent-identity-governance-zerotrust",
       "ticker": "RBRK",
       "recipes": [
         {
@@ -13457,8 +13282,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agent Governance & Zerotrust",
-      "theme_slug": "agentic-utilities-26-agent-governance-zerotrust",
+      "theme": "Agentic Utilities '26: Agent Identity, Governance & Zerotrust",
+      "theme_slug": "agentic-utilities-26-agent-identity-governance-zerotrust",
       "ticker": "CVLT",
       "recipes": [
         {
@@ -13470,8 +13295,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agent Governance & Zerotrust",
-      "theme_slug": "agentic-utilities-26-agent-governance-zerotrust",
+      "theme": "Agentic Utilities '26: Agent Identity, Governance & Zerotrust",
+      "theme_slug": "agentic-utilities-26-agent-identity-governance-zerotrust",
       "ticker": "VRNS",
       "recipes": [
         {
@@ -13483,8 +13308,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agent Governance & Zerotrust",
-      "theme_slug": "agentic-utilities-26-agent-governance-zerotrust",
+      "theme": "Agentic Utilities '26: Agent Identity, Governance & Zerotrust",
+      "theme_slug": "agentic-utilities-26-agent-identity-governance-zerotrust",
       "ticker": "NTSK",
       "recipes": [
         {
@@ -13496,8 +13321,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agent Governance & Zerotrust",
-      "theme_slug": "agentic-utilities-26-agent-governance-zerotrust",
+      "theme": "Agentic Utilities '26: Agent Identity, Governance & Zerotrust",
+      "theme_slug": "agentic-utilities-26-agent-identity-governance-zerotrust",
       "ticker": "DDOG",
       "recipes": [
         {
@@ -15894,8 +15719,8 @@
     },
     {
       "scope": "theme",
-      "theme": "Ocean Freight '26: VLCCs",
-      "theme_slug": "ocean-freight-26-vlccs",
+      "theme": "Ocean Freight '26: Crude Oil Tankers",
+      "theme_slug": "ocean-freight-26-crude-oil-tankers",
       "ticker": null,
       "recipes": [
         {
@@ -16048,8 +15873,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Ocean Freight '26: VLCCs",
-      "theme_slug": "ocean-freight-26-vlccs",
+      "theme": "Ocean Freight '26: Crude Oil Tankers",
+      "theme_slug": "ocean-freight-26-crude-oil-tankers",
       "ticker": "FRO",
       "recipes": [
         {
@@ -16088,8 +15913,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Ocean Freight '26: VLCCs",
-      "theme_slug": "ocean-freight-26-vlccs",
+      "theme": "Ocean Freight '26: Crude Oil Tankers",
+      "theme_slug": "ocean-freight-26-crude-oil-tankers",
       "ticker": "INSW",
       "recipes": [
         {
@@ -16129,8 +15954,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Ocean Freight '26: VLCCs",
-      "theme_slug": "ocean-freight-26-vlccs",
+      "theme": "Ocean Freight '26: Crude Oil Tankers",
+      "theme_slug": "ocean-freight-26-crude-oil-tankers",
       "ticker": "ECO",
       "recipes": [
         {
@@ -16165,8 +15990,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Ocean Freight '26: VLCCs",
-      "theme_slug": "ocean-freight-26-vlccs",
+      "theme": "Ocean Freight '26: Crude Oil Tankers",
+      "theme_slug": "ocean-freight-26-crude-oil-tankers",
       "ticker": "DHT",
       "recipes": [
         {
@@ -16487,6 +16312,56 @@
           "sum_series_key": "neocloud_pureplay_revenue",
           "section": "primary",
           "why_it_matters": "CRWV+NBIS+APLD revenue is the commercial proof that GPU-cloud pure-plays are scaling \u2014 the anchor versus optical/HBM picks."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "H100 rental: Ornn spot vs Polymarket front PIRP",
+          "series_keys": [
+            "ornn_h100_spot",
+            "pm_h100_front_pirp"
+          ],
+          "section": "primary",
+          "why_it_matters": "Ornn spot is the cash H100 rental index; Polymarket front-month PIRP is the rolling implied forward \u2014 together they show level vs expected path (core GPU-cost backdrop)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "B200 rental: Ornn spot vs Polymarket front PIRP",
+          "series_keys": [
+            "ornn_b200_spot",
+            "pm_b200_front_pirp"
+          ],
+          "section": "primary",
+          "why_it_matters": "Ornn B200 spot vs Polymarket front-month PIRP \u2014 Blackwell rental cash vs forward for this theme's compute-cost / deploy pulse."
+        },
+        {
+          "series_key": "ornn_h100_spot",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Ornn H100 spot is the cash rental rate neoclouds sell against \u2014 direct fleet ASP backdrop."
+        },
+        {
+          "series_key": "ornn_b200_spot",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Ornn B200 spot tracks Blackwell rental ASPs that drive CRWV/NBIS take-or-pay economics."
+        },
+        {
+          "series_key": "pm_h100_front_pirp",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Polymarket front-month H100 PIRP is the market-implied forward rental curve \u2014 survives contract month rolls."
+        },
+        {
+          "series_key": "pm_b200_front_pirp",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Polymarket front-month B200 PIRP is the forward Blackwell rental read for fleet utilization/pricing."
         },
         {
           "series_key": "hut_hpc_cloud_revenue",
@@ -18373,7 +18248,7 @@
           ],
           "sum_series_key": "storage_cyber_recovery",
           "section": "primary",
-          "why_it_matters": "NetApp Public Cloud + Pure Product track hardware-enforced immutability / SafeMode adjacency under CapEx constraints."
+          "why_it_matters": "NetApp Public Cloud + Pure (P) Product track hardware-enforced immutability / SafeMode adjacency under CapEx constraints."
         },
         {
           "series_key": "ransomware_live_weekly_victims",
@@ -18529,7 +18404,7 @@
       "scope": "ticker",
       "theme": "Cybersecurity '26: Data Security & Recovery",
       "theme_slug": "cybersecurity-26-data-security-recovery",
-      "ticker": "PSTG",
+      "ticker": "P",
       "recipes": [
         {
           "series_key": "pstg_product_revenue",
@@ -18587,6 +18462,2924 @@
           "series_key": "vrns_saas_revenue",
           "metric": "raw",
           "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Beauty '26: Beauty Suppliers & Testers",
+      "theme_slug": "beauty-26-beauty-suppliers-testers",
+      "ticker": null,
+      "recipes": [
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Beauty supplier personal-care mix",
+          "series_keys": [
+            "atr_beauty_revenue",
+            "ash_personal_care_household_revenue",
+            "sxt_personal_care_revenue"
+          ],
+          "sum_series_key": "personal_care_supplier_mix",
+          "section": "primary",
+          "why_it_matters": "Aptar Beauty packaging + Ashland PC&H ingredients + Sensient Personal Care \u2014 the public FMP segment spine for upstream beauty suppliers."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Fragrance & specialty ingredients majors",
+          "series_keys": [
+            "givaudan_revenue_bst",
+            "symrise_revenue",
+            "iff_revenue",
+            "croda_revenue"
+          ],
+          "sum_series_key": "fragrance_majors_revenue",
+          "section": "primary",
+          "why_it_matters": "Givaudan + Symrise + IFF + Croda track premium fragrance and specialty-actives complexity (no FMP beauty segments)."
+        },
+        {
+          "series_key": "eurofins_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Eurofins is the listed testing/lab umbrella \u2014 safety and claims substantiation demand (use ERF.PA, not Enerplus)."
+        },
+        {
+          "series_key": "intercos_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Intercos is a pure color-cosmetics ODM \u2014 outsourcing intensity without brand-equity noise."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "K-beauty ODM revenue",
+          "series_keys": [
+            "cosmax_revenue",
+            "kolmar_korea_revenue"
+          ],
+          "sum_series_key": "korea_beauty_odm_revenue",
+          "section": "primary",
+          "why_it_matters": "Cosmax and Kolmar Korea are the contract manufacturers behind K-beauty export volume."
+        },
+        {
+          "series_key": "fragrance_compound_import_value",
+          "metric": "m3_avg",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Census HS 330290 odoriferous mixtures \u2014 upstream fragrance inputs (vs prestige finished HS 3304)."
+        },
+        {
+          "series_key": "fragrance_compound_import_kg",
+          "metric": "m3_avg",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Kilograms of HS 330290, so a dollar move can be split into volume versus price."
+        },
+        {
+          "series_key": "essential_oil_import_value",
+          "metric": "m3_avg",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Census HS 3301 essential oils \u2014 feedstock under the 330290 compound step."
+        },
+        {
+          "series_key": "essential_oil_import_kg",
+          "metric": "m3_avg",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Essential-oil kilograms, paired with the dollar series."
+        },
+        {
+          "series_key": "openfda_cosmetic_ae_monthly",
+          "metric": "m3_avg",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Rising FDA cosmetic adverse-event reports signal safety scrutiny that feeds independent testing demand."
+        },
+        {
+          "series_key": "toilet_preparations_ppi",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Toilet-prep PPI (reused) \u2014 supplier COGS / margin pressure."
+        },
+        {
+          "series_key": "china_beauty_export_value",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "China beauty exports (reused) \u2014 K-beauty / ODM throughput backdrop for contract manufacturing."
+        },
+        {
+          "series_key": "bst_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Earnings-call hits on MoCRA / PFAS / ODM / clean beauty / testing track regulatory and outsourcing narrative."
+        },
+        {
+          "series_key": "bst_ingredient_safety_mentions",
+          "metric": "wma4",
+          "chart_type": "bar",
+          "section": "forum",
+          "why_it_matters": "Forum ingredient/safety/testing talk \u2014 consumer scrutiny that pulls through to labs and reformulation."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Beauty forum community volume",
+          "series_keys": [
+            "bst_skincareaddiction_posts",
+            "bst_asianbeauty_posts",
+            "bst_indiemakeup_posts"
+          ],
+          "sum_series_key": "bst_community_volume",
+          "section": "forum",
+          "why_it_matters": "SkincareAddiction + AsianBeauty + IndieMakeup volume \u2014 community intensity (not prestige brand stack)."
+        },
+        {
+          "series_key": "health_personal_care_retail_sales",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "other",
+          "why_it_matters": "US personal-care retail (reused, soft) \u2014 finished-goods demand backdrop for supplier order books."
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Hospitals '26: Ambulatory Surgery & Outpatient Migration",
+      "theme_slug": "hospitals-26-ambulatory-surgery-outpatient-migration",
+      "ticker": null,
+      "recipes": [
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Tenet ambulatory vs hospital",
+          "series_keys": [
+            "thc_ambulatory_revenue",
+            "thc_hospital_operations_revenue"
+          ],
+          "sum_series_key": "thc_care_delivery",
+          "section": "primary",
+          "why_it_matters": "The only listed facility split. Ambulatory Care is USPI and the freestanding business; hospital operations is the acute book."
+        },
+        {
+          "series_key": "thc_ambulatory_share",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Share of the two-segment sum. Growth has been in ambulatory dollars; the mix has stayed near a quarter."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Freestanding outpatient platforms",
+          "series_keys": [
+            "sgry_revenue",
+            "rdnt_revenue"
+          ],
+          "sum_series_key": "outpatient_platform_revenue",
+          "section": "primary",
+          "why_it_matters": "Surgery Partners is the ASC operator. RadNet is freestanding imaging. Neither is an acute hospital."
+        },
+        {
+          "series_key": "medical_facilities_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Specialty surgical hospitals \u2014 a step down from acute care, smaller than the ASC and imaging platforms."
+        },
+        {
+          "series_key": "outpatient_vs_hospital_employment",
+          "metric": "m3_avg",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Outpatient care center jobs per 100 hospital jobs. NAICS 6214 versus 622 \u2014 the macro migration."
+        },
+        {
+          "series_key": "hospital_vs_physician_cpi",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Hospital prices relative to physician services. A wider gap is the cost reason payers steer cases out."
+        },
+        {
+          "series_key": "hospital_vs_outpatient_wage",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Hospital hourly pay versus outpatient care centers, from the BLS CES API. FRED does not carry these series."
+        },
+        {
+          "series_key": "nhs_rtt_incomplete",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "England's consultant-led waiting list, from the NHS overview timeseries workbook."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "HCA revenue by payer",
+          "series_keys": [
+            "hca_managed_care_revenue",
+            "hca_managed_medicare_revenue",
+            "hca_medicare_revenue",
+            "hca_medicaid_revenue",
+            "hca_managed_medicaid_revenue",
+            "hca_international_revenue"
+          ],
+          "sum_series_key": "hca_payer_mix",
+          "section": "other",
+          "why_it_matters": "HCA does not report an ambulatory segment. This is the hospital incumbent's payer book."
+        },
+        {
+          "series_key": "spire_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "other",
+          "why_it_matters": "UK private hospitals. Kept off the US stack."
+        },
+        {
+          "series_key": "ramsay_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "other",
+          "why_it_matters": "Ramsay in USD. Australia and Europe, not a US ASC series."
+        },
+        {
+          "series_key": "cms_ma_penetration",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "other",
+          "why_it_matters": "Medicare Advantage penetration (reused) \u2014 the payer channel that steers site of care."
+        },
+        {
+          "series_key": "physician_offices_employment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "other",
+          "why_it_matters": "Physician offices (reused, NAICS 6211). Site-neutral payment can push simpler cases here, past the ASC."
+        },
+        {
+          "series_key": "aso_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Earnings-call hits on the IPO list, ASCs, site-neutral pay, USPI, and CRNA/locum staffing."
+        },
+        {
+          "series_key": "aso_site_of_care_mentions",
+          "metric": "wma4",
+          "chart_type": "bar",
+          "section": "forum",
+          "why_it_matters": "ASC, site-neutral, inpatient-only, and CRNA/locum talk on r/anesthesiology, r/CRNA, and r/surgery."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "US clinician forum volume",
+          "series_keys": [
+            "aso_anesthesiology_posts",
+            "aso_crna_posts",
+            "aso_surgery_posts"
+          ],
+          "sum_series_key": "aso_community_volume",
+          "section": "forum",
+          "why_it_matters": "Weekly posts on the three clinician subs. Category mentions stay off this stack."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Site-of-care vs UK hub sentiment",
+          "series_keys": [
+            "aso_site_of_care_sentiment",
+            "aso_uk_hub_sentiment"
+          ],
+          "section": "forum",
+          "why_it_matters": "US staffing and site-of-care tone versus UK surgical-hub talk. The UK series is not blended into the US line."
+        },
+        {
+          "series_key": "aso_uk_surgical_hub_mentions",
+          "metric": "wma4",
+          "chart_type": "bar",
+          "section": "forum",
+          "why_it_matters": "r/doctorsUK surgical hubs, waiting lists, and private hospitals. Kept off the US mention series."
+        },
+        {
+          "series_key": "aso_doctorsuk_posts",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "forum",
+          "why_it_matters": "r/doctorsUK weekly volume, separate from the US stack."
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Business Services '24: Professional Services Consulting",
+      "theme_slug": "business-services-24-professional-services-consulting",
+      "ticker": null,
+      "recipes": [
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Utilization (Huron / FTI CF / CRA / Exponent)",
+          "series_keys": [
+            "hurn_consulting_utilization",
+            "fcn_cf_utilization",
+            "crai_utilization",
+            "expo_utilization"
+          ],
+          "section": "primary",
+          "why_it_matters": "The thesis watches utilization in the high-70s. Soft prints below ~73% are the early warning for discretionary cuts."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Huron healthcare / education / commercial",
+          "series_keys": [
+            "hurn_healthcare_revenue",
+            "hurn_education_revenue",
+            "hurn_commercial_revenue"
+          ],
+          "sum_series_key": "hurn_advisory_revenue",
+          "section": "primary",
+          "why_it_matters": "Regulated healthcare and education versus discretionary commercial advisory \u2014 the specialist book billable hours does not own."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "FTI disputes and restructuring",
+          "series_keys": [
+            "fcn_corporate_finance_revenue",
+            "fcn_forensic_litigation_revenue",
+            "fcn_economic_revenue"
+          ],
+          "sum_series_key": "fcn_disputes_restructuring_revenue",
+          "section": "primary",
+          "why_it_matters": "Distress, litigation, and economic expert work that AI commoditizes slowly."
+        },
+        {
+          "series_key": "us_business_chapter11_filings",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Chapter 11 filings are the pipeline for FTI corporate finance and restructuring demand."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Exponent engineering vs environmental",
+          "series_keys": [
+            "expo_engineering_revenue",
+            "expo_environmental_revenue"
+          ],
+          "section": "primary",
+          "why_it_matters": "Failure analysis and disputes versus environmental and health \u2014 scarce technical judgment."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "CRA T&M vs fixed-price",
+          "series_keys": [
+            "crai_tm_revenue",
+            "crai_fixed_price_revenue"
+          ],
+          "section": "primary",
+          "why_it_matters": "Fixed-price share is the outcome-contract bear case inside a specialist firm."
+        },
+        {
+          "series_key": "crai_fixed_price_share",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Rising fixed-price share with flat utilization is margin risk if productivity gains are passed through."
+        },
+        {
+          "series_key": "management_consulting_employment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "NAICS 5416 is this theme's own headcount \u2014 narrower than the billable-hours NAICS 54 / 5415 pair."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Huron consulting vs digital utilization",
+          "series_keys": [
+            "hurn_consulting_utilization",
+            "hurn_digital_utilization"
+          ],
+          "section": "more",
+          "why_it_matters": "Digital running ahead of consulting is the AI-delivery book working; both soft is a freeze signal."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Huron billable vs managed-services headcount",
+          "series_keys": [
+            "hurn_revenue_generating_professionals",
+            "hurn_managed_services_professionals"
+          ],
+          "section": "more",
+          "why_it_matters": "Shift into managed services is the outcome-contract insulation the thesis describes."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "FTI CF utilization vs bill rate",
+          "series_keys": [
+            "fcn_cf_utilization",
+            "fcn_cf_bill_rate"
+          ],
+          "section": "more",
+          "why_it_matters": "Soft utilization with rising rates means idle capacity has not yet forced price cuts."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "CRA consultant pyramid",
+          "series_keys": [
+            "crai_officers",
+            "crai_senior_staff",
+            "crai_junior_staff"
+          ],
+          "sum_series_key": "crai_consultant_headcount",
+          "section": "more",
+          "why_it_matters": "Junior share inside a specialist firm is the AI substitution surface Accenture's total headcount hides."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "EPAM regulated vs software verticals",
+          "series_keys": [
+            "epam_financial_services_revenue",
+            "epam_healthcare_vertical_revenue",
+            "epam_software_hitech_revenue"
+          ],
+          "section": "more",
+          "why_it_matters": "Whether regulated verticals take share from software and hi-tech inside EPAM's client mix."
+        },
+        {
+          "series_key": "kaufman_hospital_operating_margin",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Hospital margin stress feeds Huron's healthcare cost-takeout and RCM managed-services demand."
+        },
+        {
+          "series_key": "indeed_legal_postings",
+          "metric": "wma4",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Legal hiring is the free public proxy closest to forensic and economic expert demand."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Robert Half contract vs permanent",
+          "series_keys": [
+            "rhi_contract_talent_revenue",
+            "rhi_permanent_placement_revenue"
+          ],
+          "section": "more",
+          "why_it_matters": "Permanent growing faster than contract is clients internalizing capacity \u2014 talent-market sidebar."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Resources Connection mix",
+          "series_keys": [
+            "rgp_consulting_revenue",
+            "rgp_ondemand_revenue",
+            "rgp_outsourced_revenue"
+          ],
+          "section": "more",
+          "why_it_matters": "Consulting versus on-demand talent at RGP \u2014 only the post-2024 professional-services taxonomy."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Accenture consulting vs outsourcing (reuse)",
+          "series_keys": [
+            "acn_consulting_revenue",
+            "acn_outsourcing_revenue"
+          ],
+          "section": "more",
+          "why_it_matters": "Pyramid context from billable_hours \u2014 managed delivery versus classic consulting."
+        },
+        {
+          "series_key": "us_business_bankruptcy_filings",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Broader business-filing backdrop for distress work."
+        },
+        {
+          "series_key": "psc_utilization_bench_mentions",
+          "metric": "wma4",
+          "chart_type": "bar",
+          "section": "forum",
+          "why_it_matters": "Utilization and bench talk is the thesis early-warning signal practitioners actually post about."
+        },
+        {
+          "series_key": "psc_layoff_pip_mentions",
+          "metric": "wma4",
+          "chart_type": "bar",
+          "section": "forum",
+          "why_it_matters": "Layoff / PIP / RIF chatter is the denser stress signal next to utilization \u2014 when the pyramid is cutting, it shows up here first."
+        },
+        {
+          "series_key": "psc_outcome_ai_mentions",
+          "metric": "wma4",
+          "chart_type": "bar",
+          "section": "forum",
+          "why_it_matters": "Managed services, fixed-fee, and genAI delivery chatter \u2014 the second-order bull/bear the thesis tracks."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Restructuring peer mentions",
+          "series_keys": [
+            "psc_fti_mentions",
+            "psc_alvarez_marsal_mentions",
+            "psc_ankura_mentions"
+          ],
+          "sum_series_key": "psc_restructuring_peer_mentions",
+          "section": "forum",
+          "why_it_matters": "FTI plus restructuring peers Alvarez & Marsal and Ankura \u2014 distress share of voice. Still sparse; not IT-pyramid brands."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Consulting forum volume",
+          "series_keys": [
+            "psc_consulting_posts",
+            "psc_management_consulting_posts"
+          ],
+          "sum_series_key": "psc_community_volume",
+          "section": "forum",
+          "why_it_matters": "Community volume on r/consulting and r/ManagementConsulting. Category talk is not stacked into this."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Forum sentiment (utilization vs layoff)",
+          "series_keys": [
+            "psc_utilization_sentiment",
+            "psc_layoff_sentiment"
+          ],
+          "section": "forum",
+          "why_it_matters": "Utilization/bench polarity versus layoff/PIP polarity \u2014 denser than brand-level sentiment."
+        },
+        {
+          "series_key": "psc_healthcare_advisory_mentions",
+          "metric": "wma4",
+          "chart_type": "bar",
+          "section": "forum",
+          "why_it_matters": "r/HealthIT RCM / Huron / hospital-advisory talk \u2014 kept off the consulting volume stack."
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "recipes": [
+        {
+          "series_key": "china_wfe_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Domestic etch/dep/CMP tool revenue is the localization book chinese_foundries only sees via US OEM China sales."
+        },
+        {
+          "series_key": "china_ai_cpu_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Cambricon + Hygon + Loongson \u2014 import-substitution compute filling the Nvidia / Intel vacuum."
+        },
+        {
+          "series_key": "nvda_china_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "NVIDIA China geo is the export-control vacuum \u2014 soft prints expand the addressable market for domestic AI accelerators."
+        },
+        {
+          "series_key": "china_wfe_gross_margin",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Localization volume with falling gross margin is the domestic price-war bear case."
+        },
+        {
+          "series_key": "xinchuang_software_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Kingdee + Kingsoft Office \u2014 Document 79 / SOE software swap, not in the foundries pack."
+        },
+        {
+          "series_key": "china_it_software_gdp_growth",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "TE IT & software services GDP growth \u2014 broad Xinchuang demand pulse."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Polymarket chip-export bill odds",
+          "series_keys": [
+            "pm_export_control_chip_security",
+            "pm_ai_chip_export_licensing",
+            "pm_match_act_by_2027"
+          ],
+          "section": "more",
+          "why_it_matters": "Policy trajectory \u2014 Chip Security / AI licensing / MATCH Act odds leading domestic substitution demand."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Jensen spy-scandal odds (Congress / Alice / BIS)",
+          "series_keys": [
+            "pm_jensen_congress_testify_2026",
+            "pm_alice_huang_charged_2026",
+            "pm_nvda_bis_penalty_2026"
+          ],
+          "section": "more",
+          "why_it_matters": "No 'sold state secrets' contract \u2014 closest live proxies: Jensen Congress testimony, Alice Huang federal charges, and an NVDA BIS export penalty."
+        },
+        {
+          "series_key": "pm_us_blocks_chinese_ai_model",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Escalation odds that accelerate domestic AI accelerator demand."
+        },
+        {
+          "series_key": "bis_entity_list_rules",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Monthly BIS Entity List rule count \u2014 hard decoupling intensity."
+        },
+        {
+          "series_key": "kalshi_china_euv_2030",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Odds China obtains EUV \u2014 advanced-node ceiling for the thesis."
+        },
+        {
+          "series_key": "github_stars_loongarch_ecosystem",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "LoongArch software-ecosystem heat \u2014 Xinchuang CPU moat proxy."
+        },
+        {
+          "series_key": "empyrean_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Domestic EDA substituting Synopsys/Cadence under export limits."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Domestic WFE by name",
+          "series_keys": [
+            "naura_revenue",
+            "amec_revenue",
+            "piotech_revenue",
+            "hwatsing_revenue"
+          ],
+          "sum_series_key": "china_wfe_revenue",
+          "section": "more",
+          "why_it_matters": "Which domestic toolmakers are capturing fab spend."
+        },
+        {
+          "series_key": "smic_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Reuse from chinese_foundries \u2014 flagship localization foundry."
+        },
+        {
+          "series_key": "wfe_china_tool_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Reuse AMAT+LRCX+KLAC China geo \u2014 foreign tool dollars still flowing vs domestic WFE stack above."
+        },
+        {
+          "series_key": "china_capacity_utilization",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "High utilization with soft profits = oversupply / price war."
+        },
+        {
+          "series_key": "china_industrial_profits",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Industrial profit YoY \u2014 margin backdrop for domestic suppliers."
+        },
+        {
+          "series_key": "china_fdi_yoy",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Inbound FDI YoY \u2014 capital-side decoupling (sign ambiguous)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Wiki attention (Cambricon / Loongson / WPS)",
+          "series_keys": [
+            "wiki_cambricon_pageviews",
+            "wiki_loongson_pageviews",
+            "wiki_wps_office_pageviews"
+          ],
+          "section": "more",
+          "why_it_matters": "Public attention without Google Trends."
+        },
+        {
+          "series_key": "ucd_cuda_port_mentions",
+          "metric": "wma4",
+          "chart_type": "bar",
+          "section": "forum",
+          "why_it_matters": "CUDA-to-MUSA/NeuWare / domestic-GPU talk is the software-stack substitution signal practitioners actually post about."
+        },
+        {
+          "series_key": "ucd_xinchuang_mentions",
+          "metric": "wma4",
+          "chart_type": "bar",
+          "section": "forum",
+          "why_it_matters": "Xinchuang / Document 79 / SOE software-swap chatter \u2014 the policy pull for Kingdee/WPS and domestic OS."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Domestic AI/CPU/WFE/SW mentions",
+          "series_keys": [
+            "ucd_cambricon_mentions",
+            "ucd_moore_threads_mentions",
+            "ucd_loongson_mentions",
+            "ucd_hygon_mentions",
+            "ucd_naura_mentions",
+            "ucd_amec_mentions",
+            "ucd_wps_mentions",
+            "ucd_kingdee_mentions"
+          ],
+          "sum_series_key": "ucd_named_product_mentions",
+          "section": "forum",
+          "why_it_matters": "Share of voice across domestic accelerators, CPUs, WFE, and Xinchuang software \u2014 not SMIC/Hua Hong (those stay on foundries)."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Decoupling forum volume",
+          "series_keys": [
+            "ucd_localllama_posts",
+            "ucd_hardware_posts"
+          ],
+          "sum_series_key": "ucd_community_volume",
+          "section": "forum",
+          "why_it_matters": "Community volume on r/LocalLLaMA + r/hardware. Semiconductors volume stays on chinese_foundries_forums."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Forum sentiment (products vs CUDA-port)",
+          "series_keys": [
+            "ucd_named_sentiment",
+            "ucd_cuda_port_sentiment",
+            "ucd_xinchuang_sentiment"
+          ],
+          "section": "forum",
+          "why_it_matters": "Named domestic-product polarity versus CUDA-port and Xinchuang category tone \u2014 denser than one line per brand."
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "ticker": null,
+      "recipes": [
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "HPE on-prem infra (Server + Networking + Storage)",
+          "series_keys": [
+            "hpe_server_revenue",
+            "hpe_networking_revenue",
+            "hpe_storage_revenue"
+          ],
+          "sum_series_key": "hpe_infra_revenue",
+          "section": "primary",
+          "why_it_matters": "HPE Server + Networking + Storage is the public on-prem / private-AI infra hero for data sovereignty estates."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "On-prem storage / HCI (NTAP Hybrid + P + NTNX sub)",
+          "series_keys": [
+            "ntap_hybrid_cloud_revenue",
+            "pstg_product_revenue",
+            "ntnx_subscription_revenue"
+          ],
+          "section": "primary",
+          "why_it_matters": "NetApp Hybrid Cloud + Pure (P) Product + Nutanix subscription track private storage and HCI for sovereign AI (not broken Product labels)."
+        },
+        {
+          "series_key": "fedramp_authorized_count",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "FedRAMP Authorized offering stock is the free US sovereign-cloud compliance trajectory."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Kalshi: PLTR customers + nuclear mil DC",
+          "series_keys": [
+            "kalshi_pltr_customers_2026",
+            "kalshi_nuclear_military_dc"
+          ],
+          "section": "primary",
+          "why_it_matters": "Palantir customer expansion and US nuclear military DC odds are liquid sovereignty / gov-AI path proxies."
+        },
+        {
+          "series_key": "pltr_government_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Palantir Government (reuse) is the federal / classified AI platform demand leaf."
+        },
+        {
+          "series_key": "ibm_software_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "IBM Software (reuse) captures watsonx / OpenShift sovereign-stack commercial pull."
+        },
+        {
+          "series_key": "usaspending_sovereign_ai",
+          "metric": "m3_avg",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Federal FedRAMP / IL5 / air-gap / GovCloud / AIP awards are the compliance-driven demand pulse."
+        },
+        {
+          "series_key": "kalshi_americas_dc_capacity_60gw",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Americas DC capacity >60 GW odds (higher strike than photonics T57.5) \u2014 soft domestic capacity backdrop."
+        },
+        {
+          "series_key": "hpe_emea_share",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Rising HPE EMEA mix soft-signals EU jurisdictional / sovereignty tilt."
+        },
+        {
+          "series_key": "github_stars_openweight_selfhost",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "vLLM + llama.cpp + Open WebUI + TensorRT-LLM stars track self-host / air-gapped LLM runtime demand."
+        },
+        {
+          "series_key": "dsov_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Earnings-call hits on sovereignty / FedRAMP / air-gap / on-prem AI track narrative intensity."
+        },
+        {
+          "series_key": "ffiv_product_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "F5 Product \u2014 app delivery / API security at the private AI edge."
+        },
+        {
+          "series_key": "csco_security_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Cisco Security (soft) \u2014 secure networking envelope around sovereign estates."
+        },
+        {
+          "series_key": "cyber_resilience_saas",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "RBRK+CVLT+VRNS SaaS (reuse) \u2014 DSPM / data-control soft adjacency."
+        },
+        {
+          "series_key": "hyperscaler_capex",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Hyperscaler CapEx YoY (reuse) \u2014 contrast public-cloud build vs on-prem sovereignty."
+        },
+        {
+          "series_key": "dsov_sovereignty_talk_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "display_name": "Forum sovereignty / on-prem AI talk",
+          "why_it_matters": "Practitioner repatriation / FedRAMP / air-gap talk on sysadmin / cyber / LocalLLaMA."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Forum sovereignty vs named-infra sentiment",
+          "series_keys": [
+            "dsov_sovereignty_talk_sentiment",
+            "dsov_named_sentiment"
+          ],
+          "section": "more",
+          "why_it_matters": "Sentiment on sovereignty talk vs named HPE/Nutanix/NetApp/Palantir (same unit)."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum named sovereignty-infra mentions",
+          "series_keys": [
+            "dsov_hpe_mentions",
+            "dsov_nutanix_mentions",
+            "dsov_netapp_mentions",
+            "dsov_palantir_mentions"
+          ],
+          "section": "more",
+          "why_it_matters": "Named HPE / Nutanix / NetApp / Palantir chatter separates franchise attention."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum community volume",
+          "series_keys": [
+            "dsov_sysadmin_posts",
+            "dsov_cybersecurity_posts",
+            "dsov_localllama_posts"
+          ],
+          "section": "more",
+          "why_it_matters": "Community volume across sysadmin / cybersecurity / LocalLLaMA is the practitioner traffic backdrop."
+        },
+        {
+          "series_key": "wiki_data_sovereignty_pageviews",
+          "metric": "m3_avg",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Wikipedia Data sovereignty interest is a soft awareness pulse."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "ticker": "HPE",
+      "recipes": [
+        {
+          "series_key": "hpe_infra_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "hpe_server_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "hpe_emea_share",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "ticker": "NTAP",
+      "recipes": [
+        {
+          "series_key": "ntap_hybrid_cloud_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "ticker": "NTNX",
+      "recipes": [
+        {
+          "series_key": "ntnx_subscription_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "ticker": "FFIV",
+      "recipes": [
+        {
+          "series_key": "ffiv_product_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "ticker": "CSCO",
+      "recipes": [
+        {
+          "series_key": "csco_security_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "ticker": "P",
+      "recipes": [
+        {
+          "series_key": "pstg_product_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "ticker": "PLTR",
+      "recipes": [
+        {
+          "series_key": "pltr_government_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "pltr_commercial_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "ticker": "IBM",
+      "recipes": [
+        {
+          "series_key": "ibm_software_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
+      "theme_slug": "geopolitical-realignment-26-eucanada-strategic-integration",
+      "ticker": null,
+      "recipes": [
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "EU primes (Saab + Thales + Airbus)",
+          "series_keys": [
+            "saab_revenue",
+            "thales_revenue",
+            "airbus_revenue"
+          ],
+          "sum_series_key": "eu_defense_primes_revenue",
+          "section": "primary",
+          "why_it_matters": "Saab + Thales + Airbus totals are the EU industrial capacity envelope for defense/aerospace workshare."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Canadian bridge (Bombardier + MDA + Neo)",
+          "series_keys": [
+            "bombardier_revenue",
+            "mda_revenue",
+            "neo_revenue"
+          ],
+          "section": "primary",
+          "why_it_matters": "Bombardier airframes + MDA space + Neo magnets are the Canadian nodes on the EU\u2013Canada industrial bridge."
+        },
+        {
+          "series_key": "cae_products_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "CAE Products (annual) tracks sim/mission hardware sold into EU and Canadian fleets."
+        },
+        {
+          "series_key": "cae_europe_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "CAE Europe geo is the EU demand node for Canadian training/sim industrial ties."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Kalshi: CA aircraft tariff + Canada Strong Fund",
+          "series_keys": [
+            "kalshi_canadian_aircraft_tariff",
+            "kalshi_canada_strong_fund"
+          ],
+          "section": "primary",
+          "why_it_matters": "Canadian aircraft tariff odds and Canada Strong Fund law odds are liquid policy path proxies."
+        },
+        {
+          "series_key": "pm_kalshi_tariff_critical_minerals",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Critical-minerals tariff odds (reuse) \u2014 Neo/NMG friend-shoring risk pulse."
+        },
+        {
+          "series_key": "usaspending_eucanada_defense_minerals",
+          "metric": "m3_avg",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "US awards mentioning GlobalEye / IRIS\u00b2 / critical minerals are a soft contract pulse for the bridge."
+        },
+        {
+          "series_key": "usaspending_mda_awards",
+          "metric": "m3_avg",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "MDA federal awards (reuse) \u2014 sovereign space / IRIS\u00b2 adjacency."
+        },
+        {
+          "series_key": "canada_real_gdp",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Canada real GDP YoY \u2014 European capital access for resources and industry (soft)."
+        },
+        {
+          "series_key": "us_defense_spending",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "US defense spend YoY (reuse) \u2014 soft NATO demand envelope."
+        },
+        {
+          "series_key": "canada_industrial_production",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Canada industrial production \u2014 execution capacity backdrop."
+        },
+        {
+          "series_key": "gpr_index",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "GPR (reuse) \u2014 geopolitical urgency soft backdrop."
+        },
+        {
+          "series_key": "eucan_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Earnings-call hits on GlobalEye / IRIS\u00b2 / SAFE / minerals track narrative intensity."
+        },
+        {
+          "series_key": "magellan_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Magellan Aerospace (MAL.TO) \u2014 Canadian Tier-1 aero supplier."
+        },
+        {
+          "series_key": "eucan_integration_talk_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "display_name": "Forum EU\u2013Canada integration talk",
+          "why_it_matters": "Practitioner GlobalEye / IRIS\u00b2 / SAFE / CRMA talk."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum named / topic mentions",
+          "series_keys": [
+            "eucan_globaleye_mentions",
+            "eucan_iris2_mentions",
+            "eucan_minerals_mentions",
+            "eucan_saab_mentions"
+          ],
+          "section": "more",
+          "why_it_matters": "GlobalEye / IRIS\u00b2 / minerals / Saab chatter separates pillar attention."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum community volume",
+          "series_keys": [
+            "eucan_canadianforces_posts",
+            "eucan_europeandefense_posts",
+            "eucan_criticalminerals_posts"
+          ],
+          "section": "more",
+          "why_it_matters": "Community volume across canadianforces / EuropeanDefense / CriticalMinerals."
+        },
+        {
+          "series_key": "wiki_ceta_pageviews",
+          "metric": "m3_avg",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Wikipedia CETA interest \u2014 soft awareness."
+        },
+        {
+          "series_key": "wiki_crma_pageviews",
+          "metric": "m3_avg",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Wikipedia Critical Raw Materials Act interest \u2014 soft."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
+      "theme_slug": "geopolitical-realignment-26-eucanada-strategic-integration",
+      "ticker": "SAABY",
+      "recipes": [
+        {
+          "series_key": "saab_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
+      "theme_slug": "geopolitical-realignment-26-eucanada-strategic-integration",
+      "ticker": "SAAB-B.ST",
+      "recipes": [
+        {
+          "series_key": "saab_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
+      "theme_slug": "geopolitical-realignment-26-eucanada-strategic-integration",
+      "ticker": "HO.PA",
+      "recipes": [
+        {
+          "series_key": "thales_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
+      "theme_slug": "geopolitical-realignment-26-eucanada-strategic-integration",
+      "ticker": "AIR.PA",
+      "recipes": [
+        {
+          "series_key": "airbus_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
+      "theme_slug": "geopolitical-realignment-26-eucanada-strategic-integration",
+      "ticker": "BBD-B.TO",
+      "recipes": [
+        {
+          "series_key": "bombardier_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
+      "theme_slug": "geopolitical-realignment-26-eucanada-strategic-integration",
+      "ticker": "MDA.TO",
+      "recipes": [
+        {
+          "series_key": "mda_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
+      "theme_slug": "geopolitical-realignment-26-eucanada-strategic-integration",
+      "ticker": "MDA",
+      "recipes": [
+        {
+          "series_key": "mda_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
+      "theme_slug": "geopolitical-realignment-26-eucanada-strategic-integration",
+      "ticker": "NEO.TO",
+      "recipes": [
+        {
+          "series_key": "neo_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
+      "theme_slug": "geopolitical-realignment-26-eucanada-strategic-integration",
+      "ticker": "CAE",
+      "recipes": [
+        {
+          "series_key": "cae_products_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "cae_europe_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "cae_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
+      "theme_slug": "geopolitical-realignment-26-eucanada-strategic-integration",
+      "ticker": "MAL.TO",
+      "recipes": [
+        {
+          "series_key": "magellan_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": null,
+      "recipes": [
+        {
+          "series_key": "retail_sales",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "why_it_matters": "US retail sales growth sets the transaction pool that card networks, wallets, and agent checkout rails monetize."
+        },
+        {
+          "series_key": "ecommerce_sales_share",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "why_it_matters": "Rising e-commerce share expands digital checkout volume where autonomous agents can insert authentication and routing."
+        },
+        {
+          "series_key": "usdc_circulating",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "why_it_matters": "USDC supply growth tracks stablecoin infrastructure agents can use for machine-speed settlement."
+        },
+        {
+          "series_key": "stablecoin_circulating_total",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "why_it_matters": "Total stablecoin circulating broadens the programmable-money rail beyond USDC alone."
+        },
+        {
+          "series_key": "consumer_credit",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "why_it_matters": "Consumer credit outstanding shapes capacity for card-funded agent purchases."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Card network revenue (Visa + Mastercard)",
+          "series_keys": [
+            "visa_revenue",
+            "mastercard_revenue"
+          ],
+          "why_it_matters": "Visa + Mastercard revenue is the incumbent network take on checkout \u2014 the stack agents must route through or displace."
+        },
+        {
+          "series_key": "paypal_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "why_it_matters": "PayPal growth tracks wallet / PYUSD rails competing for agent-mediated checkout."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Agentic protocol volume (x402 + Tempo MPP, trailing ~30d)",
+          "series_keys": [
+            "x402_real_volume_30d",
+            "mpp_real_volume_30d"
+          ],
+          "why_it_matters": "From Artemis: wash-adjusted dollar volume on two public agent-payment rails \u2014 x402 and Tempo\u2019s Merchant Payment Protocol (MPP) \u2014 where each point is a trailing ~30-day window, not a single day. Rising volume means more real machine payments on those rails (a positive for Agentic Payments); falling volume means that public rail activity is cooling."
+        },
+        {
+          "series_key": "x402_volume_30d",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Raw x402 trailing volume including gamed flow \u2014 compare to real volume to see wash intensity."
+        },
+        {
+          "series_key": "x402_txns_30d",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "x402 transaction count (trailing ~30d) \u2014 activity vs dollar volume."
+        },
+        {
+          "series_key": "agentic_pay_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Earnings-call language on agentic payments, stablecoins, and protocol rails shows issuer/network commitment."
+        },
+        {
+          "series_key": "ag_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "NHI / MCP / agent-governance talk is the auth layer for trusted agent spend (chart-only)."
+        },
+        {
+          "series_key": "base_tvl",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "why_it_matters": "Base TVL proxies L2 capacity for USDC settlement adjacent to Coinbase agent rails."
+        },
+        {
+          "series_key": "fed_funds_rate",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Fed funds drives float / stablecoin reserve economics \u2014 chart-only."
+        },
+        {
+          "series_key": "kalshi_bigtech_crypto_pay",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Odds on big-tech crypto acceptance track product/regulatory paths for agent commerce outside cards."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Named product talk (weekly)",
+          "series_keys": [
+            "usdc_mentions",
+            "x402_mentions",
+            "base_mentions",
+            "pyusd_mentions",
+            "visa_direct_mentions",
+            "ucp_mentions"
+          ],
+          "sum_series_key": "agentic_named_product_mentions",
+          "why_it_matters": "Reddit (r/fintech + r/CryptoCurrency): weekly unique-post hits for named agent-payment products (USDC, x402, Base, PYUSD, Visa Direct, UCP) \u2014 brand mindshare in those communities."
+        },
+        {
+          "series_key": "agentic_category_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Reddit (r/fintech + r/CryptoCurrency): share of posts on agentic payments / stablecoins, not tied to one brand \u2014 category heat in those communities."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum talk by community (weekly)",
+          "series_keys": [
+            "fintech_community_posts",
+            "cryptocurrency_community_posts"
+          ],
+          "why_it_matters": "Weekly post volume in r/fintech vs r/CryptoCurrency \u2014 where agent-payment talk concentrates (fintech/ops vs crypto rails)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Agentic payments product sentiment (weekly)",
+          "series_keys": [
+            "agentic_brand_sentiment"
+          ],
+          "why_it_matters": "Reddit (r/fintech + r/CryptoCurrency): sentiment on posts mentioning named agent-payment products \u2014 tone toward those rails among builders/users."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "V",
+      "recipes": [
+        {
+          "series_key": "visa_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "visa_direct_mentions",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "agentic_pay_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "usdc_circulating",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "ecommerce_sales_share",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "PYPL",
+      "recipes": [
+        {
+          "series_key": "paypal_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "pyusd_mentions",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "usdc_circulating",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "ecommerce_sales_share",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "SHOP",
+      "recipes": [
+        {
+          "series_key": "shop_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "shop_pay_mentions",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "ecommerce_sales_share",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "retail_sales",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "COIN",
+      "recipes": [
+        {
+          "series_key": "x402_real_volume_30d",
+          "metric": "raw",
+          "chart_type": "line"
+        },
+        {
+          "series_key": "coin_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "base_tvl",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "base_mentions",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "usdc_circulating",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "HOOD",
+      "recipes": [
+        {
+          "series_key": "hood_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "usdc_circulating",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "agentic_pay_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "ecommerce_sales_share",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "CRCL",
+      "recipes": [
+        {
+          "series_key": "usdc_circulating",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "stablecoin_circulating_total",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "usdc_mentions",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "ecommerce_sales_share",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "JPM",
+      "recipes": [
+        {
+          "series_key": "smart_cash_mentions",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "agentic_pay_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "usdc_circulating",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "retail_sales",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "GOOG",
+      "recipes": [
+        {
+          "series_key": "ucp_mentions",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "agentic_pay_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "ecommerce_sales_share",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "usdc_circulating",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null,
+      "recipes": [
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Platform cloud revenue (GOOG + AWS + MSFT)",
+          "series_keys": [
+            "googl_cloud_revenue",
+            "amzn_aws_revenue",
+            "msft_server_cloud_revenue"
+          ],
+          "sum_series_key": "md_platform_cloud_revenue",
+          "section": "primary",
+          "why_it_matters": "FMP cloud segments for Alphabet, Amazon, and Microsoft \u2014 the paid platform layer that hosts and sells model inference. Rising volume means enterprise AI demand is still expanding through hyperscaler rails."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "H100 rental: Ornn spot vs Polymarket front PIRP",
+          "series_keys": [
+            "ornn_h100_spot",
+            "pm_h100_front_pirp"
+          ],
+          "section": "primary",
+          "why_it_matters": "Ornn spot is the cash H100 rental index; Polymarket front-month PIRP is the rolling implied forward \u2014 together they show level vs expected path (core GPU-cost backdrop)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "B200 rental: Ornn spot vs Polymarket front PIRP",
+          "series_keys": [
+            "ornn_b200_spot",
+            "pm_b200_front_pirp"
+          ],
+          "section": "primary",
+          "why_it_matters": "Ornn B200 spot vs Polymarket front-month PIRP \u2014 Blackwell rental cash vs forward for this theme's compute-cost / deploy pulse."
+        },
+        {
+          "series_key": "ornn_h100_spot",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "H100 rental spot is the marginal training/inference cost backdrop for hyperscaler + model platforms."
+        },
+        {
+          "series_key": "ornn_b200_spot",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "B200 rental spot tracks next-gen training cost for frontier labs and cloud AI stacks."
+        },
+        {
+          "series_key": "pm_h100_front_pirp",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Front-month H100 PIRP is a forward cost-of-compute signal for model-developer margins."
+        },
+        {
+          "series_key": "pm_b200_front_pirp",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Front-month B200 PIRP is the market-implied Blackwell training-cost path."
+        },
+        {
+          "series_key": "googl_cloud_share",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Google Cloud as a share of Alphabet revenue \u2014 mix shift toward the AI/cloud platform versus ads."
+        },
+        {
+          "series_key": "aws_revenue_share",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "AWS share of Amazon revenue \u2014 how much of the conglomerate is already the AI/cloud platform."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "US hyperscaler CapEx (GOOG+MSFT+AMZN+META)",
+          "series_keys": [
+            "md_googl_capex",
+            "md_msft_capex",
+            "md_amzn_capex",
+            "md_meta_capex"
+          ],
+          "sum_series_key": "md_hyperscaler_capex",
+          "section": "primary",
+          "why_it_matters": "From FMP cash-flow CapEx: training/inference cluster spend at the four US hyperscalers. Rising CapEx is the thesis bear case on free-cash-flow intensity \u2014 needed to stay frontier, costly for returns."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "US hyperscaler free cash flow",
+          "series_keys": [
+            "md_googl_fcf",
+            "md_msft_fcf",
+            "md_amzn_fcf",
+            "md_meta_fcf"
+          ],
+          "sum_series_key": "md_hyperscaler_fcf",
+          "section": "primary",
+          "why_it_matters": "Signed free cash flow at the same four names \u2014 CapEx cycles can drive the aggregate negative even while cloud revenue grows."
+        },
+        {
+          "series_key": "ant_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Anthropic (ANT) total revenue \u2014 the pure-play public foundation-model lab print. Rising revenue means frontier API demand is converting; pair with operating income for the margin squeeze."
+        },
+        {
+          "series_key": "ant_operating_income",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Anthropic operating income (signed) \u2014 deep losses track training burn versus monetization; improving (less negative) is the margin trajectory signal."
+        },
+        {
+          "series_key": "baba_ai_cloud_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Alibaba AI Cloud & Compute (ex Cloud Intelligence) \u2014 China MaaS/platform revenue trajectory for the theme\u2019s non-US model stack."
+        },
+        {
+          "series_key": "software_ipp_investment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "FRED private software IPP investment \u2014 macro demand for the software layer models plug into."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "OpenRouter token volume (OpenAI vs Anthropic vs other)",
+          "series_keys": [
+            "openrouter_openai_tokens",
+            "openrouter_anthropic_tokens",
+            "openrouter_other_tokens"
+          ],
+          "sum_series_key": "openrouter_total_tokens",
+          "section": "primary",
+          "why_it_matters": "OpenRouter public API tokens by lab family \u2014 \u2018other\u2019 is the open-weight/long-tail commoditization pulse versus frontier closed models."
+        },
+        {
+          "series_key": "openrouter_anthropic_share_pct",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Anthropic\u2019s share of OpenRouter traffic \u2014 relative positioning of one frontier lab versus OpenAI and the long tail."
+        },
+        {
+          "series_key": "ramp_ai_adoption",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Ramp AI adoption index \u2014 enterprise card spend tilting toward AI vendors; soft demand confirmation."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "AI crawler share (GPTBot vs ClaudeBot)",
+          "series_keys": [
+            "cf_radar_gptbot_pct",
+            "cf_radar_claudebot_pct"
+          ],
+          "section": "primary",
+          "why_it_matters": "Cloudflare Radar bot shares \u2014 which foundation-model crawlers dominate real web traffic."
+        },
+        {
+          "series_key": "md_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Earnings-call hits on inference cost, API pricing, CapEx, open-weight, and named models \u2014 management narrative intensity on the thesis axes."
+        },
+        {
+          "series_key": "md_open_weight_stack_releases",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "GitHub releases for Ollama + vLLM + Hugging Face transformers \u2014 cadence of the open-weight inference stack that pressures API pricing."
+        },
+        {
+          "series_key": "kalshi_us_opensource_ai_ban",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Kalshi odds of a US open-source AI model ban \u2014 regulatory risk for open-weight stacks (chart-only)."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Named model talk (weekly)",
+          "series_keys": [
+            "md_openai_mentions",
+            "md_anthropic_mentions",
+            "md_gemini_mentions",
+            "md_llama_mentions",
+            "md_qwen_mentions",
+            "md_deepseek_mentions",
+            "md_mistral_mentions"
+          ],
+          "sum_series_key": "md_named_product_mentions",
+          "section": "primary",
+          "why_it_matters": "Reddit (r/LocalLLaMA + r/MachineLearning + r/OpenAI): weekly unique-post hits for named labs/models \u2014 brand mindshare in those communities."
+        },
+        {
+          "series_key": "md_category_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Reddit (r/LocalLLaMA + r/MachineLearning + r/OpenAI): share of posts on open-weight/SLM/API-pricing talk, not tied to one lab \u2014 category heat for commoditization."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum talk by community (weekly)",
+          "series_keys": [
+            "localllama_community_posts",
+            "machinelearning_community_posts",
+            "openai_community_posts"
+          ],
+          "section": "primary",
+          "why_it_matters": "Weekly post volume in r/LocalLLaMA vs r/MachineLearning vs r/OpenAI \u2014 where model/platform talk concentrates (local/open-weight vs research vs OpenAI-home)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Model/product forum sentiment (weekly)",
+          "series_keys": [
+            "md_brand_sentiment"
+          ],
+          "section": "primary",
+          "why_it_matters": "Reddit (r/LocalLLaMA + r/MachineLearning + r/OpenAI): sentiment on posts mentioning named labs/models \u2014 tone toward frontier and open-weight stacks."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": "GOOG",
+      "recipes": [
+        {
+          "series_key": "googl_cloud_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "googl_cloud_share",
+          "metric": "raw",
+          "chart_type": "line"
+        },
+        {
+          "series_key": "md_googl_capex",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "md_googl_fcf",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": "MSFT",
+      "recipes": [
+        {
+          "series_key": "msft_server_cloud_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "md_msft_capex",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "md_msft_fcf",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": "AMZN",
+      "recipes": [
+        {
+          "series_key": "amzn_aws_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "aws_revenue_share",
+          "metric": "raw",
+          "chart_type": "line"
+        },
+        {
+          "series_key": "md_amzn_capex",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": "META",
+      "recipes": [
+        {
+          "series_key": "meta_reality_labs_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "md_meta_capex",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "md_llama_mentions",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": "BABA",
+      "recipes": [
+        {
+          "series_key": "baba_ai_cloud_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "baba_ai_labs_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": "ANT",
+      "recipes": [
+        {
+          "series_key": "ant_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "ant_operating_income",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "openrouter_anthropic_share_pct",
+          "metric": "raw",
+          "chart_type": "line"
+        },
+        {
+          "series_key": "md_anthropic_mentions",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "ticker": null,
+      "recipes": [
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Medicaid MCO revenue (CNC + MOH)",
+          "series_keys": [
+            "cnc_medicaid_revenue",
+            "moh_medicaid_revenue"
+          ],
+          "sum_series_key": "pr_medicaid_mco_revenue",
+          "section": "primary",
+          "why_it_matters": "Centene and Molina Medicaid segment dollars \u2014 coverage-protection core under a Dem Congress. Rising prints mean membership and rates held up despite enacted cuts."
+        },
+        {
+          "series_key": "moh_marketplace_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Molina ACA Marketplace revenue \u2014 exchange exposure to enhanced-subsidy cliffs and eligibility fights that divided government can blunt or prolong."
+        },
+        {
+          "series_key": "cms_medicaid_chip_enrollment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "CMS national Medicaid+CHIP enrollment \u2014 the volume check behind MCO membership. Falling rolls are the redetermination/cut headwind Dems can try to slow."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "HCA Medicaid payer mix",
+          "series_keys": [
+            "hca_medicaid_revenue",
+            "hca_managed_medicaid_revenue"
+          ],
+          "section": "primary",
+          "why_it_matters": "HCA Medicaid and managed-Medicaid revenue \u2014 hospital payer-mix protection when Congress blocks further coverage cuts."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Clean-energy OEM revenue (FSLR+ENPH+NXT)",
+          "series_keys": [
+            "fslr_revenue",
+            "enph_revenue",
+            "nxt_revenue"
+          ],
+          "sum_series_key": "pr_clean_energy_revenue",
+          "section": "primary",
+          "why_it_matters": "First Solar, Enphase, and Nextpower totals \u2014 IRA/credit survivors that benefit if Dems block further legislative rollbacks."
+        },
+        {
+          "series_key": "flnc_product_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Fluence Product systems revenue \u2014 storage OEM exposure to remaining clean-energy support and data-center offtake."
+        },
+        {
+          "series_key": "pphc_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Public Policy Holding Co. revenue \u2014 pure-play bipartisan advocacy demand when gridlock and rider fights intensify."
+        },
+        {
+          "series_key": "stgw_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Stagwell total revenue \u2014 communications/public-affairs adjacency when political spend and advocacy retainers rise."
+        },
+        {
+          "series_key": "pr_public_affairs_obligations",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "USASpending obligations matching public-affairs / advertising / lobbying keywords \u2014 federal demand for advocacy services."
+        },
+        {
+          "series_key": "pr_treasury_10y",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "10-year Treasury yield \u2014 financing cost for clean-energy projects and hospital balance sheets."
+        },
+        {
+          "series_key": "pr_unemployment_rate",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Unemployment rate \u2014 higher UE shifts coverage toward Medicaid/Marketplace versus employer-sponsored insurance."
+        },
+        {
+          "series_key": "pr_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Earnings-call hits on Medicaid, ACA, IRA/45X/FEOC, debt ceiling, and lobbying \u2014 management narrative intensity on the regime axes."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Regime odds (Congress + GOP Pres)",
+          "series_keys": [
+            "kalshi_house_dem_2028",
+            "kalshi_senate_dem_2028",
+            "kalshi_gop_pres_2028"
+          ],
+          "section": "primary",
+          "why_it_matters": "Dem House/Senate (Polymarket 2024\u2192Kalshi midterms\u21922028) plus GOP party presidency (Polymarket 2024\u2192Kalshi 2028)."
+        },
+        {
+          "series_key": "kalshi_fslr_gw_sold",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Kalshi odds First Solar sells >17.6 GW in FY2026 \u2014 credit-sensitive module volume."
+        },
+        {
+          "series_key": "kalshi_us_solar_capacity",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Kalshi odds of \u226545 GWdc US solar installed in 2026 \u2014 industry capacity pulse under remaining incentives."
+        },
+        {
+          "series_key": "kalshi_dc_ratepayer_power_cost",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Kalshi odds of DC ratepayer power-cost standards by Jan 2027 \u2014 congressional energy-policy friction for solar/storage offtake."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Named product forum mentions (weekly)",
+          "series_keys": [
+            "pr_ambetter_mentions",
+            "pr_centene_mentions",
+            "pr_molina_mentions",
+            "pr_oscar_mentions",
+            "pr_enphase_mentions",
+            "pr_firstsolar_mentions",
+            "pr_fluence_mentions",
+            "pr_sunrun_mentions"
+          ],
+          "sum_series_key": "pr_named_product_mentions",
+          "section": "primary",
+          "why_it_matters": "Reddit (r/healthinsurance + r/solar + r/energy): weekly unique-post hits for MCO and solar brands \u2014 grassroots mindshare."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Forum category talk (Medicaid/ACA vs solar/IRA)",
+          "series_keys": [
+            "pr_medicaid_aca_mentions",
+            "pr_solar_ira_mentions"
+          ],
+          "section": "primary",
+          "why_it_matters": "Reddit (r/healthinsurance + r/solar + r/energy): share of posts on Medicaid/ACA versus solar tax-credit/IRA talk \u2014 which thesis lane is heating up."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum talk by community (weekly)",
+          "series_keys": [
+            "healthinsurance_community_posts",
+            "solar_community_posts",
+            "energy_community_posts"
+          ],
+          "section": "primary",
+          "why_it_matters": "Weekly post volume in r/healthinsurance vs r/solar vs r/energy \u2014 where coverage and clean-energy chatter concentrates."
+        },
+        {
+          "series_key": "pr_brand_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Reddit (r/healthinsurance + r/solar + r/energy): sentiment on posts mentioning theme brands \u2014 tone toward MCOs and solar names."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "ticker": "CNC",
+      "recipes": [
+        {
+          "series_key": "cnc_medicaid_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "cms_medicaid_chip_enrollment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "ticker": "MOH",
+      "recipes": [
+        {
+          "series_key": "moh_medicaid_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "moh_marketplace_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "ticker": "OSCR",
+      "recipes": [
+        {
+          "series_key": "oscr_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "ticker": "HCA",
+      "recipes": [
+        {
+          "series_key": "hca_medicaid_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "hca_managed_medicaid_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "ticker": "FSLR",
+      "recipes": [
+        {
+          "series_key": "fslr_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "kalshi_fslr_gw_sold",
+          "metric": "raw",
+          "chart_type": "line"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "ticker": "ENPH",
+      "recipes": [
+        {
+          "series_key": "enph_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "ticker": "NXT",
+      "recipes": [
+        {
+          "series_key": "nxt_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "ticker": "FLNC",
+      "recipes": [
+        {
+          "series_key": "flnc_product_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "ticker": "PPHC",
+      "recipes": [
+        {
+          "series_key": "pphc_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "pr_public_affairs_obligations",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "ticker": "STGW",
+      "recipes": [
+        {
+          "series_key": "stgw_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "ticker": "RUN",
+      "recipes": [
+        {
+          "series_key": "run_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "ticker": "CWEN",
+      "recipes": [
+        {
+          "series_key": "cwen_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "ticker": "UHS",
+      "recipes": [
+        {
+          "series_key": "uhs_behavioral_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": null,
+      "recipes": [
+        {
+          "series_key": "china_ai_optics_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Zhongji + Eoptolink \u2014 800G/1.6T optics are the cluster interconnect bottleneck as domestic AI racks scale."
+        },
+        {
+          "series_key": "china_wholesale_idc_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "GDS + VNET wholesale IDC \u2014 multi-GW AI leasing is the physical compute demand print."
+        },
+        {
+          "series_key": "baba_ai_cloud_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Alibaba AI Cloud / MaaS \u2014 commercial monetization of domestic compute (not just CapEx)."
+        },
+        {
+          "series_key": "china_ai_server_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "IEIT + Sugon + FII \u2014 AI server / ODM rack shipments into domestic clusters."
+        },
+        {
+          "series_key": "openrouter_china_tokens",
+          "metric": "wma4",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "OpenRouter China-lab token volume \u2014 live share of open inference traffic (DeepSeek/Qwen/etc)."
+        },
+        {
+          "series_key": "montage_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Montage memory-interface silicon \u2014 DDR/HBM adjacency for AI servers."
+        },
+        {
+          "series_key": "acmr_advanced_packaging_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "ACM Research advanced packaging \u2014 panel-level / 2.5D bridge around lithography caps."
+        },
+        {
+          "series_key": "china_ai_cpu_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Reuse Cambricon+Hygon+Loongson \u2014 domestic accelerators filling the NVDA vacuum."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "AI optics by name",
+          "series_keys": [
+            "zhongji_innolight_revenue",
+            "eoptolink_revenue"
+          ],
+          "sum_series_key": "china_ai_optics_revenue",
+          "section": "more",
+          "why_it_matters": "Which optics vendor is capturing AI transceiver spend."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "AI servers / ODM by name",
+          "series_keys": [
+            "ieit_revenue",
+            "sugon_revenue",
+            "fii_revenue"
+          ],
+          "sum_series_key": "china_ai_server_revenue",
+          "section": "more",
+          "why_it_matters": "Server/ODM share of voice in the domestic rack build."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Wholesale IDC revenue",
+          "series_keys": [
+            "gds_revenue",
+            "vnet_revenue"
+          ],
+          "sum_series_key": "china_wholesale_idc_revenue",
+          "section": "more",
+          "why_it_matters": "GDS vs VNET \u2014 wholesale AIDC capacity monetization."
+        },
+        {
+          "series_key": "china_wholesale_idc_capex",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "IDC CapEx intensity \u2014 FCF drag if monetization lags."
+        },
+        {
+          "series_key": "jcet_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "JCET OSAT \u2014 advanced packaging capacity for AI dies."
+        },
+        {
+          "series_key": "nvda_china_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Reuse NVDA China geo \u2014 soft prints expand addressable market for domestic silicon."
+        },
+        {
+          "series_key": "smic_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Reuse SMIC \u2014 foundry localization pulse for AI nodes."
+        },
+        {
+          "series_key": "us_processors_exports_to_china",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Census HS854231 US\u2192CN processors \u2014 export-control tightness."
+        },
+        {
+          "series_key": "china_optical_transceiver_imports",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Chinadata HS851762 imports \u2014 optical gear still flowing in."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "OpenRouter China labs (DeepSeek / Qwen / all CN)",
+          "series_keys": [
+            "openrouter_china_tokens",
+            "openrouter_deepseek_tokens",
+            "openrouter_qwen_tokens"
+          ],
+          "section": "more",
+          "why_it_matters": "Which China labs are winning open inference share."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Wiki attention (DeepSeek / Qwen / MindSpore / Cambricon)",
+          "series_keys": [
+            "wiki_deepseek_pageviews",
+            "wiki_qwen_pageviews",
+            "wiki_mindspore_pageviews",
+            "wiki_cambricon_pageviews"
+          ],
+          "section": "more",
+          "why_it_matters": "Public attention without Google Trends."
+        },
+        {
+          "series_key": "github_stars_china_ai_frameworks",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "MindSpore + Paddle + vLLM stars \u2014 software ecosystem depth."
+        },
+        {
+          "series_key": "kalshi_best_llm_china",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Odds a Chinese model ranks #1 \u2014 narrative confidence."
+        },
+        {
+          "series_key": "kalshi_chip_export_law",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Odds chip export restrictions become law \u2014 policy drag."
+        },
+        {
+          "series_key": "kalshi_china_euv_2030",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Reuse \u2014 advanced-node ceiling for domestic AI silicon."
+        },
+        {
+          "series_key": "china_fixed_asset_investment_yoy",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "TE FAI YoY \u2014 EDWC / infra underwrite backdrop."
+        },
+        {
+          "series_key": "cac_china_ai_category_posts",
+          "metric": "wma4",
+          "chart_type": "bar",
+          "section": "forum",
+          "why_it_matters": "China AI / domestic GPU / CUDA-port category talk \u2014 standalone, not stacked into community volume."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Named China AI compute mentions",
+          "series_keys": [
+            "cac_deepseek_mentions",
+            "cac_qwen_mentions",
+            "cac_ascend_mentions",
+            "cac_cambricon_mentions",
+            "cac_moore_threads_mentions",
+            "cac_hygon_mentions",
+            "cac_optics_mentions",
+            "cac_idc_mentions"
+          ],
+          "sum_series_key": "cac_named_product_posts",
+          "section": "forum",
+          "why_it_matters": "Share of voice across accelerators, models, optics, and AIDC \u2014 not WFE/Xinchuang (those stay on decoupling)."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Community volume by sub",
+          "series_keys": [
+            "cac_localllama_posts",
+            "cac_semiconductors_posts",
+            "cac_hardware_posts"
+          ],
+          "sum_series_key": "cac_community_posts",
+          "section": "forum",
+          "why_it_matters": "r/LocalLLaMA + semiconductors + hardware weekly volume."
+        },
+        {
+          "series_key": "cac_ai_tools_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "forum",
+          "why_it_matters": "Combined polarity over unique posts hitting named China AI compute products."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": "ACMR",
+      "recipes": [
+        {
+          "series_key": "acmr_advanced_packaging_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        },
+        {
+          "series_key": "acmr_ecp_packaging_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": "BABA",
+      "recipes": [
+        {
+          "series_key": "baba_ai_cloud_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        },
+        {
+          "series_key": "baba_ai_labs_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        },
+        {
+          "series_key": "baba_capex",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": "GDS",
+      "recipes": [
+        {
+          "series_key": "gds_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        },
+        {
+          "series_key": "gds_capex",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": "VNET",
+      "recipes": [
+        {
+          "series_key": "vnet_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        },
+        {
+          "series_key": "vnet_capex",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": "BIDU",
+      "recipes": [
+        {
+          "series_key": "bidu_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        },
+        {
+          "series_key": "bidu_capex",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
         }
       ]
     }

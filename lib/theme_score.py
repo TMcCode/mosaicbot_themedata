@@ -6,6 +6,7 @@ Shared entry point: ``recompute_and_publish``.
 
 from __future__ import annotations
 
+import calendar
 import json
 from datetime import datetime, timezone
 from pathlib import Path
@@ -121,6 +122,86 @@ def yoy_to_signal(yoy_pct: float, *, clip_pct: float = 10.0) -> float:
     if clip_pct <= 0:
         return 0.0
     return max(-1.0, min(1.0, yoy_pct / clip_pct))
+
+
+def probability_to_signal(
+    prob_pct: float, *, center: float = 50.0, half_range: float = 50.0
+) -> float:
+    """Map 0–100 probability into [-1, +1] centered at ``center`` (default 50)."""
+    if half_range <= 0:
+        return 0.0
+    return max(-1.0, min(1.0, (float(prob_pct) - center) / half_range))
+
+
+def component_weight(comp: dict[str, Any], as_of: str | None = None) -> float:
+    """Resolve component weight, with optional date ramp via ``weight_schedule``.
+
+    ``weight_schedule`` is a list of ``{date, weight}`` knots (YYYY-MM-DD). Weights
+    linear-interpolate between knots; clamp outside the range. ``weight`` is the
+    fallback when no schedule is set (and the value used before the first knot if
+    ``as_of`` is missing).
+    """
+    base = float(comp.get("weight") or 0.0)
+    raw = comp.get("weight_schedule")
+    if not isinstance(raw, list) or not raw:
+        return base
+    knots: list[tuple[str, float]] = []
+    for row in raw:
+        if not isinstance(row, dict):
+            continue
+        d = str(row.get("date") or "").strip()[:10]
+        if len(d) < 10:
+            continue
+        try:
+            knots.append((d, float(row["weight"])))
+        except (KeyError, TypeError, ValueError):
+            continue
+    if not knots:
+        return base
+    knots.sort(key=lambda x: x[0])
+    if not as_of:
+        return knots[-1][1] if base <= 0 else base
+    as_of = str(as_of)[:10]
+    if as_of <= knots[0][0]:
+        return knots[0][1]
+    if as_of >= knots[-1][0]:
+        return knots[-1][1]
+    for i in range(1, len(knots)):
+        d0, w0 = knots[i - 1]
+        d1, w1 = knots[i]
+        if as_of > d1:
+            continue
+        try:
+            t0 = datetime.strptime(d0, "%Y-%m-%d")
+            t1 = datetime.strptime(d1, "%Y-%m-%d")
+            t = datetime.strptime(as_of, "%Y-%m-%d")
+        except ValueError:
+            return w0
+        span = (t1 - t0).days
+        if span <= 0:
+            return w1
+        frac = (t - t0).days / span
+        return w0 + (w1 - w0) * frac
+    return knots[-1][1]
+
+
+def component_signal(
+    comp: dict[str, Any],
+    value: float,
+    *,
+    clip_pct: float,
+) -> float:
+    """Map a component metric value to [-1, +1].
+
+    Default: YoY clip. Set ``signal_map: \"probability_centered\"`` for Kalshi-style
+    0–100 odds (50 → 0, 100 → +1, 0 → −1).
+    """
+    mapping = str(comp.get("signal_map") or "yoy_clip").strip().lower()
+    if mapping in ("probability_centered", "probability", "prob_pct"):
+        center = float(comp.get("probability_center") or 50.0)
+        half = float(comp.get("probability_half_range") or 50.0)
+        return probability_to_signal(value, center=center, half_range=half)
+    return yoy_to_signal(value, clip_pct=clip_pct)
 
 
 def monthly_score_as_of_cap(now: datetime | None = None) -> str:
@@ -245,6 +326,43 @@ def _value_asof(rows: list[tuple[str, float]], date: str) -> float | None:
     return hit
 
 
+def _month_end_grid(dates: set[str], *, max_as_of: str | None = None) -> list[str]:
+    """Collapse print dates to calendar month-ends for backdrop history.
+
+    Daily Kalshi / weekly scrapes must not densify the history axis — mixed-freq
+    components as-of onto month-end (quarterlies carry forward as before).
+    """
+    months: set[str] = set()
+    for d in dates:
+        ds = str(d or "")[:10]
+        if len(ds) < 7:
+            continue
+        if max_as_of and ds > max_as_of:
+            continue
+        months.add(ds[:7])
+    out: list[str] = []
+    for ym in sorted(months):
+        try:
+            y, m = int(ym[:4]), int(ym[5:7])
+            last = calendar.monthrange(y, m)[1]
+        except ValueError:
+            continue
+        end = f"{y:04d}-{m:02d}-{last:02d}"
+        if max_as_of and end > max_as_of:
+            # Incomplete / capped month: evaluate on the cap date itself.
+            end = max_as_of
+        out.append(end)
+    # De-dupe if cap collapses multiple months onto the same day.
+    seen: set[str] = set()
+    uniq: list[str] = []
+    for d in out:
+        if d in seen:
+            continue
+        seen.add(d)
+        uniq.append(d)
+    return uniq
+
+
 def score_history(
     theme_cfg: dict[str, Any],
     *,
@@ -255,9 +373,10 @@ def score_history(
 ) -> list[dict[str, float]]:
     """Monthly backdrop score time series using the same weights as the latest score.
 
-    At each date t, each enabled component contributes its last known YoY on/before t
-    (so quarterly series carry forward). A point is emitted only when available
-    components cover at least `min_weight_frac` of total enabled weight.
+    At each month-end t, each enabled component contributes its last known value
+    on/before t (so quarterly series carry forward; daily/weekly densify onto the
+    month grid only). A point is emitted only when available components cover at
+    least `min_weight_frac` of total enabled weight.
     """
     signal_cfg = _merge_signal_cfg(signal_cfg, theme_cfg)
     pack_series = pack_payload.get("series") or {}
@@ -265,17 +384,27 @@ def score_history(
         max_as_of = monthly_score_as_of_cap()
 
     components: list[dict[str, Any]] = []
-    total_weight = 0.0
     all_dates: set[str] = set()
+    # Peak scheduled weight per component (for min_weight_frac coverage gate).
+    peak_total_weight = 0.0
 
     for comp in theme_cfg.get("components") or []:
         if not comp.get("enabled", True):
             continue
         key = comp["series_key"]
         metric = comp.get("metric") or "m3_avg_yoy_pct"
-        weight = float(comp.get("weight") or 0.0)
         polarity = float(comp.get("polarity") or 0.0)
-        if weight <= 0 or polarity == 0:
+        peak_w = component_weight(comp, None)
+        # Also consider explicit base + schedule knots for peak.
+        sched = comp.get("weight_schedule")
+        if isinstance(sched, list):
+            for row in sched:
+                try:
+                    peak_w = max(peak_w, float(row.get("weight") or 0.0))
+                except (TypeError, ValueError, AttributeError):
+                    pass
+        peak_w = max(peak_w, float(comp.get("weight") or 0.0))
+        if peak_w <= 0 or polarity == 0:
             continue
         ser = pack_series.get(key)
         if not ser:
@@ -295,31 +424,38 @@ def score_history(
         components.append(
             {
                 "key": key,
-                "weight": weight,
                 "polarity": polarity,
                 "rows": rows,
                 "clip": clip,
+                "comp": comp,
+                "peak_weight": peak_w,
             }
         )
-        total_weight += weight
+        peak_total_weight += peak_w
         for d, _ in rows:
             all_dates.add(d)
 
-    if total_weight <= 0 or not all_dates:
+    if peak_total_weight <= 0 or not all_dates:
         return []
 
-    min_w = total_weight * min_weight_frac
+    grid = _month_end_grid(all_dates, max_as_of=max_as_of)
+    min_w = peak_total_weight * min_weight_frac
     history: list[dict[str, float]] = []
-    for date in sorted(all_dates):
+    for date in grid:
         w_sum = 0.0
         weighted = 0.0
         for c in components:
             yoy = _value_asof(c["rows"], date)
             if yoy is None:
                 continue
-            sig = yoy_to_signal(yoy, clip_pct=float(c["clip"]))
-            w_sum += c["weight"]
-            weighted += c["weight"] * c["polarity"] * sig
+            w = component_weight(c["comp"], date)
+            if w <= 0:
+                continue
+            sig = component_signal(
+                c["comp"], yoy, clip_pct=float(c["clip"])
+            )
+            w_sum += w
+            weighted += w * c["polarity"] * sig
         if w_sum < min_w:
             continue
         normalized = weighted / w_sum
@@ -370,9 +506,13 @@ def score_theme(
             continue
         key = comp["series_key"]
         metric = comp.get("metric") or "m3_avg_yoy_pct"
-        weight = float(comp.get("weight") or 0.0)
         polarity = float(comp.get("polarity") or 0.0)
-        if weight <= 0 or polarity == 0:
+        # Peak/base gate — real weight resolved after we know observation date.
+        peak_w = max(
+            float(comp.get("weight") or 0.0),
+            component_weight(comp, None),
+        )
+        if peak_w <= 0 or polarity == 0:
             continue
 
         ser = pack_series.get(key)
@@ -382,7 +522,7 @@ def score_theme(
                 {
                     "series_key": key,
                     "metric": metric,
-                    "weight": weight,
+                    "weight": peak_w,
                     "polarity": polarity,
                     "status": "missing_series",
                 }
@@ -396,7 +536,7 @@ def score_theme(
                 {
                     "series_key": key,
                     "metric": metric,
-                    "weight": weight,
+                    "weight": peak_w,
                     "polarity": polarity,
                     "status": "waiting_history",
                     "history_points": have_n,
@@ -416,7 +556,7 @@ def score_theme(
                 {
                     "series_key": key,
                     "metric": metric,
-                    "weight": weight,
+                    "weight": peak_w,
                     "polarity": polarity,
                     "status": "missing_metric",
                     "display_name": ser.get("display_name") or ser.get("label"),
@@ -424,16 +564,19 @@ def score_theme(
             )
             continue
 
+        date = str(latest.get("date") or "")
+        weight = component_weight(comp, date or None)
+        if weight <= 0:
+            continue
         yoy = float(latest["value"])
         clip = float(
             _merge_signal_cfg(signal_cfg, theme_cfg, comp).get("yoy_clip_pct")
             or theme_clip
         )
-        signal = yoy_to_signal(yoy, clip_pct=clip)
+        signal = component_signal(comp, yoy, clip_pct=clip)
         contribution = weight * polarity * signal
         weighted_sum += contribution
         weight_sum += weight
-        date = str(latest.get("date") or "")
         if date > as_of:
             as_of = date
 
@@ -444,7 +587,7 @@ def score_theme(
                 or ser.get("short_name")
                 or ser.get("label"),
                 "metric": metric,
-                "weight": weight,
+                "weight": round(weight, 4),
                 "polarity": polarity,
                 "yoy_pct": round(yoy, 4),
                 "signal": round(signal, 4),
@@ -507,6 +650,8 @@ def score_theme(
         "missing": missing,
         "history": history,
         "notes": theme_cfg.get("notes"),
+        # User-facing recipe blurb (theme page backdrop); optional.
+        "summary": theme_cfg.get("summary"),
     }
 
 

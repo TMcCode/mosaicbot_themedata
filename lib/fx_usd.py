@@ -37,6 +37,7 @@ _FRED_MAP: dict[str, tuple[str, str]] = {
     "CHF": ("DEXSZUS", "foreign_per_usd"),
     "EUR": ("DEXUSEU", "usd_per_foreign"),
     "GBP": ("DEXUSUK", "usd_per_foreign"),
+    "AUD": ("DEXUSAL", "usd_per_foreign"),
     "SEK": ("DEXSDUS", "foreign_per_usd"),
     "INR": ("DEXINUS", "foreign_per_usd"),
     "MXN": ("DEXMXUS", "foreign_per_usd"),

@@ -462,6 +462,7 @@ def fetch_revenue_by_symbol(
                 "CNY",
                 "EUR",
                 "GBP",
+                "AUD",
                 "SEK",
                 "INR",
                 "MXN",
@@ -469,6 +470,7 @@ def fetch_revenue_by_symbol(
                 "ARS",
                 "CLP",
                 "CAD",
+                "CHF",
                 "SAR",
             ]
         )

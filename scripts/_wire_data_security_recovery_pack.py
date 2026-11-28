@@ -79,7 +79,7 @@ def main() -> None:
                 ],
                 "notes": (
                     "v1: MSP/data-security SaaS (AVPT+NABL) + NTAP Public Cloud / "
-                    "PSTG Product storage + ransomware.live victims + ransomware "
+                    "P (ex-PSTG) Product storage + ransomware.live victims + ransomware "
                     "KEV + cyber-recovery USASpending + recovery/DSPM transcripts "
                     "+ wiki. Reuses cyber_resilience_saas (agent_gov) + Item 1.05 + "
                     "software IPP + PANW/ZS soft. Forums: cybersecurity+sysadmin+msp. "
@@ -175,7 +175,7 @@ def main() -> None:
         "AVPT": ["avpt_revenue"],
         "NABL": ["nabl_subscription_revenue"],
         "NTAP": ["ntap_public_cloud_revenue"],
-        "PSTG": ["pstg_product_revenue"],
+        "P": ["pstg_product_revenue"],
         "DELL": ["dell_revenue"],
         "RBRK": ["rbrk_subscription_revenue"],
         "CVLT": ["cvlt_subscription_revenue"],
@@ -477,7 +477,7 @@ def main() -> None:
                 "polarity": 1.0,
                 "enabled": True,
                 "rationale": (
-                    "NTAP Public Cloud + PSTG Product rising → immutable storage."
+                    "NTAP Public Cloud + P (ex-PSTG) Product rising → immutable storage."
                 ),
             },
             {

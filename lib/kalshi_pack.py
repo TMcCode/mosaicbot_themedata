@@ -221,6 +221,157 @@ def stamp_contract_close(meta: dict[str, Any], mm: dict[str, Any]) -> None:
         meta["contract_close"] = day
 
 
+def _until_or_day_before_first(
+    explicit: str | None, live_pts: list[dict[str, Any]]
+) -> str:
+    until = str(explicit or "").strip()[:10]
+    if len(until) == 10:
+        return until
+    if live_pts:
+        first = str(live_pts[0].get("date") or "")[:10]
+        if len(first) == 10:
+            from datetime import date, timedelta
+
+            try:
+                return (date.fromisoformat(first) - timedelta(days=1)).isoformat()
+            except ValueError:
+                return ""
+    return ""
+
+
+def _merge_chain_segment(
+    live_pts: list[dict[str, Any]],
+    pred_pts: list[dict[str, Any]],
+    *,
+    until: str,
+    pred_label: str,
+    out_dir: Path | None = None,
+    r2_prefix: str | None = None,
+    series_key: str | None = None,
+) -> tuple[list[dict[str, Any]], str]:
+    pred = [
+        {"date": str(p["date"])[:10], "value": float(p["value"])}
+        for p in pred_pts
+        if str(p.get("date") or "")[:10] <= until
+    ]
+    live = [
+        {"date": str(p["date"])[:10], "value": float(p["value"])}
+        for p in live_pts
+        if str(p.get("date") or "")[:10] > until
+    ]
+    if not pred:
+        return live_pts, f"chain empty before {until} for {pred_label}"
+    if out_dir is not None and r2_prefix and series_key:
+        try:
+            archive_contract(
+                out_dir,
+                series_key,
+                r2_prefix,
+                ticker=pred_label.replace(":", "_")[:80],
+                points=pred,
+            )
+        except Exception:
+            pass
+    note = (
+        f"chained {pred_label} through {until} "
+        f"({len(pred)} pts) + live ({len(live)} pts)"
+    )
+    return pred + live, note
+
+
+def chain_predecessor_history(
+    live_pts: list[dict[str, Any]],
+    meta: dict[str, Any],
+    *,
+    out_dir: Path | None = None,
+    r2_prefix: str | None = None,
+    series_key: str | None = None,
+) -> tuple[list[dict[str, Any]], str | None]:
+    """Prepend prior market path(s), then continue with ``live_pts``.
+
+    Applies in time order (nearest predecessor first):
+
+    1. Kalshi ``kalshi_chain_*`` through ``kalshi_chain_until``
+    2. Polymarket ``polymarket_chain_*`` through ``polymarket_chain_until``
+       (falls back to ``chain_until`` when no Kalshi step is configured)
+
+    Example Congress path: Polymarket 2024 Dem control → Kalshi CONTROL*-2026-D
+    → live CONTROL*-2028-D.
+    """
+    notes: list[str] = []
+    pts = list(live_pts)
+    chain_kwargs = dict(
+        out_dir=out_dir, r2_prefix=r2_prefix, series_key=series_key
+    )
+
+    chain_series = str(meta.get("kalshi_chain_series") or "").strip()
+    chain_ticker = str(meta.get("kalshi_chain_ticker") or "").strip()
+    if chain_series and chain_ticker:
+        until = _until_or_day_before_first(
+            str(meta.get("kalshi_chain_until") or meta.get("chain_until") or ""),
+            pts,
+        )
+        if until:
+            try:
+                pred_pts, _mm = kalshilib.fetch_daily_probability(
+                    series_ticker=chain_series,
+                    market_ticker=chain_ticker,
+                    lookback_days=int(
+                        meta.get("kalshi_chain_lookback_days") or 900
+                    ),
+                )
+                pts, note = _merge_chain_segment(
+                    pts, pred_pts, until=until, pred_label=chain_ticker, **chain_kwargs
+                )
+                notes.append(note)
+            except Exception as e:
+                notes.append(f"chain skip {chain_ticker}: {e}")
+
+    pm_slug = str(meta.get("polymarket_chain_event_slug") or "").strip()
+    if pm_slug:
+        # When both legs exist, Polymarket must stop before the Kalshi pred starts.
+        until_key = (
+            "polymarket_chain_until"
+            if chain_series and chain_ticker
+            else "chain_until"
+        )
+        until = _until_or_day_before_first(
+            str(
+                meta.get("polymarket_chain_until")
+                or meta.get(until_key)
+                or meta.get("chain_until")
+                or ""
+            ),
+            pts,
+        )
+        if until:
+            from lib import polymarket as polymarketlib
+
+            outcome = str(meta.get("polymarket_chain_outcome") or "").strip()
+            try:
+                pred_pts, _mm = polymarketlib.fetch_daily_probability(
+                    event_slug=pm_slug,
+                    question_contains=str(
+                        meta.get("polymarket_chain_question_contains") or ""
+                    ).strip()
+                    or None,
+                    outcome_contains=outcome or None,
+                    token_id=str(meta.get("polymarket_chain_token_id") or "").strip()
+                    or None,
+                )
+                pred_label = f"polymarket:{pm_slug}:{outcome or 'yes'}"
+                pts, note = _merge_chain_segment(
+                    pts, pred_pts, until=until, pred_label=pred_label, **chain_kwargs
+                )
+                notes.append(note)
+            except Exception as e:
+                notes.append(f"chain skip polymarket {pm_slug}: {e}")
+
+    if not notes:
+        return live_pts, None
+    return pts, "; ".join(notes)
+
+
 def fetch_from_meta(
     meta: dict[str, Any],
     *,
@@ -246,27 +397,43 @@ def fetch_from_meta(
         if not ticker:
             raise RuntimeError("kalshi_ticker required when kalshi_auto_roll is false")
         pts, mm = kalshilib.fetch_daily_probability(
-            series_ticker=series_t, market_ticker=ticker
+            series_ticker=series_t,
+            market_ticker=ticker,
+            lookback_days=int(meta.get("kalshi_lookback_days") or 400),
         )
         stamp_contract_close(meta, mm)
         if start:
             pts = [p for p in pts if p["date"] >= start]
-        note = (
+        chained, chain_note = chain_predecessor_history(
+            pts,
+            meta,
+            out_dir=out_dir,
+            r2_prefix=r2_prefix,
+            series_key=key,
+        )
+        notes = []
+        if chain_note:
+            pts = chained
+            notes.append(chain_note)
+            write_history(out_dir, key, r2_prefix, pts)
+        notes.append(
             f"{key}: Kalshi {ticker} last={mm.get('last_price')} "
             f"oi={mm.get('open_interest')}"
         )
-        return pts, note
+        return pts, "; ".join(notes)
 
     match = resolve_match(meta)
     kmeta = load_meta(out_dir, key, r2_prefix)
     prior_ticker = str(kmeta.get("resolved_ticker") or ticker or "").strip() or None
     prior_pts = load_history(out_dir, key, r2_prefix)
 
+    lookback = int(meta.get("kalshi_lookback_days") or 400)
     pts, mm = kalshilib.fetch_daily_probability_auto(
         series_ticker=series_t,
         strike=meta.get("kalshi_strike"),
         match=match,
         preferred_ticker=ticker or None,
+        lookback_days=lookback,
         prior_ticker=prior_ticker,
         prior_points=prior_pts,
     )
@@ -295,6 +462,20 @@ def fetch_from_meta(
             persist_catalog_ticker(catalog_path, key, resolved)
     if start:
         pts = [p for p in pts if p["date"] >= start]
+
+    chained, chain_note = chain_predecessor_history(
+        pts,
+        meta,
+        out_dir=out_dir,
+        r2_prefix=r2_prefix,
+        series_key=key,
+    )
+    if chain_note:
+        pts = chained
+        notes.append(chain_note)
+        # Persist stitched path so subsequent rolls archive the chain.
+        write_history(out_dir, key, r2_prefix, pts)
+
     notes.append(
         f"{key}: Kalshi auto {resolved} match={match or '*'} "
         f"rolled={mm.get('rolled')} last={mm.get('last_price')} "

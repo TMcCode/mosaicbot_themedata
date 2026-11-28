@@ -5,8 +5,9 @@ Theme: Agentic Utilities '26: Agentic Payments
 (stockthemes slug: agentic-utilities-26-agentic-payments).
 
 FRED retail / e-commerce share / consumer credit / fed funds + DefiLlama USDC
-circulating + Kalshi big-tech crypto-pay odds (chart-only). Forums in
-agentic_payments_forums.
++ FMP V/MA/PYPL revenue + agentic-pay transcripts + Kalshi (chart-only).
+Reuses crypto_brokerages / ai_resilient / agent_governance via attachments.
+Forums in agentic_payments_forums.
 """
 
 from __future__ import annotations
@@ -27,8 +28,9 @@ from lib import r2 as r2lib  # noqa: E402
 from lib import pack_series as ps  # noqa: E402
 from lib import fred as fredlib  # noqa: E402
 from lib import defillama_stablecoins as dllama  # noqa: E402
-from lib import kalshi as kalshilib  # noqa: E402
 from lib import kalshi_pack  # noqa: E402
+from lib import fmp_pack as fmp_packlib  # noqa: E402
+from lib import artemis_public as artemislib  # noqa: E402
 from lib import theme_score as scores  # noqa: E402
 
 SCHEMA_VERSION = 0
@@ -62,13 +64,52 @@ def build_pack(
     catalog: dict,
     attachments: dict,
     start_year: int,
+    out_dir: Path,
 ) -> dict[str, Any]:
     fetched_at = datetime.now(timezone.utc).isoformat()
     start = f"{start_year:04d}-01-01"
     series_out: dict[str, Any] = {}
     errors: list[str] = []
-    notes: list[str] = []
+    notes: list[str] = [
+        "reuse via attachments/source_pack: stablecoin_circulating_total / "
+        "base_tvl / coin_revenue / hood_revenue (crypto_brokerages); "
+        "shop_revenue (ai_resilient_software); ag_transcript_keywords "
+        "(agent_governance_zt) — no re-pull"
+    ]
     latest_date = ""
+    fmp_caches = fmp_packlib.FmpCaches.from_catalog(catalog)
+
+    # Batch Artemis public scrapes (one HTTP call per symbol).
+    artemis_by_symbol: dict[str, dict[str, list[dict[str, Any]]]] = {}
+    artemis_needed: dict[str, set[str]] = {}
+    for meta in catalog.get("series") or []:
+        if meta.get("source") != "artemis_public":
+            continue
+        sym = str(meta.get("artemis_symbol") or "").strip().lower()
+        metric = str(meta.get("artemis_metric") or "").strip().upper()
+        if sym and metric:
+            artemis_needed.setdefault(sym, set()).add(metric)
+    artemis_floor = "2026-01-01"
+    for meta in catalog.get("series") or []:
+        if meta.get("source") != "artemis_public":
+            continue
+        hs = str(meta.get("history_start") or "")[:10]
+        if hs:
+            artemis_floor = min(artemis_floor, hs) if artemis_floor else hs
+    artemis_start = max(start, artemis_floor or "2026-01-01")
+    for sym, mets in artemis_needed.items():
+        try:
+            artemis_by_symbol[sym] = artemislib.fetch_symbol_metrics(
+                symbol=sym,
+                metrics=sorted(mets),
+                start=artemis_start,
+            )
+            notes.append(
+                f"artemis_public: {sym} metrics={sorted(mets)} "
+                f"from {artemis_start}"
+            )
+        except Exception as e:
+            errors.append(f"artemis_public:{sym}: {e}")
 
     for meta in catalog.get("series") or []:
         key = meta.get("key")
@@ -102,6 +143,24 @@ def build_pack(
                     start=start,
                 )
                 notes.append(note)
+            elif src == "artemis_public":
+                sym = str(meta.get("artemis_symbol") or "").strip().lower()
+                metric = str(meta.get("artemis_metric") or "").strip().upper()
+                hs = str(meta.get("history_start") or "")[:10]
+                floor = max(start, hs) if hs else start
+                pts = list((artemis_by_symbol.get(sym) or {}).get(metric) or [])
+                pts = [p for p in pts if p["date"] >= floor]
+                notes.append(
+                    f"{key}: Artemis public {sym}/{metric} n={len(pts)} "
+                    f"from {floor} (trailing-window levels)"
+                )
+            elif fmp_packlib.is_fmp_source(src):
+                pts, note = fmp_caches.resolve(meta, start=start)
+                for n in fmp_caches.notes:
+                    if n not in notes:
+                        notes.append(n)
+                fmp_caches.notes.clear()
+                notes.append(note)
             else:
                 raise RuntimeError(f"unknown source {src}")
             if not pts:
@@ -121,7 +180,10 @@ def build_pack(
     return {
         "schema_version": SCHEMA_VERSION,
         "pack": PACK,
-        "source": "FRED + DefiLlama USDC + Kalshi (chart-only)",
+        "source": (
+            "FRED + DefiLlama USDC + FMP V/MA/PYPL + transcripts + Artemis "
+            "x402/MPP public scrape + Kalshi (chart-only)"
+        ),
         "fetched_at": fetched_at,
         "as_of": latest_date,
         "catalog": catalog,
@@ -232,6 +294,7 @@ def run(
         catalog=catalog,
         attachments=attachments,
         start_year=start_year,
+        out_dir=out_dir,
     )
 
     if dry_run:

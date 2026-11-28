@@ -100,7 +100,7 @@ class FmpCaches:
                     out.capex_to_usd = True
             elif src in _REV:
                 _add_syms(out.rev_symbols, meta)
-                if meta.get("fmp_to_usd"):
+                if meta.get("fmp_to_usd") or meta.get("to_usd"):
                     out.rev_to_usd = True
             elif src in _SEG:
                 _add_syms(out.rev_symbols, meta)  # symbol only; fetch lazy in resolve
@@ -350,6 +350,12 @@ class FmpCaches:
                 or meta.get("fmp_segment_dimension")
                 or "product"
             ).strip().lower()
+            cal_bucket = meta.get("calendar_bucket")
+            if cal_bucket is None:
+                cal_bucket = meta.get("fmp_calendar_bucket")
+            # Default True (calendar quarter ends). Set false for Friday/Saturday
+            # fiscal prints (EXPO, CRAI, RGP) so history_start/exclude_dates match.
+            use_cal_bucket = True if cal_bucket is None else bool(cal_bucket)
             cache_key = (
                 sym,
                 tuple(aliases),
@@ -357,6 +363,7 @@ class FmpCaches:
                 to_usd,
                 period,
                 seg_dim,
+                use_cal_bucket,
             )
             if cache_key not in self.seg_by_key:
                 pts_all, mm = fmplib.fetch_quarterly_segment_revenue(
@@ -369,26 +376,34 @@ class FmpCaches:
                     to_usd=to_usd,
                     period=period,
                     segment_dimension=seg_dim,
+                    calendar_bucket=use_cal_bucket,
                 )
                 self.seg_by_key[cache_key] = pts_all
                 self.notes.append(
                     f"fmp: segment revenue {sym} aliases={aliases} "
                     f"labels={mm.get('labels_used')} matched={mm.get('matched_prints')} "
-                    f"(history from {rev_start})"
+                    f"(history from {rev_start}"
+                    f"{'' if use_cal_bucket else ', raw dates'})"
                 )
             exclude = {
                 str(d)[:10]
                 for d in (meta.get("exclude_dates") or [])
                 if d
             }
-            pts = [
-                {"date": p["date"], "value": p["value"]}
-                for p in self.seg_by_key[cache_key]
-                if p["date"] >= rev_start and p["date"] not in exclude
-            ]
+            hist_end = str(meta.get("history_end") or "")[:10]
+            pts = []
+            for p in self.seg_by_key[cache_key]:
+                d = p["date"]
+                if d < rev_start or d in exclude:
+                    continue
+                if hist_end and d > hist_end:
+                    continue
+                pts.append({"date": d, "value": p["value"]})
             note = f"{key}: FMP segment revenue {sym} n={len(pts)}"
             if exclude:
                 note += f" excluded={sorted(exclude)}"
+            if hist_end:
+                note += f" history_end={hist_end}"
             return pts, note
 
         if src in _TX:

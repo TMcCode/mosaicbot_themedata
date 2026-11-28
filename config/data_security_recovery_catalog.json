@@ -1,7 +1,7 @@
 {
   "schema_version": 0,
   "pack": "data_security_recovery",
-  "description": "Cybersecurity '26: Data Security & Recovery \u2014 MSP/data-security SaaS (AVPT+NABL) + immutable storage (NTAP Public Cloud + PSTG Product) + ransomware.live victim claims + ransomware-tagged CISA KEV + cyber-recovery USASpending + recovery/DSPM transcripts + wiki. Reuses cyber_resilience_saas RBRK+CVLT+VRNS (agent_gov) + SEC Item 1.05 + software IPP + PANW/ZS soft. Forums separate. Differs from vuln (CTEM/KEV-all), identity (IdP/PAM), agent_gov (NHI/ZT-cloud primary).",
+  "description": "Cybersecurity '26: Data Security & Recovery \u2014 MSP/data-security SaaS (AVPT+NABL) + immutable storage (NTAP Public Cloud + P (ex-PSTG) Product) + ransomware.live victim claims + ransomware-tagged CISA KEV + cyber-recovery USASpending + recovery/DSPM transcripts + wiki. Reuses cyber_resilience_saas RBRK+CVLT+VRNS (agent_gov) + SEC Item 1.05 + software IPP + PANW/ZS soft. Forums separate. Differs from vuln (CTEM/KEV-all), identity (IdP/PAM), agent_gov (NHI/ZT-cloud primary).",
   "theme_slug": "cybersecurity-26-data-security-recovery",
   "series": [
     {
@@ -159,7 +159,7 @@
     {
       "key": "pstg_product_revenue",
       "source": "fmp_revenue_segment",
-      "fmp_symbol": "PSTG",
+      "fmp_symbol": "P",
       "fmp_period": "quarter",
       "fmp_limit": 40,
       "segment_aliases": [
@@ -167,8 +167,8 @@
         "Product Revenue And Support Subscription Revenue"
       ],
       "label": "Pure Storage product revenue",
-      "official_name": "FMP product segment \u2014 PSTG Product",
-      "short_name": "PSTG Product",
+      "official_name": "FMP product segment \u2014 P (ex-PSTG) Product",
+      "short_name": "P Product",
       "display_name": "Pure Storage product revenue",
       "frequency": "quarterly",
       "unit": "usd_billions",
@@ -181,7 +181,7 @@
       "access": "api",
       "cadence": "weekly",
       "as_of_semantics": "period_end",
-      "notes": "FlashBlade / immutable storage hardware demand.",
+      "notes": "FlashBlade / immutable storage hardware demand. Ticker renamed PSTG\u2192P (Everpure); FMP symbol P.",
       "serial": "fmp-revenue-0530-0001",
       "serial_source": "fmp",
       "serial_family": "revenue",
@@ -281,7 +281,7 @@
         "AVPT",
         "NABL",
         "NTAP",
-        "PSTG",
+        "P",
         "DELL",
         "PANW",
         "ZS",

@@ -114,14 +114,38 @@ def _parse_day(s: str) -> date | None:
         return None
 
 
+# Authors commonly treated as Chinese open-weight / China-lab on OpenRouter.
+CHINA_AUTHORS = frozenset(
+    {
+        "qwen",
+        "alibaba",
+        "deepseek",
+        "moonshotai",
+        "moonshot",
+        "minimax",
+        "01-ai",
+        "01ai",
+        "zhipuai",
+        "thudm",
+        "baichuan",
+        "internlm",
+        "stepfun",
+        "tencent",
+        "baidu",
+    }
+)
+
+
 def weekly_author_buckets(
     rows: list[dict[str, Any]],
     *,
     exclude_incomplete_week: bool = True,
+    extra_authors: list[str] | tuple[str, ...] | None = None,
 ) -> dict[str, list[dict[str, float]]]:
     """Aggregate daily rankings into ISO-week (Monday) trillion-token series.
 
-    Keys: total, openai, anthropic, other (non-openai/non-anthropic, incl. long tail).
+    Keys: total, openai, anthropic, china, other (excl. openai/anthropic/china).
+    ``extra_authors`` adds per-author series (lowercase OpenRouter author slug).
     """
     # week -> author -> tokens
     by_week: dict[date, dict[str, float]] = {}
@@ -144,13 +168,18 @@ def weekly_author_buckets(
 
     today = datetime.now(timezone.utc).date()
     this_week = _week_monday(today)
+    extras = [str(a).strip().lower() for a in (extra_authors or []) if str(a).strip()]
 
     out: dict[str, list[dict[str, float]]] = {
         "total": [],
         "openai": [],
         "anthropic": [],
+        "china": [],
         "other": [],
     }
+    for a in extras:
+        out.setdefault(a, [])
+
     for week in sorted(by_week):
         if exclude_incomplete_week and week >= this_week:
             continue
@@ -158,12 +187,20 @@ def weekly_author_buckets(
         total = float(parts.get("__total__", 0.0))
         openai = float(parts.get("openai", 0.0))
         anthropic = float(parts.get("anthropic", 0.0))
-        other = max(0.0, total - openai - anthropic)
+        china = sum(
+            float(parts.get(a, 0.0)) for a in CHINA_AUTHORS if a in parts
+        )
+        other = max(0.0, total - openai - anthropic - china)
         d = week.isoformat()
         out["total"].append({"date": d, "value": round(total / TRILLION, 6)})
         out["openai"].append({"date": d, "value": round(openai / TRILLION, 6)})
         out["anthropic"].append({"date": d, "value": round(anthropic / TRILLION, 6)})
+        out["china"].append({"date": d, "value": round(china / TRILLION, 6)})
         out["other"].append({"date": d, "value": round(other / TRILLION, 6)})
+        for a in extras:
+            out[a].append(
+                {"date": d, "value": round(float(parts.get(a, 0.0)) / TRILLION, 6)}
+            )
     return out
 
 

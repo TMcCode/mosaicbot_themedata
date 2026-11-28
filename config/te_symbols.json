@@ -280,6 +280,66 @@
       "pack": "ocean_freight_vlccs",
       "status": "pull",
       "notes": "TE CHNCOI \u2014 Asia VLCC demand sink. Resolved 2026-10-30."
+    },
+    "china_it_software_gdp_growth": {
+      "country": "china",
+      "indicator": "gdp growth it and software services",
+      "symbol": "CHNGGIASS",
+      "name": "China GDP Growth IT And Software Services",
+      "url": "/china/gdp-growth-it-and-software-services",
+      "unit": "pct",
+      "frequency": "quarterly",
+      "pack": "us_china_tech_decoupling",
+      "status": "pull",
+      "notes": "Xinchuang / domestic software services GDP growth \u2014 decoupling software demand."
+    },
+    "china_capacity_utilization": {
+      "country": "china",
+      "indicator": "capacity utilization",
+      "symbol": "CHINACAPUTI",
+      "name": "China Industrial Capacity Utilization",
+      "url": "/china/capacity-utilization",
+      "unit": "pct",
+      "frequency": "quarterly",
+      "pack": "us_china_tech_decoupling",
+      "status": "pull",
+      "notes": "Industrial capacity utilization \u2014 oversupply / price-war risk."
+    },
+    "china_industrial_profits": {
+      "country": "china",
+      "indicator": "corporate profits",
+      "symbol": "CHINACORPRO",
+      "name": "China Total Industrial Profits",
+      "url": "/china/corporate-profits",
+      "unit": "cny_millions",
+      "frequency": "monthly",
+      "pack": "us_china_tech_decoupling",
+      "status": "pull",
+      "notes": "NBS industrial profits level \u2014 use YoY for margin-war backdrop."
+    },
+    "china_fdi_yoy": {
+      "country": "china",
+      "indicator": "foreign direct investment yoy",
+      "symbol": "CHNFDIY",
+      "name": "China Foreign Direct Investment YoY",
+      "url": "/china/foreign-direct-investment-yoy",
+      "unit": "pct",
+      "frequency": "monthly",
+      "pack": "us_china_tech_decoupling",
+      "status": "pull",
+      "notes": "Inbound FDI YoY \u2014 capital-side decoupling (chart-only)."
+    },
+    "china_ppi_yoy": {
+      "country": "china",
+      "indicator": "producer prices change",
+      "symbol": "CHINAPROPRICHA",
+      "name": "China Producer Prices Change",
+      "url": "/china/producer-prices-change",
+      "unit": "pct",
+      "frequency": "monthly",
+      "pack": "us_china_tech_decoupling",
+      "status": "pull",
+      "notes": "Factory-gate PPI YoY."
     }
   }
 }

@@ -76,9 +76,10 @@ def html_to_text(html: str) -> str:
 
 
 def parse_weekly(text: str, *, fetched_at: str | None = None) -> dict:
+    # AISI copy drifts (optional commas, "week's" vs "week"); keep separators loose.
     m = re.search(
         r"week ending on ([A-Za-z]+ \d{1,2}, \d{4})\s*,?\s*"
-        r"domestic raw steel production was ([\d,]+) net tons "
+        r"domestic raw steel production was ([\d,]+) net tons\s*,?\s*"
         r"while the capability utilization rate was ([\d.]+) percent",
         text,
         re.I,
@@ -96,15 +97,15 @@ def parse_weekly(text: str, *, fetched_at: str | None = None) -> dict:
     }
 
     yoy = re.search(
-        r"Production was ([\d,]+) net tons in the week ending ([A-Za-z]+ \d{1,2}, \d{4}), "
+        r"Production was ([\d,]+) net tons in the week ending ([A-Za-z]+ \d{1,2}, \d{4})\s*,?\s*"
         r"while the capability utilization then was ([\d.]+) percent\.\s*"
-        r"The current week production represents a ([\d.]+) percent (increase|decrease)",
+        r"The current week(?:['\u2019]s)? production represents a ([\d.]+) percent (increase|decrease)",
         text,
         re.I,
     )
     wow = re.search(
         r"(?:up|down) ([\d.]+) percent from the previous week ending "
-        r"([A-Za-z]+ \d{1,2}, \d{4}) when production was ([\d,]+) net tons "
+        r"([A-Za-z]+ \d{1,2}, \d{4})\s*,?\s*when production was ([\d,]+) net tons\s*,?\s*"
         r"and the rate of capability utilization was ([\d.]+) percent",
         text,
         re.I,
@@ -115,10 +116,10 @@ def parse_weekly(text: str, *, fetched_at: str | None = None) -> dict:
         re.I,
     )
     ytd = re.search(
-        r"year-to-date production through ([A-Za-z]+ \d{1,2}, \d{4}), was "
-        r"([\d,]+) net tons, at a capability utilization rate of ([\d.]+) percent\.\s*"
+        r"year-to-date production through ([A-Za-z]+ \d{1,2}, \d{4})\s*,?\s*was "
+        r"([\d,]+) net tons\s*,?\s*at a capability utilization rate of ([\d.]+) percent\.\s*"
         r"That is (up|down) ([\d.]+) percent from the ([\d,]+) net tons "
-        r"during the same period last year, when the capability utilization rate was ([\d.]+) percent",
+        r"during the same period last year\s*,?\s*when the capability utilization rate was ([\d.]+) percent",
         text,
         re.I,
     )

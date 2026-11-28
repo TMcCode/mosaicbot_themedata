@@ -73,17 +73,34 @@ def resolve_market(
     event_slug: str,
     question_contains: str | None = None,
     token_id: str | None = None,
+    outcome_contains: str | None = None,
 ) -> dict[str, Any]:
-    """Return market dict with yes_token_id + yes_price (0–1)."""
+    """Return market dict with yes_token_id + yes_price (0–1).
+
+    For multi-outcome markets (e.g. Democratic / Republican), pass
+    ``outcome_contains`` to pick the matching token (default: first outcome).
+    """
     event = fetch_event(event_slug)
     markets = event.get("markets") or []
     needle = (question_contains or "").strip().lower()
+    outcome_needle = (outcome_contains or "").strip().lower()
     chosen: dict[str, Any] | None = None
     for m in markets:
         ids = _parse_jsonish(m.get("clobTokenIds")) or []
         if not isinstance(ids, list) or not ids:
             continue
-        yes_token = str(ids[0])
+        outcomes = _parse_jsonish(m.get("outcomes")) or []
+        if not isinstance(outcomes, list):
+            outcomes = []
+        idx = 0
+        if outcome_needle and outcomes:
+            for i, out in enumerate(outcomes):
+                if outcome_needle in str(out).lower():
+                    idx = i
+                    break
+        if idx >= len(ids):
+            continue
+        yes_token = str(ids[idx])
         if token_id and yes_token != str(token_id):
             continue
         q = (m.get("question") or m.get("groupItemTitle") or "").lower()
@@ -91,9 +108,9 @@ def resolve_market(
             continue
         prices = _parse_jsonish(m.get("outcomePrices")) or []
         yes_price = None
-        if isinstance(prices, list) and prices:
+        if isinstance(prices, list) and idx < len(prices):
             try:
-                yes_price = float(prices[0])
+                yes_price = float(prices[idx])
             except (TypeError, ValueError):
                 yes_price = None
         chosen = {
@@ -102,14 +119,18 @@ def resolve_market(
             "event_title": event.get("title"),
             "yes_token_id": yes_token,
             "yes_price": yes_price,
+            "outcome_label": (
+                str(outcomes[idx]) if idx < len(outcomes) else None
+            ),
             "url": f"https://polymarket.com/event/{event.get('slug') or event_slug}",
         }
-        if token_id or needle:
+        if token_id or needle or outcome_needle:
             break
     if not chosen:
         raise RuntimeError(
             f"Polymarket market not found slug={event_slug!r} "
-            f"contains={question_contains!r} token={token_id!r}"
+            f"contains={question_contains!r} outcome={outcome_contains!r} "
+            f"token={token_id!r}"
         )
     return chosen
 
@@ -192,6 +213,7 @@ def fetch_daily_probability(
     event_slug: str,
     question_contains: str | None = None,
     token_id: str | None = None,
+    outcome_contains: str | None = None,
     history_path: Path | None = None,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     """Resolve market, merge CLOB history + optional local jsonl, pin today."""
@@ -199,6 +221,7 @@ def fetch_daily_probability(
         event_slug=event_slug,
         question_contains=question_contains,
         token_id=token_id,
+        outcome_contains=outcome_contains,
     )
     yes_token = str(market["yes_token_id"])
     clob_pts = fetch_clob_daily_history(yes_token)
@@ -244,6 +267,7 @@ def fetch_daily_probability(
         "event_slug": market.get("event_slug"),
         "question": market.get("question"),
         "title": market.get("event_title"),
+        "outcome_label": market.get("outcome_label"),
         "yes_price": live,
         "volume": market.get("volumeNum") or market.get("volume"),
         "liquidity": market.get("liquidityNum") or market.get("liquidity"),

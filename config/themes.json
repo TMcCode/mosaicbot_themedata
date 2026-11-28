@@ -3,10 +3,10 @@
   "description": "Canonical theme registry for themedata. theme = stockthemes display name; theme_slug = stockthemes URL slug. Attachments / boards / scores should carry theme_slug (not only theme string).",
   "themes": [
     {
-      "theme": "MedTech Long '26: Diagnostics & Early Detection",
-      "theme_slug": "medtech-long-26-diagnostics-early-detection",
-      "group": "MedTech Long",
-      "group_slug": "medtech-long",
+      "theme": "MedTech '26: Diagnostics & Early Detection",
+      "theme_slug": "medtech-26-diagnostics-early-detection",
+      "group": "MedTech",
+      "group_slug": "medtech",
       "status": "active",
       "stockthemes": true,
       "packs": [
@@ -86,9 +86,10 @@
       "stockthemes": true,
       "packs": [
         "optical_fiber",
-        "dew_defense"
+        "dew_defense",
+        "gpu_rental"
       ],
-      "notes": "FRED + Census HS optical fiber/transceiver imports; Ge/Ga spots attached from dew_defense."
+      "notes": "FRED + Census HS optical fiber/transceiver imports; Ge/Ga spots attached from dew_defense. Reuses gpu_rental Ornn spot + Polymarket front PIRP."
     },
     {
       "theme": "Industry-Specific Software '24: Legal & Professional Services Software",
@@ -103,10 +104,10 @@
       "notes": "v1: FRED BFS + BLS legal/professional employment + legal PPI."
     },
     {
-      "theme": "Restaurants '26: Chicken Buyers",
-      "theme_slug": "restaurants-26-chicken-buyers",
-      "group": "Restaurants",
-      "group_slug": "restaurants",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "group": "Restaurant Inputs",
+      "group_slug": "restaurant-inputs",
       "status": "active",
       "stockthemes": true,
       "packs": [
@@ -202,9 +203,12 @@
       "stockthemes": true,
       "packs": [
         "agentic_payments",
-        "agentic_payments_forums"
+        "agentic_payments_forums",
+        "crypto_brokerages",
+        "ai_resilient_software",
+        "agent_governance_zt"
       ],
-      "notes": "v1: FRED retail/e-commerce share/consumer credit/fed funds + DefiLlama USDC circulating + Kalshi big-tech crypto-pay (chart-only) + agentic_payments_forums (r/fintech, r/CryptoCurrency). Tickers V, GOOG, SHOP, HOOD, CRCL, JPM, COIN, PYPL. Skip Trends / paid card panels / Discord."
+      "notes": "v2: FRED retail/e-com/credit/fed funds + DefiLlama USDC + FMP V/MA/PYPL revenue + agentic-pay transcripts + Kalshi (chart-only). Reuses crypto_brokerages stablecoin total/Base TVL/COIN/HOOD, ai_resilient shop_revenue, agent_governance ag_transcript_keywords. Forums: r/fintech+CryptoCurrency. Tickers V, GOOG, SHOP, HOOD, CRCL, JPM, COIN, PYPL. Skip Trends / paid card panels / Discord. Artemis public x402/MPP trailing-~30d volume scrape (chart-only; no API key)."
     },
     {
       "theme": "Romantic Gifts '25: Greeting Cards & Personalized Gifts",
@@ -319,9 +323,10 @@
       "stockthemes": true,
       "packs": [
         "memory_hbm_testing",
-        "memory_hbm_testing_forums"
+        "memory_hbm_testing_forums",
+        "gpu_rental"
       ],
-      "notes": "v1: CapEx+revenue (hyperscaler + TER/FORM/COHU/AEHR) + transcript HBM keywords + KR/TW exports + HS 903082 + measuring-instruments IP + DX DDR5 die (gated). Forums: semis/hardware/chipdesign. Tickers TER FORM COHU AEHR. Distinct from packaging/bonding theme."
+      "notes": "v1: CapEx+revenue (hyperscaler + TER/FORM/COHU/AEHR) + transcript HBM keywords + KR/TW exports + HS 903082 + measuring-instruments IP + DX DDR5 die (gated). Forums: semis/hardware/chipdesign. Tickers TER FORM COHU AEHR. Distinct from packaging/bonding theme. Reuses gpu_rental Ornn spot + Polymarket front PIRP."
     },
     {
       "theme": "Memory '26: HBM Inspection, Packaging & Bonding",
@@ -331,9 +336,10 @@
       "status": "active",
       "stockthemes": true,
       "packs": [
-        "memory_hbm_packaging"
+        "memory_hbm_packaging",
+        "gpu_rental"
       ],
-      "notes": "v1: CapEx+revenue (AMAT+AMKR+CAMT+ONTO+KLIC; ASX/BESI.AS ticker-local FX) + transcript hybrid-bonding keywords + KR/TW + HS 903082 + measuring IP + DX DDR5 die (gated). Tickers AMAT AMKR ASX CAMT ONTO KLIC BESI.AS. Distinct from HBM Testing. Forums later."
+      "notes": "v1: CapEx+revenue (AMAT+AMKR+CAMT+ONTO+KLIC; ASX/BESI.AS ticker-local FX) + transcript hybrid-bonding keywords + KR/TW + HS 903082 + measuring IP + DX DDR5 die (gated). Tickers AMAT AMKR ASX CAMT ONTO KLIC BESI.AS. Distinct from HBM Testing. Forums later. Reuses gpu_rental Ornn spot + Polymarket front PIRP."
     },
     {
       "theme": "Beauty '26: Prestige Beauty",
@@ -382,9 +388,10 @@
       "status": "active",
       "stockthemes": true,
       "packs": [
-        "advanced_packaging"
+        "advanced_packaging",
+        "gpu_rental"
       ],
-      "notes": "v1b: TSM ADR revenue + CoWoS transcripts + TE Taiwan industrial production YoY. Reuses memory_hbm_packaging CapEx/revenue/exports/metrology/transcripts + memory_hbm_testing FORM + forums category/community. No new forums scrape. TrendForce/Yole map_only."
+      "notes": "v1b: TSM ADR revenue + CoWoS transcripts + TE Taiwan industrial production YoY. Reuses memory_hbm_packaging CapEx/revenue/exports/metrology/transcripts + memory_hbm_testing FORM + forums category/community. No new forums scrape. TrendForce/Yole map_only. Reuses gpu_rental Ornn spot + Polymarket front PIRP."
     },
     {
       "theme": "Chips '26: IC Substrates",
@@ -428,10 +435,10 @@
       "notes": "v1: FRED shoe/sporting-goods + footwear CPI + cotton/rubber PPI (chart) + Census HS 6404/6403 + FMP USD members + StockX hero-SKU resale premium (Chrome scrape) + forums r/Sneakers+streetwear. Skip ADS/PUM/7936/JD FX sum; EL.PA eyewear."
     },
     {
-      "theme": "Recreation '24: Cruises",
-      "theme_slug": "recreation-24-cruises",
-      "group": "Recreation",
-      "group_slug": "recreation",
+      "theme": "Experiences '24: Cruises",
+      "theme_slug": "experiences-24-cruises",
+      "group": "Experiences",
+      "group_slug": "experiences",
       "status": "active",
       "stockthemes": true,
       "packs": [
@@ -467,10 +474,10 @@
       "notes": "v1: NAICS 54/5415 + JOLTS + productivity + FMP USD stack (ACN/BAH/CTSH/EPAM/INFY) + ACN consulting/outsourcing + BAH contract mix + headcount/rev-per-employee + USASpending BAH + Kalshi WA emp chart-only + forums r/consulting+cscareerquestions+ITCareerQuestions. Tickers: BAH, ACN, CAP.PA, CTSH, EPAM, ERF.PA, GIB-A.TO, INFY."
     },
     {
-      "theme": "Drones '25: Ag Drones",
-      "theme_slug": "drones-25-ag-drones",
-      "group": "Drones",
-      "group_slug": "drones",
+      "theme": "AgTech '26: Ag Drones & Aerial Applications",
+      "theme_slug": "agtech-26-ag-drones-aerial-applications",
+      "group": "AgTech",
+      "group_slug": "agtech",
       "status": "active",
       "stockthemes": true,
       "packs": [
@@ -545,8 +552,8 @@
       "notes": "v1: Hormuz tanker transits + EIA US crude exports + Brent + FMP member revenue + INSW voyage/time/pool + DHT/FRO/NAT voyage vs TC + BWET freight proxy + wiki VLCC. Forums: oilandgas/tankers."
     },
     {
-      "theme": "Ocean Freight '26: VLCCs",
-      "theme_slug": "ocean-freight-26-vlccs",
+      "theme": "Ocean Freight '26: Crude Oil Tankers",
+      "theme_slug": "ocean-freight-26-crude-oil-tankers",
       "group": "Ocean Freight",
       "group_slug": "ocean-freight",
       "status": "active",
@@ -584,10 +591,10 @@
       "notes": "v1 MLCCs."
     },
     {
-      "theme": "Software '26: Seat-based Pricing",
-      "theme_slug": "software-26-seat-based-pricing",
-      "group": "Software",
-      "group_slug": "software",
+      "theme": "Business Models '26: Seat-Based Pricing",
+      "theme_slug": "business-models-26-seat-based-pricing",
+      "group": "Business Models",
+      "group_slug": "business-models",
       "status": "active",
       "stockthemes": true,
       "packs": [
@@ -685,8 +692,8 @@
       "notes": "v1: pure-play VM + platform security FMP + KEV/NVD + transcripts + USASpending. Reuses software_ipp + CES 5415. Forums CTEM lexicon."
     },
     {
-      "theme": "Agentic Utilities '26: Agent Governance & Zerotrust",
-      "theme_slug": "agentic-utilities-26-agent-governance-zerotrust",
+      "theme": "Agentic Utilities '26: Agent Identity, Governance & Zerotrust",
+      "theme_slug": "agentic-utilities-26-agent-identity-governance-zerotrust",
       "group": "Agentic Utilities",
       "group_slug": "agentic-utilities",
       "packs": [
@@ -799,9 +806,10 @@
       "packs": [
         "neoclouds",
         "neoclouds_forums",
-        "optical_fiber"
+        "optical_fiber",
+        "gpu_rental"
       ],
-      "notes": "v1: CRWV/NBIS/APLD (+ DOCN) revenue + HUT HPC/colo + IREN AI Cloud share + CBRS P/S + CapEx/debt + transcripts + Kalshi CRWV power / ratepayer / ERCOT + DGS10 + wiki. Reuses hyperscaler CapEx (optical_fiber). Forums: r/datacenter+nvidia+LocalLLaMA. Differs from optical/HBM/photonics (rents GPUs / owns MW)."
+      "notes": "v1: CRWV/NBIS/APLD (+ DOCN) revenue + HUT HPC/colo + IREN AI Cloud share + CBRS P/S + CapEx/debt + transcripts + Kalshi CRWV power / ratepayer / ERCOT + DGS10 + wiki. Reuses hyperscaler CapEx (optical_fiber). Forums: r/datacenter+nvidia+LocalLLaMA. Differs from optical/HBM/photonics (rents GPUs / owns MW). Reuses gpu_rental Ornn spot + Polymarket front PIRP."
     },
     {
       "theme": "Energy Services '26: Land Contract Drillers",
@@ -883,7 +891,149 @@
         "cybersecurity_software",
         "ai_resilient_software"
       ],
-      "notes": "v1: MSP/data-security SaaS (AVPT+NABL) + NTAP Public Cloud / PSTG Product storage + ransomware.live victims + ransomware KEV + cyber-recovery USASpending + recovery/DSPM transcripts + wiki. Reuses cyber_resilience_saas (agent_gov) + Item 1.05 + software IPP + PANW/ZS soft. Forums: cybersecurity+sysadmin+msp. Differs from vuln (CTEM/KEV-all), identity (IdP/PAM), agent_gov (NHI/ZT-cloud primary)."
+      "notes": "v1: MSP/data-security SaaS (AVPT+NABL) + NTAP Public Cloud / P (ex-PSTG) Product storage + ransomware.live victims + ransomware KEV + cyber-recovery USASpending + recovery/DSPM transcripts + wiki. Reuses cyber_resilience_saas (agent_gov) + Item 1.05 + software IPP + PANW/ZS soft. Forums: cybersecurity+sysadmin+msp. Differs from vuln (CTEM/KEV-all), identity (IdP/PAM), agent_gov (NHI/ZT-cloud primary)."
+    },
+    {
+      "theme": "Beauty '26: Beauty Suppliers & Testers",
+      "theme_slug": "beauty-26-beauty-suppliers-testers",
+      "group": "Beauty",
+      "group_slug": "beauty",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "beauty_suppliers_testers",
+        "beauty_suppliers_testers_forums",
+        "beauty_prestige"
+      ],
+      "notes": "Upstream B2B: ATR Beauty + ASH PC&H + SXT Personal Care, fragrance majors (GIVN/SY1/CRDA), Eurofins + Intercos, Census HS 330290, openFDA cosmetic AEs, transcripts, wiki. Reuses prestige PPI / China exports / soft retail\u00b7CPI. Differs from prestige (brand/retail/finished HS 3304). Kalshi PFAS/animal-testing markets not listed yet."
+    },
+    {
+      "theme": "Hospitals '26: Ambulatory Surgery & Outpatient Migration",
+      "theme_slug": "hospitals-26-ambulatory-surgery-outpatient-migration",
+      "group": "Hospitals",
+      "group_slug": "hospitals",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "ambulatory_outpatient",
+        "ambulatory_outpatient_forums",
+        "life_health_distribution",
+        "diagnostic_platforms"
+      ],
+      "notes": "Tenet Ambulatory Care vs Hospital Operations, Surgery Partners + RadNet totals, Medical Facilities, HCA payer mix, BLS 6214 vs 622 jobs and wages, CPI hospital vs physician services, NHS RTT incomplete pathways, Ramsay + Spire. Forums: r/anesthesiology + r/CRNA + r/surgery site-of-care talk, r/doctorsUK surgical hubs kept separate. Reuses MA penetration and physician-office employment. One Health Group has no FMP symbol. Differs from life-and-health distribution and diagnostic platforms."
+    },
+    {
+      "theme": "Business Services '24: Professional Services Consulting",
+      "theme_slug": "business-services-24-professional-services-consulting",
+      "group": "Business Services",
+      "group_slug": "business-services",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "professional_services_consulting",
+        "billable_hours",
+        "professional_services_consulting_forums"
+      ],
+      "notes": "Specialist advisory: Huron healthcare/education/commercial, FTI disputes and restructuring, Exponent engineering vs environmental, CRA T&M vs fixed-price, EPAM regulated verticals, EDGAR utilization (HURN/FCN/CRAI/EXPO), NAICS 5416 employment, US business bankruptcies, Indeed Legal/Management postings, Kaufman Hall hospital margin, talent sidebar (RHI/RGP/KFY). Reuses billable_hours pyramid (ACN/BAH mix, NAICS 54, productivity). Differs from BS Jobs billable-hours pack. Forums: r/consulting + r/ManagementConsulting specialist firms / utilization / AI-delivery; r/HealthIT healthcare advisory separate."
+    },
+    {
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "group": "Trump Policy",
+      "group_slug": "trump-policy",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "us_china_tech_decoupling",
+        "chinese_foundries",
+        "us_china_tech_decoupling_forums"
+      ],
+      "notes": "v1: Domestic WFE (NAURA/AMEC/Piotech/Hwatsing) + AI/CPU (Cambricon/Hygon/Loongson) + Xinchuang SW (Kingdee/Kingsoft) + Empyrean + WFE gross margin + NVDA China vacuum + TE IT/SW GDP, capacity util, industrial profits, FDI, PPI + wiki + Kalshi EUV. Reuses chinese_foundries SMIC/US-tool/export series. No FMP segments on CN names. Moore Threads map_only until FMP. Forums: r/LocalLLaMA + r/hardware domestic AI/CPU/WFE/SW + CUDA-port/Xinchuang; semiconductors mentions only (volume stack stays on foundries)."
+    },
+    {
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "group": "AI",
+      "group_slug": "ai",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "data_sovereignty",
+        "data_sovereignty_forums",
+        "data_analytics_bi",
+        "open_source_commercialization",
+        "agent_governance_zt",
+        "data_security_recovery",
+        "optical_fiber",
+        "ai_resilient_software"
+      ],
+      "notes": "v1: HPE Server+Networking+Storage + EMEA share + NTAP/NTNX/FFIV Product + CSCO Security + FedRAMP Authorized + sovereign-AI USASpending + Kalshi DC/PLTR/nuclear-mil-DC + open-weight GitHub stars + transcripts + wiki. Reuses PLTR gov/commercial, IBM Software, cyber_resilience/VRNS, P (ex-PSTG) Product, hyperscaler CapEx, software IPP. Forums: sysadmin+cybersecurity+LocalLLaMA repatriation lexicon. Differs from neoclouds (GPU rental) and data_security (ransomware/MSP recovery)."
+    },
+    {
+      "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
+      "theme_slug": "geopolitical-realignment-26-eucanada-strategic-integration",
+      "group": "Geopolitical Realignment",
+      "group_slug": "geopolitical-realignment",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "eu_canada_strategic_integration",
+        "eu_canada_strategic_integration_forums",
+        "dew_defense",
+        "space_surveillance",
+        "optical_fiber"
+      ],
+      "notes": "v1: Saab/Thales/Airbus + Bombardier/MDA/Neo/Magellan totals + CAE Products/Europe annual + Canada FDI/IP + USASpending GlobalEye/IRIS2/minerals + Kalshi CA aircraft tariff + Canada Strong Fund + CETA/CRMA wiki + transcripts. Reuses US defense/GPR, MDA awards, minerals tariff. Forums: canadianforces+EuropeanDefense+CriticalMinerals. Differs from dew_defense (US DEW) and space_surveillance (US GEOINT)."
+    },
+    {
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "group": "AI",
+      "group_slug": "ai",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "model_developers_platforms",
+        "model_developers_platforms_forums",
+        "open_source_commercialization",
+        "optical_fiber",
+        "ai_resilient_software",
+        "devops_observability",
+        "anthropic_ecosystem",
+        "gpu_rental"
+      ],
+      "notes": "v1: GOOG Cloud/AWS/MSFT Server stack + CapEx/FCF + ANT revenue/op.income + BABA AI Cloud/Labs + Reality Labs soft + transcripts + llama.cpp/vLLM/transformers releases + Kalshi OSS ban + wiki. Reuses OpenRouter/Ramp/IPP/CF Radar + optical hyperscaler CapEx. Forums: LocalLLaMA+ML+OpenAI. Differs from Anthropic Ecosystem (partners) and Neoclouds (GPU rental). Reuses gpu_rental Ornn spot + Polymarket front PIRP."
+    },
+    {
+      "theme": "US Political Regimes '26: GOP President / Dem Congress",
+      "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
+      "group": "US Political Regimes",
+      "group_slug": "us-political-regimes",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "political_regimes",
+        "political_regimes_forums",
+        "ambulatory_outpatient",
+        "ldes",
+        "political_spend"
+      ],
+      "notes": "v1: CNC/MOH Medicaid + MOH Marketplace + CMS Medicaid/CHIP enrollment + FSLR/ENPH/NXT/RUN/CWEN + PPHC/STGW + USASpending public-affairs + DGS10/UNRATE + transcripts + Kalshi FSLR GW / US solar / 2028 Dem House+Senate. Reuses HCA Medicaid, FLNC Product, DC ratepayer, political_spend House/Senate 2026 + FEC/Google ads. Forums: healthinsurance+solar+energy. Differs from Political Spend (ad cycle) and Ambulatory (ASC migration)."
+    },
+    {
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "group": "China",
+      "group_slug": "china",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "chinese_ai_compute",
+        "chinese_ai_compute_forums",
+        "chinese_foundries",
+        "us_china_tech_decoupling"
+      ],
+      "notes": "v1: Optics (Zhongji+Eoptolink) + Montage + AI servers (IEIT+Sugon+FII) + JCET + ACMR packaging segments + GDS/VNET IDC rev/CapEx + BABA AI Cloud/Labs + Tencent CapEx + Baidu + chinadata HS851762 + Census HS854231 + TE FAI/IP + wiki DeepSeek/Qwen/Ascend + GitHub MindSpore/Paddle/vLLM + OpenRouter China tokens + Kalshi CN LLM#1 / chip export + transcripts. Reuses chinese_foundries (SMIC/WFE/EUV) + us_china_tech_decoupling (Cambricon/Hygon/NVDA China). Forums: r/LocalLLaMA+semiconductors+hardware Ascend/DeepSeek/Qwen/optics/AIDC."
     }
   ]
 }

@@ -61,16 +61,32 @@ def _dollars(x: Any) -> float | None:
         return None
 
 
+# Max yes bid/ask spread (dollars) we'll trust as a mid. Thin Kalshi books
+# sometimes print 3¢/94¢ on zero-volume days — that mid is not a real print.
+_MAX_BOOK_SPREAD = 0.20
+
+
 def candlestick_mid_prob(stick: dict[str, Any]) -> float | None:
-    """Yes probability 0–100 from a daily candlestick."""
-    bid = _dollars(((stick.get("yes_bid") or {}).get("close_dollars")))
-    ask = _dollars(((stick.get("yes_ask") or {}).get("close_dollars")))
-    if bid is not None and ask is not None:
-        return ((bid + ask) / 2.0) * 100.0
-    close = _dollars(((stick.get("price") or {}).get("close_dollars")))
+    """Yes probability 0–100 from a daily candlestick.
+
+    Prefer last trade when present. Use bid/ask mid only when the book is
+    tight; otherwise fall back to previous trade so flash-crash quote
+    artifacts (zero volume, absurd spreads) do not become chart spikes.
+    """
+    price = stick.get("price") or {}
+    close = _dollars(price.get("close_dollars"))
     if close is not None:
         return close * 100.0
-    prev = _dollars(((stick.get("price") or {}).get("previous_dollars")))
+
+    bid = _dollars(((stick.get("yes_bid") or {}).get("close_dollars")))
+    ask = _dollars(((stick.get("yes_ask") or {}).get("close_dollars")))
+    if bid is not None and ask is not None and ask >= bid:
+        if (ask - bid) <= _MAX_BOOK_SPREAD:
+            return ((bid + ask) / 2.0) * 100.0
+        # Wide book, no print — omit the day rather than invent a mid/spike.
+        return None
+
+    prev = _dollars(price.get("previous_dollars"))
     if prev is not None:
         return prev * 100.0
     return None
