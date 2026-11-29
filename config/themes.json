@@ -1000,9 +1000,10 @@
         "ai_resilient_software",
         "devops_observability",
         "anthropic_ecosystem",
-        "gpu_rental"
+        "gpu_rental",
+        "llm_pricing"
       ],
-      "notes": "v1: GOOG Cloud/AWS/MSFT Server stack + CapEx/FCF + ANT revenue/op.income + BABA AI Cloud/Labs + Reality Labs soft + transcripts + llama.cpp/vLLM/transformers releases + Kalshi OSS ban + wiki. Reuses OpenRouter/Ramp/IPP/CF Radar + optical hyperscaler CapEx. Forums: LocalLLaMA+ML+OpenAI. Differs from Anthropic Ecosystem (partners) and Neoclouds (GPU rental). Reuses gpu_rental Ornn spot + Polymarket front PIRP."
+      "notes": "v1: GOOG Cloud/AWS/MSFT Server stack + CapEx/FCF + ANT revenue/op.income + BABA AI Cloud/Labs + Reality Labs soft + transcripts + llama.cpp/vLLM/transformers releases + Kalshi OSS ban + wiki. Reuses OpenRouter/Ramp/IPP/CF Radar + optical hyperscaler CapEx. Forums: LocalLLaMA+ML+OpenAI. Differs from Anthropic Ecosystem (partners) and Neoclouds (GPU rental). Reuses gpu_rental Ornn spot + Polymarket front PIRP. Reuses llm_pricing OpenRouter token price snapshots."
     },
     {
       "theme": "US Political Regimes '26: GOP President / Dem Congress",

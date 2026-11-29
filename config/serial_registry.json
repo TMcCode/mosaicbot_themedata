@@ -314,6 +314,7 @@
     "openfootball_euro|0000": 1,
     "openfootball_pl|0000": 1,
     "openfootball_wc|0000": 1,
+    "openrouter_model_pricing|0000": 10,
     "openrouter_rankings|0000": 5,
     "openrouter|0000": 4,
     "opentable|0000": 1,
@@ -30701,6 +30702,166 @@
         }
       ]
     },
+    "or_anthropic_sonnet_completion_price": {
+      "serial": "openrouter_model_pricing-0000-0001-0001",
+      "source": "openrouter_model_pricing",
+      "family": "0000",
+      "dataset_n": 1,
+      "series_keys": [
+        "or_anthropic_sonnet_completion_price"
+      ],
+      "series": [
+        {
+          "series_key": "or_anthropic_sonnet_completion_price",
+          "serial": "openrouter_model_pricing-0000-0001-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "or_anthropic_sonnet_prompt_price": {
+      "serial": "openrouter_model_pricing-0000-0002-0001",
+      "source": "openrouter_model_pricing",
+      "family": "0000",
+      "dataset_n": 2,
+      "series_keys": [
+        "or_anthropic_sonnet_prompt_price"
+      ],
+      "series": [
+        {
+          "series_key": "or_anthropic_sonnet_prompt_price",
+          "serial": "openrouter_model_pricing-0000-0002-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "or_deepseek_flash_completion_price": {
+      "serial": "openrouter_model_pricing-0000-0003-0001",
+      "source": "openrouter_model_pricing",
+      "family": "0000",
+      "dataset_n": 3,
+      "series_keys": [
+        "or_deepseek_flash_completion_price"
+      ],
+      "series": [
+        {
+          "series_key": "or_deepseek_flash_completion_price",
+          "serial": "openrouter_model_pricing-0000-0003-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "or_deepseek_flash_prompt_price": {
+      "serial": "openrouter_model_pricing-0000-0004-0001",
+      "source": "openrouter_model_pricing",
+      "family": "0000",
+      "dataset_n": 4,
+      "series_keys": [
+        "or_deepseek_flash_prompt_price"
+      ],
+      "series": [
+        {
+          "series_key": "or_deepseek_flash_prompt_price",
+          "serial": "openrouter_model_pricing-0000-0004-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "or_google_carbon_completion_price": {
+      "serial": "openrouter_model_pricing-0000-0005-0001",
+      "source": "openrouter_model_pricing",
+      "family": "0000",
+      "dataset_n": 5,
+      "series_keys": [
+        "or_google_carbon_completion_price"
+      ],
+      "series": [
+        {
+          "series_key": "or_google_carbon_completion_price",
+          "serial": "openrouter_model_pricing-0000-0005-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "or_google_carbon_prompt_price": {
+      "serial": "openrouter_model_pricing-0000-0006-0001",
+      "source": "openrouter_model_pricing",
+      "family": "0000",
+      "dataset_n": 6,
+      "series_keys": [
+        "or_google_carbon_prompt_price"
+      ],
+      "series": [
+        {
+          "series_key": "or_google_carbon_prompt_price",
+          "serial": "openrouter_model_pricing-0000-0006-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "or_openai_sol_completion_price": {
+      "serial": "openrouter_model_pricing-0000-0007-0001",
+      "source": "openrouter_model_pricing",
+      "family": "0000",
+      "dataset_n": 7,
+      "series_keys": [
+        "or_openai_sol_completion_price"
+      ],
+      "series": [
+        {
+          "series_key": "or_openai_sol_completion_price",
+          "serial": "openrouter_model_pricing-0000-0007-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "or_openai_sol_prompt_price": {
+      "serial": "openrouter_model_pricing-0000-0008-0001",
+      "source": "openrouter_model_pricing",
+      "family": "0000",
+      "dataset_n": 8,
+      "series_keys": [
+        "or_openai_sol_prompt_price"
+      ],
+      "series": [
+        {
+          "series_key": "or_openai_sol_prompt_price",
+          "serial": "openrouter_model_pricing-0000-0008-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "or_qwen_max_completion_price": {
+      "serial": "openrouter_model_pricing-0000-0009-0001",
+      "source": "openrouter_model_pricing",
+      "family": "0000",
+      "dataset_n": 9,
+      "series_keys": [
+        "or_qwen_max_completion_price"
+      ],
+      "series": [
+        {
+          "series_key": "or_qwen_max_completion_price",
+          "serial": "openrouter_model_pricing-0000-0009-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "or_qwen_max_prompt_price": {
+      "serial": "openrouter_model_pricing-0000-0010-0001",
+      "source": "openrouter_model_pricing",
+      "family": "0000",
+      "dataset_n": 10,
+      "series_keys": [
+        "or_qwen_max_prompt_price"
+      ],
+      "series": [
+        {
+          "series_key": "or_qwen_max_prompt_price",
+          "serial": "openrouter_model_pricing-0000-0010-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "oracle_mentions": {
       "serial": "arctic_shift-0000-0359-0001",
       "source": "arctic_shift",
@@ -49877,6 +50038,16 @@
     "optical_transceiver_import_value": "census_trade-0000-0014-0001",
     "optical_transcript_keywords": "fmp-transcript-0027-0001",
     "optical_vendor_revenue": "fmp-revenue-0419-0001",
+    "or_anthropic_sonnet_completion_price": "openrouter_model_pricing-0000-0001-0001",
+    "or_anthropic_sonnet_prompt_price": "openrouter_model_pricing-0000-0002-0001",
+    "or_deepseek_flash_completion_price": "openrouter_model_pricing-0000-0003-0001",
+    "or_deepseek_flash_prompt_price": "openrouter_model_pricing-0000-0004-0001",
+    "or_google_carbon_completion_price": "openrouter_model_pricing-0000-0005-0001",
+    "or_google_carbon_prompt_price": "openrouter_model_pricing-0000-0006-0001",
+    "or_openai_sol_completion_price": "openrouter_model_pricing-0000-0007-0001",
+    "or_openai_sol_prompt_price": "openrouter_model_pricing-0000-0008-0001",
+    "or_qwen_max_completion_price": "openrouter_model_pricing-0000-0009-0001",
+    "or_qwen_max_prompt_price": "openrouter_model_pricing-0000-0010-0001",
     "oracle_mentions": "arctic_shift-0000-0359-0001",
     "orbital_insight_mobility_location_analytics": "orbital_insight-0000-0001-0001",
     "orbital_insight_satellite_geospatial_analytics": "orbital_insight-0000-0002-0001",

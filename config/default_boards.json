@@ -20418,6 +20418,34 @@
           "why_it_matters": "Anthropic\u2019s share of OpenRouter traffic \u2014 relative positioning of one frontier lab versus OpenAI and the long tail."
         },
         {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Frontier input price ($/1M tokens)",
+          "series_keys": [
+            "or_openai_sol_prompt_price",
+            "or_anthropic_sonnet_prompt_price",
+            "or_google_carbon_prompt_price",
+            "or_deepseek_flash_prompt_price",
+            "or_qwen_max_prompt_price"
+          ],
+          "section": "primary",
+          "why_it_matters": "Posted input-token pricing across US frontier labs plus low-cost China challengers \u2014 direct API gross-margin and commoditization backdrop."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Frontier output price ($/1M tokens)",
+          "series_keys": [
+            "or_openai_sol_completion_price",
+            "or_anthropic_sonnet_completion_price",
+            "or_google_carbon_completion_price",
+            "or_deepseek_flash_completion_price",
+            "or_qwen_max_completion_price"
+          ],
+          "section": "primary",
+          "why_it_matters": "Output-token price competition shapes inference monetization, routing mix, and the margin umbrella for model platforms."
+        },
+        {
           "series_key": "ramp_ai_adoption",
           "metric": "raw",
           "chart_type": "line",

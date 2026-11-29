@@ -25793,6 +25793,96 @@
       "theme": "AI '25: Model Developers & Platforms",
       "theme_slug": "ai-25-model-developers-platforms",
       "ticker": null,
+      "series_key": "or_openai_sol_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing - OpenAI flagship input price"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null,
+      "series_key": "or_openai_sol_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing - OpenAI flagship output price"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null,
+      "series_key": "or_anthropic_sonnet_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing - Anthropic Sonnet input price"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null,
+      "series_key": "or_anthropic_sonnet_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing - Anthropic Sonnet output price"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null,
+      "series_key": "or_google_carbon_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing - Google Gemini input price"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null,
+      "series_key": "or_google_carbon_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing - Google Gemini output price"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null,
+      "series_key": "or_deepseek_flash_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing - DeepSeek input price"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null,
+      "series_key": "or_deepseek_flash_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing - DeepSeek output price"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null,
+      "series_key": "or_qwen_max_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing - Qwen input price"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null,
+      "series_key": "or_qwen_max_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing - Qwen output price"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null,
       "series_key": "openrouter_anthropic_share_pct",
       "pack": "anthropic_ecosystem",
       "note": "Reuse \u2014 Anthropic OpenRouter share"

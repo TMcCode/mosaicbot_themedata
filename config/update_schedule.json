@@ -3279,6 +3279,34 @@
         "local_relative": "data/chinese_ai_compute_forums/latest.json"
       },
       "description": "Chinese AI Compute forums \u2014 LocalLLaMA+semiconductors+hardware Ascend/DeepSeek/Qwen/optics/AIDC lexicon."
+    },
+    {
+      "id": "llm_pricing",
+      "job": "jobs/llm_pricing.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "daily",
+      "due": {
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "max_age_days": 2
+      },
+      "freshness": {
+        "r2_key": "themedata/llm_pricing/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/llm_pricing/latest.json"
+      },
+      "description": "Daily OpenRouter model token pricing snapshots (frontier + low-cost labs)."
     }
   ]
 }
