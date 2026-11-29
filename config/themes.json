@@ -232,9 +232,10 @@
       "stockthemes": true,
       "packs": [
         "ai_resilient_software",
-        "ai_resilient_software_forums"
+        "ai_resilient_software_forums",
+        "llm_pricing"
       ],
-      "notes": "v2: FRED software IPP + IT/software + productivity + Info JOLTS + Ramp AI Index (adoption/spend/vendors; free page scrape) + OpenRouter rankings-daily (weekly total + OpenAI/Anthropic/other stack; OPENROUTER_API_KEY). Forums: ArtificialInteligence/softwareengineering/cloudcomputing/ecommerce \u2014 brand stack excludes ecommerce. Tickers ORCL CDNS INTU SHOP WDAY BSY. Skip Trends / Polymarket / inventories."
+      "notes": "v2: FRED software IPP + IT/software + productivity + Info JOLTS + Ramp AI Index (adoption/spend/vendors; free page scrape) + OpenRouter rankings-daily (weekly total + OpenAI/Anthropic/other stack; OPENROUTER_API_KEY). Forums: ArtificialInteligence/softwareengineering/cloudcomputing/ecommerce \u2014 brand stack excludes ecommerce. Tickers ORCL CDNS INTU SHOP WDAY BSY. Skip Trends / Polymarket / inventories. Reuses llm_pricing OpenRouter token price snapshots (API COGS backdrop)."
     },
     {
       "theme": "Political Spend '26: Campaign Services, Polling & Public Affairs",
@@ -672,9 +673,10 @@
         "seat_based_pricing",
         "ai_resilient_software",
         "devops_observability",
-        "collaboration_work_mgmt"
+        "collaboration_work_mgmt",
+        "llm_pricing"
       ],
-      "notes": "Partner stack sum + AE segments/transcripts/OR share. Reuses crm/gtlb/intu + Ramp/OR/IPP (seat_based/ai_resilient) + ClaudeBot Radar + ASAN/ZM via attachments. Forums: Claude homes volume + partner/IT Claude hits."
+      "notes": "Partner stack sum + AE segments/transcripts/OR share. Reuses crm/gtlb/intu + Ramp/OR/IPP (seat_based/ai_resilient) + ClaudeBot Radar + ASAN/ZM via attachments. Forums: Claude homes volume + partner/IT Claude hits. Reuses llm_pricing OpenRouter token price snapshots (OpenAI/Anthropic/DeepSeek)."
     },
     {
       "theme": "Cybersecurity '26: Exposure Management",
@@ -1032,9 +1034,10 @@
         "chinese_ai_compute",
         "chinese_ai_compute_forums",
         "chinese_foundries",
-        "us_china_tech_decoupling"
+        "us_china_tech_decoupling",
+        "llm_pricing"
       ],
-      "notes": "v1: Optics (Zhongji+Eoptolink) + Montage + AI servers (IEIT+Sugon+FII) + JCET + ACMR packaging segments + GDS/VNET IDC rev/CapEx + BABA AI Cloud/Labs + Tencent CapEx + Baidu + chinadata HS851762 + Census HS854231 + TE FAI/IP + wiki DeepSeek/Qwen/Ascend + GitHub MindSpore/Paddle/vLLM + OpenRouter China tokens + Kalshi CN LLM#1 / chip export + transcripts. Reuses chinese_foundries (SMIC/WFE/EUV) + us_china_tech_decoupling (Cambricon/Hygon/NVDA China). Forums: r/LocalLLaMA+semiconductors+hardware Ascend/DeepSeek/Qwen/optics/AIDC."
+      "notes": "v1: Optics (Zhongji+Eoptolink) + Montage + AI servers (IEIT+Sugon+FII) + JCET + ACMR packaging segments + GDS/VNET IDC rev/CapEx + BABA AI Cloud/Labs + Tencent CapEx + Baidu + chinadata HS851762 + Census HS854231 + TE FAI/IP + wiki DeepSeek/Qwen/Ascend + GitHub MindSpore/Paddle/vLLM + OpenRouter China tokens + Kalshi CN LLM#1 / chip export + transcripts. Reuses chinese_foundries (SMIC/WFE/EUV) + us_china_tech_decoupling (Cambricon/Hygon/NVDA China). Forums: r/LocalLLaMA+semiconductors+hardware Ascend/DeepSeek/Qwen/optics/AIDC. Reuses llm_pricing OpenRouter token price snapshots (DeepSeek/Qwen vs US frontier)."
     }
   ]
 }

@@ -2646,6 +2646,34 @@
           "why_it_matters": "Software IPP investment is the economy-wide budget line for applications \u2014 resilient vertical vendors still need this envelope growing to expand seats and consumption tiers despite AI disruption fears."
         },
         {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Frontier input price ($/1M tokens)",
+          "series_keys": [
+            "or_openai_sol_prompt_price",
+            "or_anthropic_sonnet_prompt_price",
+            "or_google_carbon_prompt_price",
+            "or_deepseek_flash_prompt_price",
+            "or_qwen_max_prompt_price"
+          ],
+          "section": "primary",
+          "why_it_matters": "API input-token pricing is the COGS backdrop for AI-resilient software \u2014 falling prices expand attach rates; rising prices tax usage-based margins."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Frontier output price ($/1M tokens)",
+          "series_keys": [
+            "or_openai_sol_completion_price",
+            "or_anthropic_sonnet_completion_price",
+            "or_google_carbon_completion_price",
+            "or_deepseek_flash_completion_price",
+            "or_qwen_max_completion_price"
+          ],
+          "section": "primary",
+          "why_it_matters": "Output-token costs drive inference COGS for software vendors embedding frontier models."
+        },
+        {
           "series_key": "it_equipment_software_investment",
           "metric": "yoy_pct",
           "chart_type": "bar",
@@ -12537,6 +12565,30 @@
           "why_it_matters": "Stacked partner revenue shows whether the vendors embedding Claude are still growing the platforms that distribute it; collective acceleration supports the thesis that ecosystem monetization beats pure model API economics."
         },
         {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Frontier input price: OpenAI vs Anthropic vs DeepSeek",
+          "series_keys": [
+            "or_openai_sol_prompt_price",
+            "or_anthropic_sonnet_prompt_price",
+            "or_deepseek_flash_prompt_price"
+          ],
+          "section": "primary",
+          "why_it_matters": "Posted input-token pricing for OpenAI/Anthropic versus DeepSeek \u2014 the competitive API cost envelope for Anthropic ecosystem partners."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Frontier output price: OpenAI vs Anthropic vs DeepSeek",
+          "series_keys": [
+            "or_openai_sol_completion_price",
+            "or_anthropic_sonnet_completion_price",
+            "or_deepseek_flash_completion_price"
+          ],
+          "section": "primary",
+          "why_it_matters": "Output-token price competition shapes partner unit economics and routing mix around Claude versus cheaper alternatives."
+        },
+        {
           "series_key": "snow_product_revenue",
           "metric": "yoy_pct",
           "chart_type": "bar",
@@ -21069,6 +21121,32 @@
           "chart_type": "bar",
           "section": "primary",
           "why_it_matters": "Zhongji + Eoptolink \u2014 800G/1.6T optics are the cluster interconnect bottleneck as domestic AI racks scale."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "China vs US input price ($/1M tokens)",
+          "series_keys": [
+            "or_deepseek_flash_prompt_price",
+            "or_qwen_max_prompt_price",
+            "or_openai_sol_prompt_price",
+            "or_anthropic_sonnet_prompt_price"
+          ],
+          "section": "primary",
+          "why_it_matters": "DeepSeek/Qwen versus US frontier input pricing \u2014 the China open-weight cost advantage that shapes compute demand and export-control narratives."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "China vs US output price ($/1M tokens)",
+          "series_keys": [
+            "or_deepseek_flash_completion_price",
+            "or_qwen_max_completion_price",
+            "or_openai_sol_completion_price",
+            "or_anthropic_sonnet_completion_price"
+          ],
+          "section": "primary",
+          "why_it_matters": "Output-token price gap between China labs and US frontier models \u2014 commoditization pressure on paid inference."
         },
         {
           "series_key": "china_wholesale_idc_revenue",

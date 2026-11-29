@@ -27642,6 +27642,222 @@
       "series_key": "pm_b200_front_pirp",
       "pack": "gpu_rental",
       "note": "Reuse gpu_rental \u2014 GPU rental front PIRP"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '26: Anthropic Ecosystem",
+      "theme_slug": "megatech-26-anthropic-ecosystem",
+      "ticker": null,
+      "series_key": "or_openai_sol_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '26: Anthropic Ecosystem",
+      "theme_slug": "megatech-26-anthropic-ecosystem",
+      "ticker": null,
+      "series_key": "or_openai_sol_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '26: Anthropic Ecosystem",
+      "theme_slug": "megatech-26-anthropic-ecosystem",
+      "ticker": null,
+      "series_key": "or_anthropic_sonnet_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '26: Anthropic Ecosystem",
+      "theme_slug": "megatech-26-anthropic-ecosystem",
+      "ticker": null,
+      "series_key": "or_anthropic_sonnet_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '26: Anthropic Ecosystem",
+      "theme_slug": "megatech-26-anthropic-ecosystem",
+      "ticker": null,
+      "series_key": "or_deepseek_flash_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '26: Anthropic Ecosystem",
+      "theme_slug": "megatech-26-anthropic-ecosystem",
+      "ticker": null,
+      "series_key": "or_deepseek_flash_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": null,
+      "series_key": "or_openai_sol_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": null,
+      "series_key": "or_openai_sol_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": null,
+      "series_key": "or_anthropic_sonnet_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": null,
+      "series_key": "or_anthropic_sonnet_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": null,
+      "series_key": "or_deepseek_flash_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": null,
+      "series_key": "or_deepseek_flash_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": null,
+      "series_key": "or_qwen_max_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": null,
+      "series_key": "or_qwen_max_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null,
+      "series_key": "or_openai_sol_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null,
+      "series_key": "or_openai_sol_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null,
+      "series_key": "or_anthropic_sonnet_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null,
+      "series_key": "or_anthropic_sonnet_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null,
+      "series_key": "or_google_carbon_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null,
+      "series_key": "or_google_carbon_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null,
+      "series_key": "or_deepseek_flash_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null,
+      "series_key": "or_deepseek_flash_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null,
+      "series_key": "or_qwen_max_prompt_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null,
+      "series_key": "or_qwen_max_completion_price",
+      "pack": "llm_pricing",
+      "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
     }
   ]
 }
