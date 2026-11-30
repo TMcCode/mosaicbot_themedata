@@ -27858,6 +27858,1254 @@
       "series_key": "or_qwen_max_completion_price",
       "pack": "llm_pricing",
       "note": "Reuse llm_pricing \u2014 OpenRouter token pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "strl_einfrastructure_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "fix_mechanical_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "fix_electrical_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "eme_mechanical_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "eme_electrical_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "mtz_cei_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "j_advanced_facilities_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "iesc_infrastructure_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "pwr_electric_power_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "eqix_recurring_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "eqix_americas_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "flr_urban_solutions_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "prim_energy_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "tssi_systems_integration_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "fix_mech_elec_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "eme_trade_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "us_dc_specialty_trade_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "us_dc_einfrastructure_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "eqix_capex",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dlr_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dlr_capex",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "acm_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "us_colo_capex",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "construction_employment",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "construction_avg_hourly_earnings",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "wiki_equinix_pageviews",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "wiki_digital_realty_pageviews",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "wiki_quanta_pageviews",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dcb_transcript_keywords",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dcb_datacenter_mentions",
+      "pack": "data_center_buildout_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dcb_ibew_mentions",
+      "pack": "data_center_buildout_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dcb_transformer_mentions",
+      "pack": "data_center_buildout_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dcb_cdu_mentions",
+      "pack": "data_center_buildout_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dcb_equinix_mentions",
+      "pack": "data_center_buildout_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dcb_quanta_mentions",
+      "pack": "data_center_buildout_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dcb_named_product_posts",
+      "pack": "data_center_buildout_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dcb_datacenter_posts",
+      "pack": "data_center_buildout_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dcb_ibew_posts",
+      "pack": "data_center_buildout_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dcb_electricians_posts",
+      "pack": "data_center_buildout_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dcb_community_posts",
+      "pack": "data_center_buildout_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dcb_bottleneck_category_posts",
+      "pack": "data_center_buildout_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "dcb_tools_sentiment",
+      "pack": "data_center_buildout_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "hyperscaler_capex",
+      "pack": "optical_fiber"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "vip_manufacturing",
+      "pack": "aec_software"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "vip_power",
+      "pack": "aec_software"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "construction_jolts_openings",
+      "pack": "aec_software"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "kalshi_datacenter_construction_90b",
+      "pack": "aec_software"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "fred_transformer_ppi",
+      "pack": "ldes"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "kalshi_dc_ratepayer_power_cost",
+      "pack": "ldes"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "gds_revenue",
+      "pack": "chinese_ai_compute"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "vnet_revenue",
+      "pack": "chinese_ai_compute"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "apld_revenue",
+      "pack": "neoclouds"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "apld_capex",
+      "pack": "neoclouds"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "kalshi_dc_ratepayer_jul2027",
+      "pack": "neoclouds"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "series_key": "kalshi_ercot_peak_demand",
+      "pack": "neoclouds"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "STRL",
+      "series_key": "strl_einfrastructure_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "FIX",
+      "series_key": "fix_mechanical_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "FIX",
+      "series_key": "fix_electrical_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "FIX",
+      "series_key": "fix_mech_elec_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "EME",
+      "series_key": "eme_mechanical_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "EME",
+      "series_key": "eme_electrical_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "EME",
+      "series_key": "eme_trade_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "MTZ",
+      "series_key": "mtz_cei_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "J",
+      "series_key": "j_advanced_facilities_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "IESC",
+      "series_key": "iesc_infrastructure_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "PWR",
+      "series_key": "pwr_electric_power_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "EQIX",
+      "series_key": "eqix_recurring_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "EQIX",
+      "series_key": "eqix_americas_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "EQIX",
+      "series_key": "eqix_capex",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "DLR",
+      "series_key": "dlr_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "DLR",
+      "series_key": "dlr_capex",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "ACM",
+      "series_key": "acm_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "FLR",
+      "series_key": "flr_urban_solutions_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "PRIM",
+      "series_key": "prim_energy_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "TSSI",
+      "series_key": "tssi_systems_integration_revenue",
+      "pack": "data_center_buildout"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "APLD",
+      "series_key": "apld_revenue",
+      "pack": "neoclouds"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "APLD",
+      "series_key": "apld_capex",
+      "pack": "neoclouds"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "GDS",
+      "series_key": "gds_revenue",
+      "pack": "chinese_ai_compute"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "VNET",
+      "series_key": "vnet_revenue",
+      "pack": "chinese_ai_compute"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "hubs_subscription_revenue",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "hubs_service_revenue",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "hubs_subscription_service_revenue",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "hubs_subscription_share",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "now_license_service_revenue",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "net_total_revenue",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "dm_transcript_keywords",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "usaspending_servicenow",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "github_stars_workers_sdk",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "wiki_agentforce_pageviews",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "wiki_copilot_pageviews",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "wiki_servicenow_pageviews",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "dm_agentforce_mentions",
+      "pack": "distribution_monetization_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "dm_now_assist_mentions",
+      "pack": "distribution_monetization_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "dm_copilot_mentions",
+      "pack": "distribution_monetization_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "dm_cortex_mentions",
+      "pack": "distribution_monetization_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "dm_consumption_pricing_mentions",
+      "pack": "distribution_monetization_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "dm_named_product_posts",
+      "pack": "distribution_monetization_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "dm_salesforce_posts",
+      "pack": "distribution_monetization_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "dm_servicenow_posts",
+      "pack": "distribution_monetization_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "dm_sysadmin_posts",
+      "pack": "distribution_monetization_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "dm_community_posts",
+      "pack": "distribution_monetization_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "dm_agent_monetization_category_posts",
+      "pack": "distribution_monetization_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "dm_tools_sentiment",
+      "pack": "distribution_monetization_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "crm_sales_cloud_revenue",
+      "pack": "seat_based_pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "crm_service_cloud_revenue",
+      "pack": "seat_based_pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "crm_platform_revenue",
+      "pack": "seat_based_pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "crm_integration_analytics_revenue",
+      "pack": "seat_based_pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "crm_marketing_commerce_revenue",
+      "pack": "seat_based_pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "crm_revenue",
+      "pack": "seat_based_pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "now_digital_workflow_revenue",
+      "pack": "anthropic_ecosystem"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "now_revenue",
+      "pack": "anthropic_ecosystem"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "snow_product_revenue",
+      "pack": "anthropic_ecosystem"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "intu_gbs_revenue",
+      "pack": "anthropic_ecosystem"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "msft_m365_commercial_revenue",
+      "pack": "collaboration_work_mgmt"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "msft_server_cloud_revenue",
+      "pack": "open_source_commercialization"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "googl_cloud_revenue",
+      "pack": "open_source_commercialization"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "amzn_aws_revenue",
+      "pack": "open_source_commercialization"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "orcl_cloud_revenue",
+      "pack": "ai_resilient_software"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "sap_cloud_revenue",
+      "pack": "data_analytics_bi"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "pltr_commercial_revenue",
+      "pack": "data_analytics_bi"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "adbe_digital_media_revenue",
+      "pack": "seat_based_pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "adbe_digital_experience",
+      "pack": "commerce_merchant_platforms"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "shop_service_revenue",
+      "pack": "commerce_merchant_platforms"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "shop_subscription_revenue",
+      "pack": "commerce_merchant_platforms"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "wday_subscription_revenue",
+      "pack": "seat_based_pricing"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "software_ipp_investment",
+      "pack": "ai_resilient_software"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "box_revenue",
+      "pack": "collaboration_work_mgmt"
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "series_key": "net_revenue",
+      "pack": "devops_observability"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "CRM",
+      "series_key": "crm_sales_cloud_revenue",
+      "pack": "seat_based_pricing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "CRM",
+      "series_key": "crm_service_cloud_revenue",
+      "pack": "seat_based_pricing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "CRM",
+      "series_key": "crm_platform_revenue",
+      "pack": "seat_based_pricing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "CRM",
+      "series_key": "crm_revenue",
+      "pack": "seat_based_pricing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "NOW",
+      "series_key": "now_digital_workflow_revenue",
+      "pack": "anthropic_ecosystem"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "NOW",
+      "series_key": "now_license_service_revenue",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "NOW",
+      "series_key": "now_revenue",
+      "pack": "anthropic_ecosystem"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "NOW",
+      "series_key": "usaspending_servicenow",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "MSFT",
+      "series_key": "msft_m365_commercial_revenue",
+      "pack": "collaboration_work_mgmt"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "MSFT",
+      "series_key": "msft_server_cloud_revenue",
+      "pack": "open_source_commercialization"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "GOOGL",
+      "series_key": "googl_cloud_revenue",
+      "pack": "open_source_commercialization"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "AMZN",
+      "series_key": "amzn_aws_revenue",
+      "pack": "open_source_commercialization"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "HUBS",
+      "series_key": "hubs_subscription_revenue",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "HUBS",
+      "series_key": "hubs_service_revenue",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "HUBS",
+      "series_key": "hubs_subscription_share",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "SHOP",
+      "series_key": "shop_service_revenue",
+      "pack": "commerce_merchant_platforms"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "SHOP",
+      "series_key": "shop_subscription_revenue",
+      "pack": "commerce_merchant_platforms"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "SNOW",
+      "series_key": "snow_product_revenue",
+      "pack": "anthropic_ecosystem"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "INTU",
+      "series_key": "intu_gbs_revenue",
+      "pack": "anthropic_ecosystem"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "ORCL",
+      "series_key": "orcl_cloud_revenue",
+      "pack": "ai_resilient_software"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "SAP",
+      "series_key": "sap_cloud_revenue",
+      "pack": "data_analytics_bi"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "PLTR",
+      "series_key": "pltr_commercial_revenue",
+      "pack": "data_analytics_bi"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "ADBE",
+      "series_key": "adbe_digital_media_revenue",
+      "pack": "seat_based_pricing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "ADBE",
+      "series_key": "adbe_digital_experience",
+      "pack": "commerce_merchant_platforms"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "WDAY",
+      "series_key": "wday_subscription_revenue",
+      "pack": "seat_based_pricing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "NET",
+      "series_key": "net_total_revenue",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "NET",
+      "series_key": "github_stars_workers_sdk",
+      "pack": "distribution_monetization"
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "BOX",
+      "series_key": "box_revenue",
+      "pack": "collaboration_work_mgmt"
     }
   ]
 }

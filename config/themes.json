@@ -1038,6 +1038,45 @@
         "llm_pricing"
       ],
       "notes": "v1: Optics (Zhongji+Eoptolink) + Montage + AI servers (IEIT+Sugon+FII) + JCET + ACMR packaging segments + GDS/VNET IDC rev/CapEx + BABA AI Cloud/Labs + Tencent CapEx + Baidu + chinadata HS851762 + Census HS854231 + TE FAI/IP + wiki DeepSeek/Qwen/Ascend + GitHub MindSpore/Paddle/vLLM + OpenRouter China tokens + Kalshi CN LLM#1 / chip export + transcripts. Reuses chinese_foundries (SMIC/WFE/EUV) + us_china_tech_decoupling (Cambricon/Hygon/NVDA China). Forums: r/LocalLLaMA+semiconductors+hardware Ascend/DeepSeek/Qwen/optics/AIDC. Reuses llm_pricing OpenRouter token price snapshots (DeepSeek/Qwen vs US frontier)."
+    },
+    {
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "group": "AI",
+      "group_slug": "ai",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "data_center_buildout",
+        "data_center_buildout_forums",
+        "aec_software",
+        "optical_fiber",
+        "ldes",
+        "chinese_ai_compute",
+        "neoclouds"
+      ],
+      "notes": "v1: Specialty E&C (STRL/FIX/EME/MTZ/J/IESC/PWR) + EQIX recurring/geo + colo CapEx (EQIX+DLR) + construction emp/AHE + wiki + transcripts. Reuses hyperscaler CapEx, VIP mfg/power, JOLTS, Kalshi DC $90B, transformer PPI, GDS/VNET, APLD, ratepayer/ERCOT Kalshi. Forums: r/datacenter+ibew+electricians CDU/transformer/IBEW lexicon. Differs from neoclouds (GPU rental) and Chinese AI Compute (CN stack)."
+    },
+    {
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "group": "AI",
+      "group_slug": "ai",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "distribution_monetization",
+        "distribution_monetization_forums",
+        "seat_based_pricing",
+        "anthropic_ecosystem",
+        "collaboration_work_mgmt",
+        "open_source_commercialization",
+        "ai_resilient_software",
+        "data_analytics_bi",
+        "commerce_merchant_platforms",
+        "devops_observability"
+      ],
+      "notes": "v1: HUBS sub/service mix + NOW license lump + transcripts + USASpending ServiceNow + Workers SDK stars + wiki. Attaches CRM clouds, NOW Digital Workflow, M365 Commercial, GOOGL/AMZN/ORCL/SAP cloud, SNOW Product, INTU GBS, SHOP service/sub, ADBE, WDAY, PLTR, software IPP. Forums: r/salesforce+servicenow+sysadmin. Differs from seat_based, MDP, and anthropic_ecosystem."
     }
   ]
 }

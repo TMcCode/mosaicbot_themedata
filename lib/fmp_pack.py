@@ -356,6 +356,9 @@ class FmpCaches:
             # Default True (calendar quarter ends). Set false for Friday/Saturday
             # fiscal prints (EXPO, CRAI, RGP) so history_start/exclude_dates match.
             use_cal_bucket = True if cal_bucket is None else bool(cal_bucket)
+            exact_seg = str(
+                meta.get("segment_match") or meta.get("fmp_segment_match") or ""
+            ).strip().lower() in ("exact", "exact_only", "exact-only")
             cache_key = (
                 sym,
                 tuple(aliases),
@@ -364,6 +367,7 @@ class FmpCaches:
                 period,
                 seg_dim,
                 use_cal_bucket,
+                exact_seg,
             )
             if cache_key not in self.seg_by_key:
                 pts_all, mm = fmplib.fetch_quarterly_segment_revenue(
@@ -377,6 +381,7 @@ class FmpCaches:
                     period=period,
                     segment_dimension=seg_dim,
                     calendar_bucket=use_cal_bucket,
+                    exact_segment_match=exact_seg,
                 )
                 self.seg_by_key[cache_key] = pts_all
                 self.notes.append(

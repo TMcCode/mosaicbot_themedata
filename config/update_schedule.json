@@ -3307,6 +3307,94 @@
         "local_relative": "data/llm_pricing/latest.json"
       },
       "description": "Daily OpenRouter model token pricing snapshots (frontier + low-cost labs)."
+    },
+    {
+      "id": "data_center_buildout",
+      "job": "jobs/data_center_buildout.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Wed"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/data_center_buildout/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/data_center_buildout/latest.json"
+      },
+      "description": "Data Center Buildout \u2014 specialty E&C + colo CapEx + emp/AHE + transcripts. Soft-fail wiki OK."
+    },
+    {
+      "id": "data_center_buildout_forums",
+      "job": "jobs/data_center_buildout_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sun"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/data_center_buildout_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/data_center_buildout_forums/latest.json"
+      },
+      "description": "Data Center Buildout forums \u2014 datacenter+ibew+electricians CDU/transformer/IBEW lexicon."
+    },
+    {
+      "id": "distribution_monetization",
+      "job": "jobs/distribution_monetization.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Tue"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/distribution_monetization/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/distribution_monetization/latest.json"
+      },
+      "description": "Distribution & Monetization \u2014 HUBS mix + NOW lump + transcripts + USASpending + Workers stars. Soft-fail wiki OK."
+    },
+    {
+      "id": "distribution_monetization_forums",
+      "job": "jobs/distribution_monetization_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sun"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/distribution_monetization_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/distribution_monetization_forums/latest.json"
+      },
+      "description": "Distribution & Monetization forums \u2014 salesforce+servicenow+sysadmin Agentforce/Copilot/consumption lexicon."
     }
   ]
 }

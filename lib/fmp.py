@@ -510,11 +510,16 @@ def aggregate_revenue_points(
 
 
 def _pick_segment_value(
-    data: dict[str, Any], aliases: list[str] | tuple[str, ...]
+    data: dict[str, Any],
+    aliases: list[str] | tuple[str, ...],
+    *,
+    exact_only: bool = False,
 ) -> tuple[str | None, float | None]:
     """Return (matched_label, value) for the first alias hit (case-insensitive).
 
-    Prefer exact match, then substring either way.
+    Prefer exact match, then substring either way unless ``exact_only``.
+    Use exact for labels that are prefixes of older splits (e.g. NOW
+    ``License and Service`` vs ``License and Service, Digital Workflow…``).
     """
     if not isinstance(data, dict) or not aliases:
         return None, None
@@ -530,6 +535,8 @@ def _pick_segment_value(
             v = data.get(k)
             if v is not None and v != "":
                 return k, float(v)
+        if exact_only:
+            continue
         # Prefer alias ⊆ key (e.g. "Consumable" → "Consumable And Other Products").
         # Avoid key ⊆ alias for short keys ("Product" ⊆ "... Other Products").
         # Avoid "China" ⊆ "Taiwan, Province of China" (KLAC geo labels).
@@ -634,6 +641,7 @@ def fetch_quarterly_segment_revenue(
     fx_rates: dict[str, Any] | None = None,
     period: str = "quarter",
     segment_dimension: str = "product",
+    exact_segment_match: bool = False,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     """Segment revenue for one ticker (product or geographic; quarterly/annual).
 
@@ -641,6 +649,8 @@ def fetch_quarterly_segment_revenue(
     ``segment_dimension`` is ``product`` (default) or ``geographic`` — picks the
     FMP endpoint (``revenue-product-segmentation`` vs
     ``revenue-geographic-segmentation``).
+    ``exact_segment_match`` skips substring fallback (needed when an alias is a
+    prefix of older FMP labels).
 
     Drops prints where the sum of non-rollup product segments exceeds company
     income-statement revenue by ``max_segment_sum_vs_revenue`` (FMP sometimes
@@ -720,7 +730,9 @@ def fetch_quarterly_segment_revenue(
         data = row.get("data")
         if not d or not isinstance(data, dict):
             continue
-        label, val = _pick_segment_value(data, aliases)
+        label, val = _pick_segment_value(
+            data, aliases, exact_only=bool(exact_segment_match)
+        )
         if label is None or val is None:
             continue
         key = calendar_quarter_end(str(d)[:10]) if use_q_bucket else str(d)[:10]

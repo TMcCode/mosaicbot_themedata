@@ -21488,6 +21488,612 @@
           "section": "primary"
         }
       ]
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": null,
+      "recipes": [
+        {
+          "series_key": "fix_mech_elec_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "FIX mech+elec \u2014 cooling + power dollar content is the densification print."
+        },
+        {
+          "series_key": "eme_trade_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "EME US mech+elec trades \u2014 parallel specialty content."
+        },
+        {
+          "series_key": "us_dc_einfrastructure_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "STRL E-Infra + MTZ CE&I + Jacobs I&AF \u2014 specialty campus / advanced facilities stack."
+        },
+        {
+          "series_key": "hyperscaler_capex",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Hyperscaler CapEx \u2014 primary demand driver for US physical build."
+        },
+        {
+          "series_key": "us_colo_capex",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "EQIX+DLR CapEx \u2014 colo capacity build intensity."
+        },
+        {
+          "series_key": "strl_einfrastructure_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Sterling E-Infrastructure \u2014 clearest pure DC/campus specialty print."
+        },
+        {
+          "series_key": "pwr_electric_power_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Quanta Electric Power Infrastructure \u2014 grid / interconnect adjacency."
+        },
+        {
+          "series_key": "vip_manufacturing",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Census VIP manufacturing \u2014 factory/campus put-in-place pulse."
+        },
+        {
+          "series_key": "fred_transformer_ppi",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Transformer PPI \u2014 equipment bottleneck cost / lead-time proxy."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Specialty trades by name (FIX+EME)",
+          "series_keys": [
+            "fix_mechanical_revenue",
+            "fix_electrical_revenue",
+            "eme_mechanical_revenue",
+            "eme_electrical_revenue"
+          ],
+          "sum_series_key": "us_dc_specialty_trade_revenue",
+          "section": "more",
+          "why_it_matters": "Which trade is capturing densification spend."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "E-infra / advanced facilities by name",
+          "series_keys": [
+            "strl_einfrastructure_revenue",
+            "mtz_cei_revenue",
+            "j_advanced_facilities_revenue"
+          ],
+          "sum_series_key": "us_dc_einfrastructure_revenue",
+          "section": "more",
+          "why_it_matters": "Campus specialty share of voice."
+        },
+        {
+          "series_key": "eqix_recurring_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Equinix recurring \u2014 colo utilization / pricing power."
+        },
+        {
+          "series_key": "construction_jolts_openings",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "JOLTS construction openings \u2014 craft labor demand tightness."
+        },
+        {
+          "series_key": "construction_employment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Construction payrolls \u2014 labor capacity for campus builds."
+        },
+        {
+          "series_key": "construction_avg_hourly_earnings",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Construction AHE \u2014 wage inflation \u2192 GMP margin squeeze."
+        },
+        {
+          "series_key": "vip_power",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Census VIP power construction \u2014 grid / generation put-in-place."
+        },
+        {
+          "series_key": "kalshi_datacenter_construction_90b",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Odds US DC construction \u2265$90B \u2014 narrative confidence."
+        },
+        {
+          "series_key": "apld_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Applied Digital revenue \u2014 US powered-shell / HPC host monetization."
+        },
+        {
+          "series_key": "dcb_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "E&C / colo call lexicon (hyperscale, CDU, transformer, backlog)."
+        },
+        {
+          "series_key": "dcb_bottleneck_category_posts",
+          "metric": "wma4",
+          "chart_type": "bar",
+          "section": "forum",
+          "why_it_matters": "Interconnect / transformer / labor bottleneck talk \u2014 standalone, not stacked into community volume."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Named DC buildout mentions",
+          "series_keys": [
+            "dcb_equinix_mentions",
+            "dcb_quanta_mentions",
+            "dcb_cdu_mentions",
+            "dcb_transformer_mentions",
+            "dcb_ibew_mentions"
+          ],
+          "sum_series_key": "dcb_named_product_posts",
+          "section": "forum",
+          "why_it_matters": "Share of voice across colo, grid EPC, cooling, transformers, labor."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Community volume by sub",
+          "series_keys": [
+            "dcb_datacenter_posts",
+            "dcb_ibew_posts",
+            "dcb_electricians_posts"
+          ],
+          "sum_series_key": "dcb_community_posts",
+          "section": "forum",
+          "why_it_matters": "r/datacenter + ibew + electricians weekly volume."
+        },
+        {
+          "series_key": "dcb_tools_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "forum",
+          "why_it_matters": "Combined polarity over unique posts hitting named buildout products/labor."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "STRL",
+      "recipes": [
+        {
+          "series_key": "strl_einfrastructure_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "FIX",
+      "recipes": [
+        {
+          "series_key": "fix_mechanical_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        },
+        {
+          "series_key": "fix_electrical_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "EME",
+      "recipes": [
+        {
+          "series_key": "eme_mechanical_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        },
+        {
+          "series_key": "eme_electrical_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "EQIX",
+      "recipes": [
+        {
+          "series_key": "eqix_recurring_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        },
+        {
+          "series_key": "eqix_capex",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "PWR",
+      "recipes": [
+        {
+          "series_key": "pwr_electric_power_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Data Center Buildout",
+      "theme_slug": "ai-25-data-center-buildout",
+      "ticker": "APLD",
+      "recipes": [
+        {
+          "series_key": "apld_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        },
+        {
+          "series_key": "apld_capex",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "recipes": [
+        {
+          "series_key": "crm_sales_cloud_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Salesforce Sales Cloud \u2014 core CRM rail where Agentforce distributes."
+        },
+        {
+          "series_key": "now_license_service_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "ServiceNow license & service \u2014 workflow OS monetization after the Digital Workflow/ITOM split ended."
+        },
+        {
+          "series_key": "msft_m365_commercial_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Microsoft 365 Commercial \u2014 primary Copilot distribution surface."
+        },
+        {
+          "series_key": "googl_cloud_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Google Cloud \u2014 Gemini / agent platform distribution envelope."
+        },
+        {
+          "series_key": "amzn_aws_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "AWS \u2014 Bedrock / Amazon Q enterprise distribution envelope."
+        },
+        {
+          "series_key": "shop_service_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Shopify Service \u2014 payments/merchant solutions vs seat-like subscription (consumption tilt)."
+        },
+        {
+          "series_key": "hubs_subscription_share",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "HubSpot subscription share \u2014 seat-heavy vs services mix as agents land."
+        },
+        {
+          "series_key": "dm_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Agentforce / Copilot / Now Assist / consumption lexicon on theme calls."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Salesforce clouds by name",
+          "series_keys": [
+            "crm_sales_cloud_revenue",
+            "crm_service_cloud_revenue",
+            "crm_platform_revenue",
+            "crm_marketing_commerce_revenue",
+            "crm_integration_analytics_revenue"
+          ],
+          "section": "more",
+          "why_it_matters": "Which CRM cloud is capturing Agentforce-adjacent spend."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "HubSpot subscription vs service",
+          "series_keys": [
+            "hubs_subscription_revenue",
+            "hubs_service_revenue"
+          ],
+          "sum_series_key": "hubs_subscription_service_revenue",
+          "section": "more",
+          "why_it_matters": "Seat vs services mix at a mid-market CRM gatekeeper."
+        },
+        {
+          "series_key": "snow_product_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Snowflake Product \u2014 Cortex / AI credit consumption pipe."
+        },
+        {
+          "series_key": "intu_gbs_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Intuit GBS \u2014 Assist / consumption model on SMB rails."
+        },
+        {
+          "series_key": "orcl_cloud_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Oracle Cloud \u2014 ERP/system-of-record AI distribution."
+        },
+        {
+          "series_key": "sap_cloud_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "SAP Cloud \u2014 Joule / autonomous enterprise migration."
+        },
+        {
+          "series_key": "pltr_commercial_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Palantir Commercial \u2014 AIP enterprise distribution."
+        },
+        {
+          "series_key": "software_ipp_investment",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "US business software investment \u2014 enterprise spend envelope."
+        },
+        {
+          "series_key": "usaspending_servicenow",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal ServiceNow awards \u2014 gov workflow distribution."
+        },
+        {
+          "series_key": "github_stars_workers_sdk",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Workers SDK stars \u2014 developer pull for NET edge AI."
+        },
+        {
+          "series_key": "dm_agent_monetization_category_posts",
+          "metric": "wma4",
+          "chart_type": "bar",
+          "section": "forum",
+          "why_it_matters": "Agentforce / Copilot / consumption category talk \u2014 standalone."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Named AI distribution mentions",
+          "series_keys": [
+            "dm_agentforce_mentions",
+            "dm_now_assist_mentions",
+            "dm_copilot_mentions",
+            "dm_cortex_mentions",
+            "dm_consumption_pricing_mentions"
+          ],
+          "sum_series_key": "dm_named_product_posts",
+          "section": "forum",
+          "why_it_matters": "Share of voice across agent products and pricing talk."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Community volume by sub",
+          "series_keys": [
+            "dm_salesforce_posts",
+            "dm_servicenow_posts",
+            "dm_sysadmin_posts"
+          ],
+          "sum_series_key": "dm_community_posts",
+          "section": "forum",
+          "why_it_matters": "r/salesforce + servicenow + sysadmin weekly volume."
+        },
+        {
+          "series_key": "dm_tools_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "forum",
+          "why_it_matters": "Polarity over posts hitting named distribution products."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "CRM",
+      "recipes": [
+        {
+          "series_key": "crm_sales_cloud_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        },
+        {
+          "series_key": "crm_service_cloud_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "NOW",
+      "recipes": [
+        {
+          "series_key": "now_license_service_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        },
+        {
+          "series_key": "usaspending_servicenow",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "MSFT",
+      "recipes": [
+        {
+          "series_key": "msft_m365_commercial_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "HUBS",
+      "recipes": [
+        {
+          "series_key": "hubs_subscription_share",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary"
+        },
+        {
+          "series_key": "hubs_subscription_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "SHOP",
+      "recipes": [
+        {
+          "series_key": "shop_service_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        },
+        {
+          "series_key": "shop_subscription_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "NET",
+      "recipes": [
+        {
+          "series_key": "net_total_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary"
+        },
+        {
+          "series_key": "github_stars_workers_sdk",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary"
+        }
+      ]
     }
   ]
 }

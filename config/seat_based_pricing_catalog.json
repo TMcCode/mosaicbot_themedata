@@ -273,12 +273,15 @@
       "access": "api",
       "cadence": "weekly",
       "as_of_semantics": "period_end",
-      "notes": "FMP sometimes collapses recent quarters to Subscription and Support only \u2014 those prints are skipped.",
+      "notes": "FMP sometimes collapses recent quarters to Subscription and Support only \u2014 those prints are skipped. Drop 2021-12-31 \u2014 FMP FY2022 Q4 prints Platform=0 and dumps residual into Integration; exclude so stacked CRM clouds stay contiguous.",
       "serial": "fmp-revenue-0068-0001",
       "serial_source": "fmp",
       "serial_family": "revenue",
       "serial_dataset_n": 68,
-      "serial_series_n": 1
+      "serial_series_n": 1,
+      "exclude_dates": [
+        "2021-12-31"
+      ]
     },
     {
       "key": "crm_service_cloud_revenue",
@@ -307,7 +310,11 @@
       "serial_source": "fmp",
       "serial_family": "revenue",
       "serial_dataset_n": 69,
-      "serial_series_n": 1
+      "serial_series_n": 1,
+      "exclude_dates": [
+        "2021-12-31"
+      ],
+      "notes": "Drop 2021-12-31 \u2014 FMP FY2022 Q4 prints Platform=0 and dumps residual into Integration; exclude so stacked CRM clouds stay contiguous."
     },
     {
       "key": "crm_platform_revenue",
@@ -337,7 +344,11 @@
       "serial_source": "fmp",
       "serial_family": "revenue",
       "serial_dataset_n": 66,
-      "serial_series_n": 1
+      "serial_series_n": 1,
+      "exclude_dates": [
+        "2021-12-31"
+      ],
+      "notes": "Drop 2021-12-31 \u2014 FMP FY2022 Q4 prints Platform=0 and dumps residual into Integration; exclude so stacked CRM clouds stay contiguous."
     },
     {
       "key": "crm_marketing_commerce_revenue",
@@ -367,7 +378,11 @@
       "serial_source": "fmp",
       "serial_family": "revenue",
       "serial_dataset_n": 65,
-      "serial_series_n": 1
+      "serial_series_n": 1,
+      "exclude_dates": [
+        "2021-12-31"
+      ],
+      "notes": "Drop 2021-12-31 \u2014 FMP FY2022 Q4 prints Platform=0 and dumps residual into Integration; exclude so stacked CRM clouds stay contiguous."
     },
     {
       "key": "crm_integration_analytics_revenue",
@@ -395,7 +410,7 @@
       "exclude_dates": [
         "2021-12-31"
       ],
-      "notes": "Drop 2021-12-31 (FMP FY2022 Q4) — 2.883B is FY residual with Q3 0.9B (0.9+2.883=3.783 annual), not a real quarter.",
+      "notes": "Drop 2021-12-31 (FMP FY2022 Q4) \u2014 2.883B is FY residual with Q3 0.9B (0.9+2.883=3.783 annual), not a real quarter.",
       "serial": "fmp-revenue-0064-0001",
       "serial_source": "fmp",
       "serial_family": "revenue",
