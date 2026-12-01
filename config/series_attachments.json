@@ -29106,6 +29106,392 @@
       "ticker": "BOX",
       "series_key": "box_revenue",
       "pack": "collaboration_work_mgmt"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "mta_cbd_vehicle_entries",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "hidaka_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "sbux_beverage_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "cava_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "mta_subway_weekday_ridership",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "sbux_food_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "mta_subway_twat_ratio",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "mta_rail_commute_weekday",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "sg_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "grg_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "doutor_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "kalshi_cava_comps",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "dlc_transcript_keywords",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "kalshi_sbux_transactions",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "jmke_royalty_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "kalshi_sg_restaurant_margin",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "jp_urban_cafe_ramen_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "cava_sg_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "dlc_cre_posts",
+      "pack": "downtown_lunch_coffee_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "dlc_named_brand_mentions",
+      "pack": "downtown_lunch_coffee_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "dlc_sweetgreen_mentions",
+      "pack": "downtown_lunch_coffee_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "dlc_greggs_mentions",
+      "pack": "downtown_lunch_coffee_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "dlc_rto_lunch_talk_mentions",
+      "pack": "downtown_lunch_coffee_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "dlc_cava_mentions",
+      "pack": "downtown_lunch_coffee_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "dlc_cava_posts",
+      "pack": "downtown_lunch_coffee_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "dlc_brand_sentiment",
+      "pack": "downtown_lunch_coffee_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "dlc_sweetgreen_posts",
+      "pack": "downtown_lunch_coffee_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "dlc_starbucks_posts",
+      "pack": "downtown_lunch_coffee_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "dlc_starbucks_mentions",
+      "pack": "downtown_lunch_coffee_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "food_services_retail_sales",
+      "pack": "value_sit_down",
+      "note": "Reuse value_sit_down FAFH retail sales \u2014 national restaurant demand envelope"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "cpi_food_away_from_home",
+      "pack": "value_sit_down",
+      "note": "Reuse value_sit_down CPI food away \u2014 menu price / brown-bag pressure"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "opentable_us_seated_diners_yoy",
+      "pack": "value_sit_down",
+      "note": "Reuse value_sit_down OpenTable seated YoY \u2014 soft national dining (not CBD-only)"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "food_services_ahe",
+      "pack": "value_sit_down",
+      "note": "Reuse value_sit_down food-services AHE \u2014 labor cost backdrop"
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "series_key": "indeed_food_service_postings",
+      "pack": "value_sit_down",
+      "note": "Reuse value_sit_down Indeed food-service postings \u2014 hiring / peak staffing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "CAVA",
+      "series_key": "cava_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "SG",
+      "series_key": "sg_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "SBUX",
+      "series_key": "sbux_beverage_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "SBUX",
+      "series_key": "sbux_food_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "JMKE",
+      "series_key": "jmke_royalty_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "GRG.L",
+      "series_key": "grg_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "3087.T",
+      "series_key": "doutor_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "7611.T",
+      "series_key": "hidaka_revenue",
+      "pack": "downtown_lunch_coffee"
+    },
+    {
+      "scope": "membership",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "2593.T",
+      "series_key": null,
+      "pack": "downtown_lunch_coffee",
+      "note": "Theme membership \u2014 Ito En (tea; soft JP beverage adjacency)"
+    },
+    {
+      "scope": "membership",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "3329.T",
+      "series_key": null,
+      "pack": "downtown_lunch_coffee",
+      "note": "Theme membership \u2014 Towa Food Service"
+    },
+    {
+      "scope": "membership",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "3395.T",
+      "series_key": null,
+      "pack": "downtown_lunch_coffee",
+      "note": "Theme membership \u2014 Saint Marc Holdings"
+    },
+    {
+      "scope": "membership",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "9853.T",
+      "series_key": null,
+      "pack": "downtown_lunch_coffee",
+      "note": "Theme membership \u2014 Ginza Renoir"
+    },
+    {
+      "scope": "membership",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "9887.T",
+      "series_key": null,
+      "pack": "downtown_lunch_coffee",
+      "note": "Theme membership \u2014 Matsuya Foods"
     }
   ]
 }

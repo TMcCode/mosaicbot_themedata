@@ -6184,6 +6184,96 @@
       ],
       "notes": "Multi-pack: CRM via seat_based_pricing; M365 via collaboration; GOOGL/AMZN via open_source_commercialization; SHOP via commerce; SNOW via anthropic_ecosystem; software IPP via ai_resilient. Forums/wiki/transcripts/USASpending/GitHub chart-only. Differs from seat_based (seats), MDP (models), anthropic_ecosystem (Anthropic).",
       "summary": "Blends Salesforce Sales Cloud, ServiceNow license & service, M365 Commercial, Google Cloud, AWS, Shopify Service, HubSpot service, Snowflake Product, and software IPP as positives. Rising score = gatekeeper distribution monetization accelerating."
+    },
+    {
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "score_id": "downtown_lunch_coffee_backdrop",
+      "label": "Downtown lunch & coffee backdrop",
+      "pack": "downtown_lunch_coffee",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 20.0,
+        "exclude_incomplete_month": true,
+        "history_smooth_months": 3,
+        "note": "MTA subway + rail commute + CAVA/SG + SBUX beverage + food-services sales; soft OpenTable / JMKE / GRG / JP / CPI."
+      },
+      "components": [
+        {
+          "series_key": "mta_subway_weekday_ridership",
+          "metric": "yoy_pct",
+          "weight": 0.18,
+          "polarity": 1.0,
+          "rationale": "NYC subway weekday ridership rising \u2192 CBD commute / lunch demand."
+        },
+        {
+          "series_key": "mta_rail_commute_weekday",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": 1.0,
+          "rationale": "LIRR+MNR weekday ridership rising \u2192 suburban office commute."
+        },
+        {
+          "series_key": "cava_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.14,
+          "polarity": 1.0,
+          "rationale": "CAVA revenue rising \u2192 premium fast-casual CBD lunch."
+        },
+        {
+          "series_key": "sg_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": 1.0,
+          "rationale": "Sweetgreen revenue rising \u2192 urban bowl / Outpost lunch."
+        },
+        {
+          "series_key": "sbux_beverage_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": 1.0,
+          "rationale": "SBUX beverage rising \u2192 commute coffee daypart."
+        },
+        {
+          "series_key": "food_services_retail_sales",
+          "metric": "yoy_pct",
+          "weight": 0.1,
+          "polarity": 1.0,
+          "source_pack": "value_sit_down",
+          "rationale": "US food-services sales rising \u2192 FAFH envelope."
+        },
+        {
+          "series_key": "opentable_us_seated_diners_yoy",
+          "metric": "raw",
+          "weight": 0.06,
+          "polarity": 1.0,
+          "source_pack": "value_sit_down",
+          "rationale": "OpenTable seated YoY rising \u2192 soft dining recovery."
+        },
+        {
+          "series_key": "jmke_royalty_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.06,
+          "polarity": 1.0,
+          "rationale": "JMKE royalty rising \u2192 franchise lunch-system demand."
+        },
+        {
+          "series_key": "grg_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.05,
+          "polarity": 1.0,
+          "rationale": "Greggs rising \u2192 UK transit-hub breakfast/lunch."
+        },
+        {
+          "series_key": "jp_urban_cafe_ramen_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.05,
+          "polarity": 1.0,
+          "rationale": "Doutor+Hidakaya rising \u2192 Tokyo urban cafe/lunch."
+        }
+      ],
+      "notes": "Kalshi + transcripts + forums + TWaT ratio + SBUX food + CPI/AHE/Indeed chart-only. Differs from chicken QSR and value sit-down.",
+      "summary": "Blends NYC commute ridership, CAVA/Sweetgreen, Starbucks beverage, food-services sales, and soft OpenTable/JMKE/Greggs/JP cafe signals. Rising score = downtown weekday lunch & coffee demand accelerating."
     }
   ],
   "scores": [

@@ -1077,6 +1077,19 @@
         "devops_observability"
       ],
       "notes": "v1: HUBS sub/service mix + NOW license lump + transcripts + USASpending ServiceNow + Workers SDK stars + wiki. Attaches CRM clouds, NOW Digital Workflow, M365 Commercial, GOOGL/AMZN/ORCL/SAP cloud, SNOW Product, INTU GBS, SHOP service/sub, ADBE, WDAY, PLTR, software IPP. Forums: r/salesforce+servicenow+sysadmin. Differs from seat_based, MDP, and anthropic_ecosystem."
+    },
+    {
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "group": "Restaurants",
+      "group_slug": "restaurants",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "downtown_lunch_coffee",
+        "downtown_lunch_coffee_forums"
+      ],
+      "notes": "v1: MTA weekday subway/rail + CBD entries + TWaT; CAVA+SG; SBUX Beverage; JMKE royalty; GRG; Doutor+Hidakaya; transcripts; Kalshi. Reuses FAFH sales/CPI/OpenTable/AHE/Indeed from value_sit_down. Differs from chicken (COGS brands) and value_sit_down (beef/grocery)."
     }
   ]
 }

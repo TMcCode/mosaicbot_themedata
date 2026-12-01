@@ -87,7 +87,7 @@
     "anp_presalt_field|0000": 5,
     "anp_santos_bulletin|0000": 1,
     "apptopia|0000": 3,
-    "arctic_shift|0000": 772,
+    "arctic_shift|0000": 782,
     "argus_information_advisory|0000": 3,
     "argus_media|0000": 1,
     "artemis_public|0000": 5,
@@ -161,7 +161,7 @@
     "dell_oro_group|0000": 2,
     "derived|ratio": 28,
     "derived|spread": 1,
-    "derived|sum": 99,
+    "derived|sum": 102,
     "descartes_datamyne|0000": 3,
     "descartes_labs|0000": 2,
     "dramexchange|0000": 9,
@@ -197,9 +197,9 @@
     "fmp|employees": 5,
     "fmp|eod_monthly": 1,
     "fmp|income": 12,
-    "fmp|revenue": 682,
+    "fmp|revenue": 690,
     "fmp|revenue_per_employee": 5,
-    "fmp|transcript": 46,
+    "fmp|transcript": 47,
     "fmp|transcript_keywords_ticker": 3,
     "forrester|0000": 3,
     "forwardkeys_amadeus|0000": 2,
@@ -251,7 +251,7 @@
     "janes|0000": 3,
     "jato_dynamics|0000": 3,
     "kalibrate|0000": 3,
-    "kalshi|0000": 45,
+    "kalshi|0000": 48,
     "kantar_consulting|0000": 3,
     "kantar_media|0000": 3,
     "kaufman_hall|0000": 1,
@@ -288,6 +288,7 @@
     "mintel|0000": 3,
     "mmr_research|0000": 3,
     "moonfox_data|0000": 3,
+    "mta_ridership|0000": 4,
     "nahb|0000": 1,
     "nasdaq_data_link|0000": 1,
     "neudata|0000": 2,
@@ -12878,6 +12879,358 @@
         }
       ]
     },
+    "dlc_brand_sentiment": {
+      "serial": "arctic_shift-0000-0773-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 773,
+      "series_keys": [
+        "dlc_brand_sentiment"
+      ],
+      "series": [
+        {
+          "series_key": "dlc_brand_sentiment",
+          "serial": "arctic_shift-0000-0773-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_cava_mentions": {
+      "serial": "arctic_shift-0000-0774-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 774,
+      "series_keys": [
+        "dlc_cava_mentions"
+      ],
+      "series": [
+        {
+          "series_key": "dlc_cava_mentions",
+          "serial": "arctic_shift-0000-0774-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_cava_posts": {
+      "serial": "arctic_shift-0000-0775-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 775,
+      "series_keys": [
+        "dlc_cava_posts"
+      ],
+      "series": [
+        {
+          "series_key": "dlc_cava_posts",
+          "serial": "arctic_shift-0000-0775-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_cava_revenue": {
+      "serial": "fmp-revenue-0683-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 683,
+      "series_keys": [
+        "cava_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "cava_revenue",
+          "serial": "fmp-revenue-0683-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_cava_sg_revenue": {
+      "serial": "derived-sum-0100-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 100,
+      "series_keys": [
+        "cava_sg_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "cava_sg_revenue",
+          "serial": "derived-sum-0100-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_cre_posts": {
+      "serial": "arctic_shift-0000-0776-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 776,
+      "series_keys": [
+        "dlc_cre_posts"
+      ],
+      "series": [
+        {
+          "series_key": "dlc_cre_posts",
+          "serial": "arctic_shift-0000-0776-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_doutor_revenue": {
+      "serial": "fmp-revenue-0684-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 684,
+      "series_keys": [
+        "doutor_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "doutor_revenue",
+          "serial": "fmp-revenue-0684-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_greggs_mentions": {
+      "serial": "arctic_shift-0000-0777-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 777,
+      "series_keys": [
+        "dlc_greggs_mentions"
+      ],
+      "series": [
+        {
+          "series_key": "dlc_greggs_mentions",
+          "serial": "arctic_shift-0000-0777-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_grg_revenue": {
+      "serial": "fmp-revenue-0685-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 685,
+      "series_keys": [
+        "grg_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "grg_revenue",
+          "serial": "fmp-revenue-0685-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_hidaka_revenue": {
+      "serial": "fmp-revenue-0686-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 686,
+      "series_keys": [
+        "hidaka_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "hidaka_revenue",
+          "serial": "fmp-revenue-0686-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_jmke_royalty_revenue": {
+      "serial": "fmp-revenue-0687-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 687,
+      "series_keys": [
+        "jmke_royalty_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "jmke_royalty_revenue",
+          "serial": "fmp-revenue-0687-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_jp_urban_cafe_ramen_revenue": {
+      "serial": "derived-sum-0101-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 101,
+      "series_keys": [
+        "jp_urban_cafe_ramen_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "jp_urban_cafe_ramen_revenue",
+          "serial": "derived-sum-0101-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_named_brand_mentions": {
+      "serial": "derived-sum-0102-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 102,
+      "series_keys": [
+        "dlc_named_brand_mentions"
+      ],
+      "series": [
+        {
+          "series_key": "dlc_named_brand_mentions",
+          "serial": "derived-sum-0102-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_rto_lunch_talk_mentions": {
+      "serial": "arctic_shift-0000-0778-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 778,
+      "series_keys": [
+        "dlc_rto_lunch_talk_mentions"
+      ],
+      "series": [
+        {
+          "series_key": "dlc_rto_lunch_talk_mentions",
+          "serial": "arctic_shift-0000-0778-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_sbux_beverage_revenue": {
+      "serial": "fmp-revenue-0688-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 688,
+      "series_keys": [
+        "sbux_beverage_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "sbux_beverage_revenue",
+          "serial": "fmp-revenue-0688-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_sbux_food_revenue": {
+      "serial": "fmp-revenue-0689-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 689,
+      "series_keys": [
+        "sbux_food_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "sbux_food_revenue",
+          "serial": "fmp-revenue-0689-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_sg_revenue": {
+      "serial": "fmp-revenue-0690-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 690,
+      "series_keys": [
+        "sg_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "sg_revenue",
+          "serial": "fmp-revenue-0690-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_starbucks_mentions": {
+      "serial": "arctic_shift-0000-0779-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 779,
+      "series_keys": [
+        "dlc_starbucks_mentions"
+      ],
+      "series": [
+        {
+          "series_key": "dlc_starbucks_mentions",
+          "serial": "arctic_shift-0000-0779-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_starbucks_posts": {
+      "serial": "arctic_shift-0000-0780-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 780,
+      "series_keys": [
+        "dlc_starbucks_posts"
+      ],
+      "series": [
+        {
+          "series_key": "dlc_starbucks_posts",
+          "serial": "arctic_shift-0000-0780-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_sweetgreen_mentions": {
+      "serial": "arctic_shift-0000-0781-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 781,
+      "series_keys": [
+        "dlc_sweetgreen_mentions"
+      ],
+      "series": [
+        {
+          "series_key": "dlc_sweetgreen_mentions",
+          "serial": "arctic_shift-0000-0781-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_sweetgreen_posts": {
+      "serial": "arctic_shift-0000-0782-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 782,
+      "series_keys": [
+        "dlc_sweetgreen_posts"
+      ],
+      "series": [
+        {
+          "series_key": "dlc_sweetgreen_posts",
+          "serial": "arctic_shift-0000-0782-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dlc_transcript_keywords": {
+      "serial": "fmp-transcript-0047-0001",
+      "source": "fmp",
+      "family": "transcript",
+      "dataset_n": 47,
+      "series_keys": [
+        "dlc_transcript_keywords"
+      ],
+      "series": [
+        {
+          "series_key": "dlc_transcript_keywords",
+          "serial": "fmp-transcript-0047-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "dlr_capex": {
       "serial": "fmp-capex-0044-0001",
       "source": "fmp",
@@ -23854,6 +24207,22 @@
         }
       ]
     },
+    "kalshi_cava_comps": {
+      "serial": "kalshi-0000-0046-0001",
+      "source": "kalshi",
+      "family": "0000",
+      "dataset_n": 46,
+      "series_keys": [
+        "kalshi_cava_comps"
+      ],
+      "series": [
+        {
+          "series_key": "kalshi_cava_comps",
+          "serial": "kalshi-0000-0046-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "kalshi_cdc_flu_rec_ended": {
       "serial": "kalshi-0000-0030-0001",
       "source": "kalshi",
@@ -24238,6 +24607,22 @@
         }
       ]
     },
+    "kalshi_sbux_transactions": {
+      "serial": "kalshi-0000-0047-0001",
+      "source": "kalshi",
+      "family": "0000",
+      "dataset_n": 47,
+      "series_keys": [
+        "kalshi_sbux_transactions"
+      ],
+      "series": [
+        {
+          "series_key": "kalshi_sbux_transactions",
+          "serial": "kalshi-0000-0047-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "kalshi_senate_control_d": {
       "serial": "kalshi-0000-0018-0001",
       "source": "kalshi",
@@ -24266,6 +24651,22 @@
         {
           "series_key": "kalshi_senate_dem_2028",
           "serial": "kalshi-0000-0041-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "kalshi_sg_restaurant_margin": {
+      "serial": "kalshi-0000-0048-0001",
+      "source": "kalshi",
+      "family": "0000",
+      "dataset_n": 48,
+      "series_keys": [
+        "kalshi_sg_restaurant_margin"
+      ],
+      "series": [
+        {
+          "series_key": "kalshi_sg_restaurant_margin",
+          "serial": "kalshi-0000-0048-0001",
           "series_n": 1
         }
       ]
@@ -29002,6 +29403,70 @@
         {
           "series_key": "mt_revenue",
           "serial": "fmp-revenue-0411-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "mta_cbd_vehicle_entries": {
+      "serial": "mta_ridership-0000-0001-0001",
+      "source": "mta_ridership",
+      "family": "0000",
+      "dataset_n": 1,
+      "series_keys": [
+        "mta_cbd_vehicle_entries"
+      ],
+      "series": [
+        {
+          "series_key": "mta_cbd_vehicle_entries",
+          "serial": "mta_ridership-0000-0001-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "mta_rail_commute_weekday": {
+      "serial": "mta_ridership-0000-0002-0001",
+      "source": "mta_ridership",
+      "family": "0000",
+      "dataset_n": 2,
+      "series_keys": [
+        "mta_rail_commute_weekday"
+      ],
+      "series": [
+        {
+          "series_key": "mta_rail_commute_weekday",
+          "serial": "mta_ridership-0000-0002-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "mta_subway_twat_ratio": {
+      "serial": "mta_ridership-0000-0003-0001",
+      "source": "mta_ridership",
+      "family": "0000",
+      "dataset_n": 3,
+      "series_keys": [
+        "mta_subway_twat_ratio"
+      ],
+      "series": [
+        {
+          "series_key": "mta_subway_twat_ratio",
+          "serial": "mta_ridership-0000-0003-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "mta_subway_weekday_ridership": {
+      "serial": "mta_ridership-0000-0004-0001",
+      "source": "mta_ridership",
+      "family": "0000",
+      "dataset_n": 4,
+      "series_keys": [
+        "mta_subway_weekday_ridership"
+      ],
+      "series": [
+        {
+          "series_key": "mta_subway_weekday_ridership",
+          "serial": "mta_ridership-0000-0004-0001",
           "series_n": 1
         }
       ]
@@ -49604,6 +50069,8 @@
     "cardify_credit_debit_card_transactions": "cardify-0000-0002-0001",
     "carnival_mentions": "arctic_shift-0000-0083-0001",
     "case_shiller_national": "fred-0000-0014-0001",
+    "cava_revenue": "fmp-revenue-0683-0001",
+    "cava_sg_revenue": "derived-sum-0100-0001",
     "cb_insights_company_investor_profiles": "cb_insights-0000-0001-0001",
     "cb_insights_private_company_financings_deals": "cb_insights-0000-0002-0001",
     "cb_insights_technology_markets_competitive_intelligence": "cb_insights-0000-0003-0001",
@@ -49994,6 +50461,18 @@
     "dk_refining_revenue": "fmp-revenue-0096-0001",
     "dk_revenue_ur": "fmp-revenue-0097-0001",
     "dks_revenue": "fmp-revenue-0382-0001",
+    "dlc_brand_sentiment": "arctic_shift-0000-0773-0001",
+    "dlc_cava_mentions": "arctic_shift-0000-0774-0001",
+    "dlc_cava_posts": "arctic_shift-0000-0775-0001",
+    "dlc_cre_posts": "arctic_shift-0000-0776-0001",
+    "dlc_greggs_mentions": "arctic_shift-0000-0777-0001",
+    "dlc_named_brand_mentions": "derived-sum-0102-0001",
+    "dlc_rto_lunch_talk_mentions": "arctic_shift-0000-0778-0001",
+    "dlc_starbucks_mentions": "arctic_shift-0000-0779-0001",
+    "dlc_starbucks_posts": "arctic_shift-0000-0780-0001",
+    "dlc_sweetgreen_mentions": "arctic_shift-0000-0781-0001",
+    "dlc_sweetgreen_posts": "arctic_shift-0000-0782-0001",
+    "dlc_transcript_keywords": "fmp-transcript-0047-0001",
     "dlr_capex": "fmp-capex-0044-0001",
     "dlr_revenue": "fmp-revenue-0664-0001",
     "dm_agent_monetization_category_posts": "arctic_shift-0000-0763-0001",
@@ -50014,6 +50493,7 @@
     "dolls_toys_ppi": "fred-0000-0033-0001",
     "domo_revenue": "fmp-revenue-0494-0001",
     "domo_subscription_revenue": "fmp-revenue-0495-0001",
+    "doutor_revenue": "fmp-revenue-0684-0001",
     "dram_brand_sentiment": "arctic_shift-0000-0188-0001",
     "dram_category_mentions": "arctic_shift-0000-0189-0001",
     "dram_named_brand_mentions": "arctic_shift-0000-0191-0001",
@@ -50404,6 +50884,7 @@
     "green_street_commercial_property_fundamentals": "green_street-0000-0001-0001",
     "green_street_property_transactions_market_pricing": "green_street-0000-0002-0001",
     "green_street_reit_listed_real_estate_research": "green_street-0000-0003-0001",
+    "grg_revenue": "fmp-revenue-0685-0001",
     "grips_intelligence_e_commerce_sales": "grips_intelligence-0000-0001-0001",
     "grips_intelligence_marketplace_channel_share": "grips_intelligence-0000-0002-0001",
     "grips_intelligence_sku_assortment_pricing": "grips_intelligence-0000-0003-0001",
@@ -50452,6 +50933,7 @@
     "henry_hub_ng": "fred-0000-0118-0001",
     "hibp_breach_adds": "hibp_breaches-0000-0001-0001",
     "hibp_pwn_count_adds": "hibp_breaches-0000-0002-0001",
+    "hidaka_revenue": "fmp-revenue-0686-0001",
     "highway_iiija_obligations": "usaspending-0000-0002-0001",
     "hobby_toy_store_sales": "fred-0000-0053-0001",
     "hoka_mentions": "arctic_shift-0000-0256-0001",
@@ -50650,7 +51132,9 @@
     "jazz_sativex_revenue": "fmp-revenue-0356-0001",
     "jcet_revenue": "fmp-revenue-0655-0001",
     "jdw_revenue": "fmp-revenue-0159-0001",
+    "jmke_royalty_revenue": "fmp-revenue-0687-0001",
     "jordan_mentions": "arctic_shift-0000-0275-0001",
+    "jp_urban_cafe_ramen_revenue": "derived-sum-0101-0001",
     "kalibrate_fuel_pricing": "kalibrate-0000-0001-0001",
     "kalibrate_retail_locations_site_intelligence": "kalibrate-0000-0002-0001",
     "kalibrate_traffic_location_analytics": "kalibrate-0000-0003-0001",
@@ -50662,6 +51146,7 @@
     "kalshi_building_permits_1_40m": "kalshi-0000-0005-0001",
     "kalshi_canada_strong_fund": "kalshi-0000-0036-0001",
     "kalshi_canadian_aircraft_tariff": "kalshi-0000-0037-0001",
+    "kalshi_cava_comps": "kalshi-0000-0046-0001",
     "kalshi_cdc_flu_rec_ended": "kalshi-0000-0030-0001",
     "kalshi_china_euv_2030": "kalshi-0000-0006-0001",
     "kalshi_chip_export_law": "kalshi-0000-0045-0001",
@@ -50687,8 +51172,10 @@
     "kalshi_pbr_fy_production": "kalshi-0000-0016-0001",
     "kalshi_pbr_q3_production": "kalshi-0000-0017-0001",
     "kalshi_pltr_customers_2026": "kalshi-0000-0035-0001",
+    "kalshi_sbux_transactions": "kalshi-0000-0047-0001",
     "kalshi_senate_control_d": "kalshi-0000-0018-0001",
     "kalshi_senate_dem_2028": "kalshi-0000-0041-0001",
+    "kalshi_sg_restaurant_margin": "kalshi-0000-0048-0001",
     "kalshi_tx_oil_prod_2026": "kalshi-0000-0029-0001",
     "kalshi_us_crude_export_ban": "kalshi-0000-0019-0001",
     "kalshi_us_manufacturing_construction": "kalshi-0000-0020-0001",
@@ -50988,6 +51475,10 @@
     "msft_server_cloud_revenue": "fmp-revenue-0190-0001",
     "msp_data_security_saas": "derived-sum-0055-0001",
     "mt_revenue": "fmp-revenue-0411-0001",
+    "mta_cbd_vehicle_entries": "mta_ridership-0000-0001-0001",
+    "mta_rail_commute_weekday": "mta_ridership-0000-0002-0001",
+    "mta_subway_twat_ratio": "mta_ridership-0000-0003-0001",
+    "mta_subway_weekday_ridership": "mta_ridership-0000-0004-0001",
     "mtz_cei_revenue": "fmp-revenue-0674-0001",
     "mu_dram_revenue": "fmp-revenue-0412-0001",
     "mu_gm_revenue": "fmp-revenue-0413-0001",
@@ -51544,6 +52035,8 @@
     "sandisk_mentions": "arctic_shift-0000-0453-0001",
     "sap_cloud_revenue": "fmp-revenue-0499-0001",
     "satl_revenue": "fmp-revenue-0431-0001",
+    "sbux_beverage_revenue": "fmp-revenue-0688-0001",
+    "sbux_food_revenue": "fmp-revenue-0689-0001",
     "schoen_cooperman_research_consumer_corporate_reputation_surveys": "schoen_cooperman_research-0000-0001-0001",
     "schoen_cooperman_research_public_opinion_political_polling": "schoen_cooperman_research-0000-0002-0001",
     "schoen_cooperman_research_qualitative_research": "schoen_cooperman_research-0000-0003-0001",
@@ -51588,6 +52081,7 @@
     "seurat_group_consumer_surveys": "seurat_group-0000-0001-0001",
     "seurat_group_market_category_sizing": "seurat_group-0000-0002-0001",
     "seurat_group_shopper_channel_research": "seurat_group-0000-0003-0001",
+    "sg_revenue": "fmp-revenue-0690-0001",
     "sgry_revenue": "fmp-revenue-0551-0001",
     "shengyi_600183_revenue": "fmp-revenue-0520-0001",
     "shennan_revenue": "fmp-revenue-0247-0001",

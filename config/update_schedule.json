@@ -3395,6 +3395,50 @@
         "local_relative": "data/distribution_monetization_forums/latest.json"
       },
       "description": "Distribution & Monetization forums \u2014 salesforce+servicenow+sysadmin Agentforce/Copilot/consumption lexicon."
+    },
+    {
+      "id": "downtown_lunch_coffee",
+      "job": "jobs/downtown_lunch_coffee.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sat"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/downtown_lunch_coffee/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/downtown_lunch_coffee/latest.json"
+      },
+      "description": "Weekly downtown lunch & coffee \u2014 MTA + FMP CAVA/SG/SBUX/JMKE + Kalshi."
+    },
+    {
+      "id": "downtown_lunch_coffee_forums",
+      "job": "jobs/downtown_lunch_coffee_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sat"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/downtown_lunch_coffee_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/downtown_lunch_coffee_forums/latest.json"
+      },
+      "description": "Weekly downtown lunch forums (Arctic Shift sweetgreen+starbucks+cava+CRE)."
     }
   ]
 }

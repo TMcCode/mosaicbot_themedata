@@ -76,13 +76,16 @@ def _wiki_monthly(article: str, *, start: str) -> list[dict[str, Any]]:
     req = urllib.request.Request(url, headers={"User-Agent": UA_WIKI})
     with urllib.request.urlopen(req, timeout=45) as resp:
         data = json.loads(resp.read().decode("utf-8"))
+    # Current calendar month is partial in the Wikimedia API — keep it out so
+    # YoY does not compare ~a few days to a full prior month (~−98% fake tips).
+    month_cap = datetime.now(timezone.utc).date().replace(day=1).isoformat()
     pts: list[dict[str, Any]] = []
     for row in data.get("items") or []:
         ts = str(row.get("timestamp") or "")
         if len(ts) < 8:
             continue
         d = f"{ts[:4]}-{ts[4:6]}-01"
-        if d < start:
+        if d < start or d >= month_cap:
             continue
         pts.append({"date": d, "value": float(row.get("views") or 0)})
     pts.sort(key=lambda p: p["date"])

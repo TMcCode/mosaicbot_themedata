@@ -18095,14 +18095,14 @@
           "metric": "raw",
           "chart_type": "bar",
           "section": "primary",
-          "why_it_matters": "PANW subscription (reused) captures platformization including CyberArk / identity after M&A."
+          "why_it_matters": "PANW subscription captures platformization including CyberArk / identity after M&A."
         },
         {
           "series_key": "crwd_subscription_revenue",
           "metric": "raw",
           "chart_type": "bar",
           "section": "primary",
-          "why_it_matters": "CRWD subscription (reused) includes Falcon Identity platform adjacency."
+          "why_it_matters": "CRWD subscription includes Falcon Identity platform adjacency."
         },
         {
           "series_key": "identity_access_transcripts",
@@ -18123,14 +18123,35 @@
           "metric": "yoy_pct",
           "chart_type": "bar",
           "section": "primary",
-          "why_it_matters": "US software IPP investment is the macro budget envelope for identity platforms (reused)."
+          "why_it_matters": "US software IPP investment is the macro budget envelope for identity platforms."
         },
         {
           "series_key": "kalshi_okta_cust_100k_acv",
           "metric": "raw",
           "chart_type": "line",
           "section": "primary",
-          "why_it_matters": "Kalshi Okta $100k ACV customer odds price IdP expansion risk (reused, chart-only)."
+          "why_it_matters": "Kalshi Okta $100k ACV customer odds price IdP expansion risk (chart-only)."
+        },
+        {
+          "series_key": "wiki_passkey_pageviews",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Wikipedia WebAuthn interest is a free phishing-resistant / passkey-protocol demand pulse beside Yubico hardware."
+        },
+        {
+          "series_key": "wiki_mfa_pageviews",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Wikipedia MFA interest tracks broader multi-factor / passwordless mindshare."
+        },
+        {
+          "series_key": "github_releases_yubikey_manager",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "YubiKey Manager release cadence is a free hardware-tooling activity signal next to Yubico revenue."
         },
         {
           "series_key": "ias_iam_talk_mentions",
@@ -18141,12 +18162,20 @@
           "why_it_matters": "Practitioner IAM / PAM / passkey / NHI talk on cyber / identitymanagement / sysadmin."
         },
         {
+          "series_key": "ias_iam_talk_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "display_name": "Forum IAM talk sentiment",
+          "why_it_matters": "Lexicon sentiment on IAM / passkey / NHI practitioner posts \u2014 tone beside mention volume."
+        },
+        {
           "series_key": "ag_nhi_talk_mentions",
           "metric": "raw",
           "chart_type": "bar",
           "section": "primary",
-          "display_name": "Forum NHI/agent talk (reused)",
-          "why_it_matters": "NHI / agent-identity talk reused from agent_gov forums \u2014 Agentic Era backdrop."
+          "display_name": "Forum NHI/agent talk",
+          "why_it_matters": "NHI / agent-identity talk from agent-governance forums \u2014 Agentic Era backdrop for IAM."
         },
         {
           "chart_type": "stacked_bar",
@@ -22092,6 +22121,296 @@
           "metric": "raw",
           "chart_type": "line",
           "section": "primary"
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "recipes": [
+        {
+          "series_key": "mta_subway_weekday_ridership",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "NYC subway weekday ridership is the cleanest free commute pulse into the densest CBD lunch market."
+        },
+        {
+          "series_key": "mta_rail_commute_weekday",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "LIRR + Metro-North weekday riders track suburban office commuters who buy breakfast/coffee/lunch downtown."
+        },
+        {
+          "series_key": "mta_cbd_vehicle_entries",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "CBD/CRZ vehicle entries proxy Midtown office-district activity under congestion pricing."
+        },
+        {
+          "series_key": "mta_subway_twat_ratio",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Tue\u2013Thu vs Mon/Fri subway intensity \u2014 hybrid TWaT compression that squeezes lunch economics into three days."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "CAVA vs Sweetgreen revenue",
+          "series_keys": [
+            "cava_revenue",
+            "sg_revenue"
+          ],
+          "sum_series_key": "cava_sg_revenue",
+          "section": "primary",
+          "why_it_matters": "US premium fast-casual CBD lunch pure-plays \u2014 unit economics levered to weekday office traffic."
+        },
+        {
+          "series_key": "sbux_beverage_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Starbucks beverage revenue is the commute-coffee daypart closest to downtown morning traffic."
+        },
+        {
+          "series_key": "jmke_royalty_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Jersey Mike's royalty tracks franchise lunch-system demand including office catering adjacency."
+        },
+        {
+          "series_key": "food_services_retail_sales",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "US food-services retail sales are the national FAFH envelope around downtown lunch recovery."
+        },
+        {
+          "series_key": "opentable_us_seated_diners_yoy",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "OpenTable seated diners YoY \u2014 soft national dining backdrop (not CBD-only)."
+        },
+        {
+          "series_key": "grg_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Greggs is the UK transit-hub breakfast/lunch franchise most leveraged to commute recovery."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Doutor + Hidakaya revenue",
+          "series_keys": [
+            "doutor_revenue",
+            "hidaka_revenue"
+          ],
+          "sum_series_key": "jp_urban_cafe_ramen_revenue",
+          "section": "primary",
+          "why_it_matters": "Tokyo urban coffee + quick lunch \u2014 international CBD food-to-go adjacency."
+        },
+        {
+          "series_key": "cpi_food_away_from_home",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Food-away CPI \u2014 price vs brown-bag trade-off for office workers."
+        },
+        {
+          "series_key": "dlc_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Earnings-call hits on RTO / catering / Outpost / commute track narrative intensity ahead of lagged comps."
+        },
+        {
+          "series_key": "kalshi_sg_restaurant_margin",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Kalshi Sweetgreen restaurant-level margin odds \u2014 downtown utilization recovery (chart-only)."
+        },
+        {
+          "series_key": "kalshi_cava_comps",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Kalshi CAVA same-restaurant sales odds (chart-only)."
+        },
+        {
+          "series_key": "kalshi_sbux_transactions",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Kalshi Starbucks comparable transactions odds \u2014 coffee frequency (chart-only)."
+        },
+        {
+          "series_key": "dlc_rto_lunch_talk_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "display_name": "Forum RTO / downtown lunch talk",
+          "why_it_matters": "Practitioner / CRE talk on RTO, office lunch, and CBD foot traffic."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum named lunch brands",
+          "series_keys": [
+            "dlc_sweetgreen_mentions",
+            "dlc_cava_mentions",
+            "dlc_starbucks_mentions",
+            "dlc_greggs_mentions"
+          ],
+          "sum_series_key": "dlc_named_brand_mentions",
+          "section": "primary",
+          "why_it_matters": "Named Sweetgreen / CAVA / Starbucks / Greggs chatter separates franchise attention."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum community volume",
+          "series_keys": [
+            "dlc_sweetgreen_posts",
+            "dlc_starbucks_posts",
+            "dlc_cava_posts",
+            "dlc_cre_posts"
+          ],
+          "section": "primary",
+          "why_it_matters": "Community volume across brand subs + CRE is the umbrella practitioner traffic backdrop."
+        },
+        {
+          "series_key": "sbux_food_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Starbucks food revenue \u2014 soft food daypart beside beverage."
+        },
+        {
+          "series_key": "food_services_ahe",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Food-services wages \u2014 peak-hour labor cost pressure on downtown units."
+        },
+        {
+          "series_key": "indeed_food_service_postings",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Indeed food-service postings \u2014 hiring for lunch-rush staffing."
+        },
+        {
+          "series_key": "dlc_brand_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "display_name": "Forum lunch-brand sentiment",
+          "why_it_matters": "Lexicon sentiment on brand-hit posts \u2014 tone beside mention volume."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "CAVA",
+      "recipes": [
+        {
+          "series_key": "cava_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "SG",
+      "recipes": [
+        {
+          "series_key": "sg_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "SBUX",
+      "recipes": [
+        {
+          "series_key": "sbux_beverage_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "sbux_food_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "JMKE",
+      "recipes": [
+        {
+          "series_key": "jmke_royalty_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "GRG.L",
+      "recipes": [
+        {
+          "series_key": "grg_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "3087.T",
+      "recipes": [
+        {
+          "series_key": "doutor_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "7611.T",
+      "recipes": [
+        {
+          "series_key": "hidaka_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
         }
       ]
     }
