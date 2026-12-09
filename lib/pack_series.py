@@ -41,7 +41,9 @@ def derive_metrics(
     metrics: dict[str, Any] = {}
     for name in derived_names:
         if name == "yoy_pct":
-            if frequency == "daily":
+            # Calendar YoY for daily + quarterly (gappy FMP segments otherwise
+            # lag-4 against the wrong prior print — e.g. LLY cardiometabolic).
+            if frequency in ("daily", "quarterly"):
                 series = tx.yoy_pct_calendar(pts_for_growth, years=1)
             else:
                 series = tx.yoy_pct(pts_for_growth, lag=lag)

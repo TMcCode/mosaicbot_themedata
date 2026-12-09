@@ -26,3 +26,16 @@ data/**/*.zip
 !data/**/.gitkeep
 
 exports/
+
+# Browser session/profile data (cookies, tokens) — never commit
+data/streetwear_sneakers/.stockx_chrome_profile/
+
+# Binary source caches
+data/**/*.xlsm
+data/**/anp_bulletin_cache/
+
+# Local scratch / ops helpers (may embed host paths or keys)
+.tmp_*.sh
+scripts/_tmp_*.sh
+AltDataMarketMap.xlsx
+third_place_index_*.csv

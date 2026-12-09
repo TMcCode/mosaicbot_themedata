@@ -404,9 +404,25 @@ class FmpCaches:
                 if hist_end and d > hist_end:
                     continue
                 pts.append({"date": d, "value": p["value"]})
+            overrides = meta.get("override_points") or []
+            if overrides:
+                by = {p["date"]: p for p in pts}
+                for ov in overrides:
+                    d = str(ov.get("date") or "")[:10]
+                    if not d or d < rev_start:
+                        continue
+                    if hist_end and d > hist_end:
+                        continue
+                    try:
+                        by[d] = {"date": d, "value": float(ov["value"])}
+                    except (TypeError, ValueError, KeyError):
+                        continue
+                pts = [by[d] for d in sorted(by)]
             note = f"{key}: FMP segment revenue {sym} n={len(pts)}"
             if exclude:
                 note += f" excluded={sorted(exclude)}"
+            if overrides:
+                note += f" overrides={len(overrides)}"
             if hist_end:
                 note += f" history_end={hist_end}"
             return pts, note

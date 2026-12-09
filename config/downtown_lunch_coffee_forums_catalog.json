@@ -135,6 +135,7 @@
         "dlc_greggs_mentions"
       ],
       "require_all": false,
+      "absent_as_zero": true,
       "display_name": "Forum named lunch brands",
       "short_name": "named lunch brands",
       "label": "Sum Sweetgreen+CAVA+Starbucks+Greggs forum mentions",

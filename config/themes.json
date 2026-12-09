@@ -1090,6 +1090,105 @@
         "downtown_lunch_coffee_forums"
       ],
       "notes": "v1: MTA weekday subway/rail + CBD entries + TWaT; CAVA+SG; SBUX Beverage; JMKE royalty; GRG; Doutor+Hidakaya; transcripts; Kalshi. Reuses FAFH sales/CPI/OpenTable/AHE/Indeed from value_sit_down. Differs from chicken (COGS brands) and value_sit_down (beef/grocery)."
+    },
+    {
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "group": "Toys & Hobbies",
+      "group_slug": "toys-hobbies",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "board_card_games",
+        "board_card_games_forums"
+      ],
+      "notes": "v1: HAS Wizards + GAW/Asmodee/CMON/Bushiroad; hobby BGG; Wikipedia MTG/D&D/Warhammer/Catan; transcripts; forums (boardgames/magicTCG/Warhammer40k). Reuses hobby_toy_store_sales from trad_toys. Differs from Trad Toys (dolls/collectibles spine)."
+    },
+    {
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "group": "Gig Economy",
+      "group_slug": "gig-economy",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "freelance_task_marketplaces",
+        "freelance_task_marketplaces_forums"
+      ],
+      "notes": "v1: UPWK/FVRR digital freelance + UPWK Marketplace; AU ART/HPG/FLN half-year; ANGI; RGP/RHI flexible talent; FRED temp-help/self-employed/UNRATE/JOLTS; wiki; forums (Upwork/fiverr/freelance/TaskRabbit). Differs from ride-hailing/delivery and digital-hustle selling."
+    },
+    {
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "group": "GLP-1 Long",
+      "group_slug": "glp-1-long",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "glp1_obesity_therapeutics",
+        "glp1_obesity_therapeutics_forums"
+      ],
+      "notes": "v1: LLY Cardiometabolic + LLY/NVO spine; Innovent; ClinicalTrials obesity+incretin; FAERS GLP AEs; wiki Ozempic/Wegovy/Mounjaro/Zepbound; forums. Differs from Access/Distribution, Peptide CDMO, plant-proteins food."
+    },
+    {
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "group": "Life Sciences",
+      "group_slug": "life-sciences",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "bioprocessing",
+        "bioprocessing_forums"
+      ],
+      "notes": "v1: AVTR proprietary + DHR Recurring + TMO Consumables + RGEN + GLW LS + DIM.PA; FRED pharma IP/shipments; CT biologics+CGT; wiki; forums. Differs from lab_economics, vaccine_makers, sequencing/diagnostics, future peptide CDMO."
+    },
+    {
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "group": "Biotech '26",
+      "group_slug": "biotech-26",
+      "notes": "v1: SDGR Hosted/Software + TWST Antibody Discovery/NGS + RXRX License/Service + ABCL Research Fees + Insilico/XtalPi/ABSI/RLAY; ClinicalTrials AI & Ph2/3; PubMed generative biology; NIH RePORTER; FRED DFF; wiki; transcripts. Forums: r/bioinformatics+computationalchemistry+biotech."
+    },
+    {
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "group": "Fashion Styles '26",
+      "group_slug": "fashion-styles-26",
+      "notes": "v1: ANF (Abercrombie/Hollister) + AEO (AE/Aerie) + URBN Nuuly + TPR Coach + DECK UGG + GAP/LEVI/PVH/ITX/PUM; FRED RSCCAS/CUSR0000SAC/WPU03; wiki; transcripts. Forums: r/y2kaesthetic+90sFashion+femalefashionadvice."
+    },
+    {
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "group": "Elder Care '26",
+      "group_slug": "elder-care-26",
+      "notes": "v1: BKD/ENSG/SNDA/NHC segments + PACS/EXE.TO/SIA.TO/Amvis/Charm Care; FRED/BLS NAICS 623 wages/ECI/employment/SNF PPI/healthcare construction; wiki; transcripts. Forums: r/nursing+cna+agingparents."
+    },
+    {
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "group": "Trump Grift Era '25",
+      "group_slug": "trump-grift-era-25",
+      "notes": "v1: DJT/UMAC/HUT/PSQH/DOMH/ABTC revenues; DefiLlama WLFI USD1 stablecoin mcap; SEC EDGAR S-1/S-3/Form 4 dilution filings; USASpending DoD UAS awards; FRED BTC & Defense; wiki; transcripts. Forums: r/wallstreetbets+CryptoCurrency+FPV."
+    },
+    {
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "group": "MegaTech",
+      "group_slug": "megatech",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "nvidia_gpu_complex",
+        "nvidia_gpu_complex_forums",
+        "optical_fiber",
+        "gpu_rental",
+        "memory_cxl",
+        "advanced_packaging",
+        "ic_substrates",
+        "chinese_ai_compute"
+      ],
+      "notes": "v1: NVDA DC + rack-scale AI factory stack (SMCI/VRT/DELL/MRVL/FN) + Taiwan AI-server ODM stack (Hon Hai/Quanta/Wistron/Delta) + SK hynix/Advantest/ALAB + NVDA vs SMCI gross margin squeeze + US info-processing capex + SEC 8-K 1.01 + wiki + transcripts. Reuses hyperscaler_capex, Ornn B200/H100 spot, TW/KR semi exports, TSMC/Ibiden/Unimicron/Innolight."
     }
   ]
 }

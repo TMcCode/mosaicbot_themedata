@@ -6274,6 +6274,559 @@
       ],
       "notes": "Kalshi + transcripts + forums + TWaT ratio + SBUX food + CPI/AHE/Indeed chart-only. Differs from chicken QSR and value sit-down.",
       "summary": "Blends NYC commute ridership, CAVA/Sweetgreen, Starbucks beverage, food-services sales, and soft OpenTable/JMKE/Greggs/JP cafe signals. Rising score = downtown weekday lunch & coffee demand accelerating."
+    },
+    {
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "score_id": "board_card_games_backdrop",
+      "label": "Board & card games backdrop",
+      "pack": "board_card_games",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 20.0,
+        "exclude_incomplete_month": true,
+        "history_smooth_months": 3,
+        "note": "HAS Wizards + GAW + Asmodee + hobby stores + HS9504; soft Bushiroad/toys CPI."
+      },
+      "components": [
+        {
+          "series_key": "has_wizards",
+          "metric": "yoy_pct",
+          "weight": 0.26,
+          "polarity": 1.0,
+          "rationale": "Wizards Magic/D&D revenue rising \u2192 TCG/RPG annuity."
+        },
+        {
+          "series_key": "gaw_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.2,
+          "polarity": 1.0,
+          "rationale": "Games Workshop rising \u2192 Warhammer hobby spend."
+        },
+        {
+          "series_key": "asmodee_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.16,
+          "polarity": 1.0,
+          "rationale": "Asmodee rising \u2192 tabletop publish/distribute."
+        },
+        {
+          "series_key": "hobby_toy_store_sales",
+          "metric": "yoy_pct",
+          "weight": 0.14,
+          "polarity": 1.0,
+          "source_pack": "trad_toys",
+          "rationale": "Hobby/toy/game store sales rising \u2192 FLGS channel."
+        },
+        {
+          "series_key": "hs9504_games_import_value",
+          "metric": "yoy_pct",
+          "weight": 0.1,
+          "polarity": 1.0,
+          "rationale": "Board/parlor game imports rising \u2192 upstream restock."
+        },
+        {
+          "series_key": "bushiroad_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.08,
+          "polarity": 1.0,
+          "rationale": "Bushiroad rising \u2192 Japan TCG."
+        },
+        {
+          "series_key": "toys_cpi",
+          "metric": "yoy_pct",
+          "weight": 0.06,
+          "polarity": 1.0,
+          "source_pack": "trad_toys",
+          "rationale": "Toys/games CPI rising without demand crash \u2192 ASP power."
+        }
+      ]
+    },
+    {
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "score_id": "freelance_task_marketplaces_backdrop",
+      "label": "Freelance & task marketplaces backdrop",
+      "pack": "freelance_task_marketplaces",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 15.0,
+        "exclude_incomplete_month": true,
+        "history_smooth_months": 3,
+        "note": "UPWK Marketplace + FVRR + temp-help + self-employed + Angi; soft AU stack / flexible talent."
+      },
+      "components": [
+        {
+          "series_key": "upwk_marketplace",
+          "metric": "yoy_pct",
+          "weight": 0.22,
+          "polarity": 1.0,
+          "rationale": "Core Upwork matching take-rate rising \u2192 platform health."
+        },
+        {
+          "series_key": "fvrr_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.18,
+          "polarity": 1.0,
+          "rationale": "Fiverr revenue rising \u2192 digital gig demand."
+        },
+        {
+          "series_key": "temp_help_employment",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.18,
+          "polarity": 1.0,
+          "rationale": "Temp-help employment rising \u2192 flexible labor demand."
+        },
+        {
+          "series_key": "self_employed",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.12,
+          "polarity": 1.0,
+          "rationale": "Self-employed rising \u2192 independent worker supply/activity."
+        },
+        {
+          "series_key": "angi_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": 1.0,
+          "rationale": "Angi rising \u2192 local home-services task demand."
+        },
+        {
+          "series_key": "flexible_talent_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.1,
+          "polarity": 1.0,
+          "rationale": "RGP+RHI contract talent rising \u2192 enterprise flex demand."
+        },
+        {
+          "series_key": "au_task_marketplace_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.08,
+          "polarity": 1.0,
+          "rationale": "AU marketplace stack rising \u2192 intl task/freelance activity."
+        }
+      ]
+    },
+    {
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "score_id": "glp1_obesity_therapeutics_backdrop",
+      "label": "GLP-1 obesity therapeutics backdrop",
+      "pack": "glp1_obesity_therapeutics",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 25.0,
+        "exclude_incomplete_month": true,
+        "history_smooth_months": 3,
+        "note": "LLY cardiometabolic + NVO + trials + wiki basket; soft FAERS (utilization, not 'good'); Innovent China."
+      },
+      "components": [
+        {
+          "series_key": "lly_cardiometabolic",
+          "metric": "yoy_pct",
+          "weight": 0.28,
+          "polarity": 1.0,
+          "rationale": "Lilly cardiometabolic rising \u2192 tirzepatide franchise."
+        },
+        {
+          "series_key": "nvo_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.22,
+          "polarity": 1.0,
+          "rationale": "Novo total rising \u2192 semaglutide commercial scale."
+        },
+        {
+          "series_key": "ct_obesity_incretin_trials",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.15,
+          "polarity": 1.0,
+          "rationale": "More obesity/incretin trials \u2192 pipeline competition/innovation."
+        },
+        {
+          "series_key": "wiki_glp1_basket",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.12,
+          "polarity": 1.0,
+          "rationale": "Wiki attention rising \u2192 cultural demand."
+        },
+        {
+          "series_key": "innovent_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.1,
+          "polarity": 1.0,
+          "rationale": "Innovent rising \u2192 China commercial GLP competition."
+        },
+        {
+          "series_key": "faers_glp1_aes",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.08,
+          "polarity": 1.0,
+          "rationale": "FAERS rising with utilization (biased); treated as activity proxy."
+        },
+        {
+          "series_key": "incretin_duopoly_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.05,
+          "polarity": 1.0,
+          "rationale": "LLY+NVO stack \u2014 broad commercial envelope."
+        }
+      ]
+    },
+    {
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "score_id": "bioprocessing_backdrop",
+      "label": "Bioprocessing backdrop",
+      "pack": "bioprocessing",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 20.0,
+        "exclude_incomplete_month": true,
+        "history_smooth_months": 3,
+        "note": "Consumables recovery + pharma end-market + CGT/biologics trials + wiki."
+      },
+      "components": [
+        {
+          "series_key": "avtr_proprietary_consumables",
+          "metric": "yoy_pct",
+          "weight": 0.18,
+          "polarity": 1.0,
+          "rationale": "AVTR proprietary consumables rising \u2192 materials pull-through."
+        },
+        {
+          "series_key": "dhr_recurring",
+          "metric": "yoy_pct",
+          "weight": 0.18,
+          "polarity": 1.0,
+          "rationale": "DHR Recurring rising \u2192 Cytiva/Pall-like consumables."
+        },
+        {
+          "series_key": "rgen_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.14,
+          "polarity": 1.0,
+          "rationale": "Repligen pure-play rising \u2192 filtration/chromatography demand."
+        },
+        {
+          "series_key": "tmo_consumables",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": 1.0,
+          "rationale": "TMO Consumables rising \u2192 broad LS consumables."
+        },
+        {
+          "series_key": "dim_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.1,
+          "polarity": 1.0,
+          "rationale": "Sartorius Stedim rising \u2192 single-use equipment/consumables."
+        },
+        {
+          "series_key": "pharma_industrial_production",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.12,
+          "polarity": 1.0,
+          "rationale": "Pharma IP rising \u2192 end-market batch intensity."
+        },
+        {
+          "series_key": "ct_cgt_manufacturing_trials",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.08,
+          "polarity": 1.0,
+          "rationale": "More CGT mfg-adjacent trials \u2192 closed-system demand."
+        },
+        {
+          "series_key": "wiki_bioprocess_basket",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.08,
+          "polarity": 1.0,
+          "rationale": "Wiki attention rising \u2192 industry interest."
+        }
+      ]
+    },
+    {
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "pack": "ai_drug_discovery",
+      "score_id": "ai_drug_discovery_backdrop",
+      "history_smooth_months": 3,
+      "components": [
+        {
+          "series_key": "sdgr_hosted_software",
+          "metric": "yoy_pct",
+          "weight": 0.18,
+          "polarity": 1,
+          "yoy_clip_pct": 40
+        },
+        {
+          "series_key": "twst_antibody_discovery",
+          "metric": "yoy_pct",
+          "weight": 0.18,
+          "polarity": 1,
+          "yoy_clip_pct": 40
+        },
+        {
+          "series_key": "rxrx_license_service",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": 1,
+          "yoy_clip_pct": 50
+        },
+        {
+          "series_key": "abcl_research_fees",
+          "metric": "yoy_pct",
+          "weight": 0.1,
+          "polarity": 1,
+          "yoy_clip_pct": 50
+        },
+        {
+          "series_key": "ct_ai_drug_phase23_trials",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.18,
+          "polarity": 1,
+          "yoy_clip_pct": 40
+        },
+        {
+          "series_key": "wiki_ai_drug_basket",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.1,
+          "polarity": 1,
+          "yoy_clip_pct": 40
+        },
+        {
+          "series_key": "fed_funds_rate",
+          "metric": "yoy_pct",
+          "weight": 0.14,
+          "polarity": -1,
+          "yoy_clip_pct": 25
+        }
+      ]
+    },
+    {
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "pack": "retro_y2k_fashion",
+      "score_id": "retro_y2k_fashion_backdrop",
+      "history_smooth_months": 3,
+      "components": [
+        {
+          "series_key": "anf_abercrombie",
+          "metric": "yoy_pct",
+          "weight": 0.16,
+          "polarity": 1,
+          "yoy_clip_pct": 25
+        },
+        {
+          "series_key": "anf_hollister",
+          "metric": "yoy_pct",
+          "weight": 0.14,
+          "polarity": 1,
+          "yoy_clip_pct": 25
+        },
+        {
+          "series_key": "aeo_american_eagle",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": 1,
+          "yoy_clip_pct": 20
+        },
+        {
+          "series_key": "urbn_nuuly",
+          "metric": "yoy_pct",
+          "weight": 0.14,
+          "polarity": 1,
+          "yoy_clip_pct": 40
+        },
+        {
+          "series_key": "tpr_coach",
+          "metric": "yoy_pct",
+          "weight": 0.14,
+          "polarity": 1,
+          "yoy_clip_pct": 20
+        },
+        {
+          "series_key": "deck_ugg",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": 1,
+          "yoy_clip_pct": 25
+        },
+        {
+          "series_key": "clothing_retail_sales",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.1,
+          "polarity": 1,
+          "yoy_clip_pct": 10
+        },
+        {
+          "series_key": "textile_apparel_ppi",
+          "metric": "yoy_pct",
+          "weight": 0.08,
+          "polarity": -1,
+          "yoy_clip_pct": 10
+        }
+      ]
+    },
+    {
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "pack": "elder_care",
+      "score_id": "elder_care_backdrop",
+      "history_smooth_months": 3,
+      "components": [
+        {
+          "series_key": "bkd_resident_service",
+          "metric": "yoy_pct",
+          "weight": 0.14,
+          "polarity": 1,
+          "yoy_clip_pct": 15
+        },
+        {
+          "series_key": "ensg_skilled_services",
+          "metric": "yoy_pct",
+          "weight": 0.18,
+          "polarity": 1,
+          "yoy_clip_pct": 20
+        },
+        {
+          "series_key": "snda_resident_service",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": 1,
+          "yoy_clip_pct": 25
+        },
+        {
+          "series_key": "pacs_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.1,
+          "polarity": 1,
+          "yoy_clip_pct": 30
+        },
+        {
+          "series_key": "snf_ppi",
+          "metric": "yoy_pct",
+          "weight": 0.16,
+          "polarity": 1,
+          "yoy_clip_pct": 10
+        },
+        {
+          "series_key": "nursing_care_employment",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": 1,
+          "yoy_clip_pct": 10
+        },
+        {
+          "series_key": "nursing_care_eci",
+          "metric": "yoy_pct",
+          "weight": 0.18,
+          "polarity": -1,
+          "yoy_clip_pct": 10
+        }
+      ]
+    },
+    {
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "pack": "trump_ecosystem",
+      "score_id": "trump_ecosystem_backdrop",
+      "history_smooth_months": 3,
+      "components": [
+        {
+          "series_key": "defillama_usd1_mcap",
+          "metric": "yoy_pct",
+          "weight": 0.22,
+          "polarity": 1,
+          "yoy_clip_pct": 60
+        },
+        {
+          "series_key": "btc_price_usd",
+          "metric": "yoy_pct",
+          "weight": 0.18,
+          "polarity": 1,
+          "yoy_clip_pct": 60
+        },
+        {
+          "series_key": "umac_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.18,
+          "polarity": 1,
+          "yoy_clip_pct": 80
+        },
+        {
+          "series_key": "usaspending_dod_uas_awards",
+          "metric": "yoy_pct",
+          "weight": 0.18,
+          "polarity": 1,
+          "yoy_clip_pct": 50
+        },
+        {
+          "series_key": "us_defense_spending",
+          "metric": "yoy_pct",
+          "weight": 0.1,
+          "polarity": 1,
+          "yoy_clip_pct": 10
+        },
+        {
+          "series_key": "wiki_trump_ecosystem_basket",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.14,
+          "polarity": 1,
+          "yoy_clip_pct": 60
+        }
+      ]
+    },
+    {
+      "score_id": "nvidia_gpu_complex_backdrop",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "pack": "nvidia_gpu_complex",
+      "components": [
+        {
+          "series_key": "nvda_data_center",
+          "metric": "yoy_pct",
+          "weight": 0.25,
+          "polarity": 1,
+          "yoy_clip_pct": 40
+        },
+        {
+          "series_key": "nvidia_rack_ecosystem_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.2,
+          "polarity": 1,
+          "yoy_clip_pct": 30
+        },
+        {
+          "series_key": "hyperscaler_capex",
+          "source_pack": "optical_fiber",
+          "metric": "yoy_pct",
+          "weight": 0.15,
+          "polarity": 1,
+          "yoy_clip_pct": 30
+        },
+        {
+          "series_key": "taiwan_semiconductor_exports",
+          "source_pack": "memory_cxl",
+          "metric": "yoy_pct",
+          "weight": 0.15,
+          "polarity": 1,
+          "yoy_clip_pct": 25
+        },
+        {
+          "series_key": "us_info_processing_investment",
+          "metric": "yoy_pct",
+          "weight": 0.15,
+          "polarity": 1,
+          "yoy_clip_pct": 20
+        },
+        {
+          "series_key": "smci_gross_margin_pct",
+          "metric": "yoy_pct",
+          "weight": 0.1,
+          "polarity": 1,
+          "yoy_clip_pct": 20
+        }
+      ]
     }
   ],
   "scores": [

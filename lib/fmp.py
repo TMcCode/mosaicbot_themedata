@@ -464,6 +464,8 @@ def fetch_revenue_by_symbol(
                 "GBP",
                 "AUD",
                 "SEK",
+                "DKK",
+                "HKD",
                 "INR",
                 "MXN",
                 "BRL",
@@ -540,10 +542,15 @@ def _pick_segment_value(
         # Prefer alias ⊆ key (e.g. "Consumable" → "Consumable And Other Products").
         # Avoid key ⊆ alias for short keys ("Product" ⊆ "... Other Products").
         # Avoid "China" ⊆ "Taiwan, Province of China" (KLAC geo labels).
+        # Avoid "Other {alias}" (LLY "Other cardiometabolic health" ≠ rollup).
         for k in keys:
             kl = str(k).lower()
             if al in kl:
                 if al == "china" and "taiwan" in kl:
+                    continue
+                if kl.startswith("other ") and kl[len("other ") :].strip() == al:
+                    continue
+                if kl.startswith("other_") and kl[len("other_") :].strip() == al:
                     continue
                 v = data.get(k)
                 if v is not None and v != "":

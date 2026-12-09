@@ -48,6 +48,10 @@ def apply_derived_sums(
             # Match FMP multi-ticker stacks: require_all drops thin panels so
             # lag YoY does not compare a 1-of-N print to a full-panel prior year.
             require_all = bool(meta.get("require_all", False))
+            # Forum brand stacks omit quiet weeks (no post) rather than print 0 —
+            # treat those absences as zero so Total/YoY keep full history instead
+            # of marking almost every week incomplete.
+            absent_as_zero = bool(meta.get("absent_as_zero", False))
             dates_sorted = sorted(by_date)
             pts: list[dict] = []
             for d in dates_sorted:
@@ -62,7 +66,7 @@ def apply_derived_sums(
                 }
                 # Any thin panel (vendor gap or earnings lag) — keep on charts,
                 # but YoY / theme scores ignore via incomplete (not tip-only).
-                if 0 < n_hit < n_expected:
+                if not absent_as_zero and 0 < n_hit < n_expected:
                     row["incomplete"] = True
                 pts.append(row)
             if not pts:

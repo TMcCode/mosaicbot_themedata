@@ -22413,6 +22413,1789 @@
           "chart_type": "bar"
         }
       ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "recipes": [
+        {
+          "series_key": "has_wizards",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Wizards of the Coast (Magic / D&D) is the cleanest listed TCG + RPG annuity inside Hasbro."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Tabletop pure-play revenue",
+          "series_keys": [
+            "gaw_revenue",
+            "asmodee_revenue"
+          ],
+          "sum_series_key": "tabletop_pureplay_revenue",
+          "section": "primary",
+          "why_it_matters": "Games Workshop + Asmodee \u2014 specialist tabletop OEMs (half-year aligned; GAW semi-annual, Asmodee quarters summed)."
+        },
+        {
+          "series_key": "hobby_toy_store_sales",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "US hobby, toy & game store sales \u2014 specialty retail channel for FLGS and mass games."
+        },
+        {
+          "series_key": "hs9504_games_import_value",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "HS 9504.90 board/parlor-game imports lead retail inventory 2\u20133 months \u2014 upstream restocking vs Trad Toys HS 9503."
+        },
+        {
+          "series_key": "toys_cpi",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Toys & games CPI \u2014 whether premium tabletop IPs keep pricing power without demand destruction."
+        },
+        {
+          "series_key": "paperboard_boxes_ppi",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Folding paperboard box PPI \u2014 box/cardstock COGS pressure for physical publishers."
+        },
+        {
+          "series_key": "bgg_hobby_own_sum",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "BGG ownership of a hobby/strategy basket tracks collector penetration beyond mass-market family titles."
+        },
+        {
+          "series_key": "bgg_hobby_hot_count",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Hobby titles on the BGG hot list flag discovery heat that often precedes print runs and FLGS restocks."
+        },
+        {
+          "series_key": "wiki_board_game_basket",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Wikipedia interest across MTG / D&D / Warhammer / Catan / Lorcana / SW Unlimited \u2014 cultural attention for tabletop IP."
+        },
+        {
+          "series_key": "wiki_mtg_pageviews",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Magic: The Gathering pageviews track set-cycle hype and Universes Beyond crossover attention."
+        },
+        {
+          "series_key": "wiki_lorcana_pageviews",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Disney Lorcana interest \u2014 competitive TCG share-of-voice pressure on Magic."
+        },
+        {
+          "series_key": "wiki_warhammer_pageviews",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Warhammer 40k interest is a leading read on Games Workshop community engagement."
+        },
+        {
+          "series_key": "kickstarter_tabletop_new_share",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Share of newest Kickstarter launches that look tabletop \u2014 crowdfunding mix when Discover $ pledged is blocked."
+        },
+        {
+          "series_key": "bushiroad_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Bushiroad revenue proxies Japan TCG / Cardfight!! economics."
+        },
+        {
+          "series_key": "bcg_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Earnings-call hits on Magic / Warhammer / TCG / hobby stores track narrative intensity ahead of comps."
+        },
+        {
+          "series_key": "bcg_kickstarter_tabletop_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "display_name": "Forum Kickstarter / crowdfunding talk",
+          "why_it_matters": "Crowdfunding talk share flags mid-tier publisher demand and backer fatigue risk."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum named tabletop brands",
+          "series_keys": [
+            "bcg_magic_mentions",
+            "bcg_warhammer_mentions",
+            "bcg_asmodee_mentions",
+            "bcg_hasbro_games_mentions"
+          ],
+          "sum_series_key": "bcg_named_brand_mentions",
+          "section": "primary",
+          "why_it_matters": "Named Magic / Warhammer / Asmodee / Hasbro games chatter separates franchise attention."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum community volume",
+          "series_keys": [
+            "bcg_boardgames_posts",
+            "bcg_magictcg_posts",
+            "bcg_warhammer40k_posts"
+          ],
+          "section": "primary",
+          "why_it_matters": "Community volume across boardgames / Magic / Warhammer is the umbrella practitioner traffic backdrop."
+        },
+        {
+          "series_key": "bcg_brand_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "display_name": "Forum tabletop-brand sentiment",
+          "why_it_matters": "Lexicon sentiment on brand-hit posts \u2014 tone beside mention volume."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "HAS",
+      "recipes": [
+        {
+          "series_key": "has_wizards",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "has_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "GAW.LSE",
+      "recipes": [
+        {
+          "series_key": "gaw_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "ASMDEE-B.ST",
+      "recipes": [
+        {
+          "series_key": "asmodee_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "1792.HK",
+      "recipes": [
+        {
+          "series_key": "cmon_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "7803.T",
+      "recipes": [
+        {
+          "series_key": "bushiroad_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "7832.T",
+      "recipes": [
+        {
+          "series_key": "bandai_namco_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "MAT",
+      "recipes": [
+        {
+          "series_key": "mattel_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "recipes": [
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Digital freelance platform revenue",
+          "series_keys": [
+            "upwk_revenue",
+            "fvrr_revenue"
+          ],
+          "sum_series_key": "freelance_platform_revenue",
+          "section": "primary",
+          "why_it_matters": "Upwork + Fiverr are the cleanest listed digital freelance marketplaces \u2014 take-rate platforms, not staffing agencies."
+        },
+        {
+          "series_key": "upwk_marketplace",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Upwork Marketplace segment strips Enterprise noise \u2014 core matching / take-rate health."
+        },
+        {
+          "series_key": "temp_help_employment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "US temporary-help employment is the official flexible-labor demand print closest to gig staffing."
+        },
+        {
+          "series_key": "self_employed",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Unincorporated self-employment tracks independent-worker supply available to marketplaces."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Flexible / contract talent revenue",
+          "series_keys": [
+            "rgp_on_demand_talent",
+            "rhi_contract_talent"
+          ],
+          "sum_series_key": "flexible_talent_revenue",
+          "section": "primary",
+          "why_it_matters": "RGP On-Demand + Robert Half Contract Talent \u2014 enterprise flexible staffing envelope around the platforms."
+        },
+        {
+          "series_key": "angi_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Angi connects homeowners with local contractors \u2014 US home-services task matching outside pure digital gigs."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "AU task & freelance marketplace revenue",
+          "series_keys": [
+            "airtasker_revenue",
+            "hipages_revenue",
+            "freelancer_au_revenue"
+          ],
+          "sum_series_key": "au_task_marketplace_revenue",
+          "section": "primary",
+          "why_it_matters": "Airtasker / Hipages / Freelancer \u2014 half-year aligned AU listings spanning local tasks and global crowdsourcing."
+        },
+        {
+          "series_key": "wiki_freelance_basket",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Wikipedia interest across Upwork / Fiverr / TaskRabbit / Freelancer / Angi / Airtasker \u2014 cultural attention."
+        },
+        {
+          "series_key": "jolts_openings",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "JOLTS openings \u2014 broad hiring-demand backdrop; soft labor markets usually cut discretionary freelance and renovation spend."
+        },
+        {
+          "series_key": "wiki_upwork_pageviews",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Wikipedia Upwork interest tracks cultural attention on the largest professional freelance marketplace."
+        },
+        {
+          "series_key": "wiki_fiverr_pageviews",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Wikipedia Fiverr interest \u2014 fixed-price digital gig attention beside Upwork."
+        },
+        {
+          "series_key": "wiki_taskrabbit_pageviews",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "TaskRabbit pageviews proxy local on-demand task interest even though the company is private (IKEA)."
+        },
+        {
+          "series_key": "unrate",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Unemployment rate \u2014 labor slack backdrop for discretionary freelance / renovation demand."
+        },
+        {
+          "series_key": "ftm_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Earnings-call hits on freelance / marketplace / gig / AI track narrative intensity."
+        },
+        {
+          "series_key": "ftm_ai_freelance_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "display_name": "Forum AI freelance talk",
+          "why_it_matters": "AI-replacing-freelancers chatter is the key disruption narrative for this theme \u2014 keep separate from brand volume."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum named marketplace brands",
+          "series_keys": [
+            "ftm_upwork_mentions",
+            "ftm_fiverr_mentions",
+            "ftm_taskrabbit_mentions",
+            "ftm_angi_mentions",
+            "ftm_airtasker_mentions",
+            "ftm_freelancer_mentions"
+          ],
+          "sum_series_key": "ftm_named_brand_mentions",
+          "section": "primary",
+          "why_it_matters": "Named Upwork / Fiverr / TaskRabbit / Angi chatter separates platform attention."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum community volume",
+          "series_keys": [
+            "ftm_upwork_posts",
+            "ftm_fiverr_posts",
+            "ftm_freelance_posts",
+            "ftm_taskrabbit_posts"
+          ],
+          "section": "primary",
+          "why_it_matters": "Community volume across Upwork / Fiverr / freelance / TaskRabbit is the practitioner traffic backdrop."
+        },
+        {
+          "series_key": "ftm_brand_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "display_name": "Forum marketplace-brand sentiment",
+          "why_it_matters": "Lexicon sentiment on brand-hit posts \u2014 tone beside volume."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "UPWK",
+      "recipes": [
+        {
+          "series_key": "upwk_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "upwk_marketplace",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "FVRR",
+      "recipes": [
+        {
+          "series_key": "fvrr_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "ANGI",
+      "recipes": [
+        {
+          "series_key": "angi_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "ART.AU",
+      "recipes": [
+        {
+          "series_key": "airtasker_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "HPG.AU",
+      "recipes": [
+        {
+          "series_key": "hipages_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "FLN.AU",
+      "recipes": [
+        {
+          "series_key": "freelancer_au_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "NRDY",
+      "recipes": [
+        {
+          "series_key": "nrdy_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "RGP",
+      "recipes": [
+        {
+          "series_key": "rgp_on_demand_talent",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "rgp_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "RHI",
+      "recipes": [
+        {
+          "series_key": "rhi_contract_talent",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "rhi_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "recipes": [
+        {
+          "series_key": "lly_cardiometabolic",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Lilly Cardiometabolic Health is the cleanest listed print tilted to Mounjaro/Zepbound/Trulicity (FMP brand splits sparse)."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Incretin duopoly revenue",
+          "series_keys": [
+            "lly_revenue",
+            "nvo_revenue"
+          ],
+          "sum_series_key": "incretin_duopoly_revenue",
+          "section": "primary",
+          "why_it_matters": "Lilly + Novo totals \u2014 commercial scale of the two GLP-1 / obesity incumbents (conglomerate, not pure obesity)."
+        },
+        {
+          "series_key": "ct_obesity_incretin_trials",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "New ClinicalTrials.gov obesity+incretin postings track pipeline competition (oral, dual/triple, amylin)."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Obesity trials: oral vs injectable",
+          "series_keys": [
+            "ct_obesity_oral_trials",
+            "ct_obesity_injectable_trials"
+          ],
+          "section": "primary",
+          "why_it_matters": "Oral small-molecule vs injectable/SC incretin-amylin first-posts \u2014 modality mix in the pipeline (queries overlap; not a clean partition)."
+        },
+        {
+          "series_key": "faers_glp1_aes",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "FAERS GLP-1 AE reports \u2014 tolerability / utilization pulse (awareness bias; not efficacy)."
+        },
+        {
+          "series_key": "innovent_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Innovent (mazdutide China) \u2014 geographic competition vs the US/EU duopoly."
+        },
+        {
+          "series_key": "zeal_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Zealand (petrelintide / amylin) \u2014 DKK revenue; lumpy license/collab prints, not steady product sales."
+        },
+        {
+          "series_key": "wiki_glp1_basket",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Wikipedia interest across Ozempic/Wegovy/Mounjaro/Zepbound/semaglutide \u2014 cultural demand attention."
+        },
+        {
+          "series_key": "rx_drugs_cpi",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Medical-care CPI \u2014 affordability / coverage pressure backdrop."
+        },
+        {
+          "series_key": "glp_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Earnings-call GLP-1/obesity/coverage/oral hits \u2014 narrative intensity."
+        },
+        {
+          "series_key": "glp_compounding_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "display_name": "Forum compounding / shortage talk",
+          "why_it_matters": "Compounded semaglutide/tirzepatide and shortage talk \u2014 access/competition risk beside branded scripts."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum named GLP-1 brands",
+          "series_keys": [
+            "glp_ozempic_mentions",
+            "glp_wegovy_mentions",
+            "glp_mounjaro_mentions",
+            "glp_zepbound_mentions"
+          ],
+          "sum_series_key": "glp_named_brand_mentions",
+          "section": "primary",
+          "why_it_matters": "Named Ozempic/Wegovy/Mounjaro/Zepbound chatter separates brand attention."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum community volume",
+          "series_keys": [
+            "glp_ozempic_posts",
+            "glp_mounjaro_posts",
+            "glp_wegovy_posts",
+            "glp_glp1_posts"
+          ],
+          "section": "primary",
+          "why_it_matters": "Patient-community volume across Ozempic/Mounjaro/Wegovy/GLP1."
+        },
+        {
+          "series_key": "glp_brand_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "display_name": "Forum GLP-1 brand sentiment",
+          "why_it_matters": "Lexicon sentiment on brand-hit posts \u2014 tolerability tone."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "LLY",
+      "recipes": [
+        {
+          "series_key": "lly_cardiometabolic",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "lly_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "NVO",
+      "recipes": [
+        {
+          "series_key": "nvo_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "1801.HK",
+      "recipes": [
+        {
+          "series_key": "innovent_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "AMGN",
+      "recipes": [
+        {
+          "series_key": "amgn_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "AZN",
+      "recipes": [
+        {
+          "series_key": "azn_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "PFE",
+      "recipes": [
+        {
+          "series_key": "pfe_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "VKTX",
+      "recipes": [
+        {
+          "series_key": "vktx_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "GPCR",
+      "recipes": [
+        {
+          "series_key": "gpcr_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "ALT",
+      "recipes": [
+        {
+          "series_key": "alt_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "ZEAL.CO",
+      "recipes": [
+        {
+          "series_key": "zeal_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "recipes": [
+        {
+          "series_key": "avtr_proprietary_consumables",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Avantor proprietary materials \u2014 cleanest consumables print into biopharma plants/labs."
+        },
+        {
+          "series_key": "dhr_recurring",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Danaher Recurring \u2014 durable consumables proxy (Cytiva/Pall adjacency); Life Sciences segment ended 2017."
+        },
+        {
+          "series_key": "tmo_consumables",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Thermo Consumables \u2014 broad life-science consumables recovery pulse."
+        },
+        {
+          "series_key": "rgen_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Repligen \u2014 pure-play filtration/chromatography/fluid handling."
+        },
+        {
+          "series_key": "dim_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Sartorius Stedim \u2014 single-use bioprocess pure-ish EU name."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Bioprocess-tilted revenue",
+          "series_keys": [
+            "rgen_revenue",
+            "dim_revenue",
+            "glw_life_sciences"
+          ],
+          "sum_series_key": "bioprocess_tilted_revenue",
+          "section": "primary",
+          "why_it_matters": "RGEN + Sartorius Stedim + Corning Life Sciences \u2014 tilted envelope (not full TMO/DHR)."
+        },
+        {
+          "series_key": "pharma_industrial_production",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "US pharma industrial production \u2014 end-market output driving consumables pull-through."
+        },
+        {
+          "series_key": "pharma_shipments",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "US pharma manufacturers\u2019 shipments \u2014 utilization/demand proxy (no NAICS-3254 capacity util on FRED)."
+        },
+        {
+          "series_key": "ct_biologics_manufacturing_trials",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "New biologics/mAb manufacturing-adjacent trial postings \u2014 pipeline demand for tools."
+        },
+        {
+          "series_key": "ct_cgt_manufacturing_trials",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "CGT / viral-vector manufacturing-adjacent trials \u2014 closed-system and biopreservation demand."
+        },
+        {
+          "series_key": "wiki_bioprocess_basket",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Wikipedia interest across single-use, chromatography, TFF, Repligen, Sartorius."
+        },
+        {
+          "series_key": "bp_transcript_keywords",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Earnings-call single-use / consumables / backlog / BIOSECURE hits \u2014 narrative intensity."
+        },
+        {
+          "series_key": "bp_single_use_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "display_name": "Forum single-use / CDMO talk",
+          "why_it_matters": "r/biotech + r/labrats single-use, resin, util, BIOSECURE chatter."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum named bioprocess vendors",
+          "series_keys": [
+            "bp_repligen_mentions",
+            "bp_sartorius_mentions",
+            "bp_cytiva_mentions",
+            "bp_thermo_mentions",
+            "bp_danaher_mentions"
+          ],
+          "sum_series_key": "bp_named_vendor_mentions",
+          "section": "primary",
+          "why_it_matters": "Named vendor chatter separates attention across the tools stack."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Forum community volume",
+          "series_keys": [
+            "bp_biotech_posts",
+            "bp_labrats_posts"
+          ],
+          "section": "primary",
+          "why_it_matters": "r/biotech + r/labrats volume \u2014 industry vs bench chatter."
+        },
+        {
+          "series_key": "bp_vendor_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "display_name": "Forum bioprocess vendor sentiment",
+          "why_it_matters": "Lexicon sentiment on vendor-hit posts."
+        },
+        {
+          "series_key": "glw_life_sciences",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Corning Life Sciences \u2014 vessels / closed-system adjacency; small but on-thesis."
+        },
+        {
+          "series_key": "avtr_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Avantor total revenue \u2014 broad lab/biopharma consumables context vs the proprietary-materials print."
+        },
+        {
+          "series_key": "dhr_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Danaher total revenue \u2014 context for the Recurring consumables proxy."
+        },
+        {
+          "series_key": "pharma_ppi",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Pharma producer prices \u2014 pricing power for bioprocess vendors vs input inflation."
+        },
+        {
+          "series_key": "lonn_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Lonza Group total revenue \u2014 flagship biologics/bioprocessing CDMO demand."
+        },
+        {
+          "series_key": "mrk_de_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Merck KGaA total revenue \u2014 MilliporeSigma bioprocessing consumables context."
+        },
+        {
+          "series_key": "geti_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Getinge total revenue \u2014 bioreactors & sterile transfer equipment context."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "AVTR",
+      "recipes": [
+        {
+          "series_key": "avtr_proprietary_consumables",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "avtr_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "DHR",
+      "recipes": [
+        {
+          "series_key": "dhr_recurring",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "dhr_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "TMO",
+      "recipes": [
+        {
+          "series_key": "tmo_consumables",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
+        {
+          "series_key": "tmo_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "RGEN",
+      "recipes": [
+        {
+          "series_key": "rgen_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "GLW",
+      "recipes": [
+        {
+          "series_key": "glw_life_sciences",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "DIM.PA",
+      "recipes": [
+        {
+          "series_key": "dim_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "LONN.SW",
+      "recipes": [
+        {
+          "series_key": "lonn_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "MRK.DE",
+      "recipes": [
+        {
+          "series_key": "mrk_de_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "GETI-B.ST",
+      "recipes": [
+        {
+          "series_key": "geti_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "recipes": [
+        {
+          "series_key": "sdgr_hosted_software",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Schr\u00f6dinger Hosted Software \u2014 cleanest SaaS / Bunsen cloud adoption print."
+        },
+        {
+          "series_key": "twst_antibody_discovery",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Twist Antibody Discovery \u2014 wet-dry loop synthetic DNA & screening demand from AI biopharma."
+        },
+        {
+          "series_key": "rxrx_license_service",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Recursion License & Service \u2014 pharma co-development monetization."
+        },
+        {
+          "series_key": "abcl_research_fees",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "AbCellera Research Fees \u2014 partner-funded antibody discovery activity."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "sdgr_software_revenue",
+            "twst_antibody_discovery",
+            "rxrx_license_service",
+            "abcl_research_fees"
+          ],
+          "sum_series_key": "ai_discovery_platform_revenue",
+          "display_name": "AI Discovery Platform Revenue",
+          "section": "primary",
+          "why_it_matters": "Combined quarterly revenue across pure-play computational software, wet-dry DNA/antibody, and partner fees."
+        },
+        {
+          "series_key": "ct_ai_drug_phase23_trials",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Phase II/III AI drug trials \u2014 direct test of the bear case on human clinical translation."
+        },
+        {
+          "series_key": "ct_ai_drug_trials",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Total new AI/ML drug clinical trials posted monthly."
+        },
+        {
+          "series_key": "pubmed_ai_drug_discovery",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "PubMed generative protein design & AI drug discovery papers \u2014 scientific velocity & open-source pace."
+        },
+        {
+          "series_key": "nih_ai_drug_grants",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "NIH RePORTER grant awards for AI drug discovery \u2014 non-dilutive research funding."
+        },
+        {
+          "series_key": "twst_ngs_tools",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Twist NGS Tools \u2014 adjacent sequencing/biofoundry consumables demand."
+        },
+        {
+          "series_key": "fed_funds_rate",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Fed Funds rate \u2014 cost of capital for cash-burning AI biotech platforms."
+        },
+        {
+          "series_key": "wiki_ai_drug_basket",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Wikipedia pageviews basket (AlphaFold, Schr\u00f6dinger, Recursion, Protein design)."
+        },
+        {
+          "series_key": "ai_drug_transcript_keywords",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Earnings call mentions of AI drug discovery, generative biology, Bunsen, and biofoundries."
+        },
+        {
+          "series_key": "aidd_genbio_mentions",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Practitioner discussion of generative biology, protein design, and molecular docking."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "aidd_alphafold_mentions",
+            "aidd_schrodinger_mentions",
+            "aidd_recursion_mentions",
+            "aidd_insilico_mentions",
+            "aidd_twist_mentions",
+            "aidd_absci_abcellera_mentions"
+          ],
+          "sum_series_key": "aidd_named_platform_mentions",
+          "display_name": "Forum Named AI Drug Platforms",
+          "section": "primary",
+          "why_it_matters": "Weekly mentions of AlphaFold/ESMFold, Schr\u00f6dinger/Bunsen, Recursion, Insilico, Twist, and Absci/AbCellera."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "aidd_bioinformatics_posts",
+            "aidd_compchem_posts",
+            "aidd_biotech_posts"
+          ],
+          "display_name": "Forum Community Volume",
+          "section": "primary",
+          "why_it_matters": "Weekly post volume across r/bioinformatics, r/computationalchemistry, and r/biotech."
+        },
+        {
+          "series_key": "aidd_platform_sentiment",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Combined practitioner sentiment on named AI drug discovery platforms."
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "recipes": [
+        {
+          "series_key": "anf_abercrombie",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Abercrombie brand revenue \u2014 flagship '90s/Y2K mall revival bellwether."
+        },
+        {
+          "series_key": "anf_hollister",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Hollister brand revenue \u2014 Gen Z low-rise denim & Y2K tops demand."
+        },
+        {
+          "series_key": "aeo_american_eagle",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "American Eagle Brand \u2014 baggy & low-rise denim cycle health."
+        },
+        {
+          "series_key": "urbn_nuuly",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "URBN Nuuly \u2014 circular fashion rental subscription scaling."
+        },
+        {
+          "series_key": "tpr_coach",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Coach Segment \u2014 archival Tabby/Kisslock bag waitlists and AUR power."
+        },
+        {
+          "series_key": "deck_ugg",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Deckers UGG \u2014 Y2K Classic Mini footwear revival (isolated from Hoka)."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "anf_abercrombie",
+            "anf_hollister",
+            "aeo_american_eagle",
+            "tpr_coach",
+            "deck_ugg",
+            "urbn_nuuly"
+          ],
+          "sum_series_key": "retro_revival_revenue",
+          "display_name": "Retro & Y2K Brand Revenue",
+          "section": "primary",
+          "why_it_matters": "Combined quarterly revenue across core '90s/Y2K revival brand segments."
+        },
+        {
+          "series_key": "clothing_retail_sales",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "US Clothing & Accessory Store retail sales \u2014 baseline discretionary demand."
+        },
+        {
+          "series_key": "apparel_cpi",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "US Apparel CPI \u2014 tests full-price AUR vs. promotional markdown pressure."
+        },
+        {
+          "series_key": "textile_apparel_ppi",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Textile & Apparel PPI \u2014 input/sourcing cost headwind on gross margins."
+        },
+        {
+          "series_key": "gap_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Gap Inc. total revenue \u2014 '90s heritage capsules & Fashiontainment."
+        },
+        {
+          "series_key": "levi_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Levi Strauss revenue \u2014 core 501 & baggy denim demand."
+        },
+        {
+          "series_key": "itx_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Inditex (Zara) revenue \u2014 fast-fashion replication bellwether."
+        },
+        {
+          "series_key": "aeo_aerie",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Aerie Brand \u2014 adjacent lifestyle & OFFLINE growth."
+        },
+        {
+          "series_key": "wiki_retro_fashion_basket",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Wikipedia pageviews basket (2000s/1990s fashion, low-rise, Levi's, UGG, Coach)."
+        },
+        {
+          "series_key": "retro_fashion_transcript_keywords",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Earnings call mentions of low-rise, baggy denim, archive, Nuuly, tariffs, and promos."
+        },
+        {
+          "series_key": "ry2k_silhouette_mentions",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Weekly Reddit talk on low-rise, baggy denim, slip dresses, and Y2K/'90s styles."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "ry2k_levis_mentions",
+            "ry2k_coach_mentions",
+            "ry2k_ugg_mentions",
+            "ry2k_abercrombie_mentions",
+            "ry2k_gap_aeo_mentions",
+            "ry2k_nuuly_urbn_mentions"
+          ],
+          "sum_series_key": "ry2k_named_brand_mentions",
+          "display_name": "Forum Named Retro & Y2K Brands",
+          "section": "primary",
+          "why_it_matters": "Weekly mentions of Levi's, Coach, UGG, Abercrombie/Hollister, Gap/AEO, and Nuuly/URBN."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "ry2k_y2k_posts",
+            "ry2k_90s_posts",
+            "ry2k_ffa_posts"
+          ],
+          "display_name": "Forum Community Volume",
+          "section": "primary",
+          "why_it_matters": "Weekly post volume across r/y2kaesthetic, r/90sFashion, and r/femalefashionadvice."
+        },
+        {
+          "series_key": "ry2k_brand_sentiment",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Consumer sentiment on named Retro/Y2K brands."
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "recipes": [
+        {
+          "series_key": "bkd_resident_service",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Brookdale Resident Fees \u2014 cleanest private-pay assisted living & memory care revenue print."
+        },
+        {
+          "series_key": "ensg_skilled_services",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Ensign Skilled Services \u2014 flagship US SNF roll-up and skilled-mix execution."
+        },
+        {
+          "series_key": "snda_resident_service",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Sonida Resident Fees \u2014 occupancy recovery & turnaround portfolio growth."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "bkd_resident_service",
+            "ensg_skilled_services",
+            "snda_resident_service",
+            "pacs_revenue"
+          ],
+          "sum_series_key": "us_elder_care_revenue",
+          "display_name": "US Elder Care Operator Revenue",
+          "section": "primary",
+          "why_it_matters": "Combined quarterly resident & inpatient revenue across US senior living and SNF operators."
+        },
+        {
+          "series_key": "nursing_care_wages",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "BLS NAICS 623 Hourly Wages \u2014 #1 bear-case margin pressure (40-65% of opex)."
+        },
+        {
+          "series_key": "snf_ppi",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "BLS Nursing Care PPI \u2014 realized pricing power vs. caregiver wage inflation."
+        },
+        {
+          "series_key": "nursing_care_employment",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "BLS NAICS 623 Employment \u2014 tracks direct roster recovery vs. contract agency reliance."
+        },
+        {
+          "series_key": "nursing_care_eci",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "BLS ECI Total Comp (NAICS 623) \u2014 quarterly total compensation incl. benefits/bonuses."
+        },
+        {
+          "series_key": "healthcare_construction",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "US Health Care Construction Spending \u2014 tracks depressed new bed supply pipeline."
+        },
+        {
+          "series_key": "pacs_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "PACS Group \u2014 high-growth US SNF acquisition roll-up."
+        },
+        {
+          "series_key": "exe_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Extendicare (USD) \u2014 Canadian LTC redevelopment & home health continuum."
+        },
+        {
+          "series_key": "sia_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Sienna Senior Living (USD) \u2014 Canadian retirement & LTC occupancy."
+        },
+        {
+          "series_key": "wiki_elder_care_basket",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Wikipedia pageviews basket (Assisted living, Nursing home, Memory care, Brookdale, SNF)."
+        },
+        {
+          "series_key": "elder_care_transcript_keywords",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Earnings call mentions of occupancy, agency/contract labor, skilled mix, Medicaid, and RevPOR."
+        },
+        {
+          "series_key": "ec_staffing_waitlist_mentions",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Weekly Reddit talk on staffing ratios, agency shifts, memory care, and assisted living costs."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "ec_brookdale_mentions",
+            "ec_ensign_mentions",
+            "ec_genesis_mentions",
+            "ec_sunrise_atria_mentions"
+          ],
+          "sum_series_key": "ec_named_operator_mentions",
+          "display_name": "Forum Named Elder Care Operators",
+          "section": "primary",
+          "why_it_matters": "Weekly mentions of Brookdale, Ensign/PACS, Genesis, and Sunrise/Atria."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "ec_nursing_posts",
+            "ec_cna_posts",
+            "ec_agingparents_posts"
+          ],
+          "display_name": "Forum Community Volume",
+          "section": "primary",
+          "why_it_matters": "Weekly post volume across r/nursing, r/cna, and r/agingparents."
+        },
+        {
+          "series_key": "ec_operator_sentiment",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Frontline and family sentiment on named senior living & SNF operators."
+        },
+        {
+          "series_key": "cms_snf_occupancy_pct",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "National US SNF occupancy across ~14.7k CMS-certified facilities (appends monthly)."
+        },
+        {
+          "series_key": "cms_snf_staffing_hprd",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "National SNF total nurse staffing hours per resident day (CMS staffing mandate benchmark)."
+        },
+        {
+          "series_key": "cms_snf_nurse_turnover_pct",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "National SNF nursing staff turnover % \u2014 directly tracks the labor retention watchpoint."
+        },
+        {
+          "series_key": "cms_snf_five_star_avg",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "National average CMS Five-Star overall quality rating."
+        },
+        {
+          "series_key": "nhc_inpatient_services",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "NHC Inpatient Services \u2014 newly broken out in FMP (1Q so far; appends going forward)."
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "recipes": [
+        {
+          "series_key": "defillama_usd1_mcap",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "World Liberty Financial USD1 on-chain circulating supply \u2014 real-time family crypto monetization."
+        },
+        {
+          "series_key": "btc_price_usd",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Bitcoin price \u2014 mark-to-market treasury beta for DJT, ABTC, HUT, and AIFC."
+        },
+        {
+          "series_key": "umac_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Unusual Machines \u2014 tests whether domestic drone/DoD procurement translates into operating revenue."
+        },
+        {
+          "series_key": "djt_revenue",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Trump Media (DJT) \u2014 operating reality vs. political meme valuation."
+        },
+        {
+          "series_key": "usaspending_dod_uas_awards",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "DoD unmanned aerial / drone contract obligations \u2014 America First defense procurement tailwind."
+        },
+        {
+          "series_key": "edgar_trump_dilution_filings",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Monthly SEC S-1/S-3/424B/Form 4 filings \u2014 tracks share dilution and insider/related-party risk."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "djt_revenue",
+            "umac_revenue",
+            "hut_revenue",
+            "psqh_revenue"
+          ],
+          "sum_series_key": "trump_ecosystem_revenue",
+          "display_name": "Trump Ecosystem Operating Revenue",
+          "section": "primary",
+          "why_it_matters": "Combined quarterly operating revenue across DJT, UMAC, Hut 8, and PublicSquare."
+        },
+        {
+          "series_key": "hut_hpc_cloud",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Hut 8 HPC, Colocation & Cloud \u2014 AI/crypto compute infrastructure pivot."
+        },
+        {
+          "series_key": "psqh_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "PublicSquare \u2014 parallel-economy payments & marketplace traction."
+        },
+        {
+          "series_key": "us_defense_spending",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "BEA Federal Defense Spending \u2014 macro defense budget backdrop."
+        },
+        {
+          "series_key": "wiki_trump_ecosystem_basket",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Wikipedia pageviews basket (Truth Social, TMTG, World Liberty Financial, Don Jr., UMAC)."
+        },
+        {
+          "series_key": "trump_grift_transcript_keywords",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Earnings call mentions of Truth Social, Bitcoin, drones, NDAA, warrants, and dilution."
+        },
+        {
+          "series_key": "te_policy_crypto_mentions",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Weekly Reddit talk on strategic Bitcoin reserve, DJI ban, and Trump crypto."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "te_djt_mentions",
+            "te_umac_mentions",
+            "te_wlfi_mentions",
+            "te_hut_abtc_mentions"
+          ],
+          "sum_series_key": "te_named_venture_mentions",
+          "display_name": "Forum Named Trump Ecosystem Ventures",
+          "section": "primary",
+          "why_it_matters": "Weekly mentions of DJT/Truth Social, UMAC/Rotor Riot, WLFI/USD1, and Hut 8/ABTC."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "te_wsb_posts",
+            "te_crypto_posts",
+            "te_fpv_posts"
+          ],
+          "display_name": "Forum Community Volume",
+          "section": "primary",
+          "why_it_matters": "Weekly post volume across r/wallstreetbets, r/CryptoCurrency, and r/FPV."
+        },
+        {
+          "series_key": "te_venture_sentiment",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Retail trader sentiment on named Trump-ecosystem ventures."
+        }
+      ]
     }
   ]
 }

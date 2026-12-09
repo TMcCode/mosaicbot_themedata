@@ -49,13 +49,17 @@ def infer_roll_match(series_ticker: str, market_ticker: str) -> str | None:
 
 
 def resolve_match(meta: dict[str, Any]) -> str | None:
-    """Explicit strike/match wins; else infer from preferred ticker."""
-    strike = meta.get("kalshi_strike")
-    if strike not in (None, ""):
-        return kalshilib._norm_strike(strike)
+    """Explicit ticker match wins; else strike; else infer from preferred ticker.
+
+    Prefer ``kalshi_match`` (e.g. ``COMP-6`` / ``TXGRW-0``) over strike so
+    decimal siblings like ``COMP-6.5`` are not selected via subtitle ``Above 6%``.
+    """
     explicit = str(meta.get("kalshi_match") or "").strip().upper()
     if explicit:
         return explicit
+    strike = meta.get("kalshi_strike")
+    if strike not in (None, ""):
+        return kalshilib._norm_strike(strike)
     series = str(meta.get("kalshi_series") or "").strip()
     ticker = str(meta.get("kalshi_ticker") or "").strip()
     return infer_roll_match(series, ticker)

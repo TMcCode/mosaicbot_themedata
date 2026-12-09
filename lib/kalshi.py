@@ -75,7 +75,9 @@ def candlestick_mid_prob(stick: dict[str, Any]) -> float | None:
     """
     price = stick.get("price") or {}
     close = _dollars(price.get("close_dollars"))
-    if close is not None:
+    vol = _dollars(stick.get("volume_fp") or stick.get("volume"))
+    # Zero close with zero volume is "no trade", not a 0% probability print.
+    if close is not None and not (close == 0.0 and (vol is None or vol == 0.0)):
         return close * 100.0
 
     bid = _dollars(((stick.get("yes_bid") or {}).get("close_dollars")))
@@ -87,7 +89,7 @@ def candlestick_mid_prob(stick: dict[str, Any]) -> float | None:
         return None
 
     prev = _dollars(price.get("previous_dollars"))
-    if prev is not None:
+    if prev is not None and not (prev == 0.0 and (vol is None or vol == 0.0)):
         return prev * 100.0
     return None
 
@@ -134,11 +136,24 @@ def market_matches_strike(market: dict[str, Any], strike: str) -> bool:
         for k in ("yes_sub_title", "no_sub_title", "title", "subtitle")
     ).upper()
     num = want[1:]  # 5.8
-    return bool(num and re.search(rf"(?:ABOVE|OVER|>)\s*{re.escape(num)}\b", blob))
+    # Do not let "Above 6%" match "Above 6.5%" (word-boundary after 6 is true
+    # before the decimal). Require the number not continue as another digit/decimal.
+    return bool(
+        num
+        and re.search(
+            rf"(?:ABOVE|OVER|>)\s*{re.escape(num)}(?!\.?\d)",
+            blob,
+        )
+    )
 
 
 def market_matches_roll(market: dict[str, Any], match: str | None) -> bool:
-    """True if market ticker contains the year-stable ``match`` fragment."""
+    """True if market ticker contains the year-stable ``match`` fragment.
+
+    Substring match, but reject numeric-prefix hits so ``COMP-6`` does not
+    match ``COMP-6.5`` / ``COMP-60``. Fragments like ``TXGRW-0`` still match
+    ``…JANTXGRW-0`` (no hyphen before ``TXGRW``).
+    """
     if not match:
         return True
     want = str(match).strip().upper()
@@ -147,7 +162,16 @@ def market_matches_roll(market: dict[str, Any], match: str | None) -> bool:
     if want.startswith("T") and re.fullmatch(r"T[0-9.]+", want):
         return market_matches_strike(market, want)
     ticker = str(market.get("ticker") or "").upper()
-    return want in ticker
+    start = 0
+    while True:
+        idx = ticker.find(want, start)
+        if idx < 0:
+            return False
+        after = ticker[idx + len(want) : idx + len(want) + 1]
+        if after == "." or after.isdigit():
+            start = idx + 1
+            continue
+        return True
 
 
 def resolve_series_market(
@@ -234,7 +258,19 @@ def fetch_daily_probability(
         by_day[str(p["date"])] = float(p["value"])
     pts = [{"date": d, "value": by_day[d]} for d in sorted(by_day)]
 
+    # Tip: prefer a real last trade. Kalshi often returns last_price_dollars
+    # "0.0000" with empty volume when there is no print — treat that as missing
+    # and fall back to a tight bid/ask mid so the chart tip is not a fake 0.
     last = _dollars(meta.get("last_price_dollars"))
+    vol = _dollars(meta.get("volume_fp") or meta.get("volume"))
+    if last is not None and last == 0.0 and (vol is None or vol == 0.0):
+        last = None
+    if last is None:
+        bid = _dollars(meta.get("yes_bid_dollars"))
+        ask = _dollars(meta.get("yes_ask_dollars"))
+        if bid is not None and ask is not None and ask >= bid:
+            if (ask - bid) <= _MAX_BOOK_SPREAD:
+                last = (bid + ask) / 2.0
     if last is not None:
         today = datetime.now(timezone.utc).date().isoformat()
         if not pts or pts[-1]["date"] < today:

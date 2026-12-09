@@ -29492,6 +29492,3158 @@
       "series_key": null,
       "pack": "downtown_lunch_coffee",
       "note": "Theme membership \u2014 Matsuya Foods"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "wiki_catan_pageviews",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "bgg_hobby_hot_count",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "wiki_mtg_pageviews",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "gaw_revenue",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "bgg_hobby_own_sum",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "cmon_revenue",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "bandai_namco_revenue",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "mattel_revenue",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "asmodee_revenue",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "has_revenue",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "has_wizards",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "bcg_transcript_keywords",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "bushiroad_revenue",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "wiki_warhammer_pageviews",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "wiki_dnd_pageviews",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "wiki_board_game_basket",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "tabletop_pureplay_revenue",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "bcg_asmodee_mentions",
+      "pack": "board_card_games_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "bcg_boardgames_posts",
+      "pack": "board_card_games_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "bcg_named_brand_mentions",
+      "pack": "board_card_games_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "bcg_hasbro_games_mentions",
+      "pack": "board_card_games_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "bcg_warhammer40k_posts",
+      "pack": "board_card_games_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "bcg_brand_sentiment",
+      "pack": "board_card_games_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "bcg_kickstarter_tabletop_mentions",
+      "pack": "board_card_games_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "bcg_magictcg_posts",
+      "pack": "board_card_games_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "bcg_warhammer_mentions",
+      "pack": "board_card_games_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "bcg_magic_mentions",
+      "pack": "board_card_games_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "hobby_toy_store_sales",
+      "pack": "trad_toys",
+      "note": "Reuse trad_toys FRED hobby/toy/game store sales \u2014 specialty retail envelope"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "HAS",
+      "series_key": "has_wizards",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "HAS",
+      "series_key": "has_revenue",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "GAW.LSE",
+      "series_key": "gaw_revenue",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "ASMDEE-B.ST",
+      "series_key": "asmodee_revenue",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "1792.HK",
+      "series_key": "cmon_revenue",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "7803.T",
+      "series_key": "bushiroad_revenue",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "7832.T",
+      "series_key": "bandai_namco_revenue",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "MAT",
+      "series_key": "mattel_revenue",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "membership",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "9766.T",
+      "series_key": null,
+      "pack": "board_card_games",
+      "note": "Theme membership \u2014 Konami (video-game heavy; soft TCG adjacency)"
+    },
+    {
+      "scope": "membership",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "9684.T",
+      "series_key": null,
+      "pack": "board_card_games",
+      "note": "Theme membership \u2014 Square Enix (video-game heavy)"
+    },
+    {
+      "scope": "membership",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": "7867.T",
+      "series_key": null,
+      "pack": "board_card_games",
+      "note": "Theme membership \u2014 TOMY (trad toys overlap)"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "paperboard_boxes_ppi",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "hs9504_games_import_value",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "wiki_lorcana_pageviews",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "wiki_swu_pageviews",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "kickstarter_tabletop_new_share",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "kickstarter_tabletop_new_count",
+      "pack": "board_card_games"
+    },
+    {
+      "scope": "theme",
+      "theme": "Toys & Hobbies '25: Board & Card Games",
+      "theme_slug": "toys-hobbies-25-board-card-games",
+      "ticker": null,
+      "series_key": "toys_cpi",
+      "pack": "trad_toys",
+      "note": "Reuse trad_toys toys CPI \u2014 pricing power vs markdown"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "wiki_taskrabbit_pageviews",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "wiki_upwork_pageviews",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "self_employed",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "upwk_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "rhi_contract_talent",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "rhi_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "wiki_freelance_basket",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "wiki_fiverr_pageviews",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "fvrr_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "jolts_openings",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "wiki_airtasker_pageviews",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "temp_help_employment",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "freelancer_au_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "au_task_marketplace_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "hipages_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "ftm_transcript_keywords",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "freelance_platform_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "rgp_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "rgp_on_demand_talent",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "wiki_freelancer_pageviews",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "angi_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "unrate",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "wiki_angi_pageviews",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "upwk_marketplace",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "nrdy_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "flexible_talent_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "airtasker_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "ftm_fiverr_posts",
+      "pack": "freelance_task_marketplaces_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "ftm_taskrabbit_posts",
+      "pack": "freelance_task_marketplaces_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "ftm_angi_mentions",
+      "pack": "freelance_task_marketplaces_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "ftm_upwork_mentions",
+      "pack": "freelance_task_marketplaces_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "ftm_taskrabbit_mentions",
+      "pack": "freelance_task_marketplaces_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "ftm_ai_freelance_mentions",
+      "pack": "freelance_task_marketplaces_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "ftm_airtasker_mentions",
+      "pack": "freelance_task_marketplaces_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "ftm_freelancer_mentions",
+      "pack": "freelance_task_marketplaces_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "ftm_brand_sentiment",
+      "pack": "freelance_task_marketplaces_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "ftm_named_brand_mentions",
+      "pack": "freelance_task_marketplaces_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "ftm_upwork_posts",
+      "pack": "freelance_task_marketplaces_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "ftm_fiverr_mentions",
+      "pack": "freelance_task_marketplaces_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": null,
+      "series_key": "ftm_freelance_posts",
+      "pack": "freelance_task_marketplaces_forums"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "UPWK",
+      "series_key": "upwk_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "UPWK",
+      "series_key": "upwk_marketplace",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "FVRR",
+      "series_key": "fvrr_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "ANGI",
+      "series_key": "angi_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "ART.AU",
+      "series_key": "airtasker_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "HPG.AU",
+      "series_key": "hipages_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "FLN.AU",
+      "series_key": "freelancer_au_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "NRDY",
+      "series_key": "nrdy_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "RGP",
+      "series_key": "rgp_on_demand_talent",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "RGP",
+      "series_key": "rgp_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "RHI",
+      "series_key": "rhi_contract_talent",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Gig Economy '24: Freelance & Task Marketplaces",
+      "theme_slug": "gig-economy-24-freelance-task-marketplaces",
+      "ticker": "RHI",
+      "series_key": "rhi_revenue",
+      "pack": "freelance_task_marketplaces"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "innovent_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "wiki_semaglutide_pageviews",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "alt_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "ct_obesity_incretin_trials",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "wiki_glp1_basket",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "rx_drugs_cpi",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "wiki_zepbound_pageviews",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "lly_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "gpcr_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "wiki_wegovy_pageviews",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "faers_glp1_aes",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "amgn_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "glp_transcript_keywords",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "wiki_mounjaro_pageviews",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "azn_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "vktx_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "nvo_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "wiki_ozempic_pageviews",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "lly_cardiometabolic",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "incretin_duopoly_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "pfe_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "glp_mounjaro_posts",
+      "pack": "glp1_obesity_therapeutics_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "glp_ozempic_posts",
+      "pack": "glp1_obesity_therapeutics_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "glp_named_brand_mentions",
+      "pack": "glp1_obesity_therapeutics_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "glp_zepbound_mentions",
+      "pack": "glp1_obesity_therapeutics_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "glp_ozempic_mentions",
+      "pack": "glp1_obesity_therapeutics_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "glp_compounding_mentions",
+      "pack": "glp1_obesity_therapeutics_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "glp_glp1_posts",
+      "pack": "glp1_obesity_therapeutics_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "glp_wegovy_mentions",
+      "pack": "glp1_obesity_therapeutics_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "glp_brand_sentiment",
+      "pack": "glp1_obesity_therapeutics_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "glp_mounjaro_mentions",
+      "pack": "glp1_obesity_therapeutics_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "glp_wegovy_posts",
+      "pack": "glp1_obesity_therapeutics_forums"
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "LLY",
+      "series_key": "lly_cardiometabolic",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "LLY",
+      "series_key": "lly_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "NVO",
+      "series_key": "nvo_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "1801.HK",
+      "series_key": "innovent_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "AMGN",
+      "series_key": "amgn_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "AZN",
+      "series_key": "azn_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "PFE",
+      "series_key": "pfe_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "VKTX",
+      "series_key": "vktx_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "GPCR",
+      "series_key": "gpcr_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "ALT",
+      "series_key": "alt_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "membership",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "ROG.SW",
+      "series_key": null,
+      "pack": "glp1_obesity_therapeutics",
+      "note": "Theme membership \u2014 Roche CT-388 / Zealand collab"
+    },
+    {
+      "scope": "membership",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "KLRA",
+      "series_key": null,
+      "pack": "glp1_obesity_therapeutics",
+      "note": "Theme membership \u2014 Kailera obesity pipeline"
+    },
+    {
+      "scope": "membership",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "3933.HK",
+      "series_key": null,
+      "pack": "glp1_obesity_therapeutics",
+      "note": "Theme membership \u2014 United Labs / UBT251"
+    },
+    {
+      "scope": "membership",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "600276.SHG",
+      "series_key": null,
+      "pack": "glp1_obesity_therapeutics",
+      "note": "Theme membership \u2014 Hengrui oral dual agonist"
+    },
+    {
+      "scope": "membership",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "688166.SHG",
+      "series_key": null,
+      "pack": "glp1_obesity_therapeutics",
+      "note": "Theme membership \u2014 BrightGene BGM0504"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "ct_obesity_oral_trials",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "ct_obesity_injectable_trials",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": null,
+      "series_key": "zeal_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "ticker",
+      "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
+      "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "ZEAL.CO",
+      "series_key": "zeal_revenue",
+      "pack": "glp1_obesity_therapeutics"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "bioprocess_tilted_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "wiki_bioprocess_basket",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "wiki_tangential_flow_filtration",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "tmo_consumables",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "wiki_chromatography",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "pharma_industrial_production",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "mrk_de_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "lonn_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "avtr_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "dhr_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "bp_transcript_keywords",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "wiki_single_use_bioreactor",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "wiki_repligen",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "pharma_ppi",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "avtr_proprietary_consumables",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "rgen_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "pharma_shipments",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "glw_life_sciences",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "dhr_recurring",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "tmo_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "ct_cgt_manufacturing_trials",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "dim_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "ct_biologics_manufacturing_trials",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "wiki_sartorius",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "geti_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "bp_single_use_mentions",
+      "pack": "bioprocessing_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "bp_labrats_posts",
+      "pack": "bioprocessing_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "bp_danaher_mentions",
+      "pack": "bioprocessing_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "bp_named_vendor_mentions",
+      "pack": "bioprocessing_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "bp_thermo_mentions",
+      "pack": "bioprocessing_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "bp_biotech_posts",
+      "pack": "bioprocessing_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "bp_sartorius_mentions",
+      "pack": "bioprocessing_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "bp_cytiva_mentions",
+      "pack": "bioprocessing_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "bp_vendor_sentiment",
+      "pack": "bioprocessing_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": null,
+      "series_key": "bp_repligen_mentions",
+      "pack": "bioprocessing_forums"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "AVTR",
+      "series_key": "avtr_proprietary_consumables",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "AVTR",
+      "series_key": "avtr_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "DHR",
+      "series_key": "dhr_recurring",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "DHR",
+      "series_key": "dhr_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "TMO",
+      "series_key": "tmo_consumables",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "TMO",
+      "series_key": "tmo_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "RGEN",
+      "series_key": "rgen_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "GLW",
+      "series_key": "glw_life_sciences",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "DIM.PA",
+      "series_key": "dim_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "LONN.SW",
+      "series_key": "lonn_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "MRK.DE",
+      "series_key": "mrk_de_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "GETI-B.ST",
+      "series_key": "geti_revenue",
+      "pack": "bioprocessing"
+    },
+    {
+      "scope": "membership",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "4901.T",
+      "series_key": null,
+      "pack": "bioprocessing",
+      "note": "Theme membership \u2014 FUJIFILM Bio CDMO / bioprocess adjacency"
+    },
+    {
+      "scope": "membership",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "3407.T",
+      "series_key": null,
+      "pack": "bioprocessing",
+      "note": "Theme membership \u2014 Asahi Kasei Planova virus filters"
+    },
+    {
+      "scope": "membership",
+      "theme": "Life Sciences '24: Bioprocessing",
+      "theme_slug": "life-sciences-24-bioprocessing",
+      "ticker": "MRK.XETRA",
+      "series_key": null,
+      "pack": "bioprocessing",
+      "note": "Alias membership \u2014 use MRK.DE series"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "sdgr_hosted_software"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "sdgr_software_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "twst_antibody_discovery"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "twst_ngs_tools"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "rxrx_license_service"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "abcl_research_fees"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "ai_discovery_platform_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "sdgr_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "twst_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "ct_ai_drug_trials"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "ct_ai_drug_phase23_trials"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "pubmed_ai_drug_discovery"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "nih_ai_drug_grants"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "fed_funds_rate"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "wiki_ai_drug_basket"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "ai_drug_transcript_keywords"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "aidd_alphafold_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "aidd_schrodinger_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "aidd_recursion_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "aidd_insilico_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "aidd_twist_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "aidd_absci_abcellera_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "aidd_named_platform_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "aidd_genbio_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "aidd_bioinformatics_posts"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "aidd_compchem_posts"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "aidd_biotech_posts"
+    },
+    {
+      "scope": "theme",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": null,
+      "series_key": "aidd_platform_sentiment"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": "SDGR",
+      "series_key": "sdgr_hosted_software"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": "SDGR",
+      "series_key": "sdgr_software_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": "SDGR",
+      "series_key": "sdgr_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": "TWST",
+      "series_key": "twst_antibody_discovery"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": "TWST",
+      "series_key": "twst_ngs_tools"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": "TWST",
+      "series_key": "twst_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": "RXRX",
+      "series_key": "rxrx_license_service"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": "RXRX",
+      "series_key": "rxrx_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": "ABCL",
+      "series_key": "abcl_research_fees"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": "ABCL",
+      "series_key": "abcl_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": "ABSI",
+      "series_key": "absi_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": "RLAY",
+      "series_key": "rlay_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": "3696.HK",
+      "series_key": "insilico_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": "2228.HK",
+      "series_key": "xtalpi_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Biotech '26: AI Drug Discovery",
+      "theme_slug": "biotech-26-ai-drug-discovery",
+      "ticker": "LLY",
+      "series_key": "ai_drug_transcript_keywords"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "anf_abercrombie"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "anf_hollister"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "aeo_american_eagle"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "aeo_aerie"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "urbn_nuuly"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "tpr_coach"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "deck_ugg"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "retro_revival_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "gap_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "levi_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "pvh_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "itx_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "pum_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "clothing_retail_sales"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "apparel_cpi"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "textile_apparel_ppi"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "wiki_retro_fashion_basket"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "retro_fashion_transcript_keywords"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "ry2k_levis_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "ry2k_coach_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "ry2k_ugg_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "ry2k_abercrombie_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "ry2k_gap_aeo_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "ry2k_nuuly_urbn_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "ry2k_named_brand_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "ry2k_silhouette_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "ry2k_y2k_posts"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "ry2k_90s_posts"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "ry2k_ffa_posts"
+    },
+    {
+      "scope": "theme",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": null,
+      "series_key": "ry2k_brand_sentiment"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": "ANF",
+      "series_key": "anf_abercrombie"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": "ANF",
+      "series_key": "anf_hollister"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": "AEO",
+      "series_key": "aeo_american_eagle"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": "AEO",
+      "series_key": "aeo_aerie"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": "URBN",
+      "series_key": "urbn_nuuly"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": "TPR",
+      "series_key": "tpr_coach"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": "DECK",
+      "series_key": "deck_ugg"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": "GAP",
+      "series_key": "gap_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": "LEVI",
+      "series_key": "levi_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": "PVH",
+      "series_key": "pvh_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": "ITX.MC",
+      "series_key": "itx_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Fashion Styles '26: Retro, Y2K & '90s Revival",
+      "theme_slug": "fashion-styles-26-retro-y2k-90s-revival",
+      "ticker": "PUM.DE",
+      "series_key": "pum_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "bkd_resident_service"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "ensg_skilled_services"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "ensg_standard_bearer"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "snda_resident_service"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "nhc_inpatient_services"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "nhc_homecare_services"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "us_elder_care_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "pacs_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "exe_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "sia_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "amvis_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "charm_care_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "nursing_care_wages"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "nursing_care_eci"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "nursing_care_employment"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "snf_ppi"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "healthcare_construction"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "wiki_elder_care_basket"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "elder_care_transcript_keywords"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "ec_brookdale_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "ec_ensign_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "ec_genesis_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "ec_sunrise_atria_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "ec_named_operator_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "ec_staffing_waitlist_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "ec_nursing_posts"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "ec_cna_posts"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "ec_agingparents_posts"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "ec_operator_sentiment"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": "BKD",
+      "series_key": "bkd_resident_service"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": "ENSG",
+      "series_key": "ensg_skilled_services"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": "ENSG",
+      "series_key": "ensg_standard_bearer"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": "SNDA",
+      "series_key": "snda_resident_service"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": "NHC",
+      "series_key": "nhc_inpatient_services"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": "NHC",
+      "series_key": "nhc_homecare_services"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": "PACS",
+      "series_key": "pacs_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": "EXE.TO",
+      "series_key": "exe_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": "SIA.TO",
+      "series_key": "sia_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": "7071.T",
+      "series_key": "amvis_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": "6062.T",
+      "series_key": "charm_care_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "cms_snf_occupancy_pct"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "cms_snf_staffing_hprd"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "cms_snf_nurse_turnover_pct"
+    },
+    {
+      "scope": "theme",
+      "theme": "Elder Care '26: Senior Living & Nursing Operators",
+      "theme_slug": "elder-care-26-senior-living-nursing-operators",
+      "ticker": null,
+      "series_key": "cms_snf_five_star_avg"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "djt_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "umac_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "hut_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "hut_hpc_cloud"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "psqh_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "domh_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "abtc_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "trump_ecosystem_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "defillama_usd1_mcap"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "btc_price_usd"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "us_defense_spending"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "usaspending_dod_uas_awards"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "edgar_trump_dilution_filings"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "wiki_trump_ecosystem_basket"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "trump_grift_transcript_keywords"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "te_djt_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "te_umac_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "te_wlfi_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "te_hut_abtc_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "te_named_venture_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "te_policy_crypto_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "te_wsb_posts"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "te_crypto_posts"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "te_fpv_posts"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": null,
+      "series_key": "te_venture_sentiment"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": "DJT",
+      "series_key": "djt_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": "UMAC",
+      "series_key": "umac_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": "HUT",
+      "series_key": "hut_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": "HUT",
+      "series_key": "hut_hpc_cloud"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": "PSQH",
+      "series_key": "psqh_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": "DOMH",
+      "series_key": "domh_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Grift Era '25: Family Business & Self-Dealing",
+      "theme_slug": "trump-grift-era-25-family-business-self-dealing",
+      "ticker": "ABTC",
+      "series_key": "abtc_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "nvidia_rack_ecosystem_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "nvda_data_center"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "smci_server_storage"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "vrt_product"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "dell_isg"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "mrvl_data_center"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "fn_optical_comms"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "taiwan_ai_odm_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "hon_hai_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "quanta_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "wistron_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "delta_elec_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "sk_hynix_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "advantest_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "alab_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "nvda_gross_margin_pct"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "smci_gross_margin_pct"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "us_info_processing_investment"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "edgar_nvda_complex_8k_101"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "wiki_nvidia_gpu_basket"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "nvda_complex_transcript_keywords"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "twse_ai_odm_monthly_rev"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "twse_hon_hai_monthly_rev"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "twse_quanta_monthly_rev"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "twse_wistron_monthly_rev"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "twse_delta_monthly_rev"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "github_nvidia_cuda_stars"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "hyperscaler_capex"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "ornn_b200_spot"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "pm_b200_front_pirp"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "ornn_h100_spot"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "taiwan_semiconductor_exports"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "korea_semiconductor_exports"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "tsm_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "nvda_complex_named_total"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "nvda_blackwell_rubin_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "nvda_odm_server_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "nvda_supply_chain_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "nvda_rack_infra_category_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "nvda_sub_hardware_volume"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "nvda_sub_datacenter_volume"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "nvda_sub_nvidia_volume"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "nvda_complex_sentiment"
+    },
+    {
+      "scope": "theme",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": null,
+      "series_key": "nvda_rack_infra_sentiment"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "NVDA",
+      "series_key": "nvda_data_center"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "NVDA",
+      "series_key": "nvda_gross_margin_pct"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "SMCI",
+      "series_key": "smci_server_storage"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "SMCI",
+      "series_key": "smci_gross_margin_pct"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "VRT",
+      "series_key": "vrt_product"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "DELL",
+      "series_key": "dell_isg"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "MRVL",
+      "series_key": "mrvl_data_center"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "FN",
+      "series_key": "fn_optical_comms"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "ALAB",
+      "series_key": "alab_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "2317.TW",
+      "series_key": "hon_hai_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "2382.TW",
+      "series_key": "quanta_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "3231.TW",
+      "series_key": "wistron_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "2308.TW",
+      "series_key": "delta_elec_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "000660.KO",
+      "series_key": "sk_hynix_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "6857.T",
+      "series_key": "advantest_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "MegaTech '25: Nvidia GPU Complex",
+      "theme_slug": "megatech-25-nvidia-gpu-complex",
+      "ticker": "TSM",
+      "series_key": "tsm_revenue"
     }
   ]
 }
