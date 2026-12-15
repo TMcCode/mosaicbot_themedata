@@ -95,11 +95,16 @@ def resolve_match(meta: dict[str, Any]) -> str | None:
     return infer_roll_match(series, ticker)
 
 
+_T_STRIKE = re.compile(r"^T\d+(\.\d+)?$")
+
+
 def ladder_family(match: str | None) -> str | None:
-    """``MAU-820000000`` → ``MAU``; ``COMP-6`` → ``COMP``; else None."""
+    """``MAU-820000000`` → ``MAU``; ``COMP-6`` → ``COMP``; ``T7.25`` → ``T``."""
     m = str(match or "").strip().upper()
     if not m or m in ("*", "ANY", "SERIES"):
         return None
+    if _T_STRIKE.fullmatch(m):
+        return "T"
     parts = [p for p in m.split("-") if p]
     if len(parts) >= 2 and _NUMERIC_STRIKE.fullmatch(parts[-1]):
         return "-".join(parts[:-1])
@@ -124,6 +129,8 @@ def _fragment_in_family(frag: str | None, family: str) -> bool:
         return False
     f = frag.upper()
     fam = family.upper()
+    if fam in ("T", "TSTRIKE"):
+        return bool(_T_STRIKE.fullmatch(f))
     if f == fam:
         return True
     if not f.startswith(fam + "-"):

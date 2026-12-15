@@ -87,7 +87,7 @@
     "anp_presalt_field|0000": 5,
     "anp_santos_bulletin|0000": 1,
     "apptopia|0000": 3,
-    "arctic_shift|0000": 876,
+    "arctic_shift|0000": 881,
     "argus_information_advisory|0000": 3,
     "argus_media|0000": 1,
     "artemis_public|0000": 5,
@@ -163,7 +163,7 @@
     "dell_oro_group|0000": 2,
     "derived|ratio": 28,
     "derived|spread": 2,
-    "derived|sum": 126,
+    "derived|sum": 130,
     "descartes_datamyne|0000": 3,
     "descartes_labs|0000": 2,
     "dramexchange|0000": 9,
@@ -200,15 +200,15 @@
     "fmp|eod_monthly": 1,
     "fmp|gross_margin": 2,
     "fmp|income": 12,
-    "fmp|revenue": 807,
+    "fmp|revenue": 824,
     "fmp|revenue_per_employee": 5,
-    "fmp|transcript": 57,
+    "fmp|transcript": 58,
     "fmp|transcript_keywords_ticker": 3,
     "forrester|0000": 3,
     "forwardkeys_amadeus|0000": 2,
     "forwardkeys|0000": 4,
     "foursquare|0000": 3,
-    "fred|0000": 157,
+    "fred|0000": 166,
     "freightos|0000": 2,
     "freightwaves_sonar|0000": 3,
     "freightwaves|0000": 3,
@@ -255,7 +255,7 @@
     "janes|0000": 3,
     "jato_dynamics|0000": 3,
     "kalibrate|0000": 3,
-    "kalshi|0000": 49,
+    "kalshi|0000": 51,
     "kantar_consulting|0000": 3,
     "kantar_media|0000": 3,
     "kaufman_hall|0000": 1,
@@ -429,7 +429,7 @@
     "walmart_data_ventures|0000": 3,
     "weatheroptics|0000": 2,
     "wikipedia_pageviews_basket|0000": 1,
-    "wikipedia_pageviews|0000": 89,
+    "wikipedia_pageviews|0000": 90,
     "wsl_strategic_retail|0000": 3,
     "xeneta|0000": 3,
     "xmap|0000": 3,
@@ -3602,6 +3602,86 @@
         {
           "series_key": "architects_community_posts",
           "serial": "arctic_shift-0000-0043-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "arctic_shift_hm_named_brands": {
+      "serial": "arctic_shift-0000-0877-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 877,
+      "series_keys": [
+        "hm_named_brand_mentions"
+      ],
+      "series": [
+        {
+          "series_key": "hm_named_brand_mentions",
+          "serial": "arctic_shift-0000-0877-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "arctic_shift_hm_rate_afford": {
+      "serial": "arctic_shift-0000-0878-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 878,
+      "series_keys": [
+        "hm_rate_afford_mentions"
+      ],
+      "series": [
+        {
+          "series_key": "hm_rate_afford_mentions",
+          "serial": "arctic_shift-0000-0878-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "arctic_shift_hm_sentiment": {
+      "serial": "arctic_shift-0000-0879-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 879,
+      "series_keys": [
+        "hm_sentiment"
+      ],
+      "series": [
+        {
+          "series_key": "hm_sentiment",
+          "serial": "arctic_shift-0000-0879-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "arctic_shift_hm_sub_fthb_vol": {
+      "serial": "arctic_shift-0000-0880-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 880,
+      "series_keys": [
+        "hm_sub_fthb_volume"
+      ],
+      "series": [
+        {
+          "series_key": "hm_sub_fthb_volume",
+          "serial": "arctic_shift-0000-0880-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "arctic_shift_hm_sub_mortgages_vol": {
+      "serial": "arctic_shift-0000-0881-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 881,
+      "series_keys": [
+        "hm_sub_mortgages_volume"
+      ],
+      "series": [
+        {
+          "series_key": "hm_sub_mortgages_volume",
+          "serial": "arctic_shift-0000-0881-0001",
           "series_n": 1
         }
       ]
@@ -14086,6 +14166,54 @@
         }
       ]
     },
+    "derived_onit_prod_serv_stack": {
+      "serial": "derived-sum-0127-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 127,
+      "series_keys": [
+        "onit_prod_serv_stack"
+      ],
+      "series": [
+        {
+          "series_key": "onit_prod_serv_stack",
+          "serial": "derived-sum-0127-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "derived_pfsi_prod_serv_stack": {
+      "serial": "derived-sum-0128-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 128,
+      "series_keys": [
+        "pfsi_prod_serv_stack"
+      ],
+      "series": [
+        {
+          "series_key": "pfsi_prod_serv_stack",
+          "serial": "derived-sum-0128-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "derived_pmi_revenue_stack": {
+      "serial": "derived-sum-0129-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 129,
+      "series_keys": [
+        "pmi_revenue_stack"
+      ],
+      "series": [
+        {
+          "series_key": "pmi_revenue_stack",
+          "serial": "derived-sum-0129-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "derived_premium_fb_merch_stack": {
       "serial": "derived-sum-0126-0001",
       "source": "derived",
@@ -14098,6 +14226,22 @@
         {
           "series_key": "premium_fb_merch_stack",
           "serial": "derived-sum-0126-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "derived_rkt_channel_stack": {
+      "serial": "derived-sum-0130-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 130,
+      "series_keys": [
+        "rkt_channel_stack"
+      ],
+      "series": [
+        {
+          "series_key": "rkt_channel_stack",
+          "serial": "derived-sum-0130-0001",
           "series_n": 1
         }
       ]
@@ -19462,6 +19606,22 @@
         }
       ]
     },
+    "fmp_act_revenue": {
+      "serial": "fmp-revenue-0808-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 808,
+      "series_keys": [
+        "act_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "act_revenue",
+          "serial": "fmp-revenue-0808-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "fmp_advantest_revenue": {
       "serial": "fmp-revenue-0776-0001",
       "source": "fmp",
@@ -19490,6 +19650,22 @@
         {
           "series_key": "alab_revenue",
           "serial": "fmp-revenue-0777-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_betr_revenue": {
+      "serial": "fmp-revenue-0809-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 809,
+      "series_keys": [
+        "betr_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "betr_revenue",
+          "serial": "fmp-revenue-0809-0001",
           "series_n": 1
         }
       ]
@@ -19558,6 +19734,38 @@
         }
       ]
     },
+    "fmp_esnt_mortgage_insurance": {
+      "serial": "fmp-revenue-0810-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 810,
+      "series_keys": [
+        "esnt_mortgage_insurance"
+      ],
+      "series": [
+        {
+          "series_key": "esnt_mortgage_insurance",
+          "serial": "fmp-revenue-0810-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_esnt_revenue": {
+      "serial": "fmp-revenue-0811-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 811,
+      "series_keys": [
+        "esnt_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "esnt_revenue",
+          "serial": "fmp-revenue-0811-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "fmp_evd_revenue": {
       "serial": "fmp-revenue-0791-0001",
       "source": "fmp",
@@ -19570,6 +19778,22 @@
         {
           "series_key": "evd_revenue",
           "serial": "fmp-revenue-0791-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_fmcc_single_family": {
+      "serial": "fmp-revenue-0812-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 812,
+      "series_keys": [
+        "fmcc_single_family"
+      ],
+      "series": [
+        {
+          "series_key": "fmcc_single_family",
+          "serial": "fmp-revenue-0812-0001",
           "series_n": 1
         }
       ]
@@ -19686,6 +19910,22 @@
         }
       ]
     },
+    "fmp_ldi_revenue": {
+      "serial": "fmp-revenue-0813-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 813,
+      "series_keys": [
+        "ldi_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "ldi_revenue",
+          "serial": "fmp-revenue-0813-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "fmp_lyv_concerts": {
       "serial": "fmp-revenue-0797-0001",
       "source": "fmp",
@@ -19714,6 +19954,22 @@
         {
           "series_key": "lyv_ticketing",
           "serial": "fmp-revenue-0798-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_mortgage_transcript_keywords": {
+      "serial": "fmp-transcript-0058-0001",
+      "source": "fmp",
+      "family": "transcript",
+      "dataset_n": 58,
+      "series_keys": [
+        "mortgage_transcript_keywords"
+      ],
+      "series": [
+        {
+          "series_key": "mortgage_transcript_keywords",
+          "serial": "fmp-transcript-0058-0001",
           "series_n": 1
         }
       ]
@@ -19782,6 +20038,38 @@
         }
       ]
     },
+    "fmp_mtg_revenue": {
+      "serial": "fmp-revenue-0814-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 814,
+      "series_keys": [
+        "mtg_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "mtg_revenue",
+          "serial": "fmp-revenue-0814-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_nmih_revenue": {
+      "serial": "fmp-revenue-0815-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 815,
+      "series_keys": [
+        "nmih_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "nmih_revenue",
+          "serial": "fmp-revenue-0815-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "fmp_nvda_complex_transcript_keywords": {
       "serial": "fmp-transcript-0056-0001",
       "source": "fmp",
@@ -19830,6 +20118,70 @@
         }
       ]
     },
+    "fmp_onit_originations": {
+      "serial": "fmp-revenue-0816-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 816,
+      "series_keys": [
+        "onit_originations"
+      ],
+      "series": [
+        {
+          "series_key": "onit_originations",
+          "serial": "fmp-revenue-0816-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_onit_servicing": {
+      "serial": "fmp-revenue-0817-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 817,
+      "series_keys": [
+        "onit_servicing"
+      ],
+      "series": [
+        {
+          "series_key": "onit_servicing",
+          "serial": "fmp-revenue-0817-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_pfsi_production": {
+      "serial": "fmp-revenue-0818-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 818,
+      "series_keys": [
+        "pfsi_production"
+      ],
+      "series": [
+        {
+          "series_key": "pfsi_production",
+          "serial": "fmp-revenue-0818-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_pfsi_servicing": {
+      "serial": "fmp-revenue-0819-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 819,
+      "series_keys": [
+        "pfsi_servicing"
+      ],
+      "series": [
+        {
+          "series_key": "pfsi_servicing",
+          "serial": "fmp-revenue-0819-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "fmp_quanta_revenue": {
       "serial": "fmp-revenue-0784-0001",
       "source": "fmp",
@@ -19842,6 +20194,22 @@
         {
           "series_key": "quanta_revenue",
           "serial": "fmp-revenue-0784-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_rdn_revenue": {
+      "serial": "fmp-revenue-0820-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 820,
+      "series_keys": [
+        "rdn_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "rdn_revenue",
+          "serial": "fmp-revenue-0820-0001",
           "series_n": 1
         }
       ]
@@ -19890,6 +20258,54 @@
         {
           "series_key": "rhp_hotel_group_rooms",
           "serial": "fmp-revenue-0804-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_rkt_dtc": {
+      "serial": "fmp-revenue-0821-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 821,
+      "series_keys": [
+        "rkt_dtc"
+      ],
+      "series": [
+        {
+          "series_key": "rkt_dtc",
+          "serial": "fmp-revenue-0821-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_rkt_partner": {
+      "serial": "fmp-revenue-0822-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 822,
+      "series_keys": [
+        "rkt_partner"
+      ],
+      "series": [
+        {
+          "series_key": "rkt_partner",
+          "serial": "fmp-revenue-0822-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_rkt_revenue": {
+      "serial": "fmp-revenue-0823-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 823,
+      "series_keys": [
+        "rkt_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "rkt_revenue",
+          "serial": "fmp-revenue-0823-0001",
           "series_n": 1
         }
       ]
@@ -19970,6 +20386,22 @@
         {
           "series_key": "tko_revenue",
           "serial": "fmp-revenue-0806-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_uwmc_revenue": {
+      "serial": "fmp-revenue-0824-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 824,
+      "series_keys": [
+        "uwmc_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "uwmc_revenue",
+          "serial": "fmp-revenue-0824-0001",
           "series_n": 1
         }
       ]
@@ -20486,6 +20918,22 @@
         }
       ]
     },
+    "fred_active_listings_us": {
+      "serial": "fred-0000-0158-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 158,
+      "series_keys": [
+        "active_listings"
+      ],
+      "series": [
+        {
+          "series_key": "active_listings",
+          "serial": "fred-0000-0158-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "fred_cbbtcusd": {
       "serial": "fred-0000-0152-0001",
       "source": "fred",
@@ -20550,6 +20998,102 @@
         }
       ]
     },
+    "fred_fha_30y_rate": {
+      "serial": "fred-0000-0159-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 159,
+      "series_keys": [
+        "fha_30y_rate"
+      ],
+      "series": [
+        {
+          "series_key": "fha_30y_rate",
+          "serial": "fred-0000-0159-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fred_median_days_on_market": {
+      "serial": "fred-0000-0160-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 160,
+      "series_keys": [
+        "median_days_on_market"
+      ],
+      "series": [
+        {
+          "series_key": "median_days_on_market",
+          "serial": "fred-0000-0160-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fred_mortgage_debt_service": {
+      "serial": "fred-0000-0161-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 161,
+      "series_keys": [
+        "mortgage_debt_service"
+      ],
+      "series": [
+        {
+          "series_key": "mortgage_debt_service",
+          "serial": "fred-0000-0161-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fred_rcmflo_cashout_refi": {
+      "serial": "fred-0000-0162-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 162,
+      "series_keys": [
+        "nyfed_cashout_refi"
+      ],
+      "series": [
+        {
+          "series_key": "nyfed_cashout_refi",
+          "serial": "fred-0000-0162-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fred_rcmflo_purchase_originations": {
+      "serial": "fred-0000-0163-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 163,
+      "series_keys": [
+        "nyfed_purchase_originations"
+      ],
+      "series": [
+        {
+          "series_key": "nyfed_purchase_originations",
+          "serial": "fred-0000-0163-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fred_rcmflo_rate_term_refi": {
+      "serial": "fred-0000-0164-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 164,
+      "series_keys": [
+        "nyfed_rate_term_refi"
+      ],
+      "series": [
+        {
+          "series_key": "nyfed_rate_term_refi",
+          "serial": "fred-0000-0164-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "fred_real_dpi": {
       "serial": "fred-0000-0155-0001",
       "source": "fred",
@@ -20594,6 +21138,22 @@
         {
           "series_key": "services_pce",
           "serial": "fred-0000-0157-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fred_sf_mortgage_delinquency": {
+      "serial": "fred-0000-0165-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 165,
+      "series_keys": [
+        "sf_mortgage_delinquency"
+      ],
+      "series": [
+        {
+          "series_key": "sf_mortgage_delinquency",
+          "serial": "fred-0000-0165-0001",
           "series_n": 1
         }
       ]
@@ -28006,6 +28566,38 @@
         }
       ]
     },
+    "kalshi_fm30y_below_575": {
+      "serial": "kalshi-0000-0050-0001",
+      "source": "kalshi",
+      "family": "0000",
+      "dataset_n": 50,
+      "series_keys": [
+        "kalshi_fm30y_below_575"
+      ],
+      "series": [
+        {
+          "series_key": "kalshi_fm30y_below_575",
+          "serial": "kalshi-0000-0050-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "kalshi_fm30y_year_end_atm": {
+      "serial": "kalshi-0000-0051-0001",
+      "source": "kalshi",
+      "family": "0000",
+      "dataset_n": 51,
+      "series_keys": [
+        "kalshi_fm30y_atm"
+      ],
+      "series": [
+        {
+          "series_key": "kalshi_fm30y_atm",
+          "serial": "kalshi-0000-0051-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "kalshi_fslr_gw_sold": {
       "serial": "kalshi-0000-0039-0001",
       "source": "kalshi",
@@ -32850,6 +33442,22 @@
         {
           "series_key": "moore_threads_revenue",
           "serial": "fmp-revenue-0602-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "mortgage_15y": {
+      "serial": "fred-0000-0166-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 166,
+      "series_keys": [
+        "mortgage_15y"
+      ],
+      "series": [
+        {
+          "series_key": "mortgage_15y",
+          "serial": "fred-0000-0166-0001",
           "series_n": 1
         }
       ]
@@ -53690,6 +54298,22 @@
         }
       ]
     },
+    "wiki_mortgage_basket": {
+      "serial": "wikipedia_pageviews-0000-0090-0001",
+      "source": "wikipedia_pageviews",
+      "family": "0000",
+      "dataset_n": 90,
+      "series_keys": [
+        "wiki_mortgage_basket"
+      ],
+      "series": [
+        {
+          "series_key": "wiki_mortgage_basket",
+          "serial": "wikipedia_pageviews-0000-0090-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "wiki_mounjaro_pageviews": {
       "serial": "wikipedia_pageviews-0000-0071-0001",
       "source": "wikipedia_pageviews",
@@ -55335,7 +55959,9 @@
     "acn_outsourcing_revenue": "fmp-revenue-0004-0001",
     "acn_revenue": "fmp-revenue-0005-0001",
     "acn_revenue_per_employee": "fmp-revenue_per_employee-0001-0001",
+    "act_revenue": "fmp-revenue-0808-0001",
     "actionfigures_community_posts": "arctic_shift-0000-0003-0001",
+    "active_listings": "fred-0000-0158-0001",
     "acuitymd_medical_claims_procedure_volumes": "acuitymd-0000-0001-0001",
     "acuitymd_physician_account_targeting": "acuitymd-0000-0002-0001",
     "adbe_digital_experience": "fmp-revenue-0006-0001",
@@ -55615,6 +56241,7 @@
     "bentley_mentions": "arctic_shift-0000-0057-0001",
     "bentley_sentiment": "arctic_shift-0000-0058-0001",
     "besi_revenue": "fmp-revenue-0366-0001",
+    "betr_revenue": "fmp-revenue-0809-0001",
     "bfs_business_applications": "fred-0000-0007-0001",
     "bgg_family_hot_count": "bgg-0000-0001-0001",
     "bgg_family_own_sum": "bgg-0000-0002-0001",
@@ -56366,6 +56993,8 @@
     "erf_revenue": "fmp-revenue-0108-0001",
     "esi_electronics_revenue": "fmp-revenue-0518-0001",
     "esi_to_revenue": "fmp-revenue-0470-0001",
+    "esnt_mortgage_insurance": "fmp-revenue-0810-0001",
+    "esnt_revenue": "fmp-revenue-0811-0001",
     "essd_brand_sentiment": "arctic_shift-0000-0200-0001",
     "essd_category_mentions": "arctic_shift-0000-0201-0001",
     "essd_member_revenue": "fmp-revenue-0384-0001",
@@ -56449,6 +57078,7 @@
     "ffiv_product_service_total": "derived-sum-0002-0001",
     "ffiv_product_share": "derived-ratio-0003-0001",
     "ffiv_service_revenue": "fmp-revenue-0115-0001",
+    "fha_30y_rate": "fred-0000-0159-0001",
     "fiber_optic_cable_ppi": "fred-0000-0044-0001",
     "fifa_wc_fixtures_monthly": "openfootball_wc-0000-0001-0001",
     "fii_revenue": "fmp-revenue-0652-0001",
@@ -56466,6 +57096,7 @@
     "flowers_mentions": "arctic_shift-0000-0220-0001",
     "flr_urban_solutions_revenue": "fmp-revenue-0671-0001",
     "fly_revenue": "fmp-revenue-0385-0001",
+    "fmcc_single_family": "fmp-revenue-0812-0001",
     "fn_optical_comms": "fmp-revenue-0780-0001",
     "fnd_revenue": "fmp-revenue-0386-0001",
     "food_services_ahe": "bls-0000-0002-0001",
@@ -56724,6 +57355,11 @@
     "hidaka_revenue": "fmp-revenue-0686-0001",
     "highway_iiija_obligations": "usaspending-0000-0002-0001",
     "hipages_revenue": "fmp-revenue-0701-0001",
+    "hm_named_brand_mentions": "arctic_shift-0000-0877-0001",
+    "hm_rate_afford_mentions": "arctic_shift-0000-0878-0001",
+    "hm_sentiment": "arctic_shift-0000-0879-0001",
+    "hm_sub_fthb_volume": "arctic_shift-0000-0880-0001",
+    "hm_sub_mortgages_volume": "arctic_shift-0000-0881-0001",
     "hobby_toy_store_sales": "fred-0000-0053-0001",
     "hoka_mentions": "arctic_shift-0000-0256-0001",
     "home_depot_mentions": "arctic_shift-0000-0257-0001",
@@ -56960,6 +57596,8 @@
     "kalshi_ercot_peak_demand": "kalshi-0000-0028-0001",
     "kalshi_etsy_q3_gms": "kalshi-0000-0011-0001",
     "kalshi_federal_ai_legislation": "kalshi-0000-0032-0001",
+    "kalshi_fm30y_atm": "kalshi-0000-0051-0001",
+    "kalshi_fm30y_below_575": "kalshi-0000-0050-0001",
     "kalshi_fslr_gw_sold": "kalshi-0000-0039-0001",
     "kalshi_gitlab_100k_customers": "kalshi-0000-0001-0001",
     "kalshi_gop_pres_2028": "kalshi-0000-0043-0001",
@@ -57068,6 +57706,7 @@
     "ldes_renewable_sub_posts": "arctic_shift-0000-0296-0001",
     "ldes_smartstack_mentions": "arctic_shift-0000-0297-0001",
     "ldes_transcript_keywords": "fmp-transcript-0008-0001",
+    "ldi_revenue": "fmp-revenue-0813-0001",
     "legal_services_employment": "bls-0000-0010-0001",
     "legal_services_ppi": "bls-0000-0011-0001",
     "legaltech_ai_mentions": "arctic_shift-0000-0298-0001",
@@ -57214,6 +57853,7 @@
     "measuring_instruments_ip": "fmp-capex-0021-0001",
     "measuring_instruments_ppi": "fmp-capex-0022-0001",
     "meats_ppi": "fred-0000-0062-0001",
+    "median_days_on_market": "fred-0000-0160-0001",
     "medical_facilities_revenue": "fmp-revenue-0548-0001",
     "medicare_sub_posts": "arctic_shift-0000-0323-0001",
     "medscout_medical_claims_procedure_volumes": "medscout-0000-0001-0001",
@@ -57270,7 +57910,10 @@
     "moonfox_data_mobility_location_analytics": "moonfox_data-0000-0003-0001",
     "moonpig_mentions": "arctic_shift-0000-0334-0001",
     "moore_threads_revenue": "fmp-revenue-0602-0001",
+    "mortgage_15y": "fred-0000-0166-0001",
     "mortgage_30y": "fred-0000-0068-0001",
+    "mortgage_debt_service": "fred-0000-0161-0001",
+    "mortgage_transcript_keywords": "fmp-transcript-0058-0001",
     "mpc_midstream_revenue": "fmp-revenue-0184-0001",
     "mpc_rd_revenue": "fmp-revenue-0185-0001",
     "mpc_refining_revenue": "fmp-revenue-0186-0001",
@@ -57296,6 +57939,7 @@
     "mta_rail_commute_weekday": "mta_ridership-0000-0002-0001",
     "mta_subway_twat_ratio": "mta_ridership-0000-0003-0001",
     "mta_subway_weekday_ridership": "mta_ridership-0000-0004-0001",
+    "mtg_revenue": "fmp-revenue-0814-0001",
     "mtz_cei_revenue": "fmp-revenue-0674-0001",
     "mu_dram_revenue": "fmp-revenue-0412-0001",
     "mu_gm_revenue": "fmp-revenue-0413-0001",
@@ -57378,6 +58022,7 @@
     "niq_for_financial_services_retail_pos_scanner_data_for_investors": "niq_for_financial_services-0000-0003-0001",
     "nitto_boseki_3110_revenue": "fmp-revenue-0508-0001",
     "nke_revenue": "fmp-revenue-0416-0001",
+    "nmih_revenue": "fmp-revenue-0815-0001",
     "nod_alvheim_oil": "nod_field-0000-0001-0001",
     "nod_balder_oil": "nod_field-0000-0002-0001",
     "nod_johan_castberg_oil": "nod_field-0000-0003-0001",
@@ -57434,6 +58079,9 @@
     "nvidia_rack_ecosystem_revenue": "derived-sum-0122-0001",
     "nvo_revenue": "fmp-revenue-0716-0001",
     "nxt_revenue": "fmp-revenue-0642-0001",
+    "nyfed_cashout_refi": "fred-0000-0162-0001",
+    "nyfed_purchase_originations": "fred-0000-0163-0001",
+    "nyfed_rate_term_refi": "fred-0000-0164-0001",
     "nyh_gasoline_spot": "fred-0000-0073-0001",
     "nyh_heating_oil_spot": "fred-0000-0074-0001",
     "oag_air_fares_pricing": "oag-0000-0001-0001",
@@ -57454,6 +58102,9 @@
     "omnicom_mentions": "arctic_shift-0000-0356-0001",
     "on_mentions": "arctic_shift-0000-0357-0001",
     "oncology_sub_posts": "arctic_shift-0000-0358-0001",
+    "onit_originations": "fmp-revenue-0816-0001",
+    "onit_prod_serv_stack": "derived-sum-0127-0001",
+    "onit_servicing": "fmp-revenue-0817-0001",
     "onon_revenue": "fmp-revenue-0417-0001",
     "onto_revenue": "fmp-revenue-0418-0001",
     "openai_community_posts": "arctic_shift-0000-0723-0001",
@@ -57567,6 +58218,9 @@
     "personalized_gift_category_mentions": "arctic_shift-0000-0383-0001",
     "pesticide_mfg_ppi": "fred-0000-0079-0001",
     "pfe_revenue": "fmp-revenue-0717-0001",
+    "pfsi_prod_serv_stack": "derived-sum-0128-0001",
+    "pfsi_production": "fmp-revenue-0818-0001",
+    "pfsi_servicing": "fmp-revenue-0819-0001",
     "pharma_industrial_production": "fred-0000-0140-0001",
     "pharma_ppi": "fred-0000-0141-0001",
     "pharma_shipments": "fred-0000-0142-0001",
@@ -57621,6 +58275,7 @@
     "pm_soitec_mentions": "arctic_shift-0000-0392-0001",
     "pm_us_blocks_chinese_ai_model": "polymarket-0000-0007-0001",
     "pm_us_crypto_market_structure_law_2026": "polymarket-0000-0003-0001",
+    "pmi_revenue_stack": "derived-sum-0129-0001",
     "po_category_talk_mentions": "arctic_shift-0000-0393-0001",
     "po_decipher_mentions": "arctic_shift-0000-0394-0001",
     "po_decisiondx_mentions": "arctic_shift-0000-0395-0001",
@@ -57805,6 +58460,7 @@
     "rbrk_revenue": "fmp-revenue-0335-0001",
     "rbrk_subscription_revenue": "fmp-revenue-0336-0001",
     "rcl_revenue": "fmp-revenue-0240-0001",
+    "rdn_revenue": "fmp-revenue-0820-0001",
     "rdnt_revenue": "fmp-revenue-0550-0001",
     "real_dpi": "fred-0000-0155-0001",
     "rec_employment": "fred-0000-0156-0001",
@@ -57845,6 +58501,10 @@
     "rhp_entertainment_fb": "fmp-revenue-0803-0001",
     "rhp_hotel_group_rooms": "fmp-revenue-0804-0001",
     "rklb_revenue": "fmp-revenue-0429-0001",
+    "rkt_channel_stack": "derived-sum-0130-0001",
+    "rkt_dtc": "fmp-revenue-0821-0001",
+    "rkt_partner": "fmp-revenue-0822-0001",
+    "rkt_revenue": "fmp-revenue-0823-0001",
     "rlay_revenue": "fmp-revenue-0736-0001",
     "rmbs_gm_revenue": "fmp-revenue-0430-0001",
     "ro_akerbp_mentions": "arctic_shift-0000-0435-0001",
@@ -57965,6 +58625,7 @@
     "seurat_group_consumer_surveys": "seurat_group-0000-0001-0001",
     "seurat_group_market_category_sizing": "seurat_group-0000-0002-0001",
     "seurat_group_shopper_channel_research": "seurat_group-0000-0003-0001",
+    "sf_mortgage_delinquency": "fred-0000-0165-0001",
     "sg_revenue": "fmp-revenue-0690-0001",
     "sgry_revenue": "fmp-revenue-0551-0001",
     "shengyi_600183_revenue": "fmp-revenue-0520-0001",
@@ -58454,6 +59115,7 @@
     "usda_precision_ag_obligations": "usaspending-0000-0035-0001",
     "usdc_circulating": "defillama-0000-0005-0001",
     "usdc_mentions": "arctic_shift-0000-0530-0001",
+    "uwmc_revenue": "fmp-revenue-0824-0001",
     "uxc_conversion_enrichment": "uxc-0000-0001-0001",
     "uxc_uranium_long_term_price": "uxc-0000-0002-0001",
     "vaccine_franchise_transcripts": "fmp-transcript-0033-0001",
@@ -58607,6 +59269,7 @@
     "wiki_lorcana_pageviews": "wikipedia_pageviews-0000-0061-0001",
     "wiki_mfa_pageviews": "wikipedia_pageviews-0000-0027-0001",
     "wiki_mindspore_pageviews": "wikipedia_pageviews-0000-0049-0001",
+    "wiki_mortgage_basket": "wikipedia_pageviews-0000-0090-0001",
     "wiki_mounjaro_pageviews": "wikipedia_pageviews-0000-0071-0001",
     "wiki_mtg_pageviews": "wikipedia_pageviews-0000-0059-0001",
     "wiki_nabors_pageviews": "wikipedia_pageviews-0000-0018-0001",

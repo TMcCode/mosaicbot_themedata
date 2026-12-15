@@ -33659,6 +33659,356 @@
       "theme_slug": "music-26-record-labels-management-rights",
       "ticker": "7860.T",
       "series_key": "avex_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "nyfed_purchase_originations"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "nyfed_cashout_refi"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "nyfed_rate_term_refi"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "active_listings"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "median_days_on_market"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "sf_mortgage_delinquency"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "mortgage_debt_service"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "mortgage_15y"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "fha_30y_rate"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "kalshi_fm30y_atm"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "kalshi_fm30y_below_575"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "pfsi_prod_serv_stack"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "pfsi_production"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "pfsi_servicing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "onit_prod_serv_stack"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "rkt_channel_stack"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "rkt_dtc"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "rkt_partner"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "rkt_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "uwmc_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "esnt_mortgage_insurance"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "fmcc_single_family"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "pmi_revenue_stack"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "wiki_mortgage_basket"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "mortgage_transcript_keywords"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "hm_named_brand_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "hm_rate_afford_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "hm_sub_mortgages_volume"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "hm_sub_fthb_volume"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "hm_sentiment"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "mortgage_30y"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "existing_home_sales"
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "series_key": "case_shiller_national"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "RKT",
+      "series_key": "rkt_dtc"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "RKT",
+      "series_key": "rkt_partner"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "RKT",
+      "series_key": "rkt_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "UWMC",
+      "series_key": "uwmc_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "PFSI",
+      "series_key": "pfsi_production"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "PFSI",
+      "series_key": "pfsi_servicing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "ONIT",
+      "series_key": "onit_originations"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "ONIT",
+      "series_key": "onit_servicing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "LDI",
+      "series_key": "ldi_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "BETR",
+      "series_key": "betr_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "ESNT",
+      "series_key": "esnt_mortgage_insurance"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "ESNT",
+      "series_key": "esnt_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "ACT",
+      "series_key": "act_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "MTG",
+      "series_key": "mtg_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "NMIH",
+      "series_key": "nmih_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "RDN",
+      "series_key": "rdn_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": "FMCC",
+      "series_key": "fmcc_single_family"
     }
   ]
 }

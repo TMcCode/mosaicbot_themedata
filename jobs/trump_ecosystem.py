@@ -224,7 +224,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="Build & publish Trump Ecosystem pack.")
     ap.add_argument("--start-year", type=int, default=2019)
     ap.add_argument("--out-dir", type=Path, default=_DEFAULT_OUT)
-    ap.add_argument("--publish", action="store_true")
+    ap.add_argument("--no-r2", action="store_true")
     args = ap.parse_args()
 
     catalog = _load_json(_CATALOG)
@@ -245,7 +245,7 @@ def main() -> int:
     for e in payload["errors"]:
         print(f"  ERROR: {e}", file=sys.stderr)
 
-    if args.publish:
+    if not args.no_r2:
         uris = publish_r2(written)
         print(f"[{PACK}] published {len(uris)} objects to R2 under {R2_PREFIX}/")
 
@@ -253,7 +253,7 @@ def main() -> int:
         scores.recompute_and_publish(
             payload,
             scores_dir=_SCORES_OUT,
-            skip_r2=not args.publish,
+            skip_r2=args.no_r2,
             prefer_remote_recipe=False,
             sync_recipe=True,
         )

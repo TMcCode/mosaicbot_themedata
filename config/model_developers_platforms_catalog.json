@@ -74,17 +74,16 @@
       "fmp_period": "quarter",
       "fmp_limit": 40,
       "segment_aliases": [
-        "Server products and cloud services",
-        "Server Products and Cloud Services"
+        "Azure"
       ],
-      "label": "Microsoft Server products and cloud services",
-      "official_name": "FMP product segment \u2014 MSFT Server products and cloud services",
-      "short_name": "MSFT Server+Cloud",
-      "display_name": "Microsoft Server & cloud services revenue",
+      "label": "Microsoft Azure revenue",
+      "official_name": "MSFT Azure product offering (FY27 reporting; IR restated history)",
+      "short_name": "MSFT Azure",
+      "display_name": "Microsoft Azure revenue",
       "frequency": "quarterly",
       "unit": "usd_billions",
       "usefulness": 5,
-      "notes": "Azure+server AI infra proxy.",
+      "notes": "FY27 MSFT retired Server products and cloud services. Series is Azure (restated IR history + press-release scrape; FMP Azure overlay when available). Not 1:1 with legacy server+cloud.",
       "access": "api",
       "cadence": "weekly",
       "as_of_semantics": "period_end",
@@ -97,7 +96,8 @@
       "serial_source": "fmp",
       "serial_family": "revenue",
       "serial_dataset_n": 190,
-      "serial_series_n": 1
+      "serial_series_n": 1,
+      "msft_azure_ir": true
     },
     {
       "key": "md_platform_cloud_revenue",
@@ -108,14 +108,14 @@
         "msft_server_cloud_revenue"
       ],
       "require_all": false,
-      "label": "Platform cloud revenue (Google Cloud+AWS+MSFT Server/cloud)",
-      "official_name": "Sum of FMP cloud segments \u2014 GOOGL Cloud + AMZN AWS + MSFT Server/cloud",
+      "label": "Platform cloud revenue (Google Cloud+AWS+MSFT Azure)",
+      "official_name": "Sum of cloud segments \u2014 GOOGL Cloud + AMZN AWS + MSFT Azure",
       "short_name": "Platform cloud",
       "display_name": "Platform cloud revenue (GOOG+AWS+MSFT)",
       "frequency": "quarterly",
       "unit": "usd_billions",
       "usefulness": 5,
-      "notes": "Hero stack for model/platform monetization trajectory.",
+      "notes": "Hero stack for model/platform monetization. MSFT leg is Azure (FY27+), not legacy Server products and cloud services.",
       "access": "api",
       "cadence": "weekly",
       "as_of_semantics": "period_end",

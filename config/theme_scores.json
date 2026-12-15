@@ -7024,6 +7024,80 @@
           "yoy_clip_pct": 40
         }
       ]
+    },
+    {
+      "score_id": "home_mortgages_backdrop",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "pack": "home_mortgages",
+      "components": [
+        {
+          "series_key": "nyfed_purchase_originations",
+          "metric": "yoy_pct",
+          "weight": 0.22,
+          "polarity": 1,
+          "yoy_clip_pct": 40
+        },
+        {
+          "series_key": "mortgage_30y",
+          "metric": "yoy_pct",
+          "weight": 0.18,
+          "polarity": -1,
+          "yoy_clip_pct": 15,
+          "source_pack": "home_improvement"
+        },
+        {
+          "series_key": "existing_home_sales",
+          "metric": "yoy_pct",
+          "weight": 0.15,
+          "polarity": 1,
+          "yoy_clip_pct": 25,
+          "source_pack": "home_improvement"
+        },
+        {
+          "series_key": "nyfed_cashout_refi",
+          "metric": "yoy_pct",
+          "weight": 0.1,
+          "polarity": 1,
+          "yoy_clip_pct": 50
+        },
+        {
+          "series_key": "pfsi_production",
+          "metric": "yoy_pct",
+          "weight": 0.1,
+          "polarity": 1,
+          "yoy_clip_pct": 40
+        },
+        {
+          "series_key": "pfsi_servicing",
+          "metric": "yoy_pct",
+          "weight": 0.08,
+          "polarity": 1,
+          "yoy_clip_pct": 25
+        },
+        {
+          "series_key": "pmi_revenue_stack",
+          "metric": "yoy_pct",
+          "weight": 0.07,
+          "polarity": 1,
+          "yoy_clip_pct": 25
+        },
+        {
+          "series_key": "active_listings",
+          "metric": "yoy_pct",
+          "weight": 0.05,
+          "polarity": 1,
+          "yoy_clip_pct": 30
+        },
+        {
+          "series_key": "sf_mortgage_delinquency",
+          "metric": "yoy_pct",
+          "weight": 0.05,
+          "polarity": -1,
+          "yoy_clip_pct": 20
+        }
+      ],
+      "notes": "Purchase originations + rate (inverted) + existing sales lead; cash-out, PFSI prod/serv, PMI, listings; delinquency as credit headwind. Reuses mortgage_30y + existing_home_sales from home_improvement."
     }
   ],
   "scores": [

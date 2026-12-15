@@ -691,13 +691,12 @@
       "fmp_period": "quarter",
       "fmp_limit": 40,
       "segment_aliases": [
-        "Server products and cloud services",
-        "Server Products and Cloud Services"
+        "Azure"
       ],
-      "label": "Microsoft Server products and cloud services",
-      "official_name": "FMP product segment \u2014 MSFT Server products and cloud services",
-      "short_name": "MSFT Server+Cloud",
-      "display_name": "Microsoft Server & cloud services revenue",
+      "label": "Microsoft Azure revenue",
+      "official_name": "MSFT Azure product offering (FY27 reporting; IR restated history)",
+      "short_name": "MSFT Azure",
+      "display_name": "Microsoft Azure revenue",
       "frequency": "quarterly",
       "unit": "usd_billions",
       "derived": [
@@ -709,12 +708,13 @@
       "access": "api",
       "cadence": "weekly",
       "as_of_semantics": "period_end",
-      "notes": "Chart-only soft \u2014 GitHub/Azure/OSS hosting exposure; too broad for score core.",
+      "notes": "FY27 MSFT retired Server products and cloud services. Series is Azure (restated IR history + press-release scrape; FMP Azure overlay when available). Not 1:1 with legacy server+cloud. Chart-only soft for OSS hosting exposure.",
       "serial": "fmp-revenue-0190-0001",
       "serial_source": "fmp",
       "serial_family": "revenue",
       "serial_dataset_n": 190,
-      "serial_series_n": 1
+      "serial_series_n": 1,
+      "msft_azure_ir": true
     },
     {
       "key": "osc_transcript_keywords",

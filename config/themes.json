@@ -1222,6 +1222,19 @@
         "music_labels_rights_forums"
       ],
       "notes": "v1: WMG Recorded+Publishing spine; UMG/RSVR totals; K-pop stack (HYBE/JYP/SM/YG); India catalog (Saregama/Tips); Avex; Spotify DSP proxy; Kalshi Spotify MAU>820M + Premium price hike; wiki rights/AI/Weverse basket; transcript keywords. Forums: r/musicindustry, r/WeAreTheMusicMakers, r/kpop. Excluded: SONY (no music segment), LYV (Experience Economy / Concerts), Cube/RBW (no FMP)."
+    },
+    {
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "group": "Buying a House",
+      "group_slug": "buying-a-house",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "home_mortgages",
+        "home_mortgages_forums"
+      ],
+      "notes": "v1: NY Fed purchase/cash-out/refi originations; listings + days-on-market; SF delinquency + mortgage debt service; 15y/FHA rates; Kalshi year-end 30y ATM ladder + below-5.75%; PFSI/ONIT prod-serv stacks; RKT DTC/Partner; ESNT MI + FMCC SF; PMI revenue stack; wiki + transcripts. Reuses mortgage_30y / existing_home_sales / case_shiller from home_improvement (score source_pack). Forums: r/Mortgages, r/FirstTimeHomeBuyer. Differs from Home Improvement (retail/remodel)."
     }
   ]
 }

@@ -24584,6 +24584,159 @@
           "why_it_matters": "Mean sentiment over posts naming labels, Spotify, Suno, or Weverse."
         }
       ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Buying a House '26: Home Mortgages",
+      "theme_slug": "buying-a-house-26-home-mortgages",
+      "ticker": null,
+      "recipes": [
+        {
+          "series_key": "nyfed_purchase_originations",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Large-bank purchase origination volumes \u2014 closest free proxy to MBA purchase apps."
+        },
+        {
+          "series_key": "nyfed_cashout_refi",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Cash-out refinance demand when rate lock-in blocks full refis \u2014 HELOC/seconds thesis."
+        },
+        {
+          "series_key": "nyfed_rate_term_refi",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Classic rate/term refinance cycle \u2014 stays suppressed while legacy loans sit below market rates."
+        },
+        {
+          "series_key": "mortgage_30y",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Freddie Mac 30y PMMS \u2014 primary affordability and refinance gate (reused from Home Improvement)."
+        },
+        {
+          "series_key": "existing_home_sales",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Housing turnover drives purchase originations and PMI new insurance written."
+        },
+        {
+          "series_key": "active_listings",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Listing inventory unlocks purchase mortgage volume \u2014 distinct from remodel spend."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "pfsi_production",
+            "pfsi_servicing"
+          ],
+          "sum_series_key": "pfsi_prod_serv_stack",
+          "display_name": "PennyMac Production + Servicing",
+          "section": "primary",
+          "why_it_matters": "Cleanest public production-vs-servicing split \u2014 origination cyclicality vs recurring MSR fees."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "rkt_dtc",
+            "rkt_partner"
+          ],
+          "sum_series_key": "rkt_channel_stack",
+          "display_name": "Rocket DTC + Partner Network",
+          "section": "primary",
+          "why_it_matters": "Retail DTC vs partner/wholesale mix \u2014 share capture as broker channel expands."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "onit_originations",
+            "onit_servicing"
+          ],
+          "sum_series_key": "onit_prod_serv_stack",
+          "display_name": "Onity Originations + Servicing",
+          "section": "primary",
+          "why_it_matters": "Servicing-heavy platform: recurring fee book vs thin origination leg."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "act_revenue",
+            "mtg_revenue",
+            "esnt_revenue",
+            "nmih_revenue",
+            "rdn_revenue"
+          ],
+          "sum_series_key": "pmi_revenue_stack",
+          "display_name": "PMI Insurer Revenue Stack",
+          "section": "primary",
+          "why_it_matters": "Private MI complex \u2014 purchase volume + LTV mix feeds new insurance written."
+        },
+        {
+          "series_key": "sf_mortgage_delinquency",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Credit quality for PMI claims and MSR valuations."
+        },
+        {
+          "series_key": "mortgage_debt_service",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Household mortgage burden \u2014 affordability constraint beyond sticker rates."
+        },
+        {
+          "series_key": "kalshi_fm30y_atm",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Market-implied odds year-end 30y clears the ATM strike \u2014 rate-path narrative."
+        },
+        {
+          "series_key": "uwmc_revenue",
+          "metric": "m4_avg",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Wholesale broker-channel aggregator run-rate (no FMP segments)."
+        },
+        {
+          "series_key": "hm_rate_afford_mentions",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Reddit rate/affordability/HELOC talk \u2014 consumer stress surface."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "hm_sub_mortgages_volume",
+            "hm_sub_fthb_volume"
+          ],
+          "display_name": "Reddit Community Volume (Mortgages / FirstTimeHomeBuyer)",
+          "section": "primary"
+        },
+        {
+          "series_key": "hm_sentiment",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Mean sentiment over posts naming lenders, PMI, or HELOC brands."
+        }
+      ]
     }
   ]
 }

@@ -78485,6 +78485,747 @@
       "serial_family": "0000",
       "serial_dataset_n": 15,
       "serial_series_n": 1
+    },
+    {
+      "id": "fred_rcmflo_purchase_originations",
+      "name": "Large-Bank Purchase Mortgage Originations",
+      "source": "fred",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "nyfed_purchase_originations"
+      ],
+      "serial": "fred-0000-0163-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 163,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fred_rcmflo_cashout_refi",
+      "name": "Large-Bank Cash-Out Refinance Originations",
+      "source": "fred",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "nyfed_cashout_refi"
+      ],
+      "serial": "fred-0000-0162-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 162,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fred_rcmflo_rate_term_refi",
+      "name": "Large-Bank Rate/Term Refinance Originations",
+      "source": "fred",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "nyfed_rate_term_refi"
+      ],
+      "serial": "fred-0000-0164-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 164,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fred_active_listings_us",
+      "name": "US Active Housing Listings",
+      "source": "fred",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "active_listings"
+      ],
+      "serial": "fred-0000-0158-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 158,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fred_median_days_on_market",
+      "name": "US Median Days on Market",
+      "source": "fred",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "median_days_on_market"
+      ],
+      "serial": "fred-0000-0160-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 160,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fred_sf_mortgage_delinquency",
+      "name": "Single-Family Mortgage Delinquency Rate",
+      "source": "fred",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "sf_mortgage_delinquency"
+      ],
+      "serial": "fred-0000-0165-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 165,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fred_mortgage_debt_service",
+      "name": "Mortgage Debt Service Burden",
+      "source": "fred",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "mortgage_debt_service"
+      ],
+      "serial": "fred-0000-0161-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 161,
+      "serial_series_n": 1
+    },
+    {
+      "id": "mortgage_15y",
+      "name": "US 15-Year Fixed Mortgage Rate",
+      "source": "fred",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "vendor_as_of",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "mortgage_15y"
+      ],
+      "serial": "fred-0000-0166-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 166,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fred_fha_30y_rate",
+      "name": "FHA 30-Year Mortgage Rate",
+      "source": "fred",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "vendor_as_of",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "fha_30y_rate"
+      ],
+      "serial": "fred-0000-0159-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 159,
+      "serial_series_n": 1
+    },
+    {
+      "id": "kalshi_fm30y_year_end_atm",
+      "name": "Kalshi: Year-End 30Y Mortgage Rate (ATM Strike)",
+      "source": "kalshi",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "vendor_as_of",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "kalshi_fm30y_atm"
+      ],
+      "serial": "kalshi-0000-0051-0001",
+      "serial_source": "kalshi",
+      "serial_family": "0000",
+      "serial_dataset_n": 51,
+      "serial_series_n": 1
+    },
+    {
+      "id": "kalshi_fm30y_below_575",
+      "name": "Kalshi: 30Y Mortgage Below 5.75% (2026)",
+      "source": "kalshi",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "vendor_as_of",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "kalshi_fm30y_below_575"
+      ],
+      "serial": "kalshi-0000-0050-0001",
+      "serial_source": "kalshi",
+      "serial_family": "0000",
+      "serial_dataset_n": 50,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_pfsi_production",
+      "name": "PennyMac Production Revenue",
+      "source": "fmp_revenue_segment",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "pfsi_production"
+      ],
+      "serial": "fmp-revenue-0818-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 818,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_pfsi_servicing",
+      "name": "PennyMac Servicing Revenue",
+      "source": "fmp_revenue_segment",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "pfsi_servicing"
+      ],
+      "serial": "fmp-revenue-0819-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 819,
+      "serial_series_n": 1
+    },
+    {
+      "id": "derived_pfsi_prod_serv_stack",
+      "name": "PennyMac Production + Servicing Revenue",
+      "source": "derived_sum",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "pfsi_prod_serv_stack"
+      ],
+      "serial": "derived-sum-0128-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 128,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_onit_originations",
+      "name": "Onity Originations Revenue",
+      "source": "fmp_revenue_segment",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "onit_originations"
+      ],
+      "serial": "fmp-revenue-0816-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 816,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_onit_servicing",
+      "name": "Onity Servicing Revenue",
+      "source": "fmp_revenue_segment",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "onit_servicing"
+      ],
+      "serial": "fmp-revenue-0817-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 817,
+      "serial_series_n": 1
+    },
+    {
+      "id": "derived_onit_prod_serv_stack",
+      "name": "Onity Originations + Servicing Revenue",
+      "source": "derived_sum",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "onit_prod_serv_stack"
+      ],
+      "serial": "derived-sum-0127-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 127,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_rkt_dtc",
+      "name": "Rocket Direct-to-Customer Revenue",
+      "source": "fmp_revenue_segment",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "rkt_dtc"
+      ],
+      "serial": "fmp-revenue-0821-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 821,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_rkt_partner",
+      "name": "Rocket Partner Network Revenue",
+      "source": "fmp_revenue_segment",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "rkt_partner"
+      ],
+      "serial": "fmp-revenue-0822-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 822,
+      "serial_series_n": 1
+    },
+    {
+      "id": "derived_rkt_channel_stack",
+      "name": "Rocket DTC + Partner Revenue",
+      "source": "derived_sum",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "rkt_channel_stack"
+      ],
+      "serial": "derived-sum-0130-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 130,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_esnt_mortgage_insurance",
+      "name": "Essent Mortgage Insurance Revenue",
+      "source": "fmp_revenue_segment",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "esnt_mortgage_insurance"
+      ],
+      "serial": "fmp-revenue-0810-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 810,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_fmcc_single_family",
+      "name": "Freddie Mac Single-Family Guarantee Revenue",
+      "source": "fmp_revenue_segment",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "fmcc_single_family"
+      ],
+      "serial": "fmp-revenue-0812-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 812,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_rkt_revenue",
+      "name": "Rocket Companies Total Revenue",
+      "source": "fmp_revenue_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "rkt_revenue"
+      ],
+      "serial": "fmp-revenue-0823-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 823,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_uwmc_revenue",
+      "name": "UWM Holdings Total Revenue",
+      "source": "fmp_revenue_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "uwmc_revenue"
+      ],
+      "serial": "fmp-revenue-0824-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 824,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_ldi_revenue",
+      "name": "loanDepot Total Revenue",
+      "source": "fmp_revenue_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "ldi_revenue"
+      ],
+      "serial": "fmp-revenue-0813-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 813,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_betr_revenue",
+      "name": "Better Total Revenue",
+      "source": "fmp_revenue_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "betr_revenue"
+      ],
+      "serial": "fmp-revenue-0809-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 809,
+      "serial_series_n": 1
+    },
+    {
+      "id": "derived_pmi_revenue_stack",
+      "name": "PMI Insurer Revenue (ACT+MTG+ESNT+NMIH+RDN)",
+      "source": "derived_sum",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "pmi_revenue_stack"
+      ],
+      "serial": "derived-sum-0129-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 129,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_act_revenue",
+      "name": "Enact Total Revenue",
+      "source": "fmp_revenue_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "act_revenue"
+      ],
+      "serial": "fmp-revenue-0808-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 808,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_mtg_revenue",
+      "name": "MGIC Total Revenue",
+      "source": "fmp_revenue_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "mtg_revenue"
+      ],
+      "serial": "fmp-revenue-0814-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 814,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_esnt_revenue",
+      "name": "Essent Total Revenue",
+      "source": "fmp_revenue_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "esnt_revenue"
+      ],
+      "serial": "fmp-revenue-0811-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 811,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_nmih_revenue",
+      "name": "NMI Holdings Total Revenue",
+      "source": "fmp_revenue_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "nmih_revenue"
+      ],
+      "serial": "fmp-revenue-0815-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 815,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_rdn_revenue",
+      "name": "Radian Total Revenue",
+      "source": "fmp_revenue_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "rdn_revenue"
+      ],
+      "serial": "fmp-revenue-0820-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 820,
+      "serial_series_n": 1
+    },
+    {
+      "id": "wiki_mortgage_basket",
+      "name": "Wikipedia Attention: Rocket, HELOC, PMI, Mr. Cooper",
+      "source": "wikipedia_pageviews",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "wiki_mortgage_basket"
+      ],
+      "serial": "wikipedia_pageviews-0000-0090-0001",
+      "serial_source": "wikipedia_pageviews",
+      "serial_family": "0000",
+      "serial_dataset_n": 90,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_mortgage_transcript_keywords",
+      "name": "Earnings Talk: Origination, MSR, HELOC, AI",
+      "source": "fmp_transcript_keywords",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "home_mortgages",
+      "series_keys": [
+        "mortgage_transcript_keywords"
+      ],
+      "serial": "fmp-transcript-0058-0001",
+      "serial_source": "fmp",
+      "serial_family": "transcript",
+      "serial_dataset_n": 58,
+      "serial_series_n": 1
+    },
+    {
+      "id": "arctic_shift_hm_named_brands",
+      "name": "Reddit Mentions: Lenders, PMI, HELOC",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "home_mortgages_forums",
+      "series_keys": [
+        "hm_named_brand_mentions"
+      ],
+      "serial": "arctic_shift-0000-0877-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 877,
+      "serial_series_n": 1
+    },
+    {
+      "id": "arctic_shift_hm_rate_afford",
+      "name": "Reddit Category: Rates, Affordability & HELOC",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "home_mortgages_forums",
+      "series_keys": [
+        "hm_rate_afford_mentions"
+      ],
+      "serial": "arctic_shift-0000-0878-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 878,
+      "serial_series_n": 1
+    },
+    {
+      "id": "arctic_shift_hm_sub_mortgages_vol",
+      "name": "r/Mortgages Weekly Volume",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "home_mortgages_forums",
+      "series_keys": [
+        "hm_sub_mortgages_volume"
+      ],
+      "serial": "arctic_shift-0000-0881-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 881,
+      "serial_series_n": 1
+    },
+    {
+      "id": "arctic_shift_hm_sub_fthb_vol",
+      "name": "r/FirstTimeHomeBuyer Weekly Volume",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "home_mortgages_forums",
+      "series_keys": [
+        "hm_sub_fthb_volume"
+      ],
+      "serial": "arctic_shift-0000-0880-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 880,
+      "serial_series_n": 1
+    },
+    {
+      "id": "arctic_shift_hm_sentiment",
+      "name": "Reddit Sentiment: Mortgage Brands",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "home_mortgages_forums",
+      "series_keys": [
+        "hm_sentiment"
+      ],
+      "serial": "arctic_shift-0000-0879-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 879,
+      "serial_series_n": 1
     }
   ]
 }
