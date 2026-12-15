@@ -63,8 +63,8 @@ def build_pack(
     catalog: dict,
     attachments: dict,
     start_year: int,
-        out_dir=out_dir,
-    ) -> dict[str, Any]:
+    out_dir: Path,
+) -> dict[str, Any]:
     fetched_at = datetime.now(timezone.utc).isoformat()
     start = f"{start_year:04d}-01-01"
     series_out: dict[str, Any] = {}
