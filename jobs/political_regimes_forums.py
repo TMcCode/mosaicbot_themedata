@@ -183,7 +183,10 @@ def _blob(post: dict[str, Any]) -> str:
     )
 
 
-def _arctic_get(params: dict[str, Any], *, retries: int = 4) -> dict[str, Any]:
+def _arctic_get(params: dict[str, Any], *, retries: int = 8) -> dict[str, Any]:
+    """Fetch Arctic Shift JSON with backoff for 422 slow-down + truncated reads."""
+    import http.client
+
     qs = urllib.parse.urlencode(params)
     url = f"{ARCTIC}?{qs}"
     last: Exception | None = None
@@ -192,9 +195,19 @@ def _arctic_get(params: dict[str, Any], *, retries: int = 4) -> dict[str, Any]:
         try:
             with urllib.request.urlopen(req, timeout=90) as resp:
                 return json.loads(resp.read().decode("utf-8"))
-        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as e:
+        except urllib.error.HTTPError as e:
             last = e
-            time.sleep(1.2 * (i + 1))
+            body = ""
+            try:
+                body = e.read().decode("utf-8", errors="replace")
+            except Exception:
+                body = ""
+            # Arctic returns 422 {"error":"Timeout. Maybe slow down a bit"} under load.
+            slow = e.code == 422 or "slow down" in body.lower() or "timeout" in body.lower()
+            time.sleep((4.0 if slow else 1.2) * (i + 1))
+        except (urllib.error.URLError, TimeoutError, http.client.IncompleteRead) as e:
+            last = e
+            time.sleep(2.0 * (i + 1))
     assert last is not None
     raise last
 
