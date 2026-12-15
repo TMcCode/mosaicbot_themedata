@@ -157,14 +157,21 @@
       "access": "api",
       "cadence": "weekly",
       "as_of_semantics": "vendor_as_of",
-      "notes": "Chart-only prediction market (ETSY). Threshold markets rotate each quarter \u2014 retarget ticker when Q3 resolves. Not in backdrop score.",
+      "notes": "Chart-only prediction market (ETSY). Threshold markets rotate each quarter \u2014 retarget ticker when Q3 resolves. Not in backdrop score. Ladder ATM retarget (band 15\u201385%, patience 2 weekly runs) across sibling strikes; same-strike cycle roll still applies. Retarget archives+resets \u2014 no odds stitch across strikes.",
       "serial": "kalshi-0000-0011-0001",
       "serial_source": "kalshi",
       "serial_family": "0000",
       "serial_dataset_n": 11,
       "serial_series_n": 1,
       "kalshi_auto_roll": true,
-      "kalshi_match": "GMS-2580000000"
+      "kalshi_match": "GMS-2580000000",
+      "kalshi_ladder": true,
+      "kalshi_ladder_family": "GMS",
+      "kalshi_atm_band": [
+        0.15,
+        0.85
+      ],
+      "kalshi_atm_patience": 2
     }
   ]
 }

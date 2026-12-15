@@ -616,6 +616,28 @@
       "description": "Monthly FRED software/IT/productivity/JOLTS + Ramp AI Index scrape + OpenRouter rankings (OPENROUTER_API_KEY; soft-fail)."
     },
     {
+      "id": "databricks_ai_index",
+      "job": "jobs/databricks_ai_index.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Wed"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/databricks_ai_index/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/databricks_ai_index/latest.json"
+      },
+      "description": "Weekly Databricks AI Index (GitHub industry.json) \u2014 Unity Gateway token/wallet share, open-weight mix, multi-provider, spend."
+    },
+    {
       "id": "ai_resilient_software_forums",
       "job": "jobs/ai_resilient_software_forums.py",
       "enabled": true,
@@ -3775,6 +3797,46 @@
         "contabo"
       ],
       "id": "nvidia_gpu_complex_forums"
+    },
+    {
+      "id": "experience_economy",
+      "job": "jobs/experience_economy.py",
+      "cadence": "monthly",
+      "day_of_month": 12,
+      "hosts": [
+        "mac_mini",
+        "contabo"
+      ]
+    },
+    {
+      "id": "experience_economy_forums",
+      "job": "jobs/experience_economy_forums.py",
+      "cadence": "weekly",
+      "weekday": "sun",
+      "hosts": [
+        "mac_mini",
+        "contabo"
+      ]
+    },
+    {
+      "id": "music_labels_rights",
+      "job": "jobs/music_labels_rights.py",
+      "cadence": "monthly",
+      "day_of_month": 14,
+      "hosts": [
+        "mac_mini",
+        "contabo"
+      ]
+    },
+    {
+      "id": "music_labels_rights_forums",
+      "job": "jobs/music_labels_rights_forums.py",
+      "cadence": "weekly",
+      "weekday": "sun",
+      "hosts": [
+        "mac_mini",
+        "contabo"
+      ]
     }
   ]
 }

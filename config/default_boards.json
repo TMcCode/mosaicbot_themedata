@@ -2723,6 +2723,43 @@
           "why_it_matters": "Median AI spend per employee shows wallet depth beyond free trials \u2014 rising PEPM suggests budget room for AI add-ons inside existing vertical platforms instead of wholesale replacement."
         },
         {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Databricks AI Index \u2014 weekly user spend (P50/P90)",
+          "series_keys": [
+            "dbx_ai_user_spend_p50",
+            "dbx_ai_user_spend_p90"
+          ],
+          "why_it_matters": "Unity Gateway spend percentiles show enterprise AI wallet depth beyond card PEPM \u2014 rising median spend supports AI add-ons inside incumbent software."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Databricks AI Index \u2014 open-weight vs proprietary tokens",
+          "series_keys": [
+            "dbx_ai_open_weight_token_share",
+            "dbx_ai_proprietary_token_share"
+          ],
+          "why_it_matters": "Open-weight vs proprietary mix on Unity Gateway tracks whether enterprises diversify beyond closed labs \u2014 fragmentation favors neutral platforms embedded in resilient apps."
+        },
+        {
+          "series_key": "dbx_ai_multi_provider_2plus_pct",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Share of enterprises on 2+ model providers is a multi-AI adoption pulse \u2014 supports orchestration and systems-of-record integration."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Databricks AI Index \u2014 proprietary token share by lab",
+          "series_keys": [
+            "dbx_ai_anthropic_token_share",
+            "dbx_ai_openai_token_share",
+            "dbx_ai_other_prop_token_share"
+          ],
+          "why_it_matters": "Anthropic vs OpenAI vs other proprietary token mix shows which frontier stack enterprises standardize on inside Unity Gateway."
+        },
+        {
           "series_key": "ramp_information_adoption",
           "metric": "raw",
           "chart_type": "line",
@@ -12633,6 +12670,32 @@
         {
           "chart_type": "multi_line",
           "metric": "raw",
+          "display_name": "Databricks AI Index \u2014 Anthropic vs OpenAI token share",
+          "series_keys": [
+            "dbx_ai_anthropic_token_share",
+            "dbx_ai_openai_token_share"
+          ],
+          "why_it_matters": "Unity Gateway proprietary token share is a cleaner enterprise Claude vs GPT read than OpenRouter hobby/API mix."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Databricks AI Index \u2014 Anthropic vs OpenAI wallet share",
+          "series_keys": [
+            "dbx_ai_anthropic_wallet_share",
+            "dbx_ai_openai_wallet_share"
+          ],
+          "why_it_matters": "List-price wallet share weights expensive frontier models \u2014 Claude share here supports partner GTM monetization."
+        },
+        {
+          "series_key": "dbx_ai_open_weight_token_share",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Open-weight share rising is competitive pressure on closed labs and partner stacks that only wrap proprietary APIs."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
           "display_name": "OpenRouter: Anthropic vs OpenAI tokens",
           "series_keys": [
             "openrouter_anthropic_tokens",
@@ -15595,7 +15658,7 @@
           "metric": "yoy_pct",
           "chart_type": "bar",
           "section": "primary",
-          "why_it_matters": "MSFT Server & cloud \u2014 soft GitHub/Azure/OSS hosting exposure; too broad for score core."
+          "why_it_matters": "MSFT Azure \u2014 soft GitHub/Azure/OSS hosting exposure; too broad for score core."
         }
       ]
     },
@@ -20610,6 +20673,56 @@
           ],
           "section": "primary",
           "why_it_matters": "Reddit (r/LocalLLaMA + r/MachineLearning + r/OpenAI): sentiment on posts mentioning named labs/models \u2014 tone toward frontier and open-weight stacks."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Databricks AI Index \u2014 open-weight vs proprietary",
+          "series_keys": [
+            "dbx_ai_open_weight_token_share",
+            "dbx_ai_proprietary_token_share"
+          ],
+          "why_it_matters": "Hosted token mix between open-weight and proprietary models is the enterprise adoption split for model platforms."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Databricks AI Index \u2014 proprietary tokens by lab",
+          "series_keys": [
+            "dbx_ai_anthropic_token_share",
+            "dbx_ai_openai_token_share",
+            "dbx_ai_other_prop_token_share"
+          ],
+          "why_it_matters": "Frontier lab mix on Unity Gateway complements hyperscaler cloud revenue as a demand pulse for model platforms."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "display_name": "Databricks AI Index \u2014 open-weight tokens by lab",
+          "series_keys": [
+            "dbx_ai_zhipu_token_share",
+            "dbx_ai_deepseek_token_share",
+            "dbx_ai_moonshot_token_share",
+            "dbx_ai_other_ow_token_share"
+          ],
+          "why_it_matters": "GLM / DeepSeek / Kimi mix shows which open-weight stacks win enterprise Unity Gateway traffic."
+        },
+        {
+          "series_key": "dbx_ai_multi_provider_2plus_pct",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Multi-provider adoption validates platform/gateway value for model choice without lock-in."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Databricks AI Index \u2014 weekly user spend percentiles",
+          "series_keys": [
+            "dbx_ai_user_spend_p50",
+            "dbx_ai_user_spend_p90",
+            "dbx_ai_user_spend_p99"
+          ],
+          "why_it_matters": "Spend distribution shows how concentrated enterprise AI budgets are \u2014 relevant for platform ARPU and routing products."
         }
       ]
     },
@@ -24194,6 +24307,281 @@
           "chart_type": "line",
           "section": "primary",
           "why_it_matters": "Retail trader sentiment on named Trump-ecosystem ventures."
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "recipes": [
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "lyv_concerts",
+            "rhp_entertainment_admissions",
+            "msge_ticketing_venue",
+            "chdn_live_racing"
+          ],
+          "sum_series_key": "live_venue_admissions_stack",
+          "display_name": "Live Venue Admissions Revenue (Stack)",
+          "section": "primary",
+          "why_it_matters": "Disjoint venue admissions across concerts, hospitality, arena ticketing, and live racing: the core experience-economy revenue pool."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "rhp_entertainment_fb",
+            "msge_fb_merch"
+          ],
+          "sum_series_key": "premium_fb_merch_stack",
+          "display_name": "Venue Food, Beverage & Merch Spend (Stack)",
+          "section": "primary",
+          "why_it_matters": "Per-attendee spend proxy: food, beverage, and merchandise inside venues (premiumization bull case)."
+        },
+        {
+          "series_key": "lyv_concerts",
+          "metric": "m4_avg",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Trailing 4Q avg of Live Nation Concerts: seasonal touring swings smoothed into the run-rate demand signal."
+        },
+        {
+          "series_key": "rhp_entertainment_admissions",
+          "metric": "m4_avg",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Trailing 4Q avg of Opry/attractions admissions: seasonal venue demand without the quarterly spike."
+        },
+        {
+          "series_key": "tko_revenue",
+          "metric": "m4_avg",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Trailing 4Q avg of UFC/WWE total revenue: sports-IP run-rate (no FMP segments)."
+        },
+        {
+          "series_key": "admissions_income_spread",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Ticket inflation minus real income growth: when this gap widens, pricing power is running ahead of consumers (bear case)."
+        },
+        {
+          "series_key": "cpi_admissions",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "BLS admission price inflation for movies, theaters and concerts."
+        },
+        {
+          "series_key": "real_dpi",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Real after-tax income growth: the capacity to keep spending on live events."
+        },
+        {
+          "series_key": "rec_employment",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Arts, entertainment and recreation payroll growth: labor intensity of the live-event build-out."
+        },
+        {
+          "series_key": "services_pce",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Services PCE: the broad discretionary-services pool that live events compete for."
+        },
+        {
+          "series_key": "wiki_experience_basket",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Public attention to UFC, WWE, F1, Sphere, Kentucky Derby, and Grand Ole Opry."
+        },
+        {
+          "series_key": "kalshi_orlando_hotel_demand",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Market-implied odds that Orlando hotel demand clears 34.5M room nights in 2026 (thin market, read with caution)."
+        },
+        {
+          "series_key": "xp_transcript_keywords",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Management call mentions of premium, VIP, suites, dynamic pricing, sellouts, and attendance."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "xp_sub_liveevents_volume",
+            "xp_sub_concerts_volume"
+          ],
+          "display_name": "Reddit Community Volume (LiveEvents / Concerts)",
+          "section": "primary"
+        },
+        {
+          "series_key": "xp_pricing_backlash_mentions",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Weekly Reddit posts on dynamic pricing, junk fees, resale, and presales: the fan-backlash bear signal."
+        },
+        {
+          "series_key": "xp_sentiment",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Mean sentiment over posts naming live-event brands."
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "recipes": [
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "wmg_recorded_music",
+            "wmg_music_publishing"
+          ],
+          "sum_series_key": "wmg_rights_stack",
+          "display_name": "Warner Music Recorded + Publishing (Stack)",
+          "section": "primary",
+          "why_it_matters": "Cleanest major-label rights split: recorded masters vs publishing \u2014 the theme spine."
+        },
+        {
+          "series_key": "wmg_recorded_music",
+          "metric": "m4_avg",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Trailing 4Q avg of WMG Recorded Music: streaming + physical run-rate without quarterly noise."
+        },
+        {
+          "series_key": "wmg_music_publishing",
+          "metric": "m4_avg",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Trailing 4Q avg of WMG Publishing: composition rights / sync-adjacent royalty stream."
+        },
+        {
+          "series_key": "umg_revenue",
+          "metric": "m4_avg",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Universal Music total revenue run-rate (no FMP segments) \u2014 the other global major."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "hybe_revenue",
+            "jyp_revenue",
+            "sm_revenue",
+            "yg_revenue"
+          ],
+          "sum_series_key": "kpop_label_stack",
+          "display_name": "K-pop Label Revenue (HYBE + JYP + SM + YG)",
+          "section": "primary",
+          "why_it_matters": "Glocalization / superfan thesis: Korean majors monetizing IP beyond Anglo catalogs."
+        },
+        {
+          "series_key": "rsvr_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Independent rights consolidator growth \u2014 catalog acquisition economics in miniature."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "saregama_revenue",
+            "tips_revenue"
+          ],
+          "sum_series_key": "india_catalog_stack",
+          "display_name": "India Catalog Revenue (Saregama + Tips)",
+          "section": "primary",
+          "why_it_matters": "Emerging-market catalog monetization as streaming penetrates India."
+        },
+        {
+          "series_key": "spot_revenue",
+          "metric": "m4_avg",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "DSP royalty-pool size proxy: Spotify revenue growth feeds label/publisher payouts."
+        },
+        {
+          "series_key": "kalshi_spotify_price_increase",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Market-implied odds of another Spotify Premium Individual price hike \u2014 PSM / ARPU bull case."
+        },
+        {
+          "series_key": "kalshi_spotify_mau",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Market-implied odds Spotify 2026 MAU clears 820M \u2014 consumption footprint for rights owners."
+        },
+        {
+          "series_key": "wiki_music_rights_basket",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Public attention to labels, Spotify, Suno, and Weverse \u2014 rights/AI/fan-platform narrative."
+        },
+        {
+          "series_key": "real_dpi",
+          "metric": "yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Real income capacity for streaming subscriptions and physical/superfan spend."
+        },
+        {
+          "series_key": "music_rights_transcript_keywords",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Management talk of streaming, catalog, PSM, AI licensing, and sync."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "level",
+          "series_keys": [
+            "mlr_sub_musicindustry_volume",
+            "mlr_sub_kpop_volume"
+          ],
+          "display_name": "Reddit Community Volume (musicindustry / kpop)",
+          "section": "primary"
+        },
+        {
+          "series_key": "mlr_royalty_ai_mentions",
+          "metric": "level",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Weekly Reddit talk on royalties, PSM, and AI music copyright \u2014 thesis bear/bull surface."
+        },
+        {
+          "series_key": "mlr_sentiment",
+          "metric": "level",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Mean sentiment over posts naming labels, Spotify, Suno, or Weverse."
         }
       ]
     }

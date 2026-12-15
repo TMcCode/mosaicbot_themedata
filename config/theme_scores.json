@@ -977,7 +977,7 @@
         "yoy_clip_pct": 12.0,
         "exclude_incomplete_month": true,
         "history_smooth_months": 3,
-        "note": "Software IPP + IT/software + productivity + Info openings + Ramp adoption/spend; \u00b112 clip + 3M score smooth."
+        "note": "Software IPP + IT/software + productivity + Info openings + Databricks AI Index spend/multi-provider + Ramp (secondary); \u00b112 clip + 3M score smooth."
       },
       "components": [
         {
@@ -1015,7 +1015,7 @@
         {
           "series_key": "ramp_ai_adoption",
           "metric": "m3_avg_yoy_pct",
-          "weight": 0.2,
+          "weight": 0.1,
           "polarity": 1.0,
           "enabled": true,
           "rationale": "Ramp AI adoption rising \u2192 paid AI tool penetration among US businesses."
@@ -1023,7 +1023,7 @@
         {
           "series_key": "ramp_ai_spend_pepm",
           "metric": "m3_avg_yoy_pct",
-          "weight": 0.15,
+          "weight": 0.08,
           "polarity": 1.0,
           "enabled": true,
           "rationale": "Ramp median AI spend/employee rising \u2192 AI intensity / monetization."
@@ -1035,9 +1035,33 @@
           "polarity": 1.0,
           "enabled": true,
           "rationale": "Theme-member software revenue growth \u2192 resilient demand."
+        },
+        {
+          "series_key": "dbx_ai_user_spend_p50",
+          "metric": "w13_pct_chg",
+          "weight": 0.22,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "databricks_ai_index",
+          "exclude_incomplete_month": false,
+          "as_of": "latest",
+          "rationale": "Databricks median weekly AI user spend rising (13w %) \u2192 enterprise AI wallet intensity (Unity Gateway).",
+          "yoy_clip_pct": 100.0
+        },
+        {
+          "series_key": "dbx_ai_multi_provider_2plus_pct",
+          "metric": "w13_pct_chg",
+          "weight": 0.12,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "databricks_ai_index",
+          "exclude_incomplete_month": false,
+          "as_of": "latest",
+          "rationale": "Multi-provider enterprise adoption rising (13w %) \u2192 platform/gateway demand for model choice.",
+          "yoy_clip_pct": 20.0
         }
       ],
-      "notes": "v1: FRED + Ramp page scrape. Vendor/Census overlays chart-only. Forums not in score."
+      "notes": "v2: Databricks AI Index primary for wallet intensity; Ramp secondary. Forums not in score."
     },
     {
       "theme": "Political Spend '26: Campaign Services, Polling & Public Affairs",
@@ -3214,7 +3238,7 @@
         "yoy_clip_pct": 20.0,
         "exclude_incomplete_month": true,
         "history_smooth_months": 3,
-        "note": "Partner stack + Ramp Anthropic + OpenRouter Anthropic share + SNOW Product + software IPP."
+        "note": "Partner stack + Databricks Anthropic share + Ramp/OpenRouter (secondary) + SNOW Product + software IPP."
       },
       "components": [
         {
@@ -3228,7 +3252,7 @@
         {
           "series_key": "ramp_anthropic_adoption",
           "metric": "m3_avg_yoy_pct",
-          "weight": 0.2,
+          "weight": 0.12,
           "polarity": 1.0,
           "enabled": true,
           "source_pack": "ai_resilient_software",
@@ -3237,7 +3261,7 @@
         {
           "series_key": "openrouter_anthropic_share_pct",
           "metric": "wma4",
-          "weight": 0.2,
+          "weight": 0.08,
           "polarity": 1.0,
           "enabled": true,
           "rationale": "OpenRouter Anthropic share of total rising \u2192 competitive model share."
@@ -3266,9 +3290,21 @@
           "polarity": 1.0,
           "enabled": true,
           "rationale": "Intuit GBS rising \u2192 mid-market agent / Claude partnership layer."
+        },
+        {
+          "series_key": "dbx_ai_anthropic_token_share",
+          "metric": "w13_pct_chg",
+          "weight": 0.25,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "databricks_ai_index",
+          "exclude_incomplete_month": false,
+          "as_of": "latest",
+          "rationale": "Databricks Unity Gateway Anthropic token share rising (13w %) \u2192 enterprise Claude competitive share.",
+          "yoy_clip_pct": 15.0
         }
       ],
-      "notes": "Transcripts + forums + ClaudeBot Radar + OpenAI overlay chart-only. CRM cloud via seat_based attach."
+      "notes": "v2: Databricks Anthropic token share primary vs OpenRouter; transcripts/forums chart-only."
     },
     {
       "theme": "Cybersecurity '26: Exposure Management",
@@ -5632,7 +5668,8 @@
       "pack": "model_developers_platforms",
       "status": "active",
       "signal": {
-        "yoy_clip_pct": 15.0
+        "yoy_clip_pct": 50.0,
+        "note": "Cloud/lab YoY (\u00b150 clip so mid-40s growth still moves the chip) + Databricks 13w open-weight/multi-provider. CapEx negative. ANT early base-effect YoY uses wider component clip."
       },
       "components": [
         {
@@ -5649,7 +5686,8 @@
           "weight": 1.2,
           "polarity": 1.0,
           "enabled": true,
-          "rationale": "Pure-play foundation-model lab revenue."
+          "rationale": "Anthropic revenue growth (wide clip \u2014 early base effects are huge).",
+          "yoy_clip_pct": 200.0
         },
         {
           "series_key": "baba_ai_cloud_revenue",
@@ -5687,7 +5725,7 @@
         {
           "series_key": "openrouter_total_tokens",
           "metric": "wma4_yoy_pct",
-          "weight": 0.5,
+          "weight": 0.25,
           "polarity": 1.0,
           "enabled": true,
           "source_pack": "ai_resilient_software",
@@ -5700,9 +5738,33 @@
           "polarity": 1.0,
           "enabled": true,
           "rationale": "Cloud mix shift within Alphabet."
+        },
+        {
+          "series_key": "dbx_ai_open_weight_token_share",
+          "metric": "w13_pct_chg",
+          "weight": 0.45,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "databricks_ai_index",
+          "exclude_incomplete_month": false,
+          "as_of": "latest",
+          "rationale": "Open-weight Unity Gateway token share rising (13w %) \u2192 model/platform mix broadening beyond closed frontier.",
+          "yoy_clip_pct": 25.0
+        },
+        {
+          "series_key": "dbx_ai_multi_provider_2plus_pct",
+          "metric": "w13_pct_chg",
+          "weight": 0.35,
+          "polarity": 1.0,
+          "enabled": true,
+          "source_pack": "databricks_ai_index",
+          "exclude_incomplete_month": false,
+          "as_of": "latest",
+          "rationale": "Multi-provider enterprise adoption rising (13w %) \u2192 platform/gateway demand for model choice.",
+          "yoy_clip_pct": 20.0
         }
       ],
-      "notes": "Positive: cloud/lab revenue + FCF + IPP + OpenRouter. Negative: CapEx intensity. Differs from Anthropic partner recipe.",
+      "notes": "Positive: cloud/lab revenue + FCF + IPP + Databricks open-weight/multi-provider + OpenRouter (secondary). Negative: CapEx intensity.",
       "summary": "The chip blends hyperscaler cloud growth (Google Cloud + AWS + Microsoft Server/cloud), Anthropic and Alibaba AI Cloud revenue, software IPP investment, and OpenRouter API traffic as positive signals \u2014 with US hyperscaler CapEx intensity flipped negative so the free-cash-flow squeeze shows up when spend outruns monetization. Rising score means platform demand and lab monetization are outpacing CapEx pressure; falling score means the opposite."
     },
     {
@@ -6825,6 +6887,141 @@
           "weight": 0.1,
           "polarity": 1,
           "yoy_clip_pct": 20
+        }
+      ]
+    },
+    {
+      "score_id": "experience_economy_backdrop",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "pack": "experience_economy",
+      "components": [
+        {
+          "series_key": "lyv_concerts",
+          "metric": "yoy_pct",
+          "weight": 0.18,
+          "polarity": 1,
+          "yoy_clip_pct": 40
+        },
+        {
+          "series_key": "rhp_entertainment_admissions",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": 1,
+          "yoy_clip_pct": 30
+        },
+        {
+          "series_key": "msge_ticketing_venue",
+          "metric": "yoy_pct",
+          "weight": 0.1,
+          "polarity": 1,
+          "yoy_clip_pct": 30
+        },
+        {
+          "series_key": "tko_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.1,
+          "polarity": 1,
+          "yoy_clip_pct": 30
+        },
+        {
+          "series_key": "premium_fb_merch_stack",
+          "metric": "yoy_pct",
+          "weight": 0.06,
+          "polarity": 1,
+          "yoy_clip_pct": 30
+        },
+        {
+          "series_key": "real_dpi",
+          "metric": "yoy_pct",
+          "weight": 0.13,
+          "polarity": 1,
+          "yoy_clip_pct": 10
+        },
+        {
+          "series_key": "rec_employment",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": 1,
+          "yoy_clip_pct": 10
+        },
+        {
+          "series_key": "cpi_admissions",
+          "metric": "yoy_pct",
+          "weight": 0.09,
+          "polarity": -1,
+          "yoy_clip_pct": 8
+        },
+        {
+          "series_key": "wiki_experience_basket",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.1,
+          "polarity": 1,
+          "yoy_clip_pct": 30
+        }
+      ]
+    },
+    {
+      "score_id": "music_labels_rights_backdrop",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "pack": "music_labels_rights",
+      "components": [
+        {
+          "series_key": "wmg_recorded_music",
+          "metric": "yoy_pct",
+          "weight": 0.22,
+          "polarity": 1,
+          "yoy_clip_pct": 25
+        },
+        {
+          "series_key": "wmg_music_publishing",
+          "metric": "yoy_pct",
+          "weight": 0.15,
+          "polarity": 1,
+          "yoy_clip_pct": 20
+        },
+        {
+          "series_key": "umg_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.15,
+          "polarity": 1,
+          "yoy_clip_pct": 25
+        },
+        {
+          "series_key": "kpop_label_stack",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": 1,
+          "yoy_clip_pct": 40
+        },
+        {
+          "series_key": "spot_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.12,
+          "polarity": 1,
+          "yoy_clip_pct": 20
+        },
+        {
+          "series_key": "real_dpi",
+          "metric": "yoy_pct",
+          "weight": 0.1,
+          "polarity": 1,
+          "yoy_clip_pct": 10
+        },
+        {
+          "series_key": "wiki_music_rights_basket",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.08,
+          "polarity": 1,
+          "yoy_clip_pct": 30
+        },
+        {
+          "series_key": "rsvr_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.06,
+          "polarity": 1,
+          "yoy_clip_pct": 40
         }
       ]
     }

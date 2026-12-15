@@ -649,8 +649,14 @@ def fetch_quarterly_segment_revenue(
     period: str = "quarter",
     segment_dimension: str = "product",
     exact_segment_match: bool = False,
+    skip_uniform_rescale: bool = False,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     """Segment revenue for one ticker (product or geographic; quarterly/annual).
+
+    ``skip_uniform_rescale`` disables the leaf-tree double heuristic (scale the
+    matched leaf by total/seg_sum). Needed when FMP adds an overlapping parent
+    row (e.g. MSGE ``Entertainment`` ≈ Ticketing + F&B) so seg_sum inflates
+    and a correct leaf is wrongly scaled down.
 
     ``segment_aliases`` is an ordered prefer list (first match wins per print).
     ``segment_dimension`` is ``product`` (default) or ``geographic`` — picks the
@@ -774,8 +780,18 @@ def fetch_quarterly_segment_revenue(
                 except (TypeError, ValueError):
                     continue
             if bad_sibling:
-                skipped_inflated.append(key)
-                continue
+                # Tracking-stock / conglomerate trees (e.g. FWONK) often ship
+                # unrelated siblings (Sirius, Baseball) next to a good leaf.
+                # When the caller opts out of uniform rescale and the matched
+                # leaf itself is within the company ceiling, keep the leaf.
+                if not (
+                    skip_uniform_rescale
+                    and total
+                    and total > 0
+                    and val_f <= total * float(max_segment_sum_vs_revenue)
+                ):
+                    skipped_inflated.append(key)
+                    continue
         # Uncapped sum: detect uniform leaf doubles (MDB/PANW).
         # Capped sum: ignore labels > company revenue so GTLB garbage parents
         # (Subscription and Software ≫ total) do not fake inflation.
@@ -798,6 +814,7 @@ def fetch_quarterly_segment_revenue(
             and total > 0
             and seg_sum_guard > total * float(max_segment_sum_vs_revenue)
             and not skip_segment_sum_guard
+            and not skip_uniform_rescale
         )
         share = val_f / total if total else 0.0
         ratio = seg_sum / total if total else 0.0
@@ -807,7 +824,11 @@ def fetch_quarterly_segment_revenue(
         # clipped. Share floor keeps GTLB SaaS (~32%) from being crushed
         # when parents+children fake an uncapped double.
         can_scale = bool(
-            total and seg_sum > 0 and share >= 0.35 and 1.4 <= ratio <= 2.8
+            not skip_uniform_rescale
+            and total
+            and seg_sum > 0
+            and share >= 0.35
+            and 1.4 <= ratio <= 2.8
         )
         if can_scale and (inflated_self or inflated_sum or ratio >= 1.4):
             val_f = val_f * (total / seg_sum)

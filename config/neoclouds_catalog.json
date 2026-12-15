@@ -711,14 +711,21 @@
       "access": "api",
       "cadence": "weekly",
       "as_of_semantics": "vendor_as_of",
-      "notes": "Capacity-delivery odds \u2014 rising = bullish for neocloud energization narrative.",
+      "notes": "Capacity-delivery odds \u2014 rising = bullish for neocloud energization narrative. Ladder ATM retarget (band 15\u201385%, patience 2 weekly runs) across sibling strikes; same-strike cycle roll still applies. Retarget archives+resets \u2014 no odds stitch across strikes.",
       "serial": "kalshi-0000-0026-0001",
       "serial_source": "kalshi",
       "serial_family": "0000",
       "serial_dataset_n": 26,
       "serial_series_n": 1,
       "kalshi_auto_roll": true,
-      "kalshi_match": "POWER-4.6"
+      "kalshi_match": "POWER-4.6",
+      "kalshi_ladder": true,
+      "kalshi_ladder_family": "POWER",
+      "kalshi_atm_band": [
+        0.15,
+        0.85
+      ],
+      "kalshi_atm_patience": 2
     },
     {
       "key": "kalshi_dc_ratepayer_jul2027",

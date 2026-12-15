@@ -233,9 +233,10 @@
       "packs": [
         "ai_resilient_software",
         "ai_resilient_software_forums",
-        "llm_pricing"
+        "llm_pricing",
+        "databricks_ai_index"
       ],
-      "notes": "v2: FRED software IPP + IT/software + productivity + Info JOLTS + Ramp AI Index (adoption/spend/vendors; free page scrape) + OpenRouter rankings-daily (weekly total + OpenAI/Anthropic/other stack; OPENROUTER_API_KEY). Forums: ArtificialInteligence/softwareengineering/cloudcomputing/ecommerce \u2014 brand stack excludes ecommerce. Tickers ORCL CDNS INTU SHOP WDAY BSY. Skip Trends / Polymarket / inventories. Reuses llm_pricing OpenRouter token price snapshots (API COGS backdrop)."
+      "notes": "v2: FRED software IPP + IT/software + productivity + Info JOLTS + Ramp AI Index (adoption/spend/vendors; free page scrape) + OpenRouter rankings-daily (weekly total + OpenAI/Anthropic/other stack; OPENROUTER_API_KEY). Forums: ArtificialInteligence/softwareengineering/cloudcomputing/ecommerce \u2014 brand stack excludes ecommerce. Tickers ORCL CDNS INTU SHOP WDAY BSY. Skip Trends / Polymarket / inventories. Reuses llm_pricing OpenRouter token price snapshots (API COGS backdrop). Reuses databricks_ai_index (Databricks AI Index)."
     },
     {
       "theme": "Political Spend '26: Campaign Services, Polling & Public Affairs",
@@ -626,9 +627,10 @@
       "stockthemes": true,
       "packs": [
         "devops_observability",
-        "devops_observability_forums"
+        "devops_observability_forums",
+        "databricks_ai_index"
       ],
-      "notes": "v1: FMP observability/DevOps/edge stacks + FROG SaaS + FSLY Security + CES 5415 + transcripts + Kalshi GTLB. Reuses software_ipp/info openings/Ramp AI (ai_resilient) + hyperscaler CapEx (optical_fiber). TEAM via seat_based. Forums r/devops+sre+kubernetes."
+      "notes": "v1: FMP observability/DevOps/edge stacks + FROG SaaS + FSLY Security + CES 5415 + transcripts + Kalshi GTLB. Reuses software_ipp/info openings/Ramp AI (ai_resilient) + hyperscaler CapEx (optical_fiber). TEAM via seat_based. Forums r/devops+sre+kubernetes. Reuses databricks_ai_index (Databricks AI Index)."
     },
     {
       "theme": "Enterprise Software '24: Collaboration, Productivity & Work Management Software",
@@ -674,9 +676,10 @@
         "ai_resilient_software",
         "devops_observability",
         "collaboration_work_mgmt",
-        "llm_pricing"
+        "llm_pricing",
+        "databricks_ai_index"
       ],
-      "notes": "Partner stack sum + AE segments/transcripts/OR share. Reuses crm/gtlb/intu + Ramp/OR/IPP (seat_based/ai_resilient) + ClaudeBot Radar + ASAN/ZM via attachments. Forums: Claude homes volume + partner/IT Claude hits. Reuses llm_pricing OpenRouter token price snapshots (OpenAI/Anthropic/DeepSeek)."
+      "notes": "Partner stack sum + AE segments/transcripts/OR share. Reuses crm/gtlb/intu + Ramp/OR/IPP (seat_based/ai_resilient) + ClaudeBot Radar + ASAN/ZM via attachments. Forums: Claude homes volume + partner/IT Claude hits. Reuses llm_pricing OpenRouter token price snapshots (OpenAI/Anthropic/DeepSeek). Reuses databricks_ai_index (Databricks AI Index)."
     },
     {
       "theme": "Cybersecurity '26: Exposure Management",
@@ -781,9 +784,10 @@
         "open_source_commercialization_forums",
         "ai_resilient_software",
         "devops_observability",
-        "optical_fiber"
+        "optical_fiber",
+        "databricks_ai_index"
       ],
-      "notes": "v1: pure-play open-core (MDB+GTLB+ESTC+FROG) + Atlas/GTLB SaaS/FROG mix + ESTC Sub + IBM Software + hyperscaler cloud pressure (AWS+GCP) + transcripts + USASpending Red Hat/SBOM + GitHub/SO. Reuses IPP/ORCL Cloud + CapEx + CES5415/Kalshi GTLB. Forums: selfhosted+devops+dataengineering open-core lexicon. Differs from devops OTel and seat-based GTLB seats."
+      "notes": "v1: pure-play open-core (MDB+GTLB+ESTC+FROG) + Atlas/GTLB SaaS/FROG mix + ESTC Sub + IBM Software + hyperscaler cloud pressure (AWS+GCP) + transcripts + USASpending Red Hat/SBOM + GitHub/SO. Reuses IPP/ORCL Cloud + CapEx + CES5415/Kalshi GTLB. Forums: selfhosted+devops+dataengineering open-core lexicon. Differs from devops OTel and seat-based GTLB seats. Reuses databricks_ai_index (Databricks AI Index)."
     },
     {
       "theme": "Cannabis '24: Cannabinoid Pharmaceuticals & Therapeutics",
@@ -967,9 +971,10 @@
         "agent_governance_zt",
         "data_security_recovery",
         "optical_fiber",
-        "ai_resilient_software"
+        "ai_resilient_software",
+        "databricks_ai_index"
       ],
-      "notes": "v1: HPE Server+Networking+Storage + EMEA share + NTAP/NTNX/FFIV Product + CSCO Security + FedRAMP Authorized + sovereign-AI USASpending + Kalshi DC/PLTR/nuclear-mil-DC + open-weight GitHub stars + transcripts + wiki. Reuses PLTR gov/commercial, IBM Software, cyber_resilience/VRNS, P (ex-PSTG) Product, hyperscaler CapEx, software IPP. Forums: sysadmin+cybersecurity+LocalLLaMA repatriation lexicon. Differs from neoclouds (GPU rental) and data_security (ransomware/MSP recovery)."
+      "notes": "v1: HPE Server+Networking+Storage + EMEA share + NTAP/NTNX/FFIV Product + CSCO Security + FedRAMP Authorized + sovereign-AI USASpending + Kalshi DC/PLTR/nuclear-mil-DC + open-weight GitHub stars + transcripts + wiki. Reuses PLTR gov/commercial, IBM Software, cyber_resilience/VRNS, P (ex-PSTG) Product, hyperscaler CapEx, software IPP. Forums: sysadmin+cybersecurity+LocalLLaMA repatriation lexicon. Differs from neoclouds (GPU rental) and data_security (ransomware/MSP recovery). Reuses databricks_ai_index (Databricks AI Index)."
     },
     {
       "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
@@ -1003,9 +1008,10 @@
         "devops_observability",
         "anthropic_ecosystem",
         "gpu_rental",
-        "llm_pricing"
+        "llm_pricing",
+        "databricks_ai_index"
       ],
-      "notes": "v1: GOOG Cloud/AWS/MSFT Server stack + CapEx/FCF + ANT revenue/op.income + BABA AI Cloud/Labs + Reality Labs soft + transcripts + llama.cpp/vLLM/transformers releases + Kalshi OSS ban + wiki. Reuses OpenRouter/Ramp/IPP/CF Radar + optical hyperscaler CapEx. Forums: LocalLLaMA+ML+OpenAI. Differs from Anthropic Ecosystem (partners) and Neoclouds (GPU rental). Reuses gpu_rental Ornn spot + Polymarket front PIRP. Reuses llm_pricing OpenRouter token price snapshots."
+      "notes": "v1: GOOG Cloud/AWS/MSFT Server stack + CapEx/FCF + ANT revenue/op.income + BABA AI Cloud/Labs + Reality Labs soft + transcripts + llama.cpp/vLLM/transformers releases + Kalshi OSS ban + wiki. Reuses OpenRouter/Ramp/IPP/CF Radar + optical hyperscaler CapEx. Forums: LocalLLaMA+ML+OpenAI. Differs from Anthropic Ecosystem (partners) and Neoclouds (GPU rental). Reuses gpu_rental Ornn spot + Polymarket front PIRP. Reuses llm_pricing OpenRouter token price snapshots. Reuses databricks_ai_index (Databricks AI Index)."
     },
     {
       "theme": "US Political Regimes '26: GOP President / Dem Congress",
@@ -1035,9 +1041,10 @@
         "chinese_ai_compute_forums",
         "chinese_foundries",
         "us_china_tech_decoupling",
-        "llm_pricing"
+        "llm_pricing",
+        "databricks_ai_index"
       ],
-      "notes": "v1: Optics (Zhongji+Eoptolink) + Montage + AI servers (IEIT+Sugon+FII) + JCET + ACMR packaging segments + GDS/VNET IDC rev/CapEx + BABA AI Cloud/Labs + Tencent CapEx + Baidu + chinadata HS851762 + Census HS854231 + TE FAI/IP + wiki DeepSeek/Qwen/Ascend + GitHub MindSpore/Paddle/vLLM + OpenRouter China tokens + Kalshi CN LLM#1 / chip export + transcripts. Reuses chinese_foundries (SMIC/WFE/EUV) + us_china_tech_decoupling (Cambricon/Hygon/NVDA China). Forums: r/LocalLLaMA+semiconductors+hardware Ascend/DeepSeek/Qwen/optics/AIDC. Reuses llm_pricing OpenRouter token price snapshots (DeepSeek/Qwen vs US frontier)."
+      "notes": "v1: Optics (Zhongji+Eoptolink) + Montage + AI servers (IEIT+Sugon+FII) + JCET + ACMR packaging segments + GDS/VNET IDC rev/CapEx + BABA AI Cloud/Labs + Tencent CapEx + Baidu + chinadata HS851762 + Census HS854231 + TE FAI/IP + wiki DeepSeek/Qwen/Ascend + GitHub MindSpore/Paddle/vLLM + OpenRouter China tokens + Kalshi CN LLM#1 / chip export + transcripts. Reuses chinese_foundries (SMIC/WFE/EUV) + us_china_tech_decoupling (Cambricon/Hygon/NVDA China). Forums: r/LocalLLaMA+semiconductors+hardware Ascend/DeepSeek/Qwen/optics/AIDC. Reuses llm_pricing OpenRouter token price snapshots (DeepSeek/Qwen vs US frontier). Reuses databricks_ai_index (Databricks AI Index)."
     },
     {
       "theme": "AI '25: Data Center Buildout",
@@ -1189,6 +1196,32 @@
         "chinese_ai_compute"
       ],
       "notes": "v1: NVDA DC + rack-scale AI factory stack (SMCI/VRT/DELL/MRVL/FN) + Taiwan AI-server ODM stack (Hon Hai/Quanta/Wistron/Delta) + SK hynix/Advantest/ALAB + NVDA vs SMCI gross margin squeeze + US info-processing capex + SEC 8-K 1.01 + wiki + transcripts. Reuses hyperscaler_capex, Ornn B200/H100 spot, TW/KR semi exports, TSMC/Ibiden/Unimicron/Innolight."
+    },
+    {
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "group": "Consumer Trends",
+      "group_slug": "consumer-trends",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "experience_economy",
+        "experience_economy_forums"
+      ],
+      "notes": "v1: live-venue admissions stack (LYV concerts + RHP admissions + MSGE ticketing + CHDN live racing) + venue F&B/merch stack + TKO/EVD/GLO/BVB/JUVE/HYBE revenue (total, no FMP segments) + admissions CPI vs real DPI affordability spread + PCE services + arts/rec employment + Wikipedia live-event basket + Kalshi Orlando hotel demand + transcript keywords. Forums: r/LiveEvents, r/Concerts, r/formula1, r/UFC, r/LasVegas. Excluded: MSGR (1q), MANU (ends 2023), THH (no FMP), BATRK (Liberty-level segments)."
+    },
+    {
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "group": "Music",
+      "group_slug": "music",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "music_labels_rights",
+        "music_labels_rights_forums"
+      ],
+      "notes": "v1: WMG Recorded+Publishing spine; UMG/RSVR totals; K-pop stack (HYBE/JYP/SM/YG); India catalog (Saregama/Tips); Avex; Spotify DSP proxy; Kalshi Spotify MAU>820M + Premium price hike; wiki rights/AI/Weverse basket; transcript keywords. Forums: r/musicindustry, r/WeAreTheMusicMakers, r/kpop. Excluded: SONY (no music segment), LYV (Experience Economy / Concerts), Cube/RBW (no FMP)."
     }
   ]
 }

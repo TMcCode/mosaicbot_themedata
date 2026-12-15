@@ -165,6 +165,14 @@ def derive_metrics(
                 "points": series,
                 "latest": tx.latest(series),
             }
+        elif name == "w13_pct_chg":
+            # ~quarter change on weekly prints (bridge until 52w YoY exists).
+            series = tx.yoy_pct(pts_for_growth, lag=13)
+            metrics[name] = {
+                "unit": "pct",
+                "points": series,
+                "latest": tx.latest(series),
+            }
         else:
             raise ValueError(f"unknown derived metric: {name}")
     return metrics

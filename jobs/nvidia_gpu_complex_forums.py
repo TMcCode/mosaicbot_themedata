@@ -30,7 +30,32 @@ from lib.pack_derived import apply_derived_sums
 _UA = "MosaicBot-ThemeData/1.0 (https://stockcontext.info)"
 
 
+def _arctic_get(params: dict[str, Any], *, max_tries: int = 6) -> list[dict[str, Any]] | None:
+    """GET one Arctic Shift page. Arctic Shift answers 422 'Timeout, slow down' when rate-limited;
+    back off and retry instead of silently truncating the history."""
+    import time
+
+    url = "https://arctic-shift.photon-reddit.com/api/posts/search?" + urllib.parse.urlencode(params)
+    for attempt in range(max_tries):
+        req = urllib.request.Request(url, headers={"User-Agent": _UA})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return (json.loads(resp.read().decode("utf-8")) or {}).get("data") or []
+        except urllib.error.HTTPError as exc:
+            if exc.code in (422, 429, 500, 502, 503):
+                time.sleep(4 * (attempt + 1))
+                continue
+            print(f"arctic-shift HTTP {exc.code}: {params.get('subreddit')}", file=sys.stderr)
+            return None
+        except Exception as exc:
+            print(f"arctic-shift error: {exc}", file=sys.stderr)
+            time.sleep(4 * (attempt + 1))
+    return None
+
+
 def _fetch_subreddit_posts(sub: str, *, after_epoch: int, limit: int = 1500) -> list[dict[str, Any]]:
+    import time
+
     out: list[dict[str, Any]] = []
     before: int | None = None
     while len(out) < limit:
@@ -42,13 +67,9 @@ def _fetch_subreddit_posts(sub: str, *, after_epoch: int, limit: int = 1500) -> 
         }
         if before is not None:
             params["before"] = before
-        url = "https://arctic-shift.photon-reddit.com/api/posts/search?" + urllib.parse.urlencode(params)
-        req = urllib.request.Request(url, headers={"User-Agent": _UA})
-        try:
-            with urllib.request.urlopen(req, timeout=20) as resp:
-                rows = (json.loads(resp.read().decode("utf-8")) or {}).get("data") or []
-        except Exception as exc:
-            print(f"arctic-shift warn {sub}: {exc}", file=sys.stderr)
+        rows = _arctic_get(params)
+        if rows is None:
+            print(f"arctic-shift: gave up paging {sub} after {len(out)} posts", file=sys.stderr)
             break
         if not rows:
             break
@@ -57,6 +78,8 @@ def _fetch_subreddit_posts(sub: str, *, after_epoch: int, limit: int = 1500) -> 
         if oldest <= after_epoch or (before is not None and oldest >= before):
             break
         before = oldest - 1
+        time.sleep(1.5)  # stay under Arctic Shift's rate limit between pages
+    print(f"arctic-shift {sub}: {len(out)} posts", file=sys.stderr)
     return out
 
 PACK = "nvidia_gpu_complex_forums"
@@ -121,7 +144,7 @@ def build_pack(*, weeks: int = 20) -> tuple[dict[str, Any], list[dict[str, Any]]
     digest_candidates: list[dict[str, Any]] = []
 
     for sub in SUBREDDITS:
-        posts = _fetch_subreddit_posts(sub, after_epoch=after_ts, limit=1500)
+        posts = _fetch_subreddit_posts(sub, after_epoch=after_ts, limit=10000)
         vol_key = f"nvda_sub_{sub}_volume"
         for p in posts:
             ts = float(p.get("created_utc") or 0)

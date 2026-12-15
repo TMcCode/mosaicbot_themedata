@@ -1,0 +1,813 @@
+{
+  "pack": "experience_economy",
+  "theme": "Consumer Trends '25: Experience Economy",
+  "theme_slug": "consumer-trends-25-experience-economy",
+  "description": "Live entertainment, premium hospitality, and venue admissions: FMP segment revenue for live operators, FRED consumer capacity and admissions pricing, Wikipedia attention, Kalshi Orlando hotel demand, and earnings-call keywords.",
+  "series": [
+    {
+      "key": "lyv_concerts",
+      "series_key": "lyv_concerts",
+      "skip_uniform_rescale": true,
+      "dataset_id": "fmp_lyv_concerts",
+      "source": "fmp_revenue_segment",
+      "fmp_symbol": "LYV",
+      "segment_aliases": [
+        "Concerts"
+      ],
+      "segment_match": "exact",
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "m4_avg",
+        "yoy_pct"
+      ],
+      "usefulness": 5,
+      "label": "Live Nation Concerts segment revenue ($B)",
+      "official_name": "Live Nation Entertainment Concerts Segment Revenue",
+      "short_name": "LYV Concerts",
+      "display_name": "Live Nation Concerts Revenue"
+    },
+    {
+      "key": "lyv_ticketing",
+      "series_key": "lyv_ticketing",
+      "skip_uniform_rescale": true,
+      "dataset_id": "fmp_lyv_ticketing",
+      "source": "fmp_revenue_segment",
+      "fmp_symbol": "LYV",
+      "segment_aliases": [
+        "Ticketing"
+      ],
+      "segment_match": "exact",
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "m4_avg",
+        "yoy_pct"
+      ],
+      "usefulness": 4,
+      "label": "Live Nation Ticketing segment revenue ($B)",
+      "official_name": "Live Nation Entertainment Ticketing Segment Revenue",
+      "short_name": "LYV Ticketing",
+      "display_name": "Live Nation Ticketing Revenue (Fee Layer)"
+    },
+    {
+      "key": "rhp_entertainment_admissions",
+      "series_key": "rhp_entertainment_admissions",
+      "dataset_id": "fmp_rhp_entertainment_admissions",
+      "source": "fmp_revenue_segment",
+      "fmp_symbol": "RHP",
+      "segment_aliases": [
+        "Entertainment Admissions And Ticketing"
+      ],
+      "segment_match": "exact",
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "m4_avg",
+        "yoy_pct"
+      ],
+      "usefulness": 5,
+      "label": "Ryman Hospitality entertainment admissions & ticketing revenue ($B)",
+      "official_name": "Ryman Hospitality Properties Entertainment Admissions and Ticketing Revenue",
+      "short_name": "RHP Admissions",
+      "display_name": "Ryman Entertainment Admissions Revenue"
+    },
+    {
+      "key": "rhp_entertainment_fb",
+      "series_key": "rhp_entertainment_fb",
+      "dataset_id": "fmp_rhp_entertainment_fb",
+      "source": "fmp_revenue_segment",
+      "fmp_symbol": "RHP",
+      "segment_aliases": [
+        "Entertainment Food And Beverage"
+      ],
+      "segment_match": "exact",
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "m4_avg",
+        "yoy_pct"
+      ],
+      "usefulness": 4,
+      "label": "Ryman entertainment food & beverage revenue ($B)",
+      "official_name": "Ryman Hospitality Properties Entertainment Food and Beverage Revenue",
+      "short_name": "RHP Entertainment F&B",
+      "display_name": "Ryman Entertainment Food & Beverage Revenue"
+    },
+    {
+      "key": "rhp_hotel_group_rooms",
+      "series_key": "rhp_hotel_group_rooms",
+      "dataset_id": "fmp_rhp_hotel_group_rooms",
+      "source": "fmp_revenue_segment",
+      "fmp_symbol": "RHP",
+      "segment_aliases": [
+        "Hotel Group Rooms"
+      ],
+      "segment_match": "exact",
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "m4_avg",
+        "yoy_pct"
+      ],
+      "usefulness": 4,
+      "label": "Ryman hotel group rooms revenue ($B)",
+      "official_name": "Ryman Hospitality Properties Hotel Group Rooms Revenue",
+      "short_name": "RHP Group Rooms",
+      "display_name": "Ryman Group Rooms Revenue (Convention Demand)"
+    },
+    {
+      "key": "msge_ticketing_venue",
+      "series_key": "msge_ticketing_venue",
+      "skip_uniform_rescale": true,
+      "dataset_id": "fmp_msge_ticketing_venue",
+      "source": "fmp_revenue_segment",
+      "fmp_symbol": "MSGE",
+      "segment_aliases": [
+        "Ticketing And Venue License Fee Revenues",
+        "Ticketing and Venue License Fee Revenues"
+      ],
+      "segment_match": "exact",
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "m4_avg",
+        "yoy_pct"
+      ],
+      "usefulness": 5,
+      "label": "MSG Entertainment ticketing & venue license fee revenue ($B)",
+      "official_name": "Madison Square Garden Entertainment Ticketing and Venue License Fee Revenues",
+      "short_name": "MSGE Ticketing",
+      "display_name": "MSG Entertainment Ticketing & Venue Revenue"
+    },
+    {
+      "key": "msge_fb_merch",
+      "series_key": "msge_fb_merch",
+      "skip_uniform_rescale": true,
+      "dataset_id": "fmp_msge_fb_merch",
+      "source": "fmp_revenue_segment",
+      "fmp_symbol": "MSGE",
+      "segment_aliases": [
+        "Food, Beverage And Merchandise Revenues",
+        "Food, Beverage and Merchandise Revenues"
+      ],
+      "segment_match": "exact",
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "m4_avg",
+        "yoy_pct"
+      ],
+      "usefulness": 4,
+      "label": "MSG Entertainment food, beverage & merchandise revenue ($B)",
+      "official_name": "Madison Square Garden Entertainment Food, Beverage and Merchandise Revenues",
+      "short_name": "MSGE F&B / Merch",
+      "display_name": "MSG Entertainment Food, Beverage & Merch Revenue"
+    },
+    {
+      "key": "chdn_live_racing",
+      "series_key": "chdn_live_racing",
+      "dataset_id": "fmp_chdn_live_racing",
+      "source": "fmp_revenue_segment",
+      "fmp_symbol": "CHDN",
+      "segment_aliases": [
+        "Pari-Mutuel, Live And Simulcast Racing"
+      ],
+      "segment_match": "exact",
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "m4_avg",
+        "yoy_pct"
+      ],
+      "usefulness": 4,
+      "label": "Churchill Downs live & simulcast racing wagering revenue ($B)",
+      "official_name": "Churchill Downs Pari-Mutuel, Live and Simulcast Racing Revenue",
+      "short_name": "CHDN Live Racing",
+      "display_name": "Churchill Downs Live Racing Wagering Revenue"
+    },
+    {
+      "key": "imax_tech_rentals",
+      "series_key": "imax_tech_rentals",
+      "dataset_id": "fmp_imax_tech_rentals",
+      "source": "fmp_revenue_segment",
+      "fmp_symbol": "IMAX",
+      "segment_aliases": [
+        "Technology Rentals"
+      ],
+      "segment_match": "exact",
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "yoy_pct"
+      ],
+      "usefulness": 3,
+      "label": "IMAX technology rentals revenue ($B)",
+      "official_name": "IMAX Corporation Technology Rentals Revenue",
+      "short_name": "IMAX Tech Rentals",
+      "display_name": "IMAX Premium Format Rentals Revenue"
+    },
+    {
+      "key": "msgk_event_related",
+      "series_key": "msgk_event_related",
+      "dataset_id": "fmp_msgk_event_related",
+      "source": "fmp_revenue_segment",
+      "fmp_symbol": "MSGK",
+      "segment_aliases": [
+        "Event-related",
+        "Event-Related"
+      ],
+      "segment_match": "exact",
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "yoy_pct"
+      ],
+      "usefulness": 3,
+      "label": "MSG Sports event-related revenue ($B)",
+      "official_name": "MSG Sports Event-Related Revenue",
+      "short_name": "MSGK Event-Related",
+      "display_name": "MSG Sports Event-Related Revenue"
+    },
+    {
+      "key": "sphr_ticketing_venue",
+      "series_key": "sphr_ticketing_venue",
+      "dataset_id": "fmp_sphr_ticketing_venue",
+      "source": "fmp_revenue_segment",
+      "fmp_symbol": "SPHR",
+      "segment_aliases": [
+        "Ticketing And Venue License Fee Revenues",
+        "Ticketing and Venue License Fee Revenues"
+      ],
+      "segment_match": "exact",
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "m4_avg",
+        "yoy_pct"
+      ],
+      "usefulness": 4,
+      "label": "Sphere Entertainment ticketing & venue license fee revenue ($B)",
+      "official_name": "Sphere Entertainment Ticketing and Venue License Fee Revenues",
+      "short_name": "Sphere Ticketing",
+      "display_name": "Sphere Ticketing & Venue Revenue (since 2024)"
+    },
+    {
+      "key": "venu_ticket_fees",
+      "series_key": "venu_ticket_fees",
+      "dataset_id": "fmp_venu_ticket_fees",
+      "source": "fmp_revenue_segment",
+      "fmp_symbol": "VENU",
+      "segment_aliases": [
+        "Event Center Ticket And Fees Revenue"
+      ],
+      "segment_match": "exact",
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "yoy_pct"
+      ],
+      "usefulness": 3,
+      "label": "Venu Holding event center ticket & fees revenue ($B)",
+      "official_name": "Venu Holding Event Center Ticket and Fees Revenue",
+      "short_name": "VENU Ticket & Fees",
+      "display_name": "Venu Event Center Ticket & Fees Revenue (since 2024)"
+    },
+    {
+      "key": "fwonk_formula1",
+      "series_key": "fwonk_formula1",
+      "skip_uniform_rescale": true,
+      "dataset_id": "fmp_fwonk_formula1",
+      "source": "fmp_revenue_segment",
+      "fmp_symbol": "FWONK",
+      "segment_aliases": [
+        "Formula 1",
+        "Formula One",
+        "Primary Formula 1",
+        "Formula"
+      ],
+      "segment_match": "exact",
+      "exclude_dates": [
+        "2019-12-31"
+      ],
+      "override_points": [
+        {
+          "date": "2021-12-31",
+          "value": 0.787,
+          "note": "Liberty F1 total motorsport revenue (earnings release); FMP had no Formula label"
+        },
+        {
+          "date": "2022-09-30",
+          "value": 0.715,
+          "note": "Liberty F1 total (3Q22 earnings)"
+        },
+        {
+          "date": "2022-12-31",
+          "value": 0.754,
+          "note": "Liberty F1 total (4Q22 earnings)"
+        },
+        {
+          "date": "2023-12-31",
+          "value": 1.23,
+          "note": "Liberty F1 total (4Q23 earnings); FMP only printed Other"
+        },
+        {
+          "date": "2024-12-31",
+          "value": 1.126,
+          "note": "Liberty F1 total (4Q24/YE25 release); FMP printed inflated 1.92B"
+        },
+        {
+          "date": "2025-06-30",
+          "value": 1.226,
+          "note": "Liberty F1 total (2Q26 release YoY); replaces FMP 1.203"
+        },
+        {
+          "date": "2025-09-30",
+          "value": 0.869,
+          "note": "Liberty F1 total (3Q26 release YoY); FMP relabeled to Primary/Other"
+        },
+        {
+          "date": "2025-12-31",
+          "value": 1.375,
+          "note": "Liberty F1 total (4Q25/YE25 earnings)"
+        },
+        {
+          "date": "2026-03-31",
+          "value": 0.617,
+          "note": "Liberty F1 total (1Q26 10-Q / earnings)"
+        },
+        {
+          "date": "2026-06-30",
+          "value": 0.764,
+          "note": "Liberty F1 total (2Q26 earnings)"
+        },
+        {
+          "date": "2026-09-30",
+          "value": 1.115,
+          "note": "Liberty F1 total (3Q26 8-K exh 99.1)"
+        }
+      ],
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "line",
+      "derived": [
+        "m4_avg",
+        "yoy_pct"
+      ],
+      "usefulness": 3,
+      "label": "Liberty Media Formula 1 revenue ($B) [FMP labels + Liberty earnings overrides]",
+      "official_name": "Liberty Media Formula 1 Segment Revenue",
+      "short_name": "F1 (Liberty)",
+      "display_name": "Formula 1 Revenue (Liberty Media)",
+      "notes": "FMP product labels drift (Formula / Primary Formula 1 / Formula 1) and often ship Sirius/Baseball siblings on the FWONK tracking-stock tree; skip_uniform_rescale keeps good F1 leaves. Quarters FMP lacks or misprints are filled from Liberty earnings/10-Q total Formula 1 (motorsport) revenue via override_points. Do not use FMP Primary after MotoGP consolidation — that mixes F1+MotoGP."
+    },
+    {
+      "key": "tko_revenue",
+      "series_key": "tko_revenue",
+      "dataset_id": "fmp_tko_revenue",
+      "source": "fmp_revenue_ticker",
+      "fmp_symbol": "TKO",
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "m4_avg",
+        "yoy_pct"
+      ],
+      "usefulness": 5,
+      "label": "TKO Group total revenue ($B) [no FMP segments]",
+      "official_name": "TKO Group Holdings Total Revenue",
+      "short_name": "TKO Revenue",
+      "display_name": "TKO (UFC + WWE) Total Revenue"
+    },
+    {
+      "key": "evd_revenue",
+      "series_key": "evd_revenue",
+      "dataset_id": "fmp_evd_revenue",
+      "source": "fmp_revenue_ticker",
+      "fmp_symbol": "EVD.DE",
+      "fmp_to_usd": true,
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "yoy_pct"
+      ],
+      "usefulness": 4,
+      "label": "CTS Eventim total revenue ($B USD) [no FMP segments]",
+      "official_name": "CTS Eventim AG & Co. KGaA Total Revenue (USD)",
+      "short_name": "Eventim Revenue",
+      "display_name": "CTS Eventim (Europe Ticketing) Revenue"
+    },
+    {
+      "key": "glo_revenue",
+      "series_key": "glo_revenue",
+      "dataset_id": "fmp_glo_revenue",
+      "source": "fmp_revenue_ticker",
+      "fmp_symbol": "GLO.PA",
+      "fmp_to_usd": true,
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "yoy_pct"
+      ],
+      "usefulness": 3,
+      "label": "GL events total revenue ($B USD) [no FMP segments]",
+      "official_name": "GL events S.A. Total Revenue (USD)",
+      "short_name": "GL events Revenue",
+      "display_name": "GL events (Europe Venues & Events) Revenue"
+    },
+    {
+      "key": "bvb_revenue",
+      "series_key": "bvb_revenue",
+      "dataset_id": "fmp_bvb_revenue",
+      "source": "fmp_revenue_ticker",
+      "fmp_symbol": "BVB.DE",
+      "fmp_to_usd": true,
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "yoy_pct"
+      ],
+      "usefulness": 2,
+      "label": "Borussia Dortmund total revenue ($B USD) [no FMP segments]",
+      "official_name": "Borussia Dortmund GmbH & Co. KGaA Total Revenue (USD)",
+      "short_name": "Dortmund Revenue",
+      "display_name": "Borussia Dortmund Matchday & Media Revenue"
+    },
+    {
+      "key": "juve_revenue",
+      "series_key": "juve_revenue",
+      "dataset_id": "fmp_juve_revenue",
+      "source": "fmp_revenue_ticker",
+      "fmp_symbol": "JUVE.MI",
+      "fmp_to_usd": true,
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "yoy_pct"
+      ],
+      "usefulness": 2,
+      "label": "Juventus total revenue ($B USD) [no FMP segments]",
+      "official_name": "Juventus Football Club S.p.A. Total Revenue (USD)",
+      "short_name": "Juventus Revenue",
+      "display_name": "Juventus Matchday & Media Revenue"
+    },
+    {
+      "key": "hybe_revenue",
+      "series_key": "hybe_revenue",
+      "dataset_id": "fmp_hybe_revenue",
+      "source": "fmp_revenue_ticker",
+      "fmp_symbol": "352820.KS",
+      "fmp_to_usd": true,
+      "scale_div": 1000000000.0,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "yoy_pct"
+      ],
+      "usefulness": 2,
+      "label": "HYBE total revenue ($B USD) [no FMP segments]",
+      "official_name": "HYBE Co., Ltd. Total Revenue (USD)",
+      "short_name": "HYBE Revenue",
+      "display_name": "HYBE (Fan Platform & Concerts) Revenue"
+    },
+    {
+      "key": "live_venue_admissions_stack",
+      "series_key": "live_venue_admissions_stack",
+      "dataset_id": "derived_live_venue_admissions_stack",
+      "source": "derived_sum",
+      "sum_of": [
+        "lyv_concerts",
+        "rhp_entertainment_admissions",
+        "msge_ticketing_venue",
+        "chdn_live_racing"
+      ],
+      "calendar_bucket": "quarter",
+      "require_all": true,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "m4_avg",
+        "yoy_pct"
+      ],
+      "usefulness": 5,
+      "label": "Live venue admissions stack: LYV concerts + RHP admissions + MSGE ticketing + CHDN live racing ($B)",
+      "official_name": "Sum of live venue admissions segments (LYV, RHP, MSGE, CHDN)",
+      "short_name": "Live Venue Admissions",
+      "display_name": "Live Venue Admissions Revenue (Stack)"
+    },
+    {
+      "key": "premium_fb_merch_stack",
+      "series_key": "premium_fb_merch_stack",
+      "dataset_id": "derived_premium_fb_merch_stack",
+      "source": "derived_sum",
+      "sum_of": [
+        "rhp_entertainment_fb",
+        "msge_fb_merch"
+      ],
+      "calendar_bucket": "quarter",
+      "require_all": true,
+      "unit": "usd_billions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "m4_avg",
+        "yoy_pct"
+      ],
+      "usefulness": 4,
+      "label": "Premium per-attendee spend stack: venue F&B + merchandise ($B)",
+      "official_name": "Sum of venue food, beverage and merchandise segments (RHP, MSGE)",
+      "short_name": "Venue F&B & Merch",
+      "display_name": "Venue Food, Beverage & Merch Spend (Stack)"
+    },
+    {
+      "key": "cpi_admissions",
+      "series_key": "cpi_admissions",
+      "dataset_id": "fred_cpi_admissions",
+      "source": "fred",
+      "fred_id": "CUSR0000SS62031",
+      "unit": "index",
+      "frequency": "monthly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "line",
+      "derived": [
+        "yoy_pct"
+      ],
+      "usefulness": 5,
+      "label": "CPI: Admission to movies, theaters & concerts (SA index)",
+      "official_name": "BLS CPI-U Admission to Movies, Theaters, and Concerts (CUSR0000SS62031)",
+      "short_name": "CPI Admissions",
+      "display_name": "CPI: Admission to Movies, Theaters & Concerts"
+    },
+    {
+      "key": "real_dpi",
+      "series_key": "real_dpi",
+      "dataset_id": "fred_real_dpi",
+      "source": "fred",
+      "fred_id": "DSPIC96",
+      "unit": "usd_billions_saar",
+      "frequency": "monthly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "line",
+      "derived": [
+        "yoy_pct"
+      ],
+      "usefulness": 5,
+      "label": "Real disposable personal income (SAAR, $B chained 2017)",
+      "official_name": "BEA Real Disposable Personal Income (DSPIC96)",
+      "short_name": "Real DPI",
+      "display_name": "Real Disposable Personal Income"
+    },
+    {
+      "key": "services_pce",
+      "series_key": "services_pce",
+      "dataset_id": "fred_services_pce",
+      "source": "fred",
+      "fred_id": "PCESV",
+      "unit": "usd_billions_saar",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "line",
+      "derived": [
+        "yoy_pct"
+      ],
+      "usefulness": 4,
+      "label": "Personal consumption expenditures: services (SAAR, $B)",
+      "official_name": "BEA Personal Consumption Expenditures: Services (PCESV)",
+      "short_name": "PCE Services",
+      "display_name": "Consumer Services Spending (PCE)"
+    },
+    {
+      "key": "rec_employment",
+      "series_key": "rec_employment",
+      "dataset_id": "fred_rec_employment",
+      "source": "fred",
+      "fred_id": "CES7071000001",
+      "unit": "thousands_jobs",
+      "frequency": "monthly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "line",
+      "derived": [
+        "yoy_pct"
+      ],
+      "usefulness": 4,
+      "label": "Employees: arts, entertainment & recreation (thousands)",
+      "official_name": "BLS CES Arts, Entertainment, and Recreation Employment (CES7071000001)",
+      "short_name": "Arts & Rec Jobs",
+      "display_name": "Arts, Entertainment & Recreation Employment"
+    },
+    {
+      "key": "admissions_income_spread",
+      "series_key": "admissions_income_spread",
+      "dataset_id": "derived_admissions_income_spread",
+      "source": "derived_spread",
+      "left_series_key": "cpi_admissions",
+      "right_series_key": "real_dpi",
+      "unit": "pp",
+      "frequency": "monthly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "line",
+      "derived": [],
+      "usefulness": 5,
+      "label": "Affordability spread: admissions CPI YoY minus real DPI YoY (pp)",
+      "official_name": "CPI Admissions YoY minus Real DPI YoY (percentage points)",
+      "short_name": "Admissions vs Income",
+      "display_name": "Ticket Inflation vs. Real Income (pp gap)"
+    },
+    {
+      "key": "wiki_experience_basket",
+      "series_key": "wiki_experience_basket",
+      "dataset_id": "wikimedia_experience_basket",
+      "source": "wikipedia_pageviews",
+      "unit": "pageviews",
+      "frequency": "monthly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "line",
+      "derived": [
+        "m3_avg_yoy_pct"
+      ],
+      "usefulness": 3,
+      "label": "Wikipedia monthly pageviews: UFC, WWE, F1, Sphere, Kentucky Derby, Grand Ole Opry",
+      "official_name": "Wikimedia Pageviews (UFC + WWE + Formula One + Sphere Las Vegas + Kentucky Derby + Grand Ole Opry)",
+      "short_name": "Experience Wiki Views",
+      "display_name": "Live Event Brand Attention (Wikipedia)"
+    },
+    {
+      "key": "kalshi_orlando_hotel_demand",
+      "series_key": "kalshi_orlando_hotel_demand",
+      "dataset_id": "kalshi_orlando_hotel_demand",
+      "source": "kalshi",
+      "kalshi_series": "KXORLHOTELDEMAND",
+      "kalshi_ticker": "KXORLHOTELDEMAND-27MAY10-T34.5",
+      "label": "Kalshi: Metro Orlando 2026 hotel room nights above 34.5M",
+      "official_name": "Kalshi KXORLHOTELDEMAND-27MAY10-T34.5 - P(yes) Metro Orlando 2026 room nights > 34.5M",
+      "short_name": "Kalshi Orlando Demand",
+      "display_name": "Kalshi: Orlando Hotel Demand Above 34.5M Room Nights (2026)",
+      "frequency": "daily",
+      "unit": "probability_pct",
+      "derived": [],
+      "chart_type": "line",
+      "scope_default": "theme",
+      "usefulness": 2,
+      "dataset_id_note": "thin market: no last trade as of 2026-12-10",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "vendor_as_of",
+      "kalshi_auto_roll": true
+    },
+    {
+      "key": "xp_transcript_keywords",
+      "series_key": "xp_transcript_keywords",
+      "dataset_id": "fmp_xp_transcript_keywords",
+      "source": "fmp_transcript_keywords",
+      "fmp_symbols": [
+        "LYV",
+        "MSGE",
+        "SPHR",
+        "TKO",
+        "RHP",
+        "CHDN",
+        "IMAX",
+        "FWONK",
+        "VENU"
+      ],
+      "keywords": [
+        "premium",
+        "vip",
+        "suite",
+        "dynamic pricing",
+        "hospitality",
+        "sponsorship",
+        "sellout",
+        "per cap",
+        "immersive",
+        "attendance"
+      ],
+      "unit": "mentions",
+      "frequency": "quarterly",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "chart_type": "bar",
+      "derived": [
+        "yoy_pct"
+      ],
+      "usefulness": 4,
+      "label": "Premiumization and demand keyword mentions across live-event earnings calls",
+      "official_name": "FMP Earnings Transcript Keyword Hits (Experience Economy)",
+      "short_name": "Experience Call Mentions",
+      "display_name": "Earnings Call Mentions: Premium / VIP / Dynamic Pricing / Sellout"
+    }
+  ]
+}

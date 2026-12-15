@@ -174,19 +174,52 @@ def market_matches_roll(market: dict[str, Any], match: str | None) -> bool:
         return True
 
 
+def _parse_close_ts(market: dict[str, Any]) -> datetime | None:
+    raw = market.get("close_time") or market.get("expiration_time")
+    if not raw:
+        return None
+    s = str(raw).strip()
+    if not s:
+        return None
+    try:
+        if s.endswith("Z"):
+            s = s[:-1] + "+00:00"
+        return datetime.fromisoformat(s)
+    except ValueError:
+        return None
+
+
+def market_close_passed(
+    market: dict[str, Any], *, now: datetime | None = None
+) -> bool:
+    """True when the contract's close/expiration is at or before ``now`` (UTC)."""
+    ct = _parse_close_ts(market)
+    if ct is None:
+        return False
+    if ct.tzinfo is None:
+        ct = ct.replace(tzinfo=timezone.utc)
+    ref = now or datetime.now(timezone.utc)
+    if ref.tzinfo is None:
+        ref = ref.replace(tzinfo=timezone.utc)
+    return ct <= ref
+
+
 def resolve_series_market(
     series_ticker: str,
     *,
     strike: str | float | int | None = None,
     match: str | None = None,
     preferred_ticker: str | None = None,
+    now: datetime | None = None,
 ) -> dict[str, Any]:
     """Pick the live market for an annual/rolling Kalshi series.
 
-    Prefer ``preferred_ticker`` while it is still active and matches
-    ``strike`` / ``match``. Otherwise choose the open market matching the
-    roll fingerprint with the farthest ``close_time``. Raises if none match
-    (caller should omit the series from the pack / page).
+    Prefer ``preferred_ticker`` while it is still active, not past
+    ``close_time``, and matches ``strike`` / ``match``. Otherwise choose the
+    open market matching the roll fingerprint with the farthest
+    ``close_time``. ``match=None`` / empty means any open market on the
+    series (annual yes/no contracts like ``…-26B`` → ``…-27B``). Raises if
+    none match (caller should omit the series from the pack / page).
     """
     series = str(series_ticker or "").strip().upper()
     if not series:
@@ -194,6 +227,7 @@ def resolve_series_market(
     want_strike = _norm_strike(strike)
     want_match = str(match or want_strike or "").strip().upper() or None
     preferred = str(preferred_ticker or "").strip().upper() or None
+    ref = now or datetime.now(timezone.utc)
 
     open_mkts = list_series_markets(series, status="open")
     # API sometimes returns status=active without filtering — keep open-ish.
@@ -205,15 +239,20 @@ def resolve_series_market(
     if not active:
         active = open_mkts
 
+    # Drop contracts past close even if Kalshi still lists them as active.
+    live = [m for m in active if not market_close_passed(m, now=ref)]
+    if not live:
+        live = active
+
     if preferred:
-        for m in active:
+        for m in live:
             if str(m.get("ticker") or "").upper() == preferred:
                 if market_matches_roll(m, want_match):
                     return m
 
-    matched = [m for m in active if market_matches_roll(m, want_match)]
+    matched = [m for m in live if market_matches_roll(m, want_match)]
     if not matched:
-        tickers = [str(m.get("ticker") or "") for m in active[:12]]
+        tickers = [str(m.get("ticker") or "") for m in live[:12]]
         raise RuntimeError(
             f"no open Kalshi market for {series} match={want_match or '*'}; "
             f"open={tickers}"

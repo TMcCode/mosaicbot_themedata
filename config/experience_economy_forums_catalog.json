@@ -1,0 +1,106 @@
+{
+  "pack": "experience_economy_forums",
+  "theme": "Consumer Trends '25: Experience Economy",
+  "theme_slug": "consumer-trends-25-experience-economy",
+  "description": "Weekly Reddit signals for live events: named live-event brands across r/LiveEvents, r/Concerts, r/formula1, r/UFC, r/LasVegas; ticket-pricing backlash category; community volume; sentiment.",
+  "series": [
+    {
+      "key": "xp_named_brand_mentions",
+      "series_key": "xp_named_brand_mentions",
+      "dataset_id": "arctic_shift_xp_named_brands",
+      "source": "arctic_shift",
+      "unit": "posts",
+      "frequency": "weekly",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "chart_type": "bar",
+      "derived": [
+        "wow_pct"
+      ],
+      "usefulness": 4,
+      "label": "Weekly Reddit posts naming live-event brands (Ticketmaster, Sphere, IMAX, F1, UFC, WWE, Derby, Opry)",
+      "official_name": "Arctic Shift Reddit Mentions: Live-Event Brands",
+      "short_name": "Named Live-Event Brands",
+      "display_name": "Reddit Mentions: Live-Event Brands"
+    },
+    {
+      "key": "xp_pricing_backlash_mentions",
+      "series_key": "xp_pricing_backlash_mentions",
+      "dataset_id": "arctic_shift_xp_pricing_backlash",
+      "source": "arctic_shift",
+      "unit": "posts",
+      "frequency": "weekly",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "chart_type": "bar",
+      "derived": [
+        "wow_pct"
+      ],
+      "usefulness": 5,
+      "label": "Weekly Reddit posts on ticket pricing backlash (dynamic pricing, surge, junk fees, resale, presale)",
+      "official_name": "Arctic Shift Reddit Category: Ticket Pricing Backlash",
+      "short_name": "Pricing Backlash Talk",
+      "display_name": "Reddit Category: Dynamic Pricing & Fee Backlash"
+    },
+    {
+      "key": "xp_sub_liveevents_volume",
+      "series_key": "xp_sub_liveevents_volume",
+      "dataset_id": "arctic_shift_xp_sub_liveevents_vol",
+      "source": "arctic_shift",
+      "unit": "posts",
+      "frequency": "weekly",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "chart_type": "bar",
+      "derived": [
+        "wow_pct"
+      ],
+      "usefulness": 3,
+      "label": "Weekly post volume: r/LiveEvents",
+      "official_name": "r/LiveEvents Weekly Post Volume",
+      "short_name": "r/LiveEvents",
+      "display_name": "r/LiveEvents Weekly Volume"
+    },
+    {
+      "key": "xp_sub_concerts_volume",
+      "series_key": "xp_sub_concerts_volume",
+      "dataset_id": "arctic_shift_xp_sub_concerts_vol",
+      "source": "arctic_shift",
+      "unit": "posts",
+      "frequency": "weekly",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "chart_type": "bar",
+      "derived": [
+        "wow_pct"
+      ],
+      "usefulness": 3,
+      "label": "Weekly post volume: r/Concerts",
+      "official_name": "r/Concerts Weekly Post Volume",
+      "short_name": "r/Concerts",
+      "display_name": "r/Concerts Weekly Volume"
+    },
+    {
+      "key": "xp_sentiment",
+      "series_key": "xp_sentiment",
+      "dataset_id": "arctic_shift_xp_sentiment",
+      "source": "arctic_shift",
+      "unit": "sentiment",
+      "frequency": "weekly",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "chart_type": "line",
+      "derived": [],
+      "usefulness": 4,
+      "label": "Mean weekly sentiment over named live-event posts (-1 to +1)",
+      "official_name": "Live-Event Named-Post Sentiment (-1 to +1)",
+      "short_name": "Live-Event Sentiment",
+      "display_name": "Live-Event Community Sentiment"
+    }
+  ]
+}

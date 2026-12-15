@@ -87,7 +87,7 @@
     "anp_presalt_field|0000": 5,
     "anp_santos_bulletin|0000": 1,
     "apptopia|0000": 3,
-    "arctic_shift|0000": 871,
+    "arctic_shift|0000": 876,
     "argus_information_advisory|0000": 3,
     "argus_media|0000": 1,
     "artemis_public|0000": 5,
@@ -151,6 +151,7 @@
     "counterpoint_research|0000": 3,
     "cox_automotive|0000": 1,
     "cpsc_recalls|0000": 1,
+    "databricks|0000": 16,
     "databurning|0000": 3,
     "datacenterhawk|0000": 2,
     "dataminr|0000": 2,
@@ -161,8 +162,8 @@
     "definitive_healthcare|0000": 3,
     "dell_oro_group|0000": 2,
     "derived|ratio": 28,
-    "derived|spread": 1,
-    "derived|sum": 124,
+    "derived|spread": 2,
+    "derived|sum": 126,
     "descartes_datamyne|0000": 3,
     "descartes_labs|0000": 2,
     "dramexchange|0000": 9,
@@ -199,15 +200,15 @@
     "fmp|eod_monthly": 1,
     "fmp|gross_margin": 2,
     "fmp|income": 12,
-    "fmp|revenue": 788,
+    "fmp|revenue": 807,
     "fmp|revenue_per_employee": 5,
-    "fmp|transcript": 56,
+    "fmp|transcript": 57,
     "fmp|transcript_keywords_ticker": 3,
     "forrester|0000": 3,
     "forwardkeys_amadeus|0000": 2,
     "forwardkeys|0000": 4,
     "foursquare|0000": 3,
-    "fred|0000": 153,
+    "fred|0000": 157,
     "freightos|0000": 2,
     "freightwaves_sonar|0000": 3,
     "freightwaves|0000": 3,
@@ -254,7 +255,7 @@
     "janes|0000": 3,
     "jato_dynamics|0000": 3,
     "kalibrate|0000": 3,
-    "kalshi|0000": 48,
+    "kalshi|0000": 49,
     "kantar_consulting|0000": 3,
     "kantar_media|0000": 3,
     "kaufman_hall|0000": 1,
@@ -428,7 +429,7 @@
     "walmart_data_ventures|0000": 3,
     "weatheroptics|0000": 2,
     "wikipedia_pageviews_basket|0000": 1,
-    "wikipedia_pageviews|0000": 88,
+    "wikipedia_pageviews|0000": 89,
     "wsl_strategic_retail|0000": 3,
     "xeneta|0000": 3,
     "xmap|0000": 3,
@@ -3745,6 +3746,86 @@
         {
           "series_key": "nvda_sub_nvidia_volume",
           "serial": "arctic_shift-0000-0871-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "arctic_shift_xp_named_brands": {
+      "serial": "arctic_shift-0000-0872-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 872,
+      "series_keys": [
+        "xp_named_brand_mentions"
+      ],
+      "series": [
+        {
+          "series_key": "xp_named_brand_mentions",
+          "serial": "arctic_shift-0000-0872-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "arctic_shift_xp_pricing_backlash": {
+      "serial": "arctic_shift-0000-0873-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 873,
+      "series_keys": [
+        "xp_pricing_backlash_mentions"
+      ],
+      "series": [
+        {
+          "series_key": "xp_pricing_backlash_mentions",
+          "serial": "arctic_shift-0000-0873-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "arctic_shift_xp_sentiment": {
+      "serial": "arctic_shift-0000-0874-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 874,
+      "series_keys": [
+        "xp_sentiment"
+      ],
+      "series": [
+        {
+          "series_key": "xp_sentiment",
+          "serial": "arctic_shift-0000-0874-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "arctic_shift_xp_sub_concerts_vol": {
+      "serial": "arctic_shift-0000-0875-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 875,
+      "series_keys": [
+        "xp_sub_concerts_volume"
+      ],
+      "series": [
+        {
+          "series_key": "xp_sub_concerts_volume",
+          "serial": "arctic_shift-0000-0875-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "arctic_shift_xp_sub_liveevents_vol": {
+      "serial": "arctic_shift-0000-0876-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 876,
+      "series_keys": [
+        "xp_sub_liveevents_volume"
+      ],
+      "series": [
+        {
+          "series_key": "xp_sub_liveevents_volume",
+          "serial": "arctic_shift-0000-0876-0001",
           "series_n": 1
         }
       ]
@@ -13109,6 +13190,262 @@
         }
       ]
     },
+    "dbx_ai_anthropic_token_share": {
+      "serial": "databricks-0000-0001-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 1,
+      "series_keys": [
+        "dbx_ai_anthropic_token_share"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_anthropic_token_share",
+          "serial": "databricks-0000-0001-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dbx_ai_anthropic_wallet_share": {
+      "serial": "databricks-0000-0002-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 2,
+      "series_keys": [
+        "dbx_ai_anthropic_wallet_share"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_anthropic_wallet_share",
+          "serial": "databricks-0000-0002-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dbx_ai_deepseek_token_share": {
+      "serial": "databricks-0000-0003-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 3,
+      "series_keys": [
+        "dbx_ai_deepseek_token_share"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_deepseek_token_share",
+          "serial": "databricks-0000-0003-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dbx_ai_moonshot_token_share": {
+      "serial": "databricks-0000-0004-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 4,
+      "series_keys": [
+        "dbx_ai_moonshot_token_share"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_moonshot_token_share",
+          "serial": "databricks-0000-0004-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dbx_ai_multi_provider_2plus_pct": {
+      "serial": "databricks-0000-0005-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 5,
+      "series_keys": [
+        "dbx_ai_multi_provider_2plus_pct"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_multi_provider_2plus_pct",
+          "serial": "databricks-0000-0005-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dbx_ai_multi_provider_4plus_pct": {
+      "serial": "databricks-0000-0006-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 6,
+      "series_keys": [
+        "dbx_ai_multi_provider_4plus_pct"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_multi_provider_4plus_pct",
+          "serial": "databricks-0000-0006-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dbx_ai_open_weight_token_share": {
+      "serial": "databricks-0000-0007-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 7,
+      "series_keys": [
+        "dbx_ai_open_weight_token_share"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_open_weight_token_share",
+          "serial": "databricks-0000-0007-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dbx_ai_openai_token_share": {
+      "serial": "databricks-0000-0008-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 8,
+      "series_keys": [
+        "dbx_ai_openai_token_share"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_openai_token_share",
+          "serial": "databricks-0000-0008-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dbx_ai_openai_wallet_share": {
+      "serial": "databricks-0000-0009-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 9,
+      "series_keys": [
+        "dbx_ai_openai_wallet_share"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_openai_wallet_share",
+          "serial": "databricks-0000-0009-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dbx_ai_other_ow_token_share": {
+      "serial": "databricks-0000-0010-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 10,
+      "series_keys": [
+        "dbx_ai_other_ow_token_share"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_other_ow_token_share",
+          "serial": "databricks-0000-0010-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dbx_ai_other_prop_token_share": {
+      "serial": "databricks-0000-0011-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 11,
+      "series_keys": [
+        "dbx_ai_other_prop_token_share"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_other_prop_token_share",
+          "serial": "databricks-0000-0011-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dbx_ai_proprietary_token_share": {
+      "serial": "databricks-0000-0012-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 12,
+      "series_keys": [
+        "dbx_ai_proprietary_token_share"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_proprietary_token_share",
+          "serial": "databricks-0000-0012-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dbx_ai_user_spend_p50": {
+      "serial": "databricks-0000-0013-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 13,
+      "series_keys": [
+        "dbx_ai_user_spend_p50"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_user_spend_p50",
+          "serial": "databricks-0000-0013-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dbx_ai_user_spend_p90": {
+      "serial": "databricks-0000-0014-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 14,
+      "series_keys": [
+        "dbx_ai_user_spend_p90"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_user_spend_p90",
+          "serial": "databricks-0000-0014-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dbx_ai_user_spend_p99": {
+      "serial": "databricks-0000-0015-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 15,
+      "series_keys": [
+        "dbx_ai_user_spend_p99"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_user_spend_p99",
+          "serial": "databricks-0000-0015-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dbx_ai_zhipu_token_share": {
+      "serial": "databricks-0000-0016-0001",
+      "source": "databricks",
+      "family": "0000",
+      "dataset_n": 16,
+      "series_keys": [
+        "dbx_ai_zhipu_token_share"
+      ],
+      "series": [
+        {
+          "series_key": "dbx_ai_zhipu_token_share",
+          "serial": "databricks-0000-0016-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "dbx_revenue": {
       "serial": "fmp-revenue-0084-0001",
       "source": "fmp",
@@ -13685,6 +14022,38 @@
         }
       ]
     },
+    "derived_admissions_income_spread": {
+      "serial": "derived-spread-0002-0001",
+      "source": "derived",
+      "family": "spread",
+      "dataset_n": 2,
+      "series_keys": [
+        "admissions_income_spread"
+      ],
+      "series": [
+        {
+          "series_key": "admissions_income_spread",
+          "serial": "derived-spread-0002-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "derived_live_venue_admissions_stack": {
+      "serial": "derived-sum-0125-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 125,
+      "series_keys": [
+        "live_venue_admissions_stack"
+      ],
+      "series": [
+        {
+          "series_key": "live_venue_admissions_stack",
+          "serial": "derived-sum-0125-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "derived_nvda_complex_named_total": {
       "serial": "derived-sum-0121-0001",
       "source": "derived",
@@ -13713,6 +14082,22 @@
         {
           "series_key": "nvidia_rack_ecosystem_revenue",
           "serial": "derived-sum-0122-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "derived_premium_fb_merch_stack": {
+      "serial": "derived-sum-0126-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 126,
+      "series_keys": [
+        "premium_fb_merch_stack"
+      ],
+      "series": [
+        {
+          "series_key": "premium_fb_merch_stack",
+          "serial": "derived-sum-0126-0001",
           "series_n": 1
         }
       ]
@@ -19109,6 +19494,38 @@
         }
       ]
     },
+    "fmp_bvb_revenue": {
+      "serial": "fmp-revenue-0789-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 789,
+      "series_keys": [
+        "bvb_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "bvb_revenue",
+          "serial": "fmp-revenue-0789-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_chdn_live_racing": {
+      "serial": "fmp-revenue-0790-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 790,
+      "series_keys": [
+        "chdn_live_racing"
+      ],
+      "series": [
+        {
+          "series_key": "chdn_live_racing",
+          "serial": "fmp-revenue-0790-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "fmp_dell_isg": {
       "serial": "fmp-revenue-0778-0001",
       "source": "fmp",
@@ -19141,6 +19558,22 @@
         }
       ]
     },
+    "fmp_evd_revenue": {
+      "serial": "fmp-revenue-0791-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 791,
+      "series_keys": [
+        "evd_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "evd_revenue",
+          "serial": "fmp-revenue-0791-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "fmp_fn_optical_comms": {
       "serial": "fmp-revenue-0780-0001",
       "source": "fmp",
@@ -19153,6 +19586,38 @@
         {
           "series_key": "fn_optical_comms",
           "serial": "fmp-revenue-0780-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_fwonk_formula1": {
+      "serial": "fmp-revenue-0792-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 792,
+      "series_keys": [
+        "fwonk_formula1"
+      ],
+      "series": [
+        {
+          "series_key": "fwonk_formula1",
+          "serial": "fmp-revenue-0792-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_glo_revenue": {
+      "serial": "fmp-revenue-0793-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 793,
+      "series_keys": [
+        "glo_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "glo_revenue",
+          "serial": "fmp-revenue-0793-0001",
           "series_n": 1
         }
       ]
@@ -19173,6 +19638,86 @@
         }
       ]
     },
+    "fmp_hybe_revenue": {
+      "serial": "fmp-revenue-0794-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 794,
+      "series_keys": [
+        "hybe_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "hybe_revenue",
+          "serial": "fmp-revenue-0794-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_imax_tech_rentals": {
+      "serial": "fmp-revenue-0795-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 795,
+      "series_keys": [
+        "imax_tech_rentals"
+      ],
+      "series": [
+        {
+          "series_key": "imax_tech_rentals",
+          "serial": "fmp-revenue-0795-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_juve_revenue": {
+      "serial": "fmp-revenue-0796-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 796,
+      "series_keys": [
+        "juve_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "juve_revenue",
+          "serial": "fmp-revenue-0796-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_lyv_concerts": {
+      "serial": "fmp-revenue-0797-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 797,
+      "series_keys": [
+        "lyv_concerts"
+      ],
+      "series": [
+        {
+          "series_key": "lyv_concerts",
+          "serial": "fmp-revenue-0797-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_lyv_ticketing": {
+      "serial": "fmp-revenue-0798-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 798,
+      "series_keys": [
+        "lyv_ticketing"
+      ],
+      "series": [
+        {
+          "series_key": "lyv_ticketing",
+          "serial": "fmp-revenue-0798-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "fmp_mrvl_data_center": {
       "serial": "fmp-revenue-0782-0001",
       "source": "fmp",
@@ -19185,6 +19730,54 @@
         {
           "series_key": "mrvl_data_center",
           "serial": "fmp-revenue-0782-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_msge_fb_merch": {
+      "serial": "fmp-revenue-0799-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 799,
+      "series_keys": [
+        "msge_fb_merch"
+      ],
+      "series": [
+        {
+          "series_key": "msge_fb_merch",
+          "serial": "fmp-revenue-0799-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_msge_ticketing_venue": {
+      "serial": "fmp-revenue-0800-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 800,
+      "series_keys": [
+        "msge_ticketing_venue"
+      ],
+      "series": [
+        {
+          "series_key": "msge_ticketing_venue",
+          "serial": "fmp-revenue-0800-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_msgk_event_related": {
+      "serial": "fmp-revenue-0801-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 801,
+      "series_keys": [
+        "msgk_event_related"
+      ],
+      "series": [
+        {
+          "series_key": "msgk_event_related",
+          "serial": "fmp-revenue-0801-0001",
           "series_n": 1
         }
       ]
@@ -19253,6 +19846,54 @@
         }
       ]
     },
+    "fmp_rhp_entertainment_admissions": {
+      "serial": "fmp-revenue-0802-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 802,
+      "series_keys": [
+        "rhp_entertainment_admissions"
+      ],
+      "series": [
+        {
+          "series_key": "rhp_entertainment_admissions",
+          "serial": "fmp-revenue-0802-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_rhp_entertainment_fb": {
+      "serial": "fmp-revenue-0803-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 803,
+      "series_keys": [
+        "rhp_entertainment_fb"
+      ],
+      "series": [
+        {
+          "series_key": "rhp_entertainment_fb",
+          "serial": "fmp-revenue-0803-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_rhp_hotel_group_rooms": {
+      "serial": "fmp-revenue-0804-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 804,
+      "series_keys": [
+        "rhp_hotel_group_rooms"
+      ],
+      "series": [
+        {
+          "series_key": "rhp_hotel_group_rooms",
+          "serial": "fmp-revenue-0804-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "fmp_sk_hynix_revenue": {
       "serial": "fmp-revenue-0785-0001",
       "source": "fmp",
@@ -19301,6 +19942,54 @@
         }
       ]
     },
+    "fmp_sphr_ticketing_venue": {
+      "serial": "fmp-revenue-0805-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 805,
+      "series_keys": [
+        "sphr_ticketing_venue"
+      ],
+      "series": [
+        {
+          "series_key": "sphr_ticketing_venue",
+          "serial": "fmp-revenue-0805-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_tko_revenue": {
+      "serial": "fmp-revenue-0806-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 806,
+      "series_keys": [
+        "tko_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "tko_revenue",
+          "serial": "fmp-revenue-0806-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_venu_ticket_fees": {
+      "serial": "fmp-revenue-0807-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 807,
+      "series_keys": [
+        "venu_ticket_fees"
+      ],
+      "series": [
+        {
+          "series_key": "venu_ticket_fees",
+          "serial": "fmp-revenue-0807-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "fmp_vrt_product": {
       "serial": "fmp-revenue-0787-0001",
       "source": "fmp",
@@ -19329,6 +20018,22 @@
         {
           "series_key": "wistron_revenue",
           "serial": "fmp-revenue-0788-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fmp_xp_transcript_keywords": {
+      "serial": "fmp-transcript-0057-0001",
+      "source": "fmp",
+      "family": "transcript",
+      "dataset_n": 57,
+      "series_keys": [
+        "xp_transcript_keywords"
+      ],
+      "series": [
+        {
+          "series_key": "xp_transcript_keywords",
+          "serial": "fmp-transcript-0057-0001",
           "series_n": 1
         }
       ]
@@ -19797,6 +20502,22 @@
         }
       ]
     },
+    "fred_cpi_admissions": {
+      "serial": "fred-0000-0154-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 154,
+      "series_keys": [
+        "cpi_admissions"
+      ],
+      "series": [
+        {
+          "series_key": "cpi_admissions",
+          "serial": "fred-0000-0154-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "fred_dff": {
       "serial": "fred-0000-0143-0001",
       "source": "fred",
@@ -19825,6 +20546,54 @@
         {
           "series_key": "fred_dgs10",
           "serial": "fred-0000-0048-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fred_real_dpi": {
+      "serial": "fred-0000-0155-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 155,
+      "series_keys": [
+        "real_dpi"
+      ],
+      "series": [
+        {
+          "series_key": "real_dpi",
+          "serial": "fred-0000-0155-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fred_rec_employment": {
+      "serial": "fred-0000-0156-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 156,
+      "series_keys": [
+        "rec_employment"
+      ],
+      "series": [
+        {
+          "series_key": "rec_employment",
+          "serial": "fred-0000-0156-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "fred_services_pce": {
+      "serial": "fred-0000-0157-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 157,
+      "series_keys": [
+        "services_pce"
+      ],
+      "series": [
+        {
+          "series_key": "services_pce",
+          "serial": "fred-0000-0157-0001",
           "series_n": 1
         }
       ]
@@ -27377,6 +28146,22 @@
         {
           "series_key": "kalshi_okta_cust_100k_acv",
           "serial": "kalshi-0000-0015-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "kalshi_orlando_hotel_demand": {
+      "serial": "kalshi-0000-0049-0001",
+      "source": "kalshi",
+      "family": "0000",
+      "dataset_n": 49,
+      "series_keys": [
+        "kalshi_orlando_hotel_demand"
+      ],
+      "series": [
+        {
+          "series_key": "kalshi_orlando_hotel_demand",
+          "serial": "kalshi-0000-0049-0001",
           "series_n": 1
         }
       ]
@@ -53545,6 +54330,22 @@
         }
       ]
     },
+    "wikimedia_experience_basket": {
+      "serial": "wikipedia_pageviews-0000-0089-0001",
+      "source": "wikipedia_pageviews",
+      "family": "0000",
+      "dataset_n": 89,
+      "series_keys": [
+        "wiki_experience_basket"
+      ],
+      "series": [
+        {
+          "series_key": "wiki_experience_basket",
+          "serial": "wikipedia_pageviews-0000-0089-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "wikimedia_nvidia_gpu_basket": {
       "serial": "wikipedia_pageviews-0000-0088-0001",
       "source": "wikipedia_pageviews",
@@ -54548,6 +55349,7 @@
     "adm_nutrition_revenue": "fmp-revenue-0009-0001",
     "adm_nutrition_share": "derived-ratio-0001-0001",
     "adm_revenue": "fmp-revenue-0010-0001",
+    "admissions_income_spread": "derived-spread-0002-0001",
     "adpt_revenue": "fmp-revenue-0011-0001",
     "adro_sr_revenue": "fmp-revenue-0469-0001",
     "adsk_aec_revenue": "fmp-revenue-0012-0001",
@@ -54906,6 +55708,7 @@
     "building_materials_retail_sales": "fred-0000-0012-0001",
     "building_permits": "fred-0000-0013-0001",
     "bushiroad_revenue": "fmp-revenue-0693-0001",
+    "bvb_revenue": "fmp-revenue-0789-0001",
     "bwet_price": "fmp-eod_monthly-0001-0001",
     "bynd_revenue": "fmp-revenue-0048-0001",
     "c_r_research_consumer_surveys": "c_r_research-0000-0001-0001",
@@ -55003,6 +55806,7 @@
     "charm_care_revenue": "fmp-revenue-0760-0001",
     "chartic_industrial_market_research": "chartic-0000-0001-0001",
     "chartic_primary_channel_research": "chartic-0000-0002-0001",
+    "chdn_live_racing": "fmp-revenue-0790-0001",
     "chick_fil_a_mentions": "arctic_shift-0000-0104-0001",
     "chicken_buyer_revenue": "fmp-revenue-0371-0001",
     "chicken_sandwich_mentions": "arctic_shift-0000-0107-0001",
@@ -55185,6 +55989,7 @@
     "cp_medicalcannabis_posts": "arctic_shift-0000-0577-0001",
     "cp_pipeline_drug_mentions": "arctic_shift-0000-0578-0001",
     "cp_sativex_mentions": "arctic_shift-0000-0579-0001",
+    "cpi_admissions": "fred-0000-0154-0001",
     "cpi_food_at_home": "fred-0000-0030-0001",
     "cpi_food_away_from_home": "fred-0000-0031-0001",
     "cpsc_toy_recalls": "cpsc_recalls-0000-0001-0001",
@@ -55293,6 +56098,22 @@
     "datos_semrush_website_traffic_audience_modeling": "datos_semrush-0000-0003-0001",
     "datos_website_traffic_competitive_intelligence": "datos-0000-0003-0001",
     "daves_hot_chicken_mentions": "arctic_shift-0000-0171-0001",
+    "dbx_ai_anthropic_token_share": "databricks-0000-0001-0001",
+    "dbx_ai_anthropic_wallet_share": "databricks-0000-0002-0001",
+    "dbx_ai_deepseek_token_share": "databricks-0000-0003-0001",
+    "dbx_ai_moonshot_token_share": "databricks-0000-0004-0001",
+    "dbx_ai_multi_provider_2plus_pct": "databricks-0000-0005-0001",
+    "dbx_ai_multi_provider_4plus_pct": "databricks-0000-0006-0001",
+    "dbx_ai_open_weight_token_share": "databricks-0000-0007-0001",
+    "dbx_ai_openai_token_share": "databricks-0000-0008-0001",
+    "dbx_ai_openai_wallet_share": "databricks-0000-0009-0001",
+    "dbx_ai_other_ow_token_share": "databricks-0000-0010-0001",
+    "dbx_ai_other_prop_token_share": "databricks-0000-0011-0001",
+    "dbx_ai_proprietary_token_share": "databricks-0000-0012-0001",
+    "dbx_ai_user_spend_p50": "databricks-0000-0013-0001",
+    "dbx_ai_user_spend_p90": "databricks-0000-0014-0001",
+    "dbx_ai_user_spend_p99": "databricks-0000-0015-0001",
+    "dbx_ai_zhipu_token_share": "databricks-0000-0016-0001",
     "dbx_revenue": "fmp-revenue-0084-0001",
     "dcb_bottleneck_category_posts": "arctic_shift-0000-0752-0001",
     "dcb_cdu_mentions": "arctic_shift-0000-0753-0001",
@@ -55577,6 +56398,7 @@
     "euromonitor_international_company_brand_shares": "euromonitor_international-0000-0001-0001",
     "euromonitor_international_consumer_surveys": "euromonitor_international-0000-0002-0001",
     "euromonitor_international_market_size_forecasts": "euromonitor_international-0000-0003-0001",
+    "evd_revenue": "fmp-revenue-0791-0001",
     "everglades_cruise_calls": "portcount-0000-0001-0003",
     "exas_precision_oncology_revenue": "fmp-revenue-0111-0001",
     "exas_screening_revenue": "fmp-revenue-0112-0001",
@@ -55722,6 +56544,7 @@
     "funky_pigeon_mentions": "arctic_shift-0000-0225-0001",
     "funo_revenue": "fmp-revenue-0123-0001",
     "fvrr_revenue": "fmp-revenue-0700-0001",
+    "fwonk_formula1": "fmp-revenue-0792-0001",
     "gallium_import_value": "census_trade-0000-0001-0001",
     "gallium_spot_cny_kg": "trading_economics-0000-0066-0001",
     "galp_revenue_ro": "fmp-revenue-0124-0001",
@@ -55787,6 +56610,7 @@
     "givaudan_revenue_bst": "fmp-revenue-0535-0001",
     "glbe_fulfillment": "fmp-revenue-0133-0001",
     "glbe_service_fees": "fmp-revenue-0134-0001",
+    "glo_revenue": "fmp-revenue-0793-0001",
     "glob_revenue": "fmp-revenue-0573-0001",
     "global_economics_group_competition_regulatory_analysis": "global_economics_group-0000-0001-0001",
     "global_economics_group_economic_market_modeling": "global_economics_group-0000-0002-0001",
@@ -55970,6 +56794,7 @@
     "hut_revenue": "fmp-revenue-0773-0001",
     "hvac_community_posts": "arctic_shift-0000-0261-0001",
     "hwatsing_revenue": "fmp-revenue-0597-0001",
+    "hybe_revenue": "fmp-revenue-0794-0001",
     "hygon_revenue": "fmp-revenue-0598-0001",
     "hylio_mentions": "arctic_shift-0000-0262-0001",
     "hynix_mentions": "arctic_shift-0000-0263-0001",
@@ -56019,6 +56844,7 @@
     "ihop_mentions": "arctic_shift-0000-0268-0001",
     "ilmn_revenue": "fmp-revenue-0151-0001",
     "ilmn_sequencing_revenue": "fmp-revenue-0152-0001",
+    "imax_tech_rentals": "fmp-revenue-0795-0001",
     "importgenius_bills_of_lading_shipments": "importgenius-0000-0001-0001",
     "importgenius_customs_import_export_records": "importgenius-0000-0002-0001",
     "incretin_duopoly_revenue": "derived-sum-0110-0001",
@@ -56109,6 +56935,7 @@
     "jolts_openings": "fred-0000-0135-0001",
     "jordan_mentions": "arctic_shift-0000-0275-0001",
     "jp_urban_cafe_ramen_revenue": "derived-sum-0101-0001",
+    "juve_revenue": "fmp-revenue-0796-0001",
     "kalibrate_fuel_pricing": "kalibrate-0000-0001-0001",
     "kalibrate_retail_locations_site_intelligence": "kalibrate-0000-0002-0001",
     "kalibrate_traffic_location_analytics": "kalibrate-0000-0003-0001",
@@ -56143,6 +56970,7 @@
     "kalshi_mpox_cases_2026": "kalshi-0000-0031-0001",
     "kalshi_nuclear_military_dc": "kalshi-0000-0034-0001",
     "kalshi_okta_cust_100k_acv": "kalshi-0000-0015-0001",
+    "kalshi_orlando_hotel_demand": "kalshi-0000-0049-0001",
     "kalshi_pbr_fy_production": "kalshi-0000-0016-0001",
     "kalshi_pbr_q3_production": "kalshi-0000-0017-0001",
     "kalshi_pltr_customers_2026": "kalshi-0000-0035-0001",
@@ -56287,6 +57115,7 @@
     "linkup_job_postings": "linkup-0000-0001-0001",
     "lite_revenue": "fmp-revenue-0404-0001",
     "lithium_carbonate_cny_t": "trading_economics-0000-0068-0001",
+    "live_venue_admissions_stack": "derived-sum-0125-0001",
     "lly_cardiometabolic": "fmp-revenue-0714-0001",
     "lly_revenue": "fmp-revenue-0715-0001",
     "localllama_community_posts": "arctic_shift-0000-0315-0001",
@@ -56315,6 +57144,8 @@
     "luxury_institute_hnw_uhnw_qualitative_research": "luxury_institute-0000-0002-0001",
     "luxurybeauty_community_posts": "arctic_shift-0000-0318-0001",
     "lvmh_revenue": "fmp-revenue-0409-0001",
+    "lyv_concerts": "fmp-revenue-0797-0001",
+    "lyv_ticketing": "fmp-revenue-0798-0001",
     "m2_money_stock": "fred-0000-0061-0001",
     "m_science_consumer_transactions": "m_science-0000-0001-0001",
     "m_science_supply_chain_hardware_production_signals": "m_science-0000-0002-0001",
@@ -56456,6 +57287,9 @@
     "msc_mentions": "arctic_shift-0000-0335-0001",
     "msft_m365_commercial_revenue": "fmp-revenue-0189-0001",
     "msft_server_cloud_revenue": "fmp-revenue-0190-0001",
+    "msge_fb_merch": "fmp-revenue-0799-0001",
+    "msge_ticketing_venue": "fmp-revenue-0800-0001",
+    "msgk_event_related": "fmp-revenue-0801-0001",
     "msp_data_security_saas": "derived-sum-0055-0001",
     "mt_revenue": "fmp-revenue-0411-0001",
     "mta_cbd_vehicle_entries": "mta_ridership-0000-0001-0001",
@@ -56849,6 +57683,7 @@
     "pr_unemployment_rate": "fred-0000-0131-0001",
     "predicthq_event_impact_demand_prediction": "predicthq-0000-0001-0001",
     "predicthq_events_calendar": "predicthq-0000-0002-0001",
+    "premium_fb_merch_stack": "derived-sum-0126-0001",
     "preqin_private_fund_manager_data": "preqin-0000-0001-0001",
     "preqin_private_market_deals_investors_performance": "preqin-0000-0002-0001",
     "presalt_focus_oil": "derived-sum-0019-0001",
@@ -56971,6 +57806,8 @@
     "rbrk_subscription_revenue": "fmp-revenue-0336-0001",
     "rcl_revenue": "fmp-revenue-0240-0001",
     "rdnt_revenue": "fmp-revenue-0550-0001",
+    "real_dpi": "fred-0000-0155-0001",
+    "rec_employment": "fred-0000-0156-0001",
     "red_robin_community_posts": "arctic_shift-0000-0431-0001",
     "red_robin_mentions": "arctic_shift-0000-0432-0001",
     "regulatory_testing_member_revenue": "fmp-revenue-0428-0001",
@@ -57004,6 +57841,9 @@
     "rhodium_group_china_economy_trade_research": "rhodium_group-0000-0001-0001",
     "rhodium_group_climate_energy_research": "rhodium_group-0000-0002-0001",
     "rhodium_group_cross_border_investment_data": "rhodium_group-0000-0003-0001",
+    "rhp_entertainment_admissions": "fmp-revenue-0802-0001",
+    "rhp_entertainment_fb": "fmp-revenue-0803-0001",
+    "rhp_hotel_group_rooms": "fmp-revenue-0804-0001",
     "rklb_revenue": "fmp-revenue-0429-0001",
     "rlay_revenue": "fmp-revenue-0736-0001",
     "rmbs_gm_revenue": "fmp-revenue-0430-0001",
@@ -57119,6 +57959,7 @@
     "sephora_mentions": "arctic_shift-0000-0468-0001",
     "serverlife_community_posts": "arctic_shift-0000-0469-0001",
     "services_cpi": "fred-0000-0092-0001",
+    "services_pce": "fred-0000-0157-0001",
     "servicetitan_mentions": "arctic_shift-0000-0470-0001",
     "servicetitan_sentiment": "arctic_shift-0000-0471-0001",
     "seurat_group_consumer_surveys": "seurat_group-0000-0001-0001",
@@ -57224,6 +58065,7 @@
     "spherix_global_insights_patient_chart_audits": "spherix_global_insights-0000-0001-0001",
     "spherix_global_insights_payer_market_access_sentiment": "spherix_global_insights-0000-0002-0001",
     "spherix_global_insights_physician_surveys": "spherix_global_insights-0000-0003-0001",
+    "sphr_ticketing_venue": "fmp-revenue-0805-0001",
     "spins_product_attributes_taxonomy": "spins-0000-0001-0001",
     "spins_retail_pos_scanner_data": "spins-0000-0002-0001",
     "spins_shopper_category_analytics": "spins-0000-0003-0001",
@@ -57339,6 +58181,7 @@
     "tickertrends_search_digital_demand": "tickertrends-0000-0001-0001",
     "tickertrends_web_social_activity": "tickertrends-0000-0002-0001",
     "tip_labor_mentions": "arctic_shift-0000-0501-0001",
+    "tko_revenue": "fmp-revenue-0806-0001",
     "tmo_consumables": "fmp-revenue-0730-0001",
     "tmo_revenue": "fmp-revenue-0731-0001",
     "tnie_revenue": "fmp-revenue-0268-0001",
@@ -57643,6 +58486,7 @@
     "vendr_software_contract_pricing": "vendr-0000-0001-0001",
     "vendr_software_contract_pricing_3": "vendr-0000-0002-0001",
     "vendr_software_contract_pricing_technology": "vendr-0000-0003-0001",
+    "venu_ticket_fees": "fmp-revenue-0807-0001",
     "veraset_foot_traffic_trade_areas": "veraset-0000-0001-0001",
     "veraset_mobile_location_mobility": "veraset-0000-0002-0001",
     "veson_nautical_shipping_markets_freight_analytics": "veson_nautical-0000-0001-0001",
@@ -57745,6 +58589,7 @@
     "wiki_epidiolex_pageviews": "wikipedia_pageviews-0000-0014-0001",
     "wiki_equinix_pageviews": "wikipedia_pageviews-0000-0051-0001",
     "wiki_eurofins_pageviews": "wikipedia_pageviews-0000-0036-0001",
+    "wiki_experience_basket": "wikipedia_pageviews-0000-0089-0001",
     "wiki_fiberglass_pageviews": "wikipedia_pageviews-0000-0025-0001",
     "wiki_fiverr_pageviews": "wikipedia_pageviews-0000-0065-0001",
     "wiki_freelance_basket": "wikipedia_pageviews-0000-0066-0001",
@@ -57835,6 +58680,12 @@
     "xmap_mobility_visitation": "xmap-0000-0001-0001",
     "xmap_points_of_interest_business_locations": "xmap-0000-0002-0001",
     "xmap_road_traffic_geospatial_attributes": "xmap-0000-0003-0001",
+    "xp_named_brand_mentions": "arctic_shift-0000-0872-0001",
+    "xp_pricing_backlash_mentions": "arctic_shift-0000-0873-0001",
+    "xp_sentiment": "arctic_shift-0000-0874-0001",
+    "xp_sub_concerts_volume": "arctic_shift-0000-0875-0001",
+    "xp_sub_liveevents_volume": "arctic_shift-0000-0876-0001",
+    "xp_transcript_keywords": "fmp-transcript-0057-0001",
     "xtalpi_revenue": "fmp-revenue-0745-0001",
     "xyz_revenue": "fmp-revenue-0456-0001",
     "xyz_software_data_revenue": "fmp-revenue-0300-0001",

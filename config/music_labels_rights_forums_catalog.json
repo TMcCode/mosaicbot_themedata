@@ -1,0 +1,106 @@
+{
+  "pack": "music_labels_rights_forums",
+  "theme": "Music '26: Record Labels, Management & Rights",
+  "theme_slug": "music-26-record-labels-management-rights",
+  "description": "Arctic Shift Reddit sidecar: named label/AI/fan-platform mentions, royalty/AI category talk, community volume on r/musicindustry + r/kpop, combined sentiment.",
+  "series": [
+    {
+      "key": "mlr_named_brand_mentions",
+      "series_key": "mlr_named_brand_mentions",
+      "dataset_id": "arctic_shift_mlr_named_brands",
+      "source": "arctic_shift",
+      "unit": "posts",
+      "frequency": "weekly",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "chart_type": "bar",
+      "derived": [
+        "wow_pct"
+      ],
+      "usefulness": 4,
+      "label": "Weekly Reddit posts naming labels / DSPs / AI / fan platforms",
+      "official_name": "Arctic Shift Reddit Mentions: Music Rights Brands",
+      "short_name": "Named Music-Rights Brands",
+      "display_name": "Reddit Mentions: Labels, Spotify, Suno, Weverse"
+    },
+    {
+      "key": "mlr_royalty_ai_mentions",
+      "series_key": "mlr_royalty_ai_mentions",
+      "dataset_id": "arctic_shift_mlr_royalty_ai",
+      "source": "arctic_shift",
+      "unit": "posts",
+      "frequency": "weekly",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "chart_type": "bar",
+      "derived": [
+        "wow_pct"
+      ],
+      "usefulness": 5,
+      "label": "Weekly Reddit posts on streaming royalties, PSM, AI music copyright",
+      "official_name": "Arctic Shift Reddit Category: Royalties & AI Music",
+      "short_name": "Royalty / AI Talk",
+      "display_name": "Reddit Category: Streaming Royalties & AI Music"
+    },
+    {
+      "key": "mlr_sub_musicindustry_volume",
+      "series_key": "mlr_sub_musicindustry_volume",
+      "dataset_id": "arctic_shift_mlr_sub_musicindustry_vol",
+      "source": "arctic_shift",
+      "unit": "posts",
+      "frequency": "weekly",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "chart_type": "bar",
+      "derived": [
+        "wow_pct"
+      ],
+      "usefulness": 3,
+      "label": "Weekly post volume: r/musicindustry",
+      "official_name": "r/musicindustry Weekly Post Volume",
+      "short_name": "r/musicindustry",
+      "display_name": "r/musicindustry Weekly Volume"
+    },
+    {
+      "key": "mlr_sub_kpop_volume",
+      "series_key": "mlr_sub_kpop_volume",
+      "dataset_id": "arctic_shift_mlr_sub_kpop_vol",
+      "source": "arctic_shift",
+      "unit": "posts",
+      "frequency": "weekly",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "chart_type": "bar",
+      "derived": [
+        "wow_pct"
+      ],
+      "usefulness": 3,
+      "label": "Weekly post volume: r/kpop",
+      "official_name": "r/kpop Weekly Post Volume",
+      "short_name": "r/kpop",
+      "display_name": "r/kpop Weekly Volume"
+    },
+    {
+      "key": "mlr_sentiment",
+      "series_key": "mlr_sentiment",
+      "dataset_id": "arctic_shift_mlr_sentiment",
+      "source": "arctic_shift",
+      "unit": "sentiment",
+      "frequency": "weekly",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "chart_type": "line",
+      "derived": [],
+      "usefulness": 4,
+      "label": "Mean weekly sentiment over named music-rights posts (-1 to +1)",
+      "official_name": "Music-Rights Named-Post Sentiment (-1 to +1)",
+      "short_name": "Music-Rights Sentiment",
+      "display_name": "Music-Rights Community Sentiment"
+    }
+  ]
+}

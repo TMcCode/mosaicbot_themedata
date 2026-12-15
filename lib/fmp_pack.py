@@ -335,6 +335,40 @@ class FmpCaches:
             sym = str(meta.get("fmp_symbol") or "").upper()
             if not sym:
                 raise RuntimeError("fmp_symbol required for fmp_revenue_segment")
+            # MSFT FY27+: legacy "Server products and cloud services" retired;
+            # use IR Azure (restated) instead of mixing old FMP labels.
+            if meta.get("msft_azure_ir") and sym == "MSFT":
+                from lib import msft_azure_revenue as azlib
+
+                rev_start = fmplib.revenue_history_start(start, meta)
+                pts_all, mm = azlib.points_usd_billions(start=rev_start, scrape=True)
+                # If FMP later publishes Azure, overlay newer/matching prints.
+                try:
+                    fmp_pts, fmp_mm = fmplib.fetch_quarterly_segment_revenue(
+                        "MSFT",
+                        ["Azure"],
+                        limit=int(meta.get("fmp_limit") or 40),
+                        exact_segment_match=True,
+                    )
+                    by = {p["date"]: p for p in pts_all}
+                    for p in fmp_pts:
+                        by[p["date"]] = {
+                            "date": p["date"],
+                            "value": float(p["value"]),
+                            "symbol": "MSFT",
+                        }
+                    pts_all = [by[d] for d in sorted(by)]
+                    mm["fmp_azure_labels"] = fmp_mm.get("labels_used")
+                    mm["fmp_azure_matched"] = fmp_mm.get("matched_prints")
+                except Exception:
+                    pass
+                pts = [p for p in pts_all if p["date"] >= rev_start]
+                note = (
+                    f"{key}: MSFT Azure IR/restated n={len(pts)} "
+                    f"scraped={list((mm.get('scraped') or {}).keys())}"
+                )
+                self.notes.append(note)
+                return pts, note
             aliases = [
                 str(a).strip()
                 for a in (meta.get("segment_aliases") or meta.get("segments") or [])
@@ -368,6 +402,7 @@ class FmpCaches:
                 seg_dim,
                 use_cal_bucket,
                 exact_seg,
+                bool(meta.get("skip_uniform_rescale")),
             )
             if cache_key not in self.seg_by_key:
                 pts_all, mm = fmplib.fetch_quarterly_segment_revenue(
@@ -377,6 +412,7 @@ class FmpCaches:
                     skip_segment_sum_guard=bool(
                         meta.get("skip_segment_sum_guard")
                     ),
+                    skip_uniform_rescale=bool(meta.get("skip_uniform_rescale")),
                     to_usd=to_usd,
                     period=period,
                     segment_dimension=seg_dim,

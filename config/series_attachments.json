@@ -32644,6 +32644,1021 @@
       "theme_slug": "megatech-25-nvidia-gpu-complex",
       "ticker": "TSM",
       "series_key": "tsm_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "live_venue_admissions_stack"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "lyv_concerts"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "lyv_ticketing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "rhp_entertainment_admissions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "rhp_hotel_group_rooms"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "msge_ticketing_venue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "chdn_live_racing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "sphr_ticketing_venue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "venu_ticket_fees"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "imax_tech_rentals"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "msgk_event_related"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "fwonk_formula1"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "premium_fb_merch_stack"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "rhp_entertainment_fb"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "msge_fb_merch"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "tko_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "evd_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "glo_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "bvb_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "juve_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "hybe_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "cpi_admissions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "real_dpi"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "services_pce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "rec_employment"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "admissions_income_spread"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "wiki_experience_basket"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "kalshi_orlando_hotel_demand"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "xp_transcript_keywords"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "xp_named_brand_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "xp_pricing_backlash_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "xp_sub_liveevents_volume"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "xp_sub_concerts_volume"
+    },
+    {
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "series_key": "xp_sentiment"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "LYV",
+      "series_key": "lyv_concerts"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "LYV",
+      "series_key": "lyv_ticketing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "RHP",
+      "series_key": "rhp_entertainment_admissions"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "RHP",
+      "series_key": "rhp_hotel_group_rooms"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "RHP",
+      "series_key": "rhp_entertainment_fb"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "MSGE",
+      "series_key": "msge_ticketing_venue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "MSGE",
+      "series_key": "msge_fb_merch"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "SPHR",
+      "series_key": "sphr_ticketing_venue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "CHDN",
+      "series_key": "chdn_live_racing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "IMAX",
+      "series_key": "imax_tech_rentals"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "MSGK",
+      "series_key": "msgk_event_related"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "FWONK",
+      "series_key": "fwonk_formula1"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "VENU",
+      "series_key": "venu_ticket_fees"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "TKO",
+      "series_key": "tko_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "EVD.XETRA",
+      "series_key": "evd_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "GLO.PA",
+      "series_key": "glo_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "BVB.XETRA",
+      "series_key": "bvb_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "JUVE.MI",
+      "series_key": "juve_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "352820.KS",
+      "series_key": "hybe_revenue"
+    },
+    {
+      "series_key": "dbx_ai_user_spend_p50",
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_user_spend_p90",
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_open_weight_token_share",
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_proprietary_token_share",
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_multi_provider_2plus_pct",
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_anthropic_token_share",
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_openai_token_share",
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_other_prop_token_share",
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_anthropic_wallet_share",
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_openai_wallet_share",
+      "scope": "theme",
+      "theme": "AI '26: Mizuho Most AI-Resilient Software",
+      "theme_slug": "ai-26-mizuho-most-ai-resilient-software",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_anthropic_token_share",
+      "scope": "theme",
+      "theme": "MegaTech '26: Anthropic Ecosystem",
+      "theme_slug": "megatech-26-anthropic-ecosystem",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_anthropic_wallet_share",
+      "scope": "theme",
+      "theme": "MegaTech '26: Anthropic Ecosystem",
+      "theme_slug": "megatech-26-anthropic-ecosystem",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_openai_token_share",
+      "scope": "theme",
+      "theme": "MegaTech '26: Anthropic Ecosystem",
+      "theme_slug": "megatech-26-anthropic-ecosystem",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_openai_wallet_share",
+      "scope": "theme",
+      "theme": "MegaTech '26: Anthropic Ecosystem",
+      "theme_slug": "megatech-26-anthropic-ecosystem",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_open_weight_token_share",
+      "scope": "theme",
+      "theme": "MegaTech '26: Anthropic Ecosystem",
+      "theme_slug": "megatech-26-anthropic-ecosystem",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_multi_provider_2plus_pct",
+      "scope": "theme",
+      "theme": "MegaTech '26: Anthropic Ecosystem",
+      "theme_slug": "megatech-26-anthropic-ecosystem",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_user_spend_p50",
+      "scope": "theme",
+      "theme": "MegaTech '26: Anthropic Ecosystem",
+      "theme_slug": "megatech-26-anthropic-ecosystem",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_open_weight_token_share",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_proprietary_token_share",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_anthropic_token_share",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_openai_token_share",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_other_prop_token_share",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_anthropic_wallet_share",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_openai_wallet_share",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_multi_provider_2plus_pct",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_multi_provider_4plus_pct",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_user_spend_p50",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_user_spend_p90",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_user_spend_p99",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_zhipu_token_share",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_deepseek_token_share",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_moonshot_token_share",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_other_ow_token_share",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_open_weight_token_share",
+      "scope": "theme",
+      "theme": "Tech Trends '26: Open-Source Commercialization",
+      "theme_slug": "tech-trends-26-open-source-commercialization",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_proprietary_token_share",
+      "scope": "theme",
+      "theme": "Tech Trends '26: Open-Source Commercialization",
+      "theme_slug": "tech-trends-26-open-source-commercialization",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_zhipu_token_share",
+      "scope": "theme",
+      "theme": "Tech Trends '26: Open-Source Commercialization",
+      "theme_slug": "tech-trends-26-open-source-commercialization",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_deepseek_token_share",
+      "scope": "theme",
+      "theme": "Tech Trends '26: Open-Source Commercialization",
+      "theme_slug": "tech-trends-26-open-source-commercialization",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_moonshot_token_share",
+      "scope": "theme",
+      "theme": "Tech Trends '26: Open-Source Commercialization",
+      "theme_slug": "tech-trends-26-open-source-commercialization",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_other_ow_token_share",
+      "scope": "theme",
+      "theme": "Tech Trends '26: Open-Source Commercialization",
+      "theme_slug": "tech-trends-26-open-source-commercialization",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_multi_provider_2plus_pct",
+      "scope": "theme",
+      "theme": "Tech Trends '26: Open-Source Commercialization",
+      "theme_slug": "tech-trends-26-open-source-commercialization",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_open_weight_token_share",
+      "scope": "theme",
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_proprietary_token_share",
+      "scope": "theme",
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_multi_provider_2plus_pct",
+      "scope": "theme",
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_zhipu_token_share",
+      "scope": "theme",
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_deepseek_token_share",
+      "scope": "theme",
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_moonshot_token_share",
+      "scope": "theme",
+      "theme": "AI '26: Data Sovereignty",
+      "theme_slug": "ai-26-data-sovereignty",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_zhipu_token_share",
+      "scope": "theme",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_deepseek_token_share",
+      "scope": "theme",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_moonshot_token_share",
+      "scope": "theme",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_other_ow_token_share",
+      "scope": "theme",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_open_weight_token_share",
+      "scope": "theme",
+      "theme": "China '26: Chinese AI Compute",
+      "theme_slug": "china-26-chinese-ai-compute",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_user_spend_p50",
+      "scope": "theme",
+      "theme": "Enterprise Software '24: Developer Tools, DevOps & Observability",
+      "theme_slug": "enterprise-software-24-developer-tools-devops-observability",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_user_spend_p90",
+      "scope": "theme",
+      "theme": "Enterprise Software '24: Developer Tools, DevOps & Observability",
+      "theme_slug": "enterprise-software-24-developer-tools-devops-observability",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_user_spend_p99",
+      "scope": "theme",
+      "theme": "Enterprise Software '24: Developer Tools, DevOps & Observability",
+      "theme_slug": "enterprise-software-24-developer-tools-devops-observability",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_multi_provider_2plus_pct",
+      "scope": "theme",
+      "theme": "Enterprise Software '24: Developer Tools, DevOps & Observability",
+      "theme_slug": "enterprise-software-24-developer-tools-devops-observability",
+      "ticker": null
+    },
+    {
+      "series_key": "dbx_ai_open_weight_token_share",
+      "scope": "theme",
+      "theme": "Enterprise Software '24: Developer Tools, DevOps & Observability",
+      "theme_slug": "enterprise-software-24-developer-tools-devops-observability",
+      "ticker": null
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "wmg_rights_stack"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "wmg_recorded_music"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "wmg_music_publishing"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "umg_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "rsvr_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "kpop_label_stack"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "hybe_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "jyp_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "sm_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "yg_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "india_catalog_stack"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "saregama_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "tips_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "avex_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "spot_revenue"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "real_dpi"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "wiki_music_rights_basket"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "kalshi_spotify_mau"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "kalshi_spotify_price_increase"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "music_rights_transcript_keywords"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "mlr_named_brand_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "mlr_royalty_ai_mentions"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "mlr_sub_musicindustry_volume"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "mlr_sub_kpop_volume"
+    },
+    {
+      "scope": "theme",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": null,
+      "series_key": "mlr_sentiment"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": "WMG",
+      "series_key": "wmg_recorded_music"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": "WMG",
+      "series_key": "wmg_music_publishing"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": "UMG.AS",
+      "series_key": "umg_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": "RSVR",
+      "series_key": "rsvr_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": "352820.KS",
+      "series_key": "hybe_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": "035900.KQ",
+      "series_key": "jyp_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": "041510.KQ",
+      "series_key": "sm_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": "122870.KQ",
+      "series_key": "yg_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": "SAREGAMA.NS",
+      "series_key": "saregama_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": "TIPSMUSIC.NS",
+      "series_key": "tips_revenue"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Music '26: Record Labels, Management & Rights",
+      "theme_slug": "music-26-record-labels-management-rights",
+      "ticker": "7860.T",
+      "series_key": "avex_revenue"
     }
   ]
 }

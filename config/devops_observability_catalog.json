@@ -454,14 +454,21 @@
       "access": "api",
       "cadence": "weekly",
       "as_of_semantics": "vendor_as_of",
-      "notes": "Same market as seat_based; chart-only here for DevOps enterprise expansion pulse.",
+      "notes": "Same market as seat_based; chart-only here for DevOps enterprise expansion pulse. Ladder ATM retarget (band 15\u201385%, patience 2 weekly runs) across sibling strikes; same-strike cycle roll still applies. Retarget archives+resets \u2014 no odds stitch across strikes.",
       "serial": "kalshi-0000-0001-0001",
       "serial_source": "kalshi",
       "serial_family": "0000",
       "serial_dataset_n": 1,
       "serial_series_n": 1,
       "kalshi_auto_roll": true,
-      "kalshi_match": "CUST100K-1640"
+      "kalshi_match": "CUST100K-1640",
+      "kalshi_ladder": true,
+      "kalshi_ladder_family": "CUST100K",
+      "kalshi_atm_band": [
+        0.15,
+        0.85
+      ],
+      "kalshi_atm_patience": 2
     },
     {
       "key": "github_releases_otel_collector",

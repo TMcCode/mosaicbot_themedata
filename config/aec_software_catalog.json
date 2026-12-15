@@ -562,7 +562,7 @@
       "key": "kalshi_building_permits_1_40m",
       "source": "kalshi",
       "kalshi_series": "KXBUILDPERMS",
-      "kalshi_ticker": "KXBUILDPERMS-26NOV18-T1.400",
+      "kalshi_ticker": "KXBUILDPERMS-26DEC17-T1.400",
       "label": "Kalshi: US building permits above 1.400M",
       "official_name": "Kalshi KXBUILDPERMS-26NOV18-T1.400 \u2014 P(yes) US building permits above 1.400M",
       "short_name": "Kalshi permits >1.40M",

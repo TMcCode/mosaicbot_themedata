@@ -526,14 +526,21 @@
       "cadence": "weekly",
       "as_of_semantics": "vendor_as_of",
       "scope_default": "theme",
-      "notes": "Chart-only comps trajectory. Pinned strike so auto-roll does not land on a dead book.",
+      "notes": "Chart-only comps trajectory. Pinned strike so auto-roll does not land on a dead book. Ladder ATM retarget (band 15\u201385%, patience 2 weekly runs) across sibling strikes; same-strike cycle roll still applies. Retarget archives+resets \u2014 no odds stitch across strikes.",
       "serial": "kalshi-0000-0046-0001",
       "serial_source": "kalshi",
       "serial_family": "0000",
       "serial_dataset_n": 46,
       "serial_series_n": 1,
       "contract_close": "2027-06-03",
-      "kalshi_ticker": "KXCAVAA-27MARCOMP-6"
+      "kalshi_ticker": "KXCAVAA-27MARCOMP-6",
+      "kalshi_ladder": true,
+      "kalshi_ladder_family": "COMP",
+      "kalshi_atm_band": [
+        0.15,
+        0.85
+      ],
+      "kalshi_atm_patience": 2
     },
     {
       "key": "kalshi_sbux_transactions",
@@ -556,14 +563,21 @@
       "cadence": "weekly",
       "as_of_semantics": "vendor_as_of",
       "scope_default": "theme",
-      "notes": "Chart-only. Pin above-0% comps (not auto N-1% floor which printed a fake 0 tip).",
+      "notes": "Chart-only. Pin above-0% comps (not auto N-1% floor which printed a fake 0 tip). Ladder ATM retarget (band 15\u201385%, patience 2 weekly runs) across sibling strikes; same-strike cycle roll still applies. Retarget archives+resets \u2014 no odds stitch across strikes.",
       "serial": "kalshi-0000-0047-0001",
       "serial_source": "kalshi",
       "serial_family": "0000",
       "serial_dataset_n": 47,
       "serial_series_n": 1,
       "contract_close": "2027-05-27",
-      "kalshi_ticker": "KXSBUX-27JANTXGRW-0"
+      "kalshi_ticker": "KXSBUX-27JANTXGRW-0",
+      "kalshi_ladder": true,
+      "kalshi_ladder_family": "TXGRW",
+      "kalshi_atm_band": [
+        0.15,
+        0.85
+      ],
+      "kalshi_atm_patience": 2
     }
   ]
 }

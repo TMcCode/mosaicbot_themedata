@@ -4,7 +4,17 @@ Catalog fields:
   - ``kalshi_series`` (required)
   - ``kalshi_ticker`` preferred pin (updated on roll)
   - ``kalshi_strike`` optional ``T5.8``-style (normalized into match)
-  - ``kalshi_match`` optional ticker substring that must survive year rollover
+  - ``kalshi_match`` optional ticker substring that must survive year rollover.
+    Use ``\"*\"`` / ``\"ANY\"`` for annual series-level yes/no contracts
+    (``KXPRICEINCREASESPOTIFY-26B`` → ``…-27B``): any open market on the
+    series; farthest ``close_time`` wins once the preferred pin expires.
+  - ``kalshi_ladder`` if true, band-retarget across sibling strikes that share
+    a family prefix (e.g. ``MAU-820000000`` → ``MAU-830000000``). Stays on
+    the pin while yes-mid is inside ``kalshi_atm_band`` (default 15–85%);
+    after ``kalshi_atm_patience`` outside runs (default 2), picks the open
+    sibling closest to 50% (OI/volume tie-break). Retarget archives + resets
+    like a year roll — does not stitch odds across strikes.
+  - ``kalshi_ladder_family`` optional override (default: infer from match)
   - ``kalshi_auto_roll`` default True
 
 If no open successor matches, raises so the pack omits the series (page drop).
@@ -15,6 +25,7 @@ from __future__ import annotations
 
 import json
 import re
+from datetime import datetime
 from pathlib import Path
 from typing import Any
 
@@ -24,11 +35,20 @@ from lib import r2 as r2lib
 _DATE_PART = re.compile(r"^\d{2}[A-Z]{3}\d{0,2}$")  # 26NOV / 26NOV02 / 27FEB28
 _YEAR = re.compile(r"^20\d{2}$")
 _YY = re.compile(r"^\d{2}$")
+# Annual event suffix: bare YY (26) or YY + letter variant (26B / 27A).
+_YY_EVENT = re.compile(r"^\d{2}[A-Z]?$")
 _DATE_PREFIX = re.compile(r"^\d{2}[A-Z]{3}")  # 26NOV glued onto ECVOL / CUST…
+_NUMERIC_STRIKE = re.compile(r"^\d+(\.\d+)?$")
+_PRETTY_M = re.compile(r"\d+M")
 
 
 def infer_roll_match(series_ticker: str, market_ticker: str) -> str | None:
-    """Derive a year-stable ticker fragment for matching the next contract."""
+    """Derive a year-stable ticker fragment for matching the next contract.
+
+    Year-only suffixes (``26``, ``26B``) are dropped so annual series like
+    ``KXPRICEINCREASESPOTIFY-26B`` → ``…-27B`` still resolve. Empty result
+    means any open market on the series (farthest close_time wins).
+    """
     series = str(series_ticker or "").strip().upper()
     ticker = str(market_ticker or "").strip().upper()
     if not ticker:
@@ -40,7 +60,12 @@ def infer_roll_match(series_ticker: str, market_ticker: str) -> str | None:
     for part in rest.split("-"):
         if not part:
             continue
-        if _DATE_PART.fullmatch(part) or _YEAR.fullmatch(part) or _YY.fullmatch(part):
+        if (
+            _DATE_PART.fullmatch(part)
+            or _YEAR.fullmatch(part)
+            or _YY.fullmatch(part)
+            or _YY_EVENT.fullmatch(part)
+        ):
             continue
         stripped = _DATE_PREFIX.sub("", part)
         if stripped:
@@ -53,8 +78,13 @@ def resolve_match(meta: dict[str, Any]) -> str | None:
 
     Prefer ``kalshi_match`` (e.g. ``COMP-6`` / ``TXGRW-0``) over strike so
     decimal siblings like ``COMP-6.5`` are not selected via subtitle ``Above 6%``.
+    ``kalshi_match`` of ``*`` / ``ANY`` / ``SERIES`` means any open market
+    (annual series roll). Inferred year-only suffixes (``26``, ``26B``) also
+    yield ``None`` so those contracts roll without a catalog edit.
     """
     explicit = str(meta.get("kalshi_match") or "").strip().upper()
+    if explicit in ("*", "ANY", "SERIES"):
+        return None
     if explicit:
         return explicit
     strike = meta.get("kalshi_strike")
@@ -63,6 +93,214 @@ def resolve_match(meta: dict[str, Any]) -> str | None:
     series = str(meta.get("kalshi_series") or "").strip()
     ticker = str(meta.get("kalshi_ticker") or "").strip()
     return infer_roll_match(series, ticker)
+
+
+def ladder_family(match: str | None) -> str | None:
+    """``MAU-820000000`` → ``MAU``; ``COMP-6`` → ``COMP``; else None."""
+    m = str(match or "").strip().upper()
+    if not m or m in ("*", "ANY", "SERIES"):
+        return None
+    parts = [p for p in m.split("-") if p]
+    if len(parts) >= 2 and _NUMERIC_STRIKE.fullmatch(parts[-1]):
+        return "-".join(parts[:-1])
+    return None
+
+
+def parse_atm_band(meta: dict[str, Any]) -> tuple[float, float]:
+    raw = meta.get("kalshi_atm_band")
+    lo, hi = 0.15, 0.85
+    if isinstance(raw, (list, tuple)) and len(raw) >= 2:
+        try:
+            lo, hi = float(raw[0]), float(raw[1])
+        except (TypeError, ValueError):
+            pass
+    if lo > hi:
+        lo, hi = hi, lo
+    return max(0.0, min(lo, 1.0)), max(0.0, min(hi, 1.0))
+
+
+def _fragment_in_family(frag: str | None, family: str) -> bool:
+    if not frag or not family:
+        return False
+    f = frag.upper()
+    fam = family.upper()
+    if f == fam:
+        return True
+    if not f.startswith(fam + "-"):
+        return False
+    rest = f[len(fam) + 1 :]
+    first = rest.split("-", 1)[0]
+    return bool(_NUMERIC_STRIKE.fullmatch(first))
+
+
+def pick_atm_ladder_market(
+    markets: list[dict[str, Any]],
+    *,
+    series_ticker: str,
+    family: str,
+    now: datetime | None = None,
+) -> dict[str, Any] | None:
+    """Open sibling closest to 50% yes-mid; tie-break higher OI then volume."""
+    series = str(series_ticker or "").strip().upper()
+    fam = str(family or "").strip().upper()
+    if not series or not fam:
+        return None
+    live = [m for m in markets if not kalshilib.market_close_passed(m, now=now)]
+    if not live:
+        live = list(markets)
+    scored: list[tuple[float, float, float, dict[str, Any]]] = []
+    for m in live:
+        frag = infer_roll_match(series, str(m.get("ticker") or ""))
+        if not _fragment_in_family(frag, fam):
+            continue
+        mid = kalshilib._market_mid(m)
+        if mid is None:
+            continue
+        try:
+            oi = float(m.get("open_interest_fp") or m.get("open_interest") or 0.0)
+        except (TypeError, ValueError):
+            oi = 0.0
+        try:
+            vol = float(m.get("volume_fp") or m.get("volume") or 0.0)
+        except (TypeError, ValueError):
+            vol = 0.0
+        scored.append((abs(float(mid) - 0.5), -oi, -vol, m))
+    if not scored:
+        return None
+    scored.sort(key=lambda row: (row[0], row[1], row[2]))
+    return scored[0][3]
+
+
+def _pretty_ladder_strike(match: str | None) -> str | None:
+    m = str(match or "").strip().upper()
+    parts = m.split("-")
+    if len(parts) < 2 or not _NUMERIC_STRIKE.fullmatch(parts[-1]):
+        return None
+    n = float(parts[-1])
+    if n >= 1_000_000 and abs(n % 1_000_000) < 1e-9:
+        return f"{int(n // 1_000_000)}M"
+    if n == int(n):
+        return f"{int(n):,}"
+    return str(parts[-1])
+
+
+def _refresh_strike_labels(
+    row: dict[str, Any], *, old_match: str | None, new_match: str | None
+) -> bool:
+    new_pretty = _pretty_ladder_strike(new_match)
+    if not new_pretty:
+        return False
+    old_pretty = _pretty_ladder_strike(old_match)
+    changed = False
+    for field in ("display_name", "short_name", "label", "official_name"):
+        val = row.get(field)
+        if not isinstance(val, str) or not val:
+            continue
+        updated = val
+        if old_pretty and old_pretty in updated:
+            updated = updated.replace(old_pretty, new_pretty)
+        elif _PRETTY_M.search(updated) and new_pretty.endswith("M"):
+            updated = _PRETTY_M.sub(new_pretty, updated, count=1)
+        if updated != val:
+            row[field] = updated
+            changed = True
+    return changed
+
+
+def maybe_ladder_retarget(
+    meta: dict[str, Any],
+    *,
+    series_ticker: str,
+    match: str | None,
+    preferred_ticker: str | None,
+    prior_meta: dict[str, Any],
+    now: datetime | None = None,
+) -> tuple[str | None, str | None, dict[str, Any]]:
+    """Band-retarget ladder strikes; returns (match, preferred, state)."""
+    state: dict[str, Any] = {
+        "atm_outside_streak": int(prior_meta.get("atm_outside_streak") or 0),
+        "ladder_retarget": False,
+    }
+    if not meta.get("kalshi_ladder"):
+        return match, preferred_ticker, state
+
+    family = (
+        str(meta.get("kalshi_ladder_family") or "").strip().upper()
+        or ladder_family(match)
+    )
+    if not family:
+        return match, preferred_ticker, state
+
+    lo, hi = parse_atm_band(meta)
+    patience = max(1, int(meta.get("kalshi_atm_patience") or 2))
+    streak = int(prior_meta.get("atm_outside_streak") or 0)
+    state["ladder_family"] = family
+
+    open_mkts = kalshilib.list_series_markets(series_ticker, status="open")
+    active = [
+        m
+        for m in open_mkts
+        if str(m.get("status") or "").lower() in ("", "open", "active", "initialized")
+    ]
+    if not active:
+        active = open_mkts
+    live = [m for m in active if not kalshilib.market_close_passed(m, now=now)]
+    if not live:
+        live = active
+
+    current: dict[str, Any] | None = None
+    pref = str(preferred_ticker or "").strip().upper()
+    if pref:
+        for m in live:
+            if str(m.get("ticker") or "").upper() == pref:
+                current = m
+                break
+    if current is None and match:
+        matched = [m for m in live if kalshilib.market_matches_roll(m, match)]
+        if matched:
+            matched.sort(
+                key=lambda m: str(m.get("close_time") or m.get("expiration_time") or ""),
+                reverse=True,
+            )
+            current = matched[0]
+
+    mid = kalshilib._market_mid(current) if current is not None else None
+    state["atm_mid"] = mid
+
+    if current is None:
+        should_retarget = True
+    elif mid is None:
+        should_retarget = False
+    elif mid < lo or mid > hi:
+        streak += 1
+        should_retarget = streak >= patience
+    else:
+        streak = 0
+        should_retarget = False
+    state["atm_outside_streak"] = streak
+
+    if not should_retarget:
+        return match, preferred_ticker, state
+
+    atm = pick_atm_ladder_market(
+        live, series_ticker=series_ticker, family=family, now=now
+    )
+    if atm is None:
+        return match, preferred_ticker, state
+
+    new_ticker = str(atm.get("ticker") or "").strip()
+    if not new_ticker:
+        return match, preferred_ticker, state
+    if current is not None and new_ticker.upper() == str(current.get("ticker") or "").upper():
+        state["atm_outside_streak"] = 0
+        return match, preferred_ticker, state
+
+    new_match = infer_roll_match(series_ticker, new_ticker) or match
+    state["ladder_retarget"] = True
+    state["atm_outside_streak"] = 0
+    state["atm_from"] = match
+    state["atm_to"] = new_match
+    return new_match, new_ticker, state
 
 
 def _history_path(out_dir: Path, series_key: str) -> Path:
@@ -155,6 +393,10 @@ def write_meta(
             "close_time",
             "status",
             "fetched_at",
+            "atm_outside_streak",
+            "ladder_family",
+            "atm_mid",
+            "ladder_retarget",
         )
         if meta.get(k) is not None
     }
@@ -198,7 +440,12 @@ def archive_contract(
 
 
 def persist_catalog_ticker(
-    catalog_path: Path | None, series_key: str, ticker: str
+    catalog_path: Path | None,
+    series_key: str,
+    ticker: str,
+    *,
+    match: str | None = None,
+    old_match: str | None = None,
 ) -> None:
     if not catalog_path or not catalog_path.exists() or not ticker:
         return
@@ -210,6 +457,12 @@ def persist_catalog_ticker(
         if str(row.get("kalshi_ticker") or "") != ticker:
             row["kalshi_ticker"] = ticker
             changed = True
+        if match and str(row.get("kalshi_match") or "").upper() != str(match).upper():
+            prev = str(row.get("kalshi_match") or "") or old_match
+            row["kalshi_match"] = match
+            changed = True
+            if _refresh_strike_labels(row, old_match=prev, new_match=match):
+                changed = True
         break
     if changed:
         catalog_path.write_text(json.dumps(cat, indent=2) + "\n", encoding="utf-8")
@@ -430,6 +683,19 @@ def fetch_from_meta(
     kmeta = load_meta(out_dir, key, r2_prefix)
     prior_ticker = str(kmeta.get("resolved_ticker") or ticker or "").strip() or None
     prior_pts = load_history(out_dir, key, r2_prefix)
+    prior_match = str(kmeta.get("match") or match or "").strip() or None
+
+    match, ticker_pref, ladder_state = maybe_ladder_retarget(
+        meta,
+        series_ticker=series_t,
+        match=match,
+        preferred_ticker=ticker or None,
+        prior_meta=kmeta,
+    )
+    if ladder_state.get("ladder_retarget") and match:
+        meta["kalshi_match"] = match
+    if ticker_pref:
+        ticker = ticker_pref
 
     lookback = int(meta.get("kalshi_lookback_days") or 400)
     pts, mm = kalshilib.fetch_daily_probability_auto(
@@ -443,7 +709,7 @@ def fetch_from_meta(
     )
     resolved = str(mm.get("resolved_ticker") or "")
     notes: list[str] = []
-    if mm.get("rolled"):
+    if mm.get("rolled") or ladder_state.get("ladder_retarget"):
         archive_contract(
             out_dir,
             key,
@@ -451,19 +717,37 @@ def fetch_from_meta(
             ticker=str(prior_ticker or ""),
             points=list(mm.get("archived_points") or prior_pts),
         )
+        why = "ladder ATM retarget" if ladder_state.get("ladder_retarget") else "rolled"
         notes.append(
-            f"{key}: Kalshi rolled {prior_ticker} → {resolved}; chart reset (prior archived)"
+            f"{key}: Kalshi {why} {prior_ticker} → {resolved}; chart reset (prior archived)"
         )
+        mm["rolled"] = True
     write_history(out_dir, key, r2_prefix, pts)
     if fetched_at:
         mm["fetched_at"] = fetched_at
     mm["match"] = match
+    for lk in (
+        "atm_outside_streak",
+        "ladder_family",
+        "atm_mid",
+        "ladder_retarget",
+        "atm_from",
+        "atm_to",
+    ):
+        if lk in ladder_state and ladder_state.get(lk) is not None:
+            mm[lk] = ladder_state[lk]
     write_meta(out_dir, key, r2_prefix, mm)
     stamp_contract_close(meta, mm)
     if resolved:
         meta["kalshi_ticker"] = resolved
-        if mm.get("rolled"):
-            persist_catalog_ticker(catalog_path, key, resolved)
+        if mm.get("rolled") or ladder_state.get("ladder_retarget"):
+            persist_catalog_ticker(
+                catalog_path,
+                key,
+                resolved,
+                match=match if ladder_state.get("ladder_retarget") else None,
+                old_match=prior_match,
+            )
     if start:
         pts = [p for p in pts if p["date"] >= start]
 
@@ -480,9 +764,11 @@ def fetch_from_meta(
         # Persist stitched path so subsequent rolls archive the chain.
         write_history(out_dir, key, r2_prefix, pts)
 
+    streak = ladder_state.get("atm_outside_streak")
     notes.append(
         f"{key}: Kalshi auto {resolved} match={match or '*'} "
         f"rolled={mm.get('rolled')} last={mm.get('last_price')} "
         f"oi={mm.get('open_interest')}"
+        + (f" atm_streak={streak}" if meta.get("kalshi_ladder") else "")
     )
     return pts, "; ".join(notes)
