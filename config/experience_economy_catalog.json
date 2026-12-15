@@ -30,7 +30,12 @@
       "label": "Live Nation Concerts segment revenue ($B)",
       "official_name": "Live Nation Entertainment Concerts Segment Revenue",
       "short_name": "LYV Concerts",
-      "display_name": "Live Nation Concerts Revenue"
+      "display_name": "Live Nation Concerts Revenue",
+      "serial": "fmp-revenue-0797-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 797,
+      "serial_series_n": 1
     },
     {
       "key": "lyv_ticketing",
@@ -58,7 +63,12 @@
       "label": "Live Nation Ticketing segment revenue ($B)",
       "official_name": "Live Nation Entertainment Ticketing Segment Revenue",
       "short_name": "LYV Ticketing",
-      "display_name": "Live Nation Ticketing Revenue (Fee Layer)"
+      "display_name": "Live Nation Ticketing Revenue (Fee Layer)",
+      "serial": "fmp-revenue-0798-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 798,
+      "serial_series_n": 1
     },
     {
       "key": "rhp_entertainment_admissions",
@@ -85,7 +95,12 @@
       "label": "Ryman Hospitality entertainment admissions & ticketing revenue ($B)",
       "official_name": "Ryman Hospitality Properties Entertainment Admissions and Ticketing Revenue",
       "short_name": "RHP Admissions",
-      "display_name": "Ryman Entertainment Admissions Revenue"
+      "display_name": "Ryman Entertainment Admissions Revenue",
+      "serial": "fmp-revenue-0802-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 802,
+      "serial_series_n": 1
     },
     {
       "key": "rhp_entertainment_fb",
@@ -112,7 +127,12 @@
       "label": "Ryman entertainment food & beverage revenue ($B)",
       "official_name": "Ryman Hospitality Properties Entertainment Food and Beverage Revenue",
       "short_name": "RHP Entertainment F&B",
-      "display_name": "Ryman Entertainment Food & Beverage Revenue"
+      "display_name": "Ryman Entertainment Food & Beverage Revenue",
+      "serial": "fmp-revenue-0803-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 803,
+      "serial_series_n": 1
     },
     {
       "key": "rhp_hotel_group_rooms",
@@ -139,7 +159,12 @@
       "label": "Ryman hotel group rooms revenue ($B)",
       "official_name": "Ryman Hospitality Properties Hotel Group Rooms Revenue",
       "short_name": "RHP Group Rooms",
-      "display_name": "Ryman Group Rooms Revenue (Convention Demand)"
+      "display_name": "Ryman Group Rooms Revenue (Convention Demand)",
+      "serial": "fmp-revenue-0804-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 804,
+      "serial_series_n": 1
     },
     {
       "key": "msge_ticketing_venue",
@@ -168,7 +193,12 @@
       "label": "MSG Entertainment ticketing & venue license fee revenue ($B)",
       "official_name": "Madison Square Garden Entertainment Ticketing and Venue License Fee Revenues",
       "short_name": "MSGE Ticketing",
-      "display_name": "MSG Entertainment Ticketing & Venue Revenue"
+      "display_name": "MSG Entertainment Ticketing & Venue Revenue",
+      "serial": "fmp-revenue-0800-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 800,
+      "serial_series_n": 1
     },
     {
       "key": "msge_fb_merch",
@@ -197,7 +227,12 @@
       "label": "MSG Entertainment food, beverage & merchandise revenue ($B)",
       "official_name": "Madison Square Garden Entertainment Food, Beverage and Merchandise Revenues",
       "short_name": "MSGE F&B / Merch",
-      "display_name": "MSG Entertainment Food, Beverage & Merch Revenue"
+      "display_name": "MSG Entertainment Food, Beverage & Merch Revenue",
+      "serial": "fmp-revenue-0799-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 799,
+      "serial_series_n": 1
     },
     {
       "key": "chdn_live_racing",
@@ -224,7 +259,12 @@
       "label": "Churchill Downs live & simulcast racing wagering revenue ($B)",
       "official_name": "Churchill Downs Pari-Mutuel, Live and Simulcast Racing Revenue",
       "short_name": "CHDN Live Racing",
-      "display_name": "Churchill Downs Live Racing Wagering Revenue"
+      "display_name": "Churchill Downs Live Racing Wagering Revenue",
+      "serial": "fmp-revenue-0790-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 790,
+      "serial_series_n": 1
     },
     {
       "key": "imax_tech_rentals",
@@ -250,7 +290,12 @@
       "label": "IMAX technology rentals revenue ($B)",
       "official_name": "IMAX Corporation Technology Rentals Revenue",
       "short_name": "IMAX Tech Rentals",
-      "display_name": "IMAX Premium Format Rentals Revenue"
+      "display_name": "IMAX Premium Format Rentals Revenue",
+      "serial": "fmp-revenue-0795-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 795,
+      "serial_series_n": 1
     },
     {
       "key": "msgk_event_related",
@@ -277,7 +322,12 @@
       "label": "MSG Sports event-related revenue ($B)",
       "official_name": "MSG Sports Event-Related Revenue",
       "short_name": "MSGK Event-Related",
-      "display_name": "MSG Sports Event-Related Revenue"
+      "display_name": "MSG Sports Event-Related Revenue",
+      "serial": "fmp-revenue-0801-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 801,
+      "serial_series_n": 1
     },
     {
       "key": "sphr_ticketing_venue",
@@ -305,7 +355,12 @@
       "label": "Sphere Entertainment ticketing & venue license fee revenue ($B)",
       "official_name": "Sphere Entertainment Ticketing and Venue License Fee Revenues",
       "short_name": "Sphere Ticketing",
-      "display_name": "Sphere Ticketing & Venue Revenue (since 2024)"
+      "display_name": "Sphere Ticketing & Venue Revenue (since 2024)",
+      "serial": "fmp-revenue-0805-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 805,
+      "serial_series_n": 1
     },
     {
       "key": "venu_ticket_fees",
@@ -331,7 +386,12 @@
       "label": "Venu Holding event center ticket & fees revenue ($B)",
       "official_name": "Venu Holding Event Center Ticket and Fees Revenue",
       "short_name": "VENU Ticket & Fees",
-      "display_name": "Venu Event Center Ticket & Fees Revenue (since 2024)"
+      "display_name": "Venu Event Center Ticket & Fees Revenue (since 2024)",
+      "serial": "fmp-revenue-0807-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 807,
+      "serial_series_n": 1
     },
     {
       "key": "fwonk_formula1",
@@ -423,7 +483,12 @@
       "official_name": "Liberty Media Formula 1 Segment Revenue",
       "short_name": "F1 (Liberty)",
       "display_name": "Formula 1 Revenue (Liberty Media)",
-      "notes": "FMP product labels drift (Formula / Primary Formula 1 / Formula 1) and often ship Sirius/Baseball siblings on the FWONK tracking-stock tree; skip_uniform_rescale keeps good F1 leaves. Quarters FMP lacks or misprints are filled from Liberty earnings/10-Q total Formula 1 (motorsport) revenue via override_points. Do not use FMP Primary after MotoGP consolidation — that mixes F1+MotoGP."
+      "notes": "FMP product labels drift (Formula / Primary Formula 1 / Formula 1) and often ship Sirius/Baseball siblings on the FWONK tracking-stock tree; skip_uniform_rescale keeps good F1 leaves. Quarters FMP lacks or misprints are filled from Liberty earnings/10-Q total Formula 1 (motorsport) revenue via override_points. Do not use FMP Primary after MotoGP consolidation \u2014 that mixes F1+MotoGP.",
+      "serial": "fmp-revenue-0792-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 792,
+      "serial_series_n": 1
     },
     {
       "key": "tko_revenue",
@@ -446,7 +511,12 @@
       "label": "TKO Group total revenue ($B) [no FMP segments]",
       "official_name": "TKO Group Holdings Total Revenue",
       "short_name": "TKO Revenue",
-      "display_name": "TKO (UFC + WWE) Total Revenue"
+      "display_name": "TKO (UFC + WWE) Total Revenue",
+      "serial": "fmp-revenue-0806-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 806,
+      "serial_series_n": 1
     },
     {
       "key": "evd_revenue",
@@ -469,7 +539,12 @@
       "label": "CTS Eventim total revenue ($B USD) [no FMP segments]",
       "official_name": "CTS Eventim AG & Co. KGaA Total Revenue (USD)",
       "short_name": "Eventim Revenue",
-      "display_name": "CTS Eventim (Europe Ticketing) Revenue"
+      "display_name": "CTS Eventim (Europe Ticketing) Revenue",
+      "serial": "fmp-revenue-0791-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 791,
+      "serial_series_n": 1
     },
     {
       "key": "glo_revenue",
@@ -492,7 +567,12 @@
       "label": "GL events total revenue ($B USD) [no FMP segments]",
       "official_name": "GL events S.A. Total Revenue (USD)",
       "short_name": "GL events Revenue",
-      "display_name": "GL events (Europe Venues & Events) Revenue"
+      "display_name": "GL events (Europe Venues & Events) Revenue",
+      "serial": "fmp-revenue-0793-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 793,
+      "serial_series_n": 1
     },
     {
       "key": "bvb_revenue",
@@ -515,7 +595,12 @@
       "label": "Borussia Dortmund total revenue ($B USD) [no FMP segments]",
       "official_name": "Borussia Dortmund GmbH & Co. KGaA Total Revenue (USD)",
       "short_name": "Dortmund Revenue",
-      "display_name": "Borussia Dortmund Matchday & Media Revenue"
+      "display_name": "Borussia Dortmund Matchday & Media Revenue",
+      "serial": "fmp-revenue-0789-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 789,
+      "serial_series_n": 1
     },
     {
       "key": "juve_revenue",
@@ -538,7 +623,12 @@
       "label": "Juventus total revenue ($B USD) [no FMP segments]",
       "official_name": "Juventus Football Club S.p.A. Total Revenue (USD)",
       "short_name": "Juventus Revenue",
-      "display_name": "Juventus Matchday & Media Revenue"
+      "display_name": "Juventus Matchday & Media Revenue",
+      "serial": "fmp-revenue-0796-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 796,
+      "serial_series_n": 1
     },
     {
       "key": "hybe_revenue",
@@ -561,7 +651,12 @@
       "label": "HYBE total revenue ($B USD) [no FMP segments]",
       "official_name": "HYBE Co., Ltd. Total Revenue (USD)",
       "short_name": "HYBE Revenue",
-      "display_name": "HYBE (Fan Platform & Concerts) Revenue"
+      "display_name": "HYBE (Fan Platform & Concerts) Revenue",
+      "serial": "fmp-revenue-0794-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 794,
+      "serial_series_n": 1
     },
     {
       "key": "live_venue_admissions_stack",
@@ -590,7 +685,12 @@
       "label": "Live venue admissions stack: LYV concerts + RHP admissions + MSGE ticketing + CHDN live racing ($B)",
       "official_name": "Sum of live venue admissions segments (LYV, RHP, MSGE, CHDN)",
       "short_name": "Live Venue Admissions",
-      "display_name": "Live Venue Admissions Revenue (Stack)"
+      "display_name": "Live Venue Admissions Revenue (Stack)",
+      "serial": "derived-sum-0125-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 125,
+      "serial_series_n": 1
     },
     {
       "key": "premium_fb_merch_stack",
@@ -617,7 +717,12 @@
       "label": "Premium per-attendee spend stack: venue F&B + merchandise ($B)",
       "official_name": "Sum of venue food, beverage and merchandise segments (RHP, MSGE)",
       "short_name": "Venue F&B & Merch",
-      "display_name": "Venue Food, Beverage & Merch Spend (Stack)"
+      "display_name": "Venue Food, Beverage & Merch Spend (Stack)",
+      "serial": "derived-sum-0126-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 126,
+      "serial_series_n": 1
     },
     {
       "key": "cpi_admissions",
@@ -638,7 +743,12 @@
       "label": "CPI: Admission to movies, theaters & concerts (SA index)",
       "official_name": "BLS CPI-U Admission to Movies, Theaters, and Concerts (CUSR0000SS62031)",
       "short_name": "CPI Admissions",
-      "display_name": "CPI: Admission to Movies, Theaters & Concerts"
+      "display_name": "CPI: Admission to Movies, Theaters & Concerts",
+      "serial": "fred-0000-0154-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 154,
+      "serial_series_n": 1
     },
     {
       "key": "real_dpi",
@@ -659,7 +769,12 @@
       "label": "Real disposable personal income (SAAR, $B chained 2017)",
       "official_name": "BEA Real Disposable Personal Income (DSPIC96)",
       "short_name": "Real DPI",
-      "display_name": "Real Disposable Personal Income"
+      "display_name": "Real Disposable Personal Income",
+      "serial": "fred-0000-0155-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 155,
+      "serial_series_n": 1
     },
     {
       "key": "services_pce",
@@ -680,7 +795,12 @@
       "label": "Personal consumption expenditures: services (SAAR, $B)",
       "official_name": "BEA Personal Consumption Expenditures: Services (PCESV)",
       "short_name": "PCE Services",
-      "display_name": "Consumer Services Spending (PCE)"
+      "display_name": "Consumer Services Spending (PCE)",
+      "serial": "fred-0000-0157-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 157,
+      "serial_series_n": 1
     },
     {
       "key": "rec_employment",
@@ -701,7 +821,12 @@
       "label": "Employees: arts, entertainment & recreation (thousands)",
       "official_name": "BLS CES Arts, Entertainment, and Recreation Employment (CES7071000001)",
       "short_name": "Arts & Rec Jobs",
-      "display_name": "Arts, Entertainment & Recreation Employment"
+      "display_name": "Arts, Entertainment & Recreation Employment",
+      "serial": "fred-0000-0156-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 156,
+      "serial_series_n": 1
     },
     {
       "key": "admissions_income_spread",
@@ -721,7 +846,12 @@
       "label": "Affordability spread: admissions CPI YoY minus real DPI YoY (pp)",
       "official_name": "CPI Admissions YoY minus Real DPI YoY (percentage points)",
       "short_name": "Admissions vs Income",
-      "display_name": "Ticket Inflation vs. Real Income (pp gap)"
+      "display_name": "Ticket Inflation vs. Real Income (pp gap)",
+      "serial": "derived-spread-0002-0001",
+      "serial_source": "derived",
+      "serial_family": "spread",
+      "serial_dataset_n": 2,
+      "serial_series_n": 1
     },
     {
       "key": "wiki_experience_basket",
@@ -741,7 +871,12 @@
       "label": "Wikipedia monthly pageviews: UFC, WWE, F1, Sphere, Kentucky Derby, Grand Ole Opry",
       "official_name": "Wikimedia Pageviews (UFC + WWE + Formula One + Sphere Las Vegas + Kentucky Derby + Grand Ole Opry)",
       "short_name": "Experience Wiki Views",
-      "display_name": "Live Event Brand Attention (Wikipedia)"
+      "display_name": "Live Event Brand Attention (Wikipedia)",
+      "serial": "wikipedia_pageviews-0000-0089-0001",
+      "serial_source": "wikipedia_pageviews",
+      "serial_family": "0000",
+      "serial_dataset_n": 89,
+      "serial_series_n": 1
     },
     {
       "key": "kalshi_orlando_hotel_demand",
@@ -764,7 +899,12 @@
       "access": "api",
       "cadence": "weekly",
       "as_of_semantics": "vendor_as_of",
-      "kalshi_auto_roll": true
+      "kalshi_auto_roll": true,
+      "serial": "kalshi-0000-0049-0001",
+      "serial_source": "kalshi",
+      "serial_family": "0000",
+      "serial_dataset_n": 49,
+      "serial_series_n": 1
     },
     {
       "key": "xp_transcript_keywords",
@@ -807,7 +947,12 @@
       "label": "Premiumization and demand keyword mentions across live-event earnings calls",
       "official_name": "FMP Earnings Transcript Keyword Hits (Experience Economy)",
       "short_name": "Experience Call Mentions",
-      "display_name": "Earnings Call Mentions: Premium / VIP / Dynamic Pricing / Sellout"
+      "display_name": "Earnings Call Mentions: Premium / VIP / Dynamic Pricing / Sellout",
+      "serial": "fmp-transcript-0057-0001",
+      "serial_source": "fmp",
+      "serial_family": "transcript",
+      "serial_dataset_n": 57,
+      "serial_series_n": 1
     }
   ]
 }

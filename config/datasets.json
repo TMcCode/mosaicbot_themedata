@@ -79226,6 +79226,1466 @@
       "serial_family": "0000",
       "serial_dataset_n": 879,
       "serial_series_n": 1
+    },
+    {
+      "id": "hs_googl_cloud_revenue",
+      "name": "Google Cloud revenue",
+      "source": "fmp_revenue_segment",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_googl_cloud_revenue"
+      ],
+      "serial": "fmp-revenue-0827-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 827,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_amzn_aws_revenue",
+      "name": "AWS revenue",
+      "source": "fmp_revenue_segment",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_amzn_aws_revenue"
+      ],
+      "serial": "fmp-revenue-0825-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 825,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_msft_azure_revenue",
+      "name": "Microsoft Azure revenue",
+      "source": "fmp_revenue_segment",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_msft_azure_revenue"
+      ],
+      "serial": "fmp-revenue-0830-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 830,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_orcl_cloud_revenue",
+      "name": "Oracle Cloud revenue",
+      "source": "fmp_revenue_segment",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_orcl_cloud_revenue"
+      ],
+      "serial": "fmp-revenue-0831-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 831,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_cloud_stack",
+      "name": "Hyperscaler cloud revenue (GCP+AWS+Azure+OCI)",
+      "source": "derived_sum",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_cloud_stack"
+      ],
+      "serial": "derived-sum-0132-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 132,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_googl_capex",
+      "name": "Alphabet CapEx",
+      "source": "fmp_capex_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_googl_capex"
+      ],
+      "serial": "fmp-capex-0047-0001",
+      "serial_source": "fmp",
+      "serial_family": "capex",
+      "serial_dataset_n": 47,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_msft_capex",
+      "name": "Microsoft CapEx",
+      "source": "fmp_capex_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_msft_capex"
+      ],
+      "serial": "fmp-capex-0049-0001",
+      "serial_source": "fmp",
+      "serial_family": "capex",
+      "serial_dataset_n": 49,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_amzn_capex",
+      "name": "Amazon CapEx",
+      "source": "fmp_capex_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_amzn_capex"
+      ],
+      "serial": "fmp-capex-0046-0001",
+      "serial_source": "fmp",
+      "serial_family": "capex",
+      "serial_dataset_n": 46,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_meta_capex",
+      "name": "Meta CapEx",
+      "source": "fmp_capex_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_meta_capex"
+      ],
+      "serial": "fmp-capex-0048-0001",
+      "serial_source": "fmp",
+      "serial_family": "capex",
+      "serial_dataset_n": 48,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_orcl_capex",
+      "name": "Oracle CapEx",
+      "source": "fmp_capex_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_orcl_capex"
+      ],
+      "serial": "fmp-capex-0050-0001",
+      "serial_source": "fmp",
+      "serial_family": "capex",
+      "serial_dataset_n": 50,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_capex_stack",
+      "name": "Hyperscaler CapEx (incl. Oracle)",
+      "source": "derived_sum",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_capex_stack"
+      ],
+      "serial": "derived-sum-0131-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 131,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_googl_fcf",
+      "name": "Alphabet free cash flow",
+      "source": "fmp_cashflow_field_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_googl_fcf"
+      ],
+      "serial": "fmp-cashflow_field_ticker-0011-0001",
+      "serial_source": "fmp",
+      "serial_family": "cashflow_field_ticker",
+      "serial_dataset_n": 11,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_msft_fcf",
+      "name": "Microsoft free cash flow",
+      "source": "fmp_cashflow_field_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_msft_fcf"
+      ],
+      "serial": "fmp-cashflow_field_ticker-0013-0001",
+      "serial_source": "fmp",
+      "serial_family": "cashflow_field_ticker",
+      "serial_dataset_n": 13,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_amzn_fcf",
+      "name": "Amazon free cash flow",
+      "source": "fmp_cashflow_field_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_amzn_fcf"
+      ],
+      "serial": "fmp-cashflow_field_ticker-0010-0001",
+      "serial_source": "fmp",
+      "serial_family": "cashflow_field_ticker",
+      "serial_dataset_n": 10,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_meta_fcf",
+      "name": "Meta free cash flow",
+      "source": "fmp_cashflow_field_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_meta_fcf"
+      ],
+      "serial": "fmp-cashflow_field_ticker-0012-0001",
+      "serial_source": "fmp",
+      "serial_family": "cashflow_field_ticker",
+      "serial_dataset_n": 12,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_orcl_fcf",
+      "name": "Oracle free cash flow",
+      "source": "fmp_cashflow_field_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_orcl_fcf"
+      ],
+      "serial": "fmp-cashflow_field_ticker-0014-0001",
+      "serial_source": "fmp",
+      "serial_family": "cashflow_field_ticker",
+      "serial_dataset_n": 14,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_fcf_stack",
+      "name": "Hyperscaler free cash flow (sum)",
+      "source": "derived_sum",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_fcf_stack"
+      ],
+      "serial": "derived-sum-0133-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 133,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_capex_to_cloud_pct",
+      "name": "Hyperscaler CapEx as % of cloud revenue",
+      "source": "derived_ratio",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_capex_to_cloud_pct"
+      ],
+      "serial": "derived-ratio-0029-0001",
+      "serial_source": "derived",
+      "serial_family": "ratio",
+      "serial_dataset_n": 29,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_baba_ai_cloud",
+      "name": "Alibaba AI Cloud revenue",
+      "source": "fmp_revenue_segment",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_baba_ai_cloud"
+      ],
+      "serial": "fmp-revenue-0826-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 826,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_ibm_software",
+      "name": "IBM Software revenue",
+      "source": "fmp_revenue_segment",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_ibm_software"
+      ],
+      "serial": "fmp-revenue-0829-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 829,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_ibm_infra_services",
+      "name": "IBM Infrastructure Services revenue",
+      "source": "fmp_revenue_segment",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_ibm_infra_services"
+      ],
+      "serial": "fmp-revenue-0828-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 828,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_electric_power_ppi",
+      "name": "US electric power generation PPI",
+      "source": "fred",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_electric_power_ppi"
+      ],
+      "serial": "fred-0000-0167-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 167,
+      "serial_series_n": 1
+    },
+    {
+      "id": "usaspending_hyperscaler_cloud",
+      "name": "Federal hyperscaler cloud awards",
+      "source": "usaspending",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "usaspending_hyperscaler_cloud"
+      ],
+      "serial": "usaspending-0000-0049-0001",
+      "serial_source": "usaspending",
+      "serial_family": "0000",
+      "serial_dataset_n": 49,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_kalshi_americas_dc_capacity",
+      "name": "Kalshi: Americas DC capacity above 60 GW (yes %)",
+      "source": "kalshi",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "vendor_as_of",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_kalshi_americas_dc_capacity"
+      ],
+      "serial": "kalshi-0000-0052-0001",
+      "serial_source": "kalshi",
+      "serial_family": "0000",
+      "serial_dataset_n": 52,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_kalshi_dc_construction",
+      "name": "Kalshi: data-center construction above $90B (yes %)",
+      "source": "kalshi",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "vendor_as_of",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_kalshi_dc_construction"
+      ],
+      "serial": "kalshi-0000-0053-0001",
+      "serial_source": "kalshi",
+      "serial_family": "0000",
+      "serial_dataset_n": 53,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_transcript_keywords",
+      "name": "Hyperscaler CapEx / cloud transcript keywords",
+      "source": "fmp_transcript_keywords",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_transcript_keywords"
+      ],
+      "serial": "fmp-transcript-0059-0001",
+      "serial_source": "fmp",
+      "serial_family": "transcript",
+      "serial_dataset_n": 59,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_wiki_aws",
+      "name": "AWS Wikipedia pageviews",
+      "source": "wikipedia_pageviews",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_wiki_aws"
+      ],
+      "serial": "wikipedia_pageviews-0000-0091-0001",
+      "serial_source": "wikipedia_pageviews",
+      "serial_family": "0000",
+      "serial_dataset_n": 91,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_wiki_azure",
+      "name": "Azure Wikipedia pageviews",
+      "source": "wikipedia_pageviews",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_wiki_azure"
+      ],
+      "serial": "wikipedia_pageviews-0000-0092-0001",
+      "serial_source": "wikipedia_pageviews",
+      "serial_family": "0000",
+      "serial_dataset_n": 92,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_wiki_gcp",
+      "name": "Google Cloud Wikipedia pageviews",
+      "source": "wikipedia_pageviews",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_wiki_gcp"
+      ],
+      "serial": "wikipedia_pageviews-0000-0093-0001",
+      "serial_source": "wikipedia_pageviews",
+      "serial_family": "0000",
+      "serial_dataset_n": 93,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_wiki_oci",
+      "name": "Oracle Cloud Wikipedia pageviews",
+      "source": "wikipedia_pageviews",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_wiki_oci"
+      ],
+      "serial": "wikipedia_pageviews-0000-0094-0001",
+      "serial_source": "wikipedia_pageviews",
+      "serial_family": "0000",
+      "serial_dataset_n": 94,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_wiki_cloud_basket",
+      "name": "Hyperscaler cloud Wikipedia pageviews",
+      "source": "derived_sum",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "hyperscalers",
+      "series_keys": [
+        "hs_wiki_cloud_basket"
+      ],
+      "serial": "derived-sum-0135-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 135,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_aws_mentions",
+      "name": "Forum AWS / Amazon cloud mentions (weekly)",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "hyperscalers_forums",
+      "series_keys": [
+        "hs_aws_mentions"
+      ],
+      "serial": "arctic_shift-0000-0882-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 882,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_azure_mentions",
+      "name": "Forum Azure mentions (weekly)",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "hyperscalers_forums",
+      "series_keys": [
+        "hs_azure_mentions"
+      ],
+      "serial": "arctic_shift-0000-0883-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 883,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_gcp_mentions",
+      "name": "Forum GCP / Google Cloud mentions (weekly)",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "hyperscalers_forums",
+      "series_keys": [
+        "hs_gcp_mentions"
+      ],
+      "serial": "arctic_shift-0000-0885-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 885,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_oci_mentions",
+      "name": "Forum OCI / Oracle Cloud mentions (weekly)",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "hyperscalers_forums",
+      "series_keys": [
+        "hs_oci_mentions"
+      ],
+      "serial": "arctic_shift-0000-0886-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 886,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_power_capex_mentions",
+      "name": "Forum Power / CapEx / data-center talk (weekly)",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "hyperscalers_forums",
+      "series_keys": [
+        "hs_power_capex_mentions"
+      ],
+      "serial": "arctic_shift-0000-0887-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 887,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_named_cloud_mentions",
+      "name": "Forum named cloud mentions (weekly)",
+      "source": "derived_sum",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "hyperscalers_forums",
+      "series_keys": [
+        "hs_named_cloud_mentions"
+      ],
+      "serial": "derived-sum-0134-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 134,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_sub_sysadmin_volume",
+      "name": "r/sysadmin posts (weekly)",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "hyperscalers_forums",
+      "series_keys": [
+        "hs_sub_sysadmin_volume"
+      ],
+      "serial": "arctic_shift-0000-0889-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 889,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_sub_cloud_volume",
+      "name": "r/cloudcomputing posts (weekly)",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "hyperscalers_forums",
+      "series_keys": [
+        "hs_sub_cloud_volume"
+      ],
+      "serial": "arctic_shift-0000-0888-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 888,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hs_cloud_sentiment",
+      "name": "Forum hyperscaler cloud sentiment",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "hyperscalers_forums",
+      "series_keys": [
+        "hs_cloud_sentiment"
+      ],
+      "serial": "arctic_shift-0000-0884-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 884,
+      "serial_series_n": 1
+    },
+    {
+      "id": "tost_revenue_cmp",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "quarterly",
+      "description": "Toast revenue",
+      "source": "fmp_revenue_ticker",
+      "pack": "commerce_merchant_platforms",
+      "series_keys": [
+        "tost_revenue_cmp"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "TOST revenue",
+      "serial": "fmp-revenue-0851-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 851,
+      "serial_series_n": 1
+    },
+    {
+      "id": "xyz_revenue_cmp",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "quarterly",
+      "description": "Block (Square) revenue",
+      "source": "fmp_revenue_ticker",
+      "pack": "commerce_merchant_platforms",
+      "series_keys": [
+        "xyz_revenue_cmp"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "XYZ revenue",
+      "serial": "fmp-revenue-0854-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 854,
+      "serial_series_n": 1
+    },
+    {
+      "id": "adbe_revenue_cmp",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "quarterly",
+      "description": "Adobe revenue",
+      "source": "fmp_revenue_ticker",
+      "pack": "commerce_merchant_platforms",
+      "series_keys": [
+        "adbe_revenue_cmp"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "ADBE revenue",
+      "serial": "fmp-revenue-0832-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 832,
+      "serial_series_n": 1
+    },
+    {
+      "id": "cmrc_revenue_cmp",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "quarterly",
+      "description": "Commerce.com revenue",
+      "source": "fmp_revenue_ticker",
+      "pack": "commerce_merchant_platforms",
+      "series_keys": [
+        "cmrc_revenue_cmp"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "CMRC revenue",
+      "serial": "fmp-revenue-0833-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 833,
+      "serial_series_n": 1
+    },
+    {
+      "id": "vtex_revenue_cmp",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "quarterly",
+      "description": "VTEX revenue",
+      "source": "fmp_revenue_ticker",
+      "pack": "commerce_merchant_platforms",
+      "series_keys": [
+        "vtex_revenue_cmp"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "VTEX revenue",
+      "serial": "fmp-revenue-0852-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 852,
+      "serial_series_n": 1
+    },
+    {
+      "id": "gddy_revenue_cmp",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "quarterly",
+      "description": "GoDaddy revenue",
+      "source": "fmp_revenue_ticker",
+      "pack": "commerce_merchant_platforms",
+      "series_keys": [
+        "gddy_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "GDDY revenue",
+      "serial": "fmp-revenue-0848-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 848,
+      "serial_series_n": 1
+    },
+    {
+      "id": "wix_revenue_cmp",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "quarterly",
+      "description": "Wix revenue",
+      "source": "fmp_revenue_ticker",
+      "pack": "commerce_merchant_platforms",
+      "series_keys": [
+        "wix_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "WIX revenue",
+      "serial": "fmp-revenue-0853-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 853,
+      "serial_series_n": 1
+    },
+    {
+      "id": "glbe_revenue_cmp",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "quarterly",
+      "description": "Global-e revenue",
+      "source": "fmp_revenue_ticker",
+      "pack": "commerce_merchant_platforms",
+      "series_keys": [
+        "glbe_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "GLBE revenue",
+      "serial": "fmp-revenue-0849-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 849,
+      "serial_series_n": 1
+    },
+    {
+      "id": "lspd_revenue_cmp",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "quarterly",
+      "description": "Lightspeed revenue",
+      "source": "fmp_revenue_ticker",
+      "pack": "commerce_merchant_platforms",
+      "series_keys": [
+        "lspd_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "LSPD revenue",
+      "serial": "fmp-revenue-0850-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 850,
+      "serial_series_n": 1
+    },
+    {
+      "id": "devops_frog_revenue",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "weekly",
+      "description": "JFrog revenue",
+      "source": "fmp_revenue_ticker",
+      "pack": "devops_observability",
+      "series_keys": [
+        "frog_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "FROG revenue",
+      "serial": "fmp-revenue-0834-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 834,
+      "serial_series_n": 1
+    },
+    {
+      "id": "frog_selfmanaged_revenue",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "weekly",
+      "description": "JFrog self-managed subscription revenue",
+      "source": "fmp_revenue_segment",
+      "pack": "devops_observability",
+      "series_keys": [
+        "frog_selfmanaged_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "FROG self-managed",
+      "serial": "fmp-revenue-0847-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 847,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_wmg_recorded_music",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "Warner Music Recorded Music segment revenue ($B)",
+      "source": "fmp_revenue_segment",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "wmg_recorded_music"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "WMG Recorded",
+      "serial": "fmp-revenue-0845-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 845,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_wmg_music_publishing",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "Warner Music Publishing segment revenue ($B)",
+      "source": "fmp_revenue_segment",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "wmg_music_publishing"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "WMG Publishing",
+      "serial": "fmp-revenue-0844-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 844,
+      "serial_series_n": 1
+    },
+    {
+      "id": "derived_wmg_rights_stack",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "WMG Recorded Music + Publishing stack ($B)",
+      "source": "derived_sum",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "wmg_rights_stack"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "WMG Rights Stack",
+      "serial": "derived-sum-0138-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 138,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_umg_revenue",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "Universal Music Group total revenue ($B USD) [no FMP segments]",
+      "source": "fmp_revenue_ticker",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "umg_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "UMG Revenue",
+      "serial": "fmp-revenue-0843-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 843,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_rsvr_revenue",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "Reservoir Media total revenue ($B) [segment labels sparse in FMP]",
+      "source": "fmp_revenue_ticker",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "rsvr_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "RSVR Revenue",
+      "serial": "fmp-revenue-0838-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 838,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_hybe_revenue_music",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "HYBE total revenue ($B USD) [no FMP segments]",
+      "source": "fmp_revenue_ticker",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "hybe_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "HYBE Revenue",
+      "serial": "fmp-revenue-0836-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 836,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_jyp_revenue",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "JYP Entertainment total revenue ($B USD) [no FMP segments]",
+      "source": "fmp_revenue_ticker",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "jyp_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "JYP Revenue",
+      "serial": "fmp-revenue-0837-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 837,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_sm_revenue",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "SM Entertainment total revenue ($B USD) [no FMP segments]",
+      "source": "fmp_revenue_ticker",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "sm_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "SM Revenue",
+      "serial": "fmp-revenue-0840-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 840,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_yg_revenue",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "YG Entertainment total revenue ($B USD) [no FMP segments]",
+      "source": "fmp_revenue_ticker",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "yg_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "YG Revenue",
+      "serial": "fmp-revenue-0846-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 846,
+      "serial_series_n": 1
+    },
+    {
+      "id": "derived_kpop_label_stack",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "K-pop majors stack: HYBE + JYP + SM + YG ($B USD)",
+      "source": "derived_sum",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "kpop_label_stack"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "K-pop Label Stack",
+      "serial": "derived-sum-0137-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 137,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_saregama_revenue",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "Saregama India total revenue ($B USD) [no FMP segments]",
+      "source": "fmp_revenue_ticker",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "saregama_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "Saregama Revenue",
+      "serial": "fmp-revenue-0839-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 839,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_tips_revenue",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "Tips Music total revenue ($B USD) [no FMP segments]",
+      "source": "fmp_revenue_ticker",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "tips_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "Tips Revenue",
+      "serial": "fmp-revenue-0842-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 842,
+      "serial_series_n": 1
+    },
+    {
+      "id": "derived_india_catalog_stack",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "India catalog stack: Saregama + Tips ($B USD)",
+      "source": "derived_sum",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "india_catalog_stack"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "India Catalog Stack",
+      "serial": "derived-sum-0136-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 136,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_avex_revenue",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "Avex total revenue ($B USD) [no FMP segments]",
+      "source": "fmp_revenue_ticker",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "avex_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "Avex Revenue",
+      "serial": "fmp-revenue-0835-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 835,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_spot_revenue",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "Spotify total revenue ($B USD) [DSP royalty-pool proxy; not a theme constituent]",
+      "source": "fmp_revenue_ticker",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "spot_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "Spotify Revenue",
+      "serial": "fmp-revenue-0841-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 841,
+      "serial_series_n": 1
+    },
+    {
+      "id": "wiki_music_rights_basket",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "Wikipedia pageviews: UMG + WMG + Sony Music + Spotify + Suno + Weverse",
+      "source": "wikipedia_pageviews",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "wiki_music_rights_basket"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "Music Rights Wiki Basket",
+      "serial": "wikipedia_pageviews-0000-0095-0001",
+      "serial_source": "wikipedia_pageviews",
+      "serial_family": "0000",
+      "serial_dataset_n": 95,
+      "serial_series_n": 1
+    },
+    {
+      "id": "kalshi_spotify_mau_820m",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "weekly",
+      "description": "Kalshi: Spotify MAU above 820M (probability %)",
+      "source": "kalshi",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "kalshi_spotify_mau"
+      ],
+      "as_of_semantics": "vendor_as_of",
+      "name": "Kalshi Spotify MAU >820M",
+      "serial": "kalshi-0000-0054-0001",
+      "serial_source": "kalshi",
+      "serial_family": "0000",
+      "serial_dataset_n": 54,
+      "serial_series_n": 1
+    },
+    {
+      "id": "kalshi_spotify_price_increase_2026",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "weekly",
+      "description": "Kalshi: Spotify Premium Individual price increase this year (probability %)",
+      "source": "kalshi",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "kalshi_spotify_price_increase"
+      ],
+      "as_of_semantics": "vendor_as_of",
+      "name": "Kalshi Spotify Price Hike",
+      "serial": "kalshi-0000-0055-0001",
+      "serial_source": "kalshi",
+      "serial_family": "0000",
+      "serial_dataset_n": 55,
+      "serial_series_n": 1
+    },
+    {
+      "id": "fmp_music_rights_transcript_keywords",
+      "license": "free",
+      "status": "pull",
+      "access": "api",
+      "cadence": "monthly",
+      "description": "Earnings-call keyword hits: streaming, catalog, PSM, AI licensing, sync",
+      "source": "fmp_transcript_keywords",
+      "pack": "music_labels_rights",
+      "series_keys": [
+        "music_rights_transcript_keywords"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "Music Rights Transcript Keywords",
+      "serial": "fmp-transcript-0060-0001",
+      "serial_source": "fmp",
+      "serial_family": "transcript",
+      "serial_dataset_n": 60,
+      "serial_series_n": 1
+    },
+    {
+      "id": "arctic_shift_mlr_named_brands",
+      "license": "free",
+      "status": "pull",
+      "access": "scrape",
+      "cadence": "weekly",
+      "description": "Weekly Reddit posts naming labels / DSPs / AI / fan platforms",
+      "source": "arctic_shift",
+      "pack": "music_labels_rights_forums",
+      "series_keys": [
+        "mlr_named_brand_mentions"
+      ],
+      "as_of_semantics": "scrape_as_of",
+      "name": "Named Music-Rights Brands",
+      "serial": "arctic_shift-0000-0890-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 890,
+      "serial_series_n": 1
+    },
+    {
+      "id": "arctic_shift_mlr_royalty_ai",
+      "license": "free",
+      "status": "pull",
+      "access": "scrape",
+      "cadence": "weekly",
+      "description": "Weekly Reddit posts on streaming royalties, PSM, AI music copyright",
+      "source": "arctic_shift",
+      "pack": "music_labels_rights_forums",
+      "series_keys": [
+        "mlr_royalty_ai_mentions"
+      ],
+      "as_of_semantics": "scrape_as_of",
+      "name": "Royalty / AI Talk",
+      "serial": "arctic_shift-0000-0891-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 891,
+      "serial_series_n": 1
+    },
+    {
+      "id": "arctic_shift_mlr_sub_musicindustry_vol",
+      "license": "free",
+      "status": "pull",
+      "access": "scrape",
+      "cadence": "weekly",
+      "description": "Weekly post volume: r/musicindustry",
+      "source": "arctic_shift",
+      "pack": "music_labels_rights_forums",
+      "series_keys": [
+        "mlr_sub_musicindustry_volume"
+      ],
+      "as_of_semantics": "scrape_as_of",
+      "name": "r/musicindustry",
+      "serial": "arctic_shift-0000-0894-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 894,
+      "serial_series_n": 1
+    },
+    {
+      "id": "arctic_shift_mlr_sub_kpop_vol",
+      "license": "free",
+      "status": "pull",
+      "access": "scrape",
+      "cadence": "weekly",
+      "description": "Weekly post volume: r/kpop",
+      "source": "arctic_shift",
+      "pack": "music_labels_rights_forums",
+      "series_keys": [
+        "mlr_sub_kpop_volume"
+      ],
+      "as_of_semantics": "scrape_as_of",
+      "name": "r/kpop",
+      "serial": "arctic_shift-0000-0893-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 893,
+      "serial_series_n": 1
+    },
+    {
+      "id": "arctic_shift_mlr_sentiment",
+      "license": "free",
+      "status": "pull",
+      "access": "scrape",
+      "cadence": "weekly",
+      "description": "Mean weekly sentiment over named music-rights posts (-1 to +1)",
+      "source": "arctic_shift",
+      "pack": "music_labels_rights_forums",
+      "series_keys": [
+        "mlr_sentiment"
+      ],
+      "as_of_semantics": "scrape_as_of",
+      "name": "Music-Rights Sentiment",
+      "serial": "arctic_shift-0000-0892-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 892,
+      "serial_series_n": 1
     }
   ]
 }

@@ -112,7 +112,12 @@
       "dataset_id": "tost_revenue_cmp",
       "access": "api",
       "cadence": "quarterly",
-      "as_of_semantics": "period_end"
+      "as_of_semantics": "period_end",
+      "serial": "fmp-revenue-0851-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 851,
+      "serial_series_n": 1
     },
     {
       "key": "xyz_revenue_cmp",
@@ -133,7 +138,12 @@
       "dataset_id": "xyz_revenue_cmp",
       "access": "api",
       "cadence": "quarterly",
-      "as_of_semantics": "period_end"
+      "as_of_semantics": "period_end",
+      "serial": "fmp-revenue-0854-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 854,
+      "serial_series_n": 1
     },
     {
       "key": "adbe_revenue_cmp",
@@ -154,7 +164,12 @@
       "dataset_id": "adbe_revenue_cmp",
       "access": "api",
       "cadence": "quarterly",
-      "as_of_semantics": "period_end"
+      "as_of_semantics": "period_end",
+      "serial": "fmp-revenue-0832-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 832,
+      "serial_series_n": 1
     },
     {
       "key": "cmrc_revenue_cmp",
@@ -175,7 +190,12 @@
       "dataset_id": "cmrc_revenue_cmp",
       "access": "api",
       "cadence": "quarterly",
-      "as_of_semantics": "period_end"
+      "as_of_semantics": "period_end",
+      "serial": "fmp-revenue-0833-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 833,
+      "serial_series_n": 1
     },
     {
       "key": "vtex_revenue_cmp",
@@ -196,7 +216,12 @@
       "dataset_id": "vtex_revenue_cmp",
       "access": "api",
       "cadence": "quarterly",
-      "as_of_semantics": "period_end"
+      "as_of_semantics": "period_end",
+      "serial": "fmp-revenue-0852-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 852,
+      "serial_series_n": 1
     },
     {
       "key": "shop_service_revenue",
@@ -455,7 +480,12 @@
       "access": "api",
       "cadence": "quarterly",
       "as_of_semantics": "period_end",
-      "notes": "Apps & Commerce quarterly segment dropped \u2014 FMP post-2025-Q1 prints are YTD/zero artifacts; company still reports the segment in filings/annual."
+      "notes": "Apps & Commerce quarterly segment dropped \u2014 FMP post-2025-Q1 prints are YTD/zero artifacts; company still reports the segment in filings/annual.",
+      "serial": "fmp-revenue-0848-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 848,
+      "serial_series_n": 1
     },
     {
       "key": "software_like_revenue",
@@ -764,7 +794,12 @@
       "dataset_id": "wix_revenue_cmp",
       "access": "api",
       "cadence": "quarterly",
-      "as_of_semantics": "period_end"
+      "as_of_semantics": "period_end",
+      "serial": "fmp-revenue-0853-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 853,
+      "serial_series_n": 1
     },
     {
       "key": "glbe_revenue",
@@ -785,7 +820,12 @@
       "dataset_id": "glbe_revenue_cmp",
       "access": "api",
       "cadence": "quarterly",
-      "as_of_semantics": "period_end"
+      "as_of_semantics": "period_end",
+      "serial": "fmp-revenue-0849-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 849,
+      "serial_series_n": 1
     },
     {
       "key": "lspd_revenue",
@@ -806,7 +846,12 @@
       "dataset_id": "lspd_revenue_cmp",
       "access": "api",
       "cadence": "quarterly",
-      "as_of_semantics": "period_end"
+      "as_of_semantics": "period_end",
+      "serial": "fmp-revenue-0850-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 850,
+      "serial_series_n": 1
     }
   ]
 }

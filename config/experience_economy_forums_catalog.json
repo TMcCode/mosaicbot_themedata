@@ -22,7 +22,12 @@
       "label": "Weekly Reddit posts naming live-event brands (Ticketmaster, Sphere, IMAX, F1, UFC, WWE, Derby, Opry)",
       "official_name": "Arctic Shift Reddit Mentions: Live-Event Brands",
       "short_name": "Named Live-Event Brands",
-      "display_name": "Reddit Mentions: Live-Event Brands"
+      "display_name": "Reddit Mentions: Live-Event Brands",
+      "serial": "arctic_shift-0000-0872-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 872,
+      "serial_series_n": 1
     },
     {
       "key": "xp_pricing_backlash_mentions",
@@ -42,7 +47,12 @@
       "label": "Weekly Reddit posts on ticket pricing backlash (dynamic pricing, surge, junk fees, resale, presale)",
       "official_name": "Arctic Shift Reddit Category: Ticket Pricing Backlash",
       "short_name": "Pricing Backlash Talk",
-      "display_name": "Reddit Category: Dynamic Pricing & Fee Backlash"
+      "display_name": "Reddit Category: Dynamic Pricing & Fee Backlash",
+      "serial": "arctic_shift-0000-0873-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 873,
+      "serial_series_n": 1
     },
     {
       "key": "xp_sub_liveevents_volume",
@@ -62,7 +72,12 @@
       "label": "Weekly post volume: r/LiveEvents",
       "official_name": "r/LiveEvents Weekly Post Volume",
       "short_name": "r/LiveEvents",
-      "display_name": "r/LiveEvents Weekly Volume"
+      "display_name": "r/LiveEvents Weekly Volume",
+      "serial": "arctic_shift-0000-0876-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 876,
+      "serial_series_n": 1
     },
     {
       "key": "xp_sub_concerts_volume",
@@ -82,7 +97,12 @@
       "label": "Weekly post volume: r/Concerts",
       "official_name": "r/Concerts Weekly Post Volume",
       "short_name": "r/Concerts",
-      "display_name": "r/Concerts Weekly Volume"
+      "display_name": "r/Concerts Weekly Volume",
+      "serial": "arctic_shift-0000-0875-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 875,
+      "serial_series_n": 1
     },
     {
       "key": "xp_sentiment",
@@ -100,7 +120,12 @@
       "label": "Mean weekly sentiment over named live-event posts (-1 to +1)",
       "official_name": "Live-Event Named-Post Sentiment (-1 to +1)",
       "short_name": "Live-Event Sentiment",
-      "display_name": "Live-Event Community Sentiment"
+      "display_name": "Live-Event Community Sentiment",
+      "serial": "arctic_shift-0000-0874-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 874,
+      "serial_series_n": 1
     }
   ]
 }

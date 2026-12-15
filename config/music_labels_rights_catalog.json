@@ -29,7 +29,12 @@
       "label": "Warner Music Recorded Music segment revenue ($B)",
       "official_name": "Warner Music Group Recorded Music Segment Revenue",
       "short_name": "WMG Recorded",
-      "display_name": "Warner Music Recorded Music Revenue"
+      "display_name": "Warner Music Recorded Music Revenue",
+      "serial": "fmp-revenue-0845-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 845,
+      "serial_series_n": 1
     },
     {
       "key": "wmg_music_publishing",
@@ -56,7 +61,12 @@
       "label": "Warner Music Publishing segment revenue ($B)",
       "official_name": "Warner Music Group Music Publishing Segment Revenue",
       "short_name": "WMG Publishing",
-      "display_name": "Warner Music Publishing Revenue"
+      "display_name": "Warner Music Publishing Revenue",
+      "serial": "fmp-revenue-0844-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 844,
+      "serial_series_n": 1
     },
     {
       "key": "wmg_rights_stack",
@@ -83,7 +93,12 @@
       "label": "WMG Recorded Music + Publishing stack ($B)",
       "official_name": "Sum of Warner Music Recorded Music and Music Publishing",
       "short_name": "WMG Rights Stack",
-      "display_name": "Warner Music Recorded + Publishing Revenue"
+      "display_name": "Warner Music Recorded + Publishing Revenue",
+      "serial": "derived-sum-0138-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 138,
+      "serial_series_n": 1
     },
     {
       "key": "umg_revenue",
@@ -107,7 +122,12 @@
       "label": "Universal Music Group total revenue ($B USD) [no FMP segments]",
       "official_name": "Universal Music Group N.V. Total Revenue (USD)",
       "short_name": "UMG Revenue",
-      "display_name": "Universal Music Group Revenue"
+      "display_name": "Universal Music Group Revenue",
+      "serial": "fmp-revenue-0843-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 843,
+      "serial_series_n": 1
     },
     {
       "key": "rsvr_revenue",
@@ -130,7 +150,12 @@
       "label": "Reservoir Media total revenue ($B) [segment labels sparse in FMP]",
       "official_name": "Reservoir Media, Inc. Total Revenue",
       "short_name": "RSVR Revenue",
-      "display_name": "Reservoir Media Revenue (Independent Rights)"
+      "display_name": "Reservoir Media Revenue (Independent Rights)",
+      "serial": "fmp-revenue-0838-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 838,
+      "serial_series_n": 1
     },
     {
       "key": "hybe_revenue",
@@ -155,10 +180,10 @@
       "official_name": "HYBE Co., Ltd. Total Revenue (USD)",
       "short_name": "HYBE Revenue",
       "display_name": "HYBE Revenue (Label + Weverse)",
-      "serial": "fmp-revenue-0794-0001",
+      "serial": "fmp-revenue-0836-0001",
       "serial_source": "fmp",
       "serial_family": "revenue",
-      "serial_dataset_n": 794,
+      "serial_dataset_n": 836,
       "serial_series_n": 1
     },
     {
@@ -182,7 +207,12 @@
       "label": "JYP Entertainment total revenue ($B USD) [no FMP segments]",
       "official_name": "JYP Entertainment Corporation Total Revenue (USD)",
       "short_name": "JYP Revenue",
-      "display_name": "JYP Entertainment Revenue"
+      "display_name": "JYP Entertainment Revenue",
+      "serial": "fmp-revenue-0837-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 837,
+      "serial_series_n": 1
     },
     {
       "key": "sm_revenue",
@@ -205,7 +235,12 @@
       "label": "SM Entertainment total revenue ($B USD) [no FMP segments]",
       "official_name": "SM Entertainment Co., Ltd. Total Revenue (USD)",
       "short_name": "SM Revenue",
-      "display_name": "SM Entertainment Revenue"
+      "display_name": "SM Entertainment Revenue",
+      "serial": "fmp-revenue-0840-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 840,
+      "serial_series_n": 1
     },
     {
       "key": "yg_revenue",
@@ -228,7 +263,12 @@
       "label": "YG Entertainment total revenue ($B USD) [no FMP segments]",
       "official_name": "YG Entertainment, Inc. Total Revenue (USD)",
       "short_name": "YG Revenue",
-      "display_name": "YG Entertainment Revenue"
+      "display_name": "YG Entertainment Revenue",
+      "serial": "fmp-revenue-0846-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 846,
+      "serial_series_n": 1
     },
     {
       "key": "kpop_label_stack",
@@ -257,7 +297,12 @@
       "label": "K-pop majors stack: HYBE + JYP + SM + YG ($B USD)",
       "official_name": "Sum of HYBE, JYP, SM, YG Total Revenue (USD)",
       "short_name": "K-pop Label Stack",
-      "display_name": "K-pop Label Revenue (HYBE + JYP + SM + YG)"
+      "display_name": "K-pop Label Revenue (HYBE + JYP + SM + YG)",
+      "serial": "derived-sum-0137-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 137,
+      "serial_series_n": 1
     },
     {
       "key": "saregama_revenue",
@@ -280,7 +325,12 @@
       "label": "Saregama India total revenue ($B USD) [no FMP segments]",
       "official_name": "Saregama India Limited Total Revenue (USD)",
       "short_name": "Saregama Revenue",
-      "display_name": "Saregama India Revenue (Catalog)"
+      "display_name": "Saregama India Revenue (Catalog)",
+      "serial": "fmp-revenue-0839-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 839,
+      "serial_series_n": 1
     },
     {
       "key": "tips_revenue",
@@ -303,7 +353,12 @@
       "label": "Tips Music total revenue ($B USD) [no FMP segments]",
       "official_name": "Tips Music Ltd. Total Revenue (USD)",
       "short_name": "Tips Revenue",
-      "display_name": "Tips Music Revenue (India Catalog)"
+      "display_name": "Tips Music Revenue (India Catalog)",
+      "serial": "fmp-revenue-0842-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 842,
+      "serial_series_n": 1
     },
     {
       "key": "india_catalog_stack",
@@ -329,7 +384,12 @@
       "label": "India catalog stack: Saregama + Tips ($B USD)",
       "official_name": "Sum of Saregama and Tips Music Total Revenue (USD)",
       "short_name": "India Catalog Stack",
-      "display_name": "India Music Catalog Revenue (Saregama + Tips)"
+      "display_name": "India Music Catalog Revenue (Saregama + Tips)",
+      "serial": "derived-sum-0136-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 136,
+      "serial_series_n": 1
     },
     {
       "key": "avex_revenue",
@@ -352,7 +412,12 @@
       "label": "Avex total revenue ($B USD) [no FMP segments]",
       "official_name": "Avex Inc. Total Revenue (USD)",
       "short_name": "Avex Revenue",
-      "display_name": "Avex Revenue (Japan Entertainment)"
+      "display_name": "Avex Revenue (Japan Entertainment)",
+      "serial": "fmp-revenue-0835-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 835,
+      "serial_series_n": 1
     },
     {
       "key": "spot_revenue",
@@ -376,7 +441,12 @@
       "label": "Spotify total revenue ($B USD) [DSP royalty-pool proxy; not a theme constituent]",
       "official_name": "Spotify Technology S.A. Total Revenue (USD)",
       "short_name": "Spotify Revenue",
-      "display_name": "Spotify Revenue (DSP Royalty Pool Proxy)"
+      "display_name": "Spotify Revenue (DSP Royalty Pool Proxy)",
+      "serial": "fmp-revenue-0841-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 841,
+      "serial_series_n": 1
     },
     {
       "key": "real_dpi",
@@ -424,7 +494,12 @@
       "label": "Wikipedia pageviews: UMG + WMG + Sony Music + Spotify + Suno + Weverse",
       "official_name": "Wikimedia Pageviews Basket \u2014 Music Rights / DSP / AI / Fan Platforms",
       "short_name": "Music Rights Wiki Basket",
-      "display_name": "Wikipedia Attention: Labels, Spotify, Suno, Weverse"
+      "display_name": "Wikipedia Attention: Labels, Spotify, Suno, Weverse",
+      "serial": "wikipedia_pageviews-0000-0095-0001",
+      "serial_source": "wikipedia_pageviews",
+      "serial_family": "0000",
+      "serial_dataset_n": 95,
+      "serial_series_n": 1
     },
     {
       "key": "kalshi_spotify_mau",
@@ -437,7 +512,10 @@
       "kalshi_match": "MAU-820000000",
       "kalshi_ladder": true,
       "kalshi_ladder_family": "MAU",
-      "kalshi_atm_band": [0.15, 0.85],
+      "kalshi_atm_band": [
+        0.15,
+        0.85
+      ],
       "kalshi_atm_patience": 2,
       "unit": "probability_pct",
       "frequency": "daily",
@@ -451,7 +529,12 @@
       "official_name": "Kalshi KXSPOTA \u2014 Spotify Annual MAU Above 820 Million",
       "short_name": "Kalshi Spotify MAU >820M",
       "display_name": "Kalshi: Spotify MAU Above 820M",
-      "notes": "Ladder ATM retarget on MAU-* (band 15\u201385%, patience 2 weekly runs). Same-strike year roll still works; strike jumps archive+reset (no stitch). Labels refresh when match moves."
+      "notes": "Ladder ATM retarget on MAU-* (band 15\u201385%, patience 2 weekly runs). Same-strike year roll still works; strike jumps archive+reset (no stitch). Labels refresh when match moves.",
+      "serial": "kalshi-0000-0054-0001",
+      "serial_source": "kalshi",
+      "serial_family": "0000",
+      "serial_dataset_n": 54,
+      "serial_series_n": 1
     },
     {
       "key": "kalshi_spotify_price_increase",
@@ -474,7 +557,12 @@
       "official_name": "Kalshi KXPRICEINCREASESPOTIFY \u2014 Spotify Premium Individual Price Increase",
       "short_name": "Kalshi Spotify Price Hike",
       "display_name": "Kalshi: Spotify Premium Price Increase",
-      "notes": "Annual series-level roll (kalshi_match=*). Stays on preferred while live; after close/settlement picks farthest-close open successor (26B\u219227B). Chart resets on roll; contract_close caption carries the year. Omits if no open market."
+      "notes": "Annual series-level roll (kalshi_match=*). Stays on preferred while live; after close/settlement picks farthest-close open successor (26B\u219227B). Chart resets on roll; contract_close caption carries the year. Omits if no open market.",
+      "serial": "kalshi-0000-0055-0001",
+      "serial_source": "kalshi",
+      "serial_family": "0000",
+      "serial_dataset_n": 55,
+      "serial_series_n": 1
     },
     {
       "key": "music_rights_transcript_keywords",
@@ -516,7 +604,12 @@
       "label": "Earnings-call keyword hits: streaming, catalog, PSM, AI licensing, sync",
       "official_name": "FMP Transcript Keyword Hits \u2014 Music Rights Thesis Terms",
       "short_name": "Music Rights Transcript Keywords",
-      "display_name": "Management Talk: Streaming, Catalog, PSM, AI Licensing"
+      "display_name": "Management Talk: Streaming, Catalog, PSM, AI Licensing",
+      "serial": "fmp-transcript-0060-0001",
+      "serial_source": "fmp",
+      "serial_family": "transcript",
+      "serial_dataset_n": 60,
+      "serial_series_n": 1
     }
   ]
 }

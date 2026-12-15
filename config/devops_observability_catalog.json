@@ -345,10 +345,10 @@
       "access": "api",
       "cadence": "weekly",
       "as_of_semantics": "period_end",
-      "serial": "fmp-revenue-0208-0001",
+      "serial": "fmp-revenue-0834-0001",
       "serial_source": "fmp",
       "serial_family": "revenue",
-      "serial_dataset_n": 208,
+      "serial_dataset_n": 834,
       "serial_series_n": 1
     },
     {
@@ -377,7 +377,12 @@
       "access": "api",
       "cadence": "weekly",
       "as_of_semantics": "period_end",
-      "notes": "Pair with frog_saas_revenue for SaaS vs self-managed mix stack."
+      "notes": "Pair with frog_saas_revenue for SaaS vs self-managed mix stack.",
+      "serial": "fmp-revenue-0847-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 847,
+      "serial_series_n": 1
     },
     {
       "key": "devops_transcript_keywords",

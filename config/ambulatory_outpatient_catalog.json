@@ -647,10 +647,10 @@
       "cadence": "monthly",
       "as_of_semantics": "period_end",
       "notes": "BLS CES all-employee average hourly earnings. FRED does not publish this series.",
-      "serial": "fred-0000-0125-0001",
-      "serial_source": "fred",
+      "serial": "bls-0000-0016-0001",
+      "serial_source": "bls",
       "serial_family": "0000",
-      "serial_dataset_n": 125,
+      "serial_dataset_n": 16,
       "serial_series_n": 1
     },
     {
@@ -674,10 +674,10 @@
       "cadence": "monthly",
       "as_of_semantics": "period_end",
       "notes": "BLS CES all-employee average hourly earnings. FRED does not publish this series.",
-      "serial": "fred-0000-0122-0001",
-      "serial_source": "fred",
+      "serial": "bls-0000-0015-0001",
+      "serial_source": "bls",
       "serial_family": "0000",
-      "serial_dataset_n": 122,
+      "serial_dataset_n": 15,
       "serial_series_n": 1
     },
     {
