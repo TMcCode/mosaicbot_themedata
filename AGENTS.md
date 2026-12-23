@@ -225,6 +225,7 @@ Building blocks:
 Layers:
 
 - **Default board** — editorial (admin / config): what MedTech or CSTL shows by default
+  - **`why_it_matters` copy rule (client-facing):** keep every recipe's `why_it_matters` concise, buttoned-up, and client-ready — one brief sentence explaining what the metric measures and what it signals for the theme. Never mention internal tooling, Stockcontext, "reused"/"soft-attach", pack IDs, or hardcoded latest numbers that will go stale.
 - **User board** — fork of default; add/hide/reorder from the **same catalog** only
 
 Allow: metric toggle, reorder, hide, light 2-series compare when units match, stacked bars when units match (e.g. theme-member award totals).  

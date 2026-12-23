@@ -16,8 +16,9 @@ BASE_EXPORTS = "https://api.census.gov/data/timeseries/intltrade/exports/hs"
 # Legacy alias
 BASE = BASE_IMPORTS
 
-# China (mainland) country code for intltrade partner filters
+# Partner country codes for intltrade filters
 CTY_CHINA = "5700"
+CTY_VIETNAM = "5520"
 
 
 class CensusApiError(RuntimeError):
@@ -70,8 +71,9 @@ def fetch_hs6_world_monthly(
     end_year: int,
     api_key: str,
     comm_lvl: str | None = None,
+    cty_code: str = "-",
 ) -> tuple[list[dict[str, float]], list[dict[str, float]], str | None]:
-    """World-total (CTY_CODE=-) monthly general import value + qty1.
+    """Monthly general import value + qty1 (default world-total CTY_CODE=-).
 
     ``comm_lvl`` defaults to HS4 for a 4-digit heading (e.g. 3301) and HS6
     otherwise. Quantity units are often only reliable at HS10 — callers may
@@ -84,7 +86,7 @@ def fetch_hs6_world_monthly(
         "time": f"from {start_year:04d}-01 to {end_year:04d}-12",
         "I_COMMODITY": code,
         "COMM_LVL": level,
-        "CTY_CODE": "-",
+        "CTY_CODE": cty_code,
         "key": api_key,
     }
     rows = _get_json(params)

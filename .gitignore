@@ -29,6 +29,8 @@ exports/
 
 # Browser session/profile data (cookies, tokens) — never commit
 data/streetwear_sneakers/.stockx_chrome_profile/
+data/**/.stockx_chrome_profile/
+data/**/.*chrome_profile/
 
 # Binary source caches
 data/**/*.xlsm

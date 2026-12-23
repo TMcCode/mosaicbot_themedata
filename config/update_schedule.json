@@ -3728,7 +3728,10 @@
       "id": "elder_care",
       "job": "jobs/elder_care.py",
       "enabled": true,
-      "hosts": ["vps", "any"],
+      "hosts": [
+        "vps",
+        "any"
+      ],
       "cadence": "monthly",
       "due": {
         "day_of_month_from": 14,
@@ -3746,10 +3749,15 @@
       "id": "elder_care_forums",
       "job": "jobs/elder_care_forums.py",
       "enabled": true,
-      "hosts": ["vps", "any"],
+      "hosts": [
+        "vps",
+        "any"
+      ],
       "cadence": "weekly",
       "due": {
-        "weekdays": ["Sun"],
+        "weekdays": [
+          "Sun"
+        ],
         "max_age_days": 8
       },
       "freshness": {
@@ -3763,10 +3771,15 @@
       "id": "trump_ecosystem",
       "job": "jobs/trump_ecosystem.py",
       "enabled": true,
-      "hosts": ["vps", "any"],
+      "hosts": [
+        "vps",
+        "any"
+      ],
       "cadence": "weekly",
       "due": {
-        "weekdays": ["Wed"],
+        "weekdays": [
+          "Wed"
+        ],
         "max_age_days": 8
       },
       "freshness": {
@@ -3780,10 +3793,15 @@
       "id": "trump_ecosystem_forums",
       "job": "jobs/trump_ecosystem_forums.py",
       "enabled": true,
-      "hosts": ["vps", "any"],
+      "hosts": [
+        "vps",
+        "any"
+      ],
       "cadence": "weekly",
       "due": {
-        "weekdays": ["Wed"],
+        "weekdays": [
+          "Wed"
+        ],
         "max_age_days": 8
       },
       "freshness": {
@@ -3797,7 +3815,10 @@
       "id": "nvidia_gpu_complex",
       "job": "jobs/nvidia_gpu_complex.py",
       "enabled": true,
-      "hosts": ["vps", "any"],
+      "hosts": [
+        "vps",
+        "any"
+      ],
       "cadence": "monthly",
       "due": {
         "day_of_month_from": 9,
@@ -3815,10 +3836,15 @@
       "id": "nvidia_gpu_complex_forums",
       "job": "jobs/nvidia_gpu_complex_forums.py",
       "enabled": true,
-      "hosts": ["vps", "any"],
+      "hosts": [
+        "vps",
+        "any"
+      ],
       "cadence": "weekly",
       "due": {
-        "weekdays": ["Sun"],
+        "weekdays": [
+          "Sun"
+        ],
         "max_age_days": 8
       },
       "freshness": {
@@ -3832,7 +3858,10 @@
       "id": "experience_economy",
       "job": "jobs/experience_economy.py",
       "enabled": true,
-      "hosts": ["vps", "any"],
+      "hosts": [
+        "vps",
+        "any"
+      ],
       "cadence": "monthly",
       "due": {
         "day_of_month_from": 10,
@@ -3850,10 +3879,15 @@
       "id": "experience_economy_forums",
       "job": "jobs/experience_economy_forums.py",
       "enabled": true,
-      "hosts": ["vps", "any"],
+      "hosts": [
+        "vps",
+        "any"
+      ],
       "cadence": "weekly",
       "due": {
-        "weekdays": ["Sun"],
+        "weekdays": [
+          "Sun"
+        ],
         "max_age_days": 8
       },
       "freshness": {
@@ -3867,7 +3901,10 @@
       "id": "music_labels_rights",
       "job": "jobs/music_labels_rights.py",
       "enabled": true,
-      "hosts": ["vps", "any"],
+      "hosts": [
+        "vps",
+        "any"
+      ],
       "cadence": "monthly",
       "due": {
         "day_of_month_from": 12,
@@ -3885,10 +3922,15 @@
       "id": "music_labels_rights_forums",
       "job": "jobs/music_labels_rights_forums.py",
       "enabled": true,
-      "hosts": ["vps", "any"],
+      "hosts": [
+        "vps",
+        "any"
+      ],
       "cadence": "weekly",
       "due": {
-        "weekdays": ["Sun"],
+        "weekdays": [
+          "Sun"
+        ],
         "max_age_days": 8
       },
       "freshness": {
@@ -3902,7 +3944,10 @@
       "id": "home_mortgages",
       "job": "jobs/home_mortgages.py",
       "enabled": true,
-      "hosts": ["vps", "any"],
+      "hosts": [
+        "vps",
+        "any"
+      ],
       "cadence": "monthly",
       "due": {
         "day_of_month_from": 12,
@@ -3920,10 +3965,15 @@
       "id": "home_mortgages_forums",
       "job": "jobs/home_mortgages_forums.py",
       "enabled": true,
-      "hosts": ["vps", "any"],
+      "hosts": [
+        "vps",
+        "any"
+      ],
       "cadence": "weekly",
       "due": {
-        "weekdays": ["Sun"],
+        "weekdays": [
+          "Sun"
+        ],
         "max_age_days": 10
       },
       "freshness": {
@@ -3932,6 +3982,402 @@
         "local_relative": "data/home_mortgages_forums/latest.json"
       },
       "description": "Home mortgages forums: r/Mortgages + r/FirstTimeHomeBuyer."
+    },
+    {
+      "id": "hyperscalers",
+      "job": "jobs/hyperscalers.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Wed"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/hyperscalers/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/hyperscalers/latest.json"
+      },
+      "description": "Hyperscalers \u2014 cloud/CapEx/FCF + intensity + power PPI + USASpending + Kalshi DC."
+    },
+    {
+      "id": "hyperscalers_forums",
+      "job": "jobs/hyperscalers_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sun"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/hyperscalers_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/hyperscalers_forums/latest.json"
+      },
+      "description": "Weekly hyperscalers forums (r/sysadmin + r/cloudcomputing)."
+    },
+    {
+      "id": "memory_storage",
+      "job": "jobs/memory_storage.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Thu"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/memory_storage/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/memory_storage/latest.json"
+      },
+      "description": "Memory & Storage \u2014 MU segments + storage spine + CapEx + wiki."
+    },
+    {
+      "id": "memory_storage_forums",
+      "job": "jobs/memory_storage_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sun"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/memory_storage_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/memory_storage_forums/latest.json"
+      },
+      "description": "Weekly Memory & Storage forums (r/homelab + r/datahoarder)."
+    },
+    {
+      "id": "legal_regulatory_ip",
+      "job": "jobs/legal_regulatory_ip.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Fri"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/legal_regulatory_ip/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/legal_regulatory_ip/latest.json"
+      },
+      "description": "Legal/Regulatory/IP \u2014 recurring stack + research spine + FR/USPTO/EDGAR/USASpending."
+    },
+    {
+      "id": "legal_regulatory_ip_forums",
+      "job": "jobs/legal_regulatory_ip_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sun"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/legal_regulatory_ip_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/legal_regulatory_ip_forums/latest.json"
+      },
+      "description": "Weekly Legal/Reg/IP forums (r/legaltech + r/RegTech + r/accounting)."
+    },
+    {
+      "id": "behavioral_health",
+      "job": "jobs/behavioral_health.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Thu"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/behavioral_health/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/behavioral_health/latest.json"
+      },
+      "description": "Behavioral health \u2014 UHS/ACHC + psych PPI + CDC/NHS OAP + FR/SAMHSA."
+    },
+    {
+      "id": "behavioral_health_forums",
+      "job": "jobs/behavioral_health_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sun"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/behavioral_health_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/behavioral_health_forums/latest.json"
+      },
+      "description": "Weekly BH forums (r/psychiatry + r/nursing + r/therapists)."
+    },
+    {
+      "id": "dc_permitting",
+      "job": "jobs/dc_permitting.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Tue"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/dc_permitting/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/dc_permitting/latest.json"
+      },
+      "description": "DC permitting & environmental compliance \u2014 consultancies, Census DC VIP, EIA-860M planned, BLS 54162, FR NEPA/EIS, Kalshi."
+    },
+    {
+      "id": "dc_permitting_forums",
+      "job": "jobs/dc_permitting_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sun"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/dc_permitting_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/dc_permitting_forums/latest.json"
+      },
+      "description": "Weekly DC permitting forums (r/datacenter + r/environmental_science + r/civilengineering)."
+    },
+    {
+      "id": "industrial_ndt",
+      "job": "jobs/industrial_ndt.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Wed"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/industrial_ndt/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/industrial_ndt/latest.json"
+      },
+      "description": "Industrial Asset Integrity & NDT \u2014 US/EU NDT operators & segments, BLS 541380, FRED CapUtil/PPI, Census non-med X-ray/CT, EIA LNG, USASpending 541380, FR PHMSA, Kalshi."
+    },
+    {
+      "id": "industrial_ndt_forums",
+      "job": "jobs/industrial_ndt_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sat"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/industrial_ndt_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/industrial_ndt_forums/latest.json"
+      },
+      "description": "Weekly Industrial NDT forums (r/nondestructivetesting + r/Welding)."
+    },
+    {
+      "id": "eu_defense_autonomy",
+      "job": "jobs/eu_defense_autonomy.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Thu"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/eu_defense_autonomy/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/eu_defense_autonomy/latest.json"
+      },
+      "description": "EU Defense Autonomy \u2014 EU defense prime revenues/CapEx/customer-advances/inventory, Eurostat C254/C304/COFOG/Debt/Mfg, EU TED 2009/81/EC & CPV 353-357, UK MOD, Census nitrocellulose/munitions, USASpending, Kalshi."
+    },
+    {
+      "id": "eu_defense_autonomy_forums",
+      "job": "jobs/eu_defense_autonomy_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sun"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/eu_defense_autonomy_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/eu_defense_autonomy_forums/latest.json"
+      },
+      "description": "Weekly EU Defense Autonomy forums (r/CredibleDefense + r/WarCollege + r/EuropeanFederalists)."
+    },
+    {
+      "id": "adult_collectibles",
+      "job": "jobs/adult_collectibles.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Fri"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/adult_collectibles/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/adult_collectibles/latest.json"
+      },
+      "description": "Adult Collectibles & Kidulting \u2014 pure-play revenues/segments, gross margins, mix-shift ratios, inventory overhang, Census HS 9504.40 & HS 9503 sourcing, FRED SA hobby retail/income, HK C&SD, StatCan, Scryfall MTG cadence, Wikipedia collector IPs, transcripts, Federal Register."
+    },
+    {
+      "id": "adult_collectibles_forums",
+      "job": "jobs/adult_collectibles_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Mon"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/adult_collectibles_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/adult_collectibles_forums/latest.json"
+      },
+      "description": "Weekly Adult Collectibles & Kidulting forums (r/vinyltoys + r/PopMartCollectors + r/SonnyAngel + r/Gunpla + r/funkopop)."
+    },
+    {
+      "id": "premium_games",
+      "job": "jobs/premium_games.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Tue"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/premium_games/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/premium_games/latest.json"
+      },
+      "description": "Premium PC & Console Publishers \u2014 SteamCharts 14-game CCU, Valve Steam Top-100 Premium vs F2P weekly tracker, Western/Japan/EU/Korea publisher revenues/margins/R&D/deferred-rev, Census HS 9504.50 consoles, FRED PPI/PCE/CPI, Eurostat PL/EU27 retail, Kalshi Xbox, Wikipedia tentpoles, earnings-call keywords."
+    },
+    {
+      "id": "premium_games_forums",
+      "job": "jobs/premium_games_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Thu"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/premium_games_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/premium_games_forums/latest.json"
+      },
+      "description": "Weekly Premium PC & Console Publishers forums (r/Games + r/pcgaming + r/GTA6 + r/NintendoSwitch2 + r/patientgamers)."
     }
   ]
 }

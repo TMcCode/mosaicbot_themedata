@@ -153,7 +153,7 @@
         "sequencing_platforms",
         "genomics_forums"
       ],
-      "notes": "v1: USASpending NGS/genomics grants + NHGRI CFDA 93.172 + ILMN/PACB/ONT federal award stack + FRED NAICS 3345 instruments employment + genomics_forums. Tickers ILMN, PACB, ONT.LSE (skip TMO/Roche on awards \u2014 conglomerate noise)."
+      "notes": "v1: USASpending NGS/genomics grants + NHGRI CFDA 93.172 + ILMN/PACB/ONT federal award stack + FRED NAICS 3345 instruments employment + genomics_forums. Tickers ILMN, PACB, ONT.LSE (skip TMO/Roche on awards — conglomerate noise)."
     },
     {
       "theme": "Genomics '25: Clinical Genomics & Genomics Testing",
@@ -236,7 +236,7 @@
         "llm_pricing",
         "databricks_ai_index"
       ],
-      "notes": "v2: FRED software IPP + IT/software + productivity + Info JOLTS + Ramp AI Index (adoption/spend/vendors; free page scrape) + OpenRouter rankings-daily (weekly total + OpenAI/Anthropic/other stack; OPENROUTER_API_KEY). Forums: ArtificialInteligence/softwareengineering/cloudcomputing/ecommerce \u2014 brand stack excludes ecommerce. Tickers ORCL CDNS INTU SHOP WDAY BSY. Skip Trends / Polymarket / inventories. Reuses llm_pricing OpenRouter token price snapshots (API COGS backdrop). Reuses databricks_ai_index (Databricks AI Index)."
+      "notes": "v2: FRED software IPP + IT/software + productivity + Info JOLTS + Ramp AI Index (adoption/spend/vendors; free page scrape) + OpenRouter rankings-daily (weekly total + OpenAI/Anthropic/other stack; OPENROUTER_API_KEY). Forums: ArtificialInteligence/softwareengineering/cloudcomputing/ecommerce — brand stack excludes ecommerce. Tickers ORCL CDNS INTU SHOP WDAY BSY. Skip Trends / Polymarket / inventories. Reuses llm_pricing OpenRouter token price snapshots (API COGS backdrop). Reuses databricks_ai_index (Databricks AI Index)."
     },
     {
       "theme": "Political Spend '26: Campaign Services, Polling & Public Affairs",
@@ -380,7 +380,7 @@
         "regulatory_testing",
         "regulatory_testing_forums"
       ],
-      "notes": "v1b: FRED INDPRO + FMP WK/BSY/CDNS revenue + compliance transcripts. Reuses IT/software investment, CPATAX, hyperscaler CapEx, KR/TW exports. Forums: r/regulatoryaffairs category % + community volume only (named brand stacks dropped \u2014 too sparse). Tickers WK CDNS BSY."
+      "notes": "v1b: FRED INDPRO + FMP WK/BSY/CDNS revenue + compliance transcripts. Reuses IT/software investment, CPATAX, hyperscaler CapEx, KR/TW exports. Forums: r/regulatoryaffairs category % + community volume only (named brand stacks dropped — too sparse). Tickers WK CDNS BSY."
     },
     {
       "theme": "AI '25: Advanced Packaging",
@@ -408,7 +408,7 @@
         "advanced_packaging",
         "memory_hbm_packaging"
       ],
-      "notes": "v1: FMP pure-play rev/CapEx (latest FX\u2192USD) + FRED PCB PPI / semi util + Census HS 853400. Reuses Taiwan IP + CoWoS/ABF transcripts + TW/KR semi exports + hyperscaler CapEx. Forums: r/semiconductors ABF/FC-BGA/glass-core. Conglomerates chart-only. Tickers: 3037.TW 4062.T ATS.VI 009150.KS 3189.TW 8046.TW 4958.TW 222800.KQ 353200.KS 002916.SZ (+ conglomerates)."
+      "notes": "v1: FMP pure-play rev/CapEx (latest FX→USD) + FRED PCB PPI / semi util + Census HS 853400. Reuses Taiwan IP + CoWoS/ABF transcripts + TW/KR semi exports + hyperscaler CapEx. Forums: r/semiconductors ABF/FC-BGA/glass-core. Conglomerates chart-only. Tickers: 3037.TW 4062.T ATS.VI 009150.KS 3189.TW 8046.TW 4958.TW 222800.KQ 353200.KS 002916.SZ (+ conglomerates)."
     },
     {
       "theme": "Payments '24: Integrated POS",
@@ -616,7 +616,7 @@
         "latam_real_estate",
         "latam_real_estate_forums"
       ],
-      "notes": "v1: BTS MX trucks (all+Laredo) + FRED trade/rates/BIS HPI + FMP FX\u2192USD revenue stacks (MX industrial/BR builders/malls/Chile) + MX CapEx + transcripts + Kalshi manucon/BR GDP. Reuses construction_manufacturing. Tickers FIBRAPL VESTA FIBRAMQ FMTY LPA FUNO CYRE MRV DIRR TEND JHSF MULT IGTI LOGG PARAUCO PLAZA IRS VINTE."
+      "notes": "v1: BTS MX trucks (all+Laredo) + FRED trade/rates/BIS HPI + FMP FX→USD revenue stacks (MX industrial/BR builders/malls/Chile) + MX CapEx + transcripts + Kalshi manucon/BR GDP. Reuses construction_manufacturing. Tickers FIBRAPL VESTA FIBRAMQ FMTY LPA FUNO CYRE MRV DIRR TEND JHSF MULT IGTI LOGG PARAUCO PLAZA IRS VINTE."
     },
     {
       "theme": "Enterprise Software '24: Developer Tools, DevOps & Observability",
@@ -692,7 +692,8 @@
         "vuln_exposure_asm",
         "vuln_exposure_asm_forums",
         "ai_resilient_software",
-        "devops_observability"
+        "devops_observability",
+        "cybersecurity_software"
       ],
       "notes": "v1: pure-play VM + platform security FMP + KEV/NVD + transcripts + USASpending. Reuses software_ipp + CES 5415. Forums CTEM lexicon."
     },
@@ -703,7 +704,8 @@
       "group_slug": "agentic-utilities",
       "packs": [
         "agent_governance_zt",
-        "agent_governance_zt_forums"
+        "agent_governance_zt_forums",
+        "cybersecurity_software"
       ],
       "notes": "v1: identity (OKTA+SAIL) + cyber-resilience SaaS (RBRK+CVLT+VRNS) + ZT cloud (ZS+NTSK) + NHI transcripts + USASpending ZT/IAM + GitHub MCP/agent-security releases+stars. Reuses OpenRouter/software IPP/Ramp/CES/DDOG+DT/PANW+CRWD sub. Forums r/AI_Agents+cybersecurity. Skip Trends/paid SASE."
     },
@@ -731,7 +733,7 @@
         "chinese_foundries",
         "chinese_foundries_forums"
       ],
-      "notes": "v1: FMP SMIC/HH/Nexchip foundry + Silan/CR Micro specialty stacks + CapEx; TE CHNSEMEXP/IP/FAI/LPR5Y; AMAT+LRCX+KLAC+ACMR China geo; ASML NXE/ArF; Census HS848620 US\u2192CN; chinadata HS848620 soft; Kalshi KXCHINAEUV. Forums: r/semiconductors+hardware. CanSemi map_only (no FMP). Reuses KR/TW exports optionally via attachments later \u2014 not primary."
+      "notes": "v1: FMP SMIC/HH/Nexchip foundry + Silan/CR Micro specialty stacks + CapEx; TE CHNSEMEXP/IP/FAI/LPR5Y; AMAT+LRCX+KLAC+ACMR China geo; ASML NXE/ArF; Census HS848620 US→CN; chinadata HS848620 soft; Kalshi KXCHINAEUV. Forums: r/semiconductors+hardware. CanSemi map_only (no FMP). Reuses KR/TW exports optionally via attachments later — not primary."
     },
     {
       "theme": "Autonomous Vehicles '25: Autonomous Trucking & Freight",
@@ -744,7 +746,7 @@
         "autonomous_trucking",
         "autonomous_trucking_forums"
       ],
-      "notes": "v1: UBER Freight segment + AUR/KDK revenue+R&D + PONY/WRD annual product + DTG/Traton/Volvo OEM stack + FRED truck emp (\u2212)/diesel (+)/tonnage (+)/IP + AV transcripts. Forums: r/Truckers+AURstock+FreightBrokers. Skip AESI/ENRD."
+      "notes": "v1: UBER Freight segment + AUR/KDK revenue+R&D + PONY/WRD annual product + DTG/Traton/Volvo OEM stack + FRED truck emp (−)/diesel (+)/tonnage (+)/IP + AV transcripts. Forums: r/Truckers+AURstock+FreightBrokers. Skip AESI/ENRD."
     },
     {
       "theme": "Insurance Services '26: Life & Health Distribution",
@@ -879,7 +881,8 @@
       "stockthemes": true,
       "packs": [
         "identity_access_security",
-        "identity_access_security_forums"
+        "identity_access_security_forums",
+        "cybersecurity_software"
       ],
       "notes": "v1: OKTA+SAIL IAM/IGA + OneSpan Digipass sub + Yubico + TENB sub adjacency + identity/PAM/passkey transcripts + USASpending IAM + wiki. Reuses Kalshi Okta (seat_based) + PANW/CRWD sub (cyber software) + software IPP (ai_resilient) + NHI forum talk (agent_gov). Forums: cybersecurity+identitymanagement+sysadmin. Differs from agent_gov (NHI/ZT cloud/MCP) and seat_based (seats)."
     },
@@ -911,7 +914,7 @@
         "beauty_suppliers_testers_forums",
         "beauty_prestige"
       ],
-      "notes": "Upstream B2B: ATR Beauty + ASH PC&H + SXT Personal Care, fragrance majors (GIVN/SY1/CRDA), Eurofins + Intercos, Census HS 330290, openFDA cosmetic AEs, transcripts, wiki. Reuses prestige PPI / China exports / soft retail\u00b7CPI. Differs from prestige (brand/retail/finished HS 3304). Kalshi PFAS/animal-testing markets not listed yet."
+      "notes": "Upstream B2B: ATR Beauty + ASH PC&H + SXT Personal Care, fragrance majors (GIVN/SY1/CRDA), Eurofins + Intercos, Census HS 330290, openFDA cosmetic AEs, transcripts, wiki. Reuses prestige PPI / China exports / soft retail·CPI. Differs from prestige (brand/retail/finished HS 3304). Kalshi PFAS/animal-testing markets not listed yet."
     },
     {
       "theme": "Hospitals '26: Ambulatory Surgery & Outpatient Migration",
@@ -977,7 +980,7 @@
       "notes": "v1: HPE Server+Networking+Storage + EMEA share + NTAP/NTNX/FFIV Product + CSCO Security + FedRAMP Authorized + sovereign-AI USASpending + Kalshi DC/PLTR/nuclear-mil-DC + open-weight GitHub stars + transcripts + wiki. Reuses PLTR gov/commercial, IBM Software, cyber_resilience/VRNS, P (ex-PSTG) Product, hyperscaler CapEx, software IPP. Forums: sysadmin+cybersecurity+LocalLLaMA repatriation lexicon. Differs from neoclouds (GPU rental) and data_security (ransomware/MSP recovery). Reuses databricks_ai_index (Databricks AI Index)."
     },
     {
-      "theme": "Geopolitical Realignment '26: EU\u2013Canada Strategic Integration",
+      "theme": "Geopolitical Realignment '26: EU–Canada Strategic Integration",
       "theme_slug": "geopolitical-realignment-26-eucanada-strategic-integration",
       "group": "Geopolitical Realignment",
       "group_slug": "geopolitical-realignment",
@@ -1235,6 +1238,129 @@
         "home_mortgages_forums"
       ],
       "notes": "v1: NY Fed purchase/cash-out/refi originations; listings + days-on-market; SF delinquency + mortgage debt service; 15y/FHA rates; Kalshi year-end 30y ATM ladder + below-5.75%; PFSI/ONIT prod-serv stacks; RKT DTC/Partner; ESNT MI + FMCC SF; PMI revenue stack; wiki + transcripts. Reuses mortgage_30y / existing_home_sales / case_shiller from home_improvement (score source_pack). Forums: r/Mortgages, r/FirstTimeHomeBuyer. Differs from Home Improvement (retail/remodel)."
+    },
+    {
+      "theme": "AI '24: Hyperscalers",
+      "theme_slug": "ai-24-hyperscalers",
+      "group": "AI",
+      "group_slug": "ai",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "hyperscalers",
+        "hyperscalers_forums"
+      ],
+      "notes": "v1: GCP+AWS+Azure+OCI cloud stack + CapEx/FCF (incl. ORCL) + CapEx/cloud intensity + electric power PPI + USASpending cloud + Kalshi Americas DC / construction + transcripts + wiki. Reuses software IPP / Ramp AI / OpenRouter / info-processing / transformer PPI via attachments. Forums: r/sysadmin + r/cloudcomputing. Differs from Model Developers (no Anthropic/OSS), Neoclouds (GPU rental), Data Center Buildout (E&C)."
+    },
+    {
+      "theme": "AI '25: Memory & Storage",
+      "theme_slug": "ai-25-memory-storage",
+      "group": "AI",
+      "group_slug": "ai",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "memory_storage",
+        "memory_storage_forums"
+      ],
+      "notes": "v1 umbrella over Memory '26 specialty packs: MU CDBU/CMBU mix + SNDK Datacenter + WDC Cloud + STX + Pure/NTAP storage spine + member CapEx + HBM/HAMR/QLC/CXL transcripts + wiki. Reuses DDR5/NAND spots, KR/TW exports, semi PPI, hyperscaler CapEx, Kalshi DDR5 via attachments. Forums: r/homelab + r/datahoarder."
+    },
+    {
+      "theme": "Data Owners '25: Legal, Regulatory & IP Information",
+      "theme_slug": "data-owners-25-legal-regulatory-ip-information",
+      "group": "Data Owners",
+      "group_slug": "data-owners",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "legal_regulatory_ip",
+        "legal_regulatory_ip_forums"
+      ],
+      "notes": "v1: BR Recurring + CLVT Subscription + DOCU Subscription + VERX Cloud + WK License stack + TRI/RELX/WKL spine + MSCI ESG + NWSA Dow Jones + LAW Software + TYL SaaS + NOTE + Federal Register mandates + USASpending + transcripts + wiki. Includes legal-services emp/BFS/PPI + legal-AI brands (CoCounsel/Lexis/Westlaw). Forums: r/legaltech+RegTech+accounting. Differs from Legal Software (demand backdrop) and Regulatory Testing (WK/BSY/CDNS)."
+    },
+    {
+      "theme": "Hospitals '26: Behavioral Health Facilities",
+      "theme_slug": "hospitals-26-behavioral-health-facilities",
+      "group": "Hospitals",
+      "group_slug": "hospitals",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "behavioral_health",
+        "behavioral_health_forums",
+        "ambulatory_outpatient",
+        "political_regimes"
+      ],
+      "notes": "UHS Behavioral + ACHC US/UK + LFST + psych hospital PPI (all/Medicaid/commercial) + QSS 6222 + CDC overdose + NHS OAP bed days + Federal Register parity/IPF/IMD + SAMHSA CMHC grants + transcripts. Forums: r/psychiatry + r/nursing inpatient ops; r/therapists outpatient. Soft-attaches HCA Medicaid and Medicaid+CHIP enrollment. Differs from Ambulatory (ASC/RTT) — owns psych beds / SUD / parity."
+    },
+    {
+      "theme": "Data Centers '26: Permitting & Community Impact Mitigation",
+      "theme_slug": "data-centers-26-permitting-community-impact-mitigation",
+      "group": "Data Centers",
+      "group_slug": "data-centers",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "dc_permitting",
+        "dc_permitting_forums",
+        "data_center_buildout",
+        "hyperscalers",
+        "aec_software",
+        "ldes"
+      ],
+      "notes": "Pure-play environmental & permitting consultancies (TTEK Comm/Intl + STN + WSP + MEG + BWMN) + official Census Private Data Center construction SAAR + EIA-860M planned regulatory-pending & gas peaker GW + BLS NAICS 54162 environmental consulting payrolls + FRED Engineering PPI / QSS / Water VIP + Indeed Civil/Electrical Engineering postings + Federal Register NEPA/EIS/Title V/CWA 404 + Kalshi state DC moratorium & water laws + USASpending + transcripts. Forums: r/datacenter + r/environmental_science siting/permitting; r/civilengineering consultancy backlog separate. Soft-attaches Jacobs, AECOM, hyperscaler CapEx, PJM BRA, transformer PPI, and VA/ratepayer Kalshi markets."
+    },
+    {
+      "theme": "Regulatory Testing '26: Industrial Asset Integrity & Nondestructive Testing",
+      "theme_slug": "regulatory-testing-26-industrial-asset-integrity-nondestructive-testing",
+      "group": "Regulatory Testing",
+      "group_slug": "regulatory-testing",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "industrial_ndt",
+        "industrial_ndt_forums"
+      ],
+      "notes": "Pure-play US NDT/asset-integrity stack (MG + TISI + TRNS + OII IMDS) + TIC Solutions (Acuren + NV5) + Mistras O&G vs non-O&G mix + Transcat ISO 17025 calibration mix + OII Subsea Robotics/IMDS/ADTech + FTV IOS (Fluke/Intelex) + EU TIC/metrology (BVI.PA, SGSN.SW, HEXA-B.ST; ITRK.L reused) + BLS NAICS 541380 Testing Labs payrolls/wages/hours + FRED refining/chem/mfg cap util & test-instrument/process-sensor PPIs + Census HS 902219/902229 non-medical X-ray/CT & HS 903180 metrology imports + EIA US LNG exports + USASpending NAICS 541380 + FR PHMSA/API/ASME notices + Kalshi Americas DC capacity + r/nondestructivetesting & r/Welding forums."
+    },
+    {
+      "theme": "Geopolitical Realignment '24: EU Defense Autonomy",
+      "theme_slug": "geopolitical-realignment-24-eu-defense-autonomy",
+      "group": "Geopolitical Realignment",
+      "group_slug": "geopolitical-realignment",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "eu_defense_autonomy",
+        "eu_defense_autonomy_forums"
+      ],
+      "notes": "European defense prime & specialist revenues (RHM.DE, HAG.DE, KOG.OL, R3NK.DE, BA.L, LDO.MI, SAF.PA, CSG.AS, CHG.L, CHRT.L, FCT.MI, LBW.WA, ASELS.IS; plus SAAB-B.ST & HO.PA), contractor CapEx / customer-advances / inventory ramps, Eurostat monthly weapons/ammo (C254) & military vehicles (C304) output, EU TED Directive 2009/81/EC & CPV 353/354/356/357 procurement notices, UK MOD Contracts Finder, Eurostat COFOG defense spend & equipment capex (P51G), nitrocellulose & munitions trade, European manufacturing IP & sovereign fiscal headroom (Debt/GDP + 10Y yields), USASpending EU prime awards, Kalshi FY27 defense appropriations, and Reddit forums."
+    },
+    {
+      "theme": "Consumer Behavior '25: Adult Collectibles & Kidulting",
+      "theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "group": "Consumer Behavior",
+      "group_slug": "consumer-behavior",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "adult_collectibles",
+        "adult_collectibles_forums"
+      ],
+      "notes": "Adult Collectibles & Kidulting — pure-play designer/IP/retailtainment revenues & segments (Sanrio, MINISO, Funko, Pop Mart, Games Workshop, Dream Intl OEM, Disney Licensing/Parks Merch, Build-A-Bear, GameStop Collectibles, Hasbro Wizards, Target Hardlines), gross-margin unit economics, adult mix-shift ratios, balance-sheet inventory overhang gauges, Census HS 9504.40 trading card imports & HS 9503 China/Vietnam sourcing share, FRED SA hobby retail & real disposable income, official HK C&SD & StatCan retail sales, Scryfall MTG release cadence, Wikipedia collector IP attention, earnings-call keywords, Federal Register counterfeit notices, and collector Reddit forums."
+    },
+    {
+      "theme": "Video Games '25: Premium PC & Console Publishers",
+      "theme_slug": "video-games-25-premium-pc-console-publishers",
+      "group": "Video Games",
+      "group_slug": "video-games",
+      "status": "active",
+      "stockthemes": true,
+      "packs": [
+        "premium_games",
+        "premium_games_forums"
+      ],
+      "notes": "Premium PC & Console Publishers — SteamCharts monthly peak CCU across 14 AAA & mid-tier PC flagships, Valve Steam Top-100 weekly Premium vs. F2P CCU share & pricing tracker, quarterly/semiannual USD revenues across Western AAA, Japan Big-6, European mid-tier PC, and Korea publishers, operating margins, R&D intensity, deferred-revenue RCS backlogs, US Census HS 9504.50 console imports & Vietnam/China sourcing shift, FRED software PPI & recreation PCE, Eurostat Poland/EU27 retail, Kalshi next-gen Xbox odds, Wikipedia tentpole hype, publisher earnings-call keywords, and gaming Reddit forums."
     }
   ]
 }

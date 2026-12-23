@@ -848,9 +848,9 @@
         "Romantic Gifts '25: Greeting Cards & Personalized Gifts",
         "Romantic Gifts '25: Perfumes"
       ],
-      "seen_count": 1398,
+      "seen_count": 1402,
       "first_seen_at": "2026-10-16T20:56:21.618485+00:00",
-      "last_seen_at": "2026-11-18T18:16:13.749303+00:00",
+      "last_seen_at": "2026-12-17T19:46:36.858720+00:00",
       "notes": "Auto-captured from watchlist registry_match=none Rejected: Google Trends / search-interest noise \u2014 not a themedata pull target.",
       "rejected_at": "2026-10-16T23:39:59.064184+00:00"
     },
@@ -1625,9 +1625,9 @@
         "Romantic Gifts '25: Novelty & Keepsake Gifts",
         "Romantic Gifts '25: Perfumes"
       ],
-      "seen_count": 333,
+      "seen_count": 334,
       "first_seen_at": "2026-10-16T20:56:25.658466+00:00",
-      "last_seen_at": "2026-10-24T02:55:26.794771+00:00",
+      "last_seen_at": "2026-12-17T19:45:33.357002+00:00",
       "notes": "Auto-captured from watchlist registry_match=none"
     },
     {
@@ -9103,9 +9103,9 @@
         "MedTech Long '25: Neuromodulation & Neurotechnology Devices",
         "Rate Sensitivity '25: Elder Care"
       ],
-      "seen_count": 34,
+      "seen_count": 35,
       "first_seen_at": "2026-10-16T21:01:11.542448+00:00",
-      "last_seen_at": "2026-10-22T12:57:12.143399+00:00",
+      "last_seen_at": "2026-12-17T19:45:42.669647+00:00",
       "notes": "Auto-captured from watchlist registry_match=none"
     },
     {
@@ -13102,9 +13102,9 @@
         "Elder Care '26: Senior Living",
         "MedTech Long '25: Adv Bio Therapeutics & Regenerative Med"
       ],
-      "seen_count": 15,
+      "seen_count": 17,
       "first_seen_at": "2026-10-16T21:05:01.301753+00:00",
-      "last_seen_at": "2026-10-22T12:48:48.850122+00:00",
+      "last_seen_at": "2026-12-17T19:45:37.280825+00:00",
       "notes": "Auto-captured from watchlist registry_match=none"
     },
     {
@@ -64074,9 +64074,9 @@
       "themes_seen": [
         "MedTech Long '24: Trump-Favorable Regs"
       ],
-      "seen_count": 1,
+      "seen_count": 2,
       "first_seen_at": "2026-10-16T22:07:29.617113+00:00",
-      "last_seen_at": "2026-10-16T22:07:29.617113+00:00",
+      "last_seen_at": "2026-12-17T19:45:44.353881+00:00",
       "notes": "Auto-captured from watchlist registry_match=none"
     },
     {
@@ -82774,6 +82774,44 @@
       "seen_count": 4,
       "first_seen_at": "2026-11-18T15:27:32.969340+00:00",
       "last_seen_at": "2026-11-18T18:16:19.858367+00:00",
+      "notes": "Auto-captured from watchlist registry_match=none"
+    },
+    {
+      "id": "cand_state_medicaid_agencies_65a2bbf2",
+      "status": "open",
+      "fingerprint": "state medicaid agencies|per diem rates for skilled nursing facilities (by patient acuity level, if available)",
+      "provider": "State Medicaid Agencies",
+      "aliases": "",
+      "dataset_or_product": "State Medicaid Nursing Facility Payment Rates",
+      "metric_or_field": "Per diem rates for skilled nursing facilities (by patient acuity level, if available)",
+      "data_type": "Per diem rates for skilled nursing facilities (by patient acuity level, if available)",
+      "cadence": "annually",
+      "access_guess": "",
+      "aliased_to": null,
+      "first_seen_theme": "",
+      "themes_seen": [],
+      "seen_count": 1,
+      "first_seen_at": "2026-12-17T19:45:31.726450+00:00",
+      "last_seen_at": "2026-12-17T19:45:31.726450+00:00",
+      "notes": "Auto-captured from watchlist registry_match=none"
+    },
+    {
+      "id": "cand_sense_tower_ccf9e899",
+      "status": "open",
+      "fingerprint": "sense tower|taobao instant commerce app downloads & active users (yoy %)",
+      "provider": "Sense Tower",
+      "aliases": "",
+      "dataset_or_product": "App Downloads & Usage",
+      "metric_or_field": "Taobao Instant Commerce App Downloads & Active Users (YoY %)",
+      "data_type": "Taobao Instant Commerce App Downloads & Active Users (YoY %)",
+      "cadence": "monthly",
+      "access_guess": "",
+      "aliased_to": null,
+      "first_seen_theme": "",
+      "themes_seen": [],
+      "seen_count": 1,
+      "first_seen_at": "2026-12-17T19:46:32.996214+00:00",
+      "last_seen_at": "2026-12-17T19:46:32.996214+00:00",
       "notes": "Auto-captured from watchlist registry_match=none"
     }
   ]

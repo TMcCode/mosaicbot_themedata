@@ -31,6 +31,7 @@ from lib import fmp_pack as fmp_packlib  # noqa: E402
 from lib import usaspending as usa  # noqa: E402
 from lib import fred as fredlib  # noqa: E402
 from lib import sec_cyber_8k as seclib  # noqa: E402
+from lib import ca_ag_breaches as caaglib  # noqa: E402
 from lib import hibp_breaches as hibplib  # noqa: E402
 from lib import cloudflare_radar as cfradar  # noqa: E402
 from lib.pack_derived import apply_derived_sums, apply_derived_ratios  # noqa: E402
@@ -119,6 +120,16 @@ def build_pack(
                     f"scanned={meta_s.get('hits_scanned')} "
                     f"reported={meta_s.get('hits_reported')}"
                 )
+            elif src == "ca_ag_breaches":
+                ca_start = str(meta.get("ca_start") or start)
+                pts, meta_c = caaglib.monthly_breach_filings(
+                    start=max(start, ca_start)
+                )
+                notes.append(
+                    f"{key}: CA AG breach filings monthly n={len(pts)} "
+                    f"unique={meta_c.get('unique_filings')} "
+                    f"latest_reported={meta_c.get('latest_reported_date')}"
+                )
             elif src == "hibp_breaches":
                 hibp_start = str(meta.get("hibp_start") or start)
                 metric = str(meta.get("hibp_metric") or "count")
@@ -196,7 +207,8 @@ def build_pack(
         "pack": PACK,
         "source": (
             "FMP platformization + GEN/FFIV segments + XDR challenger + "
-            "FRED software PPI + SEC Item 1.05 8-K + transcripts + USASpending"
+            "FRED software PPI + SEC Item 1.05 8-K + CA AG breaches + "
+            "HIBP + Cloudflare Radar + transcripts + USASpending"
         ),
         "fetched_at": fetched_at,
         "as_of": latest_date,

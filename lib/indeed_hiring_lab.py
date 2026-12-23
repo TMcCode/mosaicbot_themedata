@@ -16,25 +16,40 @@ SECTOR_CSV_URL = (
     "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/"
     "master/US/job_postings_by_sector_US.csv"
 )
+_CSV_CACHE: dict[str, str] = {}
 UA = "mosaicbot_themedata/0.1 (+indeed_hiring_lab; public GitHub CSV)"
 DEFAULT_SECTOR = "Food Preparation & Service"
 DEFAULT_VARIABLE = "total postings"
 
 
+def sector_csv_url(country: str = "US") -> str:
+    cc = str(country or "US").strip().upper()
+    return (
+        "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/"
+        f"master/{cc}/job_postings_by_sector_{cc}.csv"
+    )
+
+
 def fetch_sector_csv(url: str = SECTOR_CSV_URL) -> str:
+    if url in _CSV_CACHE:
+        return _CSV_CACHE[url]
     req = Request(url, headers={"User-Agent": UA})
     with urlopen(req, timeout=120) as resp:
-        return resp.read().decode("utf-8")
+        text = resp.read().decode("utf-8")
+    _CSV_CACHE[url] = text
+    return text
 
 
 def points_for_sector(
     *,
     sector: str,
     variable: str = DEFAULT_VARIABLE,
-    url: str = SECTOR_CSV_URL,
+    url: str | None = None,
+    country: str = "US",
 ) -> list[dict[str, float]]:
     """Return daily SA index points for one ``display_name`` sector."""
-    text = fetch_sector_csv(url)
+    csv_url = url or sector_csv_url(country)
+    text = fetch_sector_csv(csv_url)
     reader = csv.DictReader(io.StringIO(text))
     pts: list[dict[str, float]] = []
     for row in reader:

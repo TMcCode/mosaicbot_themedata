@@ -1,0 +1,151 @@
+{
+  "schema_version": 0,
+  "pack": "eu_defense_autonomy_forums",
+  "description": "Geopolitical Realignment '24: EU Defense Autonomy Reddit forums sidecar \u2014 weekly sovereign European defense program mentions, EU defense financing & autonomy policy chatter, pure-play r/CredibleDefense sentiment, and community volume across r/CredibleDefense, r/WarCollege, and r/EuropeanFederalists.",
+  "series": [
+    {
+      "key": "eudef_sovereign_programs_mentions",
+      "source": "reddit_arctic_shift",
+      "label": "Sovereign European defense programs & primes mentions (weekly)",
+      "official_name": "Arctic Shift Reddit scrape \u2014 unique weekly posts mentioning European sovereign defense programs & primes (Rheinmetall, IRIS-T, SAMP/T, NASAMS, CV90, Leopard 2, Boxer, Gripen, Eurofighter, Caesar, 155mm, Hensoldt, Saab, Kongsberg, BAE, Leonardo, Thales)",
+      "short_name": "EU sovereign program chatter",
+      "display_name": "Sovereign European defense programs & primes chatter (weekly posts)",
+      "frequency": "weekly",
+      "unit": "post_count",
+      "derived": [
+        "wma4"
+      ],
+      "scope_default": "theme",
+      "usefulness": 4,
+      "dataset_id": "eudef_sovereign_programs_mentions",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "serial": "reddit_arctic_shift-0000-0003-0001",
+      "serial_source": "reddit_arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 3,
+      "serial_series_n": 1
+    },
+    {
+      "key": "eudef_autonomy_policy_mentions",
+      "source": "reddit_arctic_shift",
+      "label": "EU defense autonomy & joint funding policy mentions (weekly)",
+      "official_name": "Arctic Shift Reddit scrape \u2014 unique weekly posts mentioning EU defense funding, EDIP, EDIS, ReArm Europe, SAFE, Zeitenwende, NATO 3%, or ITAR-free procurement",
+      "short_name": "EU defense policy & funding talk",
+      "display_name": "EU defense autonomy, EDIP & joint-funding policy chatter (weekly posts)",
+      "frequency": "weekly",
+      "unit": "post_count",
+      "derived": [
+        "wma4"
+      ],
+      "scope_default": "theme",
+      "usefulness": 4,
+      "dataset_id": "eudef_autonomy_policy_mentions",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "serial": "reddit_arctic_shift-0000-0001-0001",
+      "serial_source": "reddit_arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 1,
+      "serial_series_n": 1
+    },
+    {
+      "key": "eudef_credibledefense_sentiment",
+      "source": "reddit_arctic_shift",
+      "label": "r/CredibleDefense European defense sentiment (weekly mean polarity)",
+      "official_name": "Arctic Shift Reddit scrape \u2014 weekly mean lexicon polarity on r/CredibleDefense threads covering European defense programs and policy",
+      "short_name": "EU defense forum sentiment",
+      "display_name": "European defense execution sentiment on r/CredibleDefense (-1 to +1)",
+      "frequency": "weekly",
+      "unit": "sentiment",
+      "derived": [
+        "wma4"
+      ],
+      "scope_default": "theme",
+      "usefulness": 4,
+      "dataset_id": "eudef_credibledefense_sentiment",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "serial": "reddit_arctic_shift-0000-0002-0001",
+      "serial_source": "reddit_arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 2,
+      "serial_series_n": 1
+    },
+    {
+      "key": "eudef_sub_credibledefense_volume",
+      "source": "reddit_arctic_shift",
+      "label": "r/CredibleDefense weekly submission volume",
+      "official_name": "Arctic Shift Reddit scrape \u2014 weekly total submissions in r/CredibleDefense",
+      "short_name": "r/CredibleDefense volume",
+      "display_name": "r/CredibleDefense weekly post volume",
+      "frequency": "weekly",
+      "unit": "post_count",
+      "derived": [
+        "wma4"
+      ],
+      "scope_default": "theme",
+      "usefulness": 3,
+      "dataset_id": "eudef_sub_credibledefense_volume",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "serial": "reddit_arctic_shift-0000-0004-0001",
+      "serial_source": "reddit_arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 4,
+      "serial_series_n": 1
+    },
+    {
+      "key": "eudef_sub_warcollege_volume",
+      "source": "reddit_arctic_shift",
+      "label": "r/WarCollege weekly submission volume",
+      "official_name": "Arctic Shift Reddit scrape \u2014 weekly total submissions in r/WarCollege",
+      "short_name": "r/WarCollege volume",
+      "display_name": "r/WarCollege weekly post volume",
+      "frequency": "weekly",
+      "unit": "post_count",
+      "derived": [
+        "wma4"
+      ],
+      "scope_default": "theme",
+      "usefulness": 3,
+      "dataset_id": "eudef_sub_warcollege_volume",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "serial": "reddit_arctic_shift-0000-0006-0001",
+      "serial_source": "reddit_arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 6,
+      "serial_series_n": 1
+    },
+    {
+      "key": "eudef_sub_eufederalists_volume",
+      "source": "reddit_arctic_shift",
+      "label": "r/EuropeanFederalists weekly submission volume",
+      "official_name": "Arctic Shift Reddit scrape \u2014 weekly total submissions in r/EuropeanFederalists",
+      "short_name": "r/EuropeanFederalists volume",
+      "display_name": "r/EuropeanFederalists weekly post volume",
+      "frequency": "weekly",
+      "unit": "post_count",
+      "derived": [
+        "wma4"
+      ],
+      "scope_default": "theme",
+      "usefulness": 3,
+      "dataset_id": "eudef_sub_eufederalists_volume",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "serial": "reddit_arctic_shift-0000-0005-0001",
+      "serial_source": "reddit_arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 5,
+      "serial_series_n": 1
+    }
+  ]
+}

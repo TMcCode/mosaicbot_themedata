@@ -41,6 +41,11 @@ EIA_WEEKLY: dict[str, dict[str, str]] = {
         "unit": "pct",
         "scale": "1",
     },
+    "W_NA_YUP_R30_PER": {
+        "label": "US Gulf Coast (PADD 3) refinery utilization",
+        "unit": "pct",
+        "scale": "1",
+    },
     "WCRRIUS2": {
         "label": "US refiner crude net inputs",
         "unit": "kbpd",
@@ -128,6 +133,48 @@ def fetch_weekly_series(
             d = str(d_cell)[:10]
         try:
             v = float(v_cell) / divisor
+        except (TypeError, ValueError):
+            continue
+        if start and d < start:
+            continue
+        pts.append({"date": d, "value": round(v, 3)})
+    pts.sort(key=lambda p: p["date"])
+    return pts
+
+
+def fetch_ng_monthly_series(
+    series_id: str,
+    *,
+    start: str | None = None,
+    divisor: float = 1.0,
+) -> list[dict[str, Any]]:
+    """Fetch an EIA monthly Natural Gas hist_xls series (e.g. ``N9133US2`` LNG exports).
+
+    Maps each month's print date to ``YYYY-MM-01`` period_end convention.
+    """
+    sid = series_id.strip().upper()
+    url = f"https://www.eia.gov/dnav/ng/hist_xls/{sid}m.xls"
+    raw = _http_bytes(url)
+    try:
+        import xlrd
+    except ImportError as e:
+        raise RuntimeError("xlrd required for EIA hist_xls") from e
+
+    wb = xlrd.open_workbook(file_contents=raw)
+    sh = wb.sheet_by_name("Data 1") if "Data 1" in wb.sheet_names() else wb.sheet_by_index(1)
+
+    pts: list[dict[str, Any]] = []
+    for r in range(3, sh.nrows):
+        d_cell = sh.cell_value(r, 0)
+        v_cell = sh.cell_value(r, 1)
+        if d_cell in ("", None) or v_cell in ("", None):
+            continue
+        if isinstance(d_cell, float):
+            d = _excel_date(d_cell)[:7] + "-01"
+        else:
+            d = str(d_cell)[:7] + "-01"
+        try:
+            v = float(v_cell) / float(divisor or 1.0)
         except (TypeError, ValueError):
             continue
         if start and d < start:

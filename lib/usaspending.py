@@ -105,6 +105,7 @@ def fetch_monthly_obligations(
     recipient_search_text: list[str] | None = None,
     award_type_codes: list[str] | None = None,
     program_numbers: list[str] | None = None,
+    naics_codes: list[str] | None = None,
     start_date: str = "2018-01-01",
     end_date: str | None = None,
     drop_incomplete_month: bool = True,
@@ -130,6 +131,8 @@ def fetch_monthly_obligations(
         filters["recipient_search_text"] = recipient_search_text
     if program_numbers:
         filters["program_numbers"] = list(program_numbers)
+    if naics_codes:
+        filters["naics_codes"] = list(naics_codes)
 
     data = _post(SPENDING_OVER_TIME, {"group": "month", "filters": filters})
     max_date = monthly_as_of_cap_iso() if drop_incomplete_month else end_date

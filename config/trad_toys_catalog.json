@@ -265,6 +265,18 @@
       "segment_aliases": [
         "Wizards Of The Coast And Digital Gaming"
       ],
+      "override_points": [
+        {
+          "date": "2024-12-31",
+          "value": 0.339,
+          "source": "HAS FY2024 10-K Note (FY $1,511.3M - Q1-Q3 $1,172.3M = $339.0M)"
+        },
+        {
+          "date": "2025-12-31",
+          "value": 0.6304,
+          "source": "HAS FY2025 10-K R114 (FY $2,186.9M - Q1-Q3 $1,556.5M = $630.4M)"
+        }
+      ],
       "label": "Hasbro Wizards of the Coast & Digital Gaming",
       "official_name": "FMP product segment \u2014 HAS Wizards Of The Coast And Digital Gaming",
       "short_name": "HAS Wizards",
@@ -350,6 +362,23 @@
       "segment_aliases": [
         "Retail"
       ],
+      "override_points": [
+        {
+          "date": "2025-03-31",
+          "value": 0.119589,
+          "source": "BBW Q1 2025 10-Q Note 11 Direct-to-Consumer ($119,589k)"
+        },
+        {
+          "date": "2025-09-30",
+          "value": 0.112268,
+          "source": "BBW Q3 2025 10-Q Note 11 Direct-to-Consumer ($112,268k)"
+        },
+        {
+          "date": "2025-12-31",
+          "value": 0.139464,
+          "source": "BBW FY2025 10-K Retail ($485,956k) - 9M ($346,492k) = $139,464k"
+        }
+      ],
       "label": "Build-A-Bear Retail revenue",
       "official_name": "FMP product segment \u2014 BBW Retail",
       "short_name": "BBW Retail",
@@ -410,6 +439,7 @@
         "bbw_retail",
         "gme_collectibles"
       ],
+      "require_all": true,
       "label": "Kidult / collectibles channel revenue sum",
       "official_name": "Derived sum \u2014 HAS Wizards + BBW Retail + GME Collectibles (USD billions)",
       "short_name": "Kidult channel (sum)",

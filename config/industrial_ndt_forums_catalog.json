@@ -1,0 +1,128 @@
+{
+  "schema_version": 0,
+  "pack": "industrial_ndt_forums",
+  "description": "Industrial Asset Integrity & NDT Reddit sidecar \u2014 r/nondestructivetesting + r/Welding via Arctic Shift. Tracks advanced NDT methods/equipment (PAUT/RT/UT/ADR/rope access/calibration), turnaround/certification/wage chatter, community volume, and pure-play NDT technician sentiment.",
+  "series": [
+    {
+      "key": "ndt_methods_tech_mentions",
+      "source": "arctic_shift_reddit",
+      "label": "NDT methods & equipment mentions (weekly, r/nondestructivetesting + r/Welding)",
+      "official_name": "Arctic Shift Reddit \u2014 weekly unique posts mentioning PAUT/TOFD/RT/UT/MT/PT/eddy current/ADR/rope access/calibration",
+      "short_name": "NDT methods & tech",
+      "display_name": "NDT methods, PAUT, radiography & robotics mentions (weekly)",
+      "frequency": "weekly",
+      "unit": "posts",
+      "derived": [
+        "wma4"
+      ],
+      "scope_default": "theme",
+      "usefulness": 4,
+      "dataset_id": "ndt_methods_tech_mentions",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "serial": "arctic_shift_reddit-0000-0002-0001",
+      "serial_source": "arctic_shift_reddit",
+      "serial_family": "0000",
+      "serial_dataset_n": 2,
+      "serial_series_n": 1
+    },
+    {
+      "key": "ndt_turnaround_staffing_mentions",
+      "source": "arctic_shift_reddit",
+      "label": "Turnaround, ASNT certification & technician wage mentions (weekly)",
+      "official_name": "Arctic Shift Reddit \u2014 weekly unique posts mentioning turnaround/outage/ASNT Level II-III/CWI/API 510/Mistras/Acuren/Team/per diem",
+      "short_name": "Turnaround & tech staffing",
+      "display_name": "Turnaround staffing, ASNT certification & wage chatter (weekly)",
+      "frequency": "weekly",
+      "unit": "posts",
+      "derived": [
+        "wma4"
+      ],
+      "scope_default": "theme",
+      "usefulness": 4,
+      "dataset_id": "ndt_turnaround_staffing_mentions",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "serial": "arctic_shift_reddit-0000-0005-0001",
+      "serial_source": "arctic_shift_reddit",
+      "serial_family": "0000",
+      "serial_dataset_n": 5,
+      "serial_series_n": 1
+    },
+    {
+      "key": "ndt_sub_nondestructive_volume",
+      "source": "arctic_shift_reddit",
+      "label": "r/nondestructivetesting total weekly posts",
+      "official_name": "Arctic Shift Reddit \u2014 r/nondestructivetesting weekly submission volume",
+      "short_name": "r/nondestructivetesting",
+      "display_name": "r/nondestructivetesting weekly post volume",
+      "frequency": "weekly",
+      "unit": "posts",
+      "derived": [
+        "wma4"
+      ],
+      "scope_default": "theme",
+      "usefulness": 3,
+      "dataset_id": "ndt_sub_nondestructive_volume",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "serial": "arctic_shift_reddit-0000-0003-0001",
+      "serial_source": "arctic_shift_reddit",
+      "serial_family": "0000",
+      "serial_dataset_n": 3,
+      "serial_series_n": 1
+    },
+    {
+      "key": "ndt_sub_welding_volume",
+      "source": "arctic_shift_reddit",
+      "label": "r/Welding total weekly posts",
+      "official_name": "Arctic Shift Reddit \u2014 r/Welding weekly submission volume",
+      "short_name": "r/Welding",
+      "display_name": "r/Welding weekly post volume",
+      "frequency": "weekly",
+      "unit": "posts",
+      "derived": [
+        "wma4"
+      ],
+      "scope_default": "theme",
+      "usefulness": 3,
+      "dataset_id": "ndt_sub_welding_volume",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "serial": "arctic_shift_reddit-0000-0004-0001",
+      "serial_source": "arctic_shift_reddit",
+      "serial_family": "0000",
+      "serial_dataset_n": 4,
+      "serial_series_n": 1
+    },
+    {
+      "key": "ndt_field_sentiment",
+      "source": "arctic_shift_reddit",
+      "label": "NDT technician & turnaround sentiment (r/nondestructivetesting)",
+      "official_name": "Arctic Shift Reddit \u2014 mean lexicon polarity on r/nondestructivetesting NDT/turnaround/staffing posts",
+      "short_name": "NDT field sentiment",
+      "display_name": "NDT field & technician sentiment (r/nondestructivetesting)",
+      "frequency": "weekly",
+      "unit": "sentiment",
+      "derived": [
+        "wma4"
+      ],
+      "scope_default": "theme",
+      "usefulness": 4,
+      "dataset_id": "ndt_field_sentiment",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "notes": "Concentrated on pure-play r/nondestructivetesting so welding hobbyists do not dilute technician sentiment.",
+      "serial": "arctic_shift_reddit-0000-0001-0001",
+      "serial_source": "arctic_shift_reddit",
+      "serial_family": "0000",
+      "serial_dataset_n": 1,
+      "serial_series_n": 1
+    }
+  ]
+}

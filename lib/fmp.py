@@ -160,6 +160,7 @@ def rebucket_points(
         raise ValueError(f"unknown calendar bucket {bucket!r}")
 
     by_date: dict[str, float] = defaultdict(float)
+    counts: dict[str, int] = defaultdict(int)
     extras: dict[str, dict[str, Any]] = {}
     for p in points:
         d, v = p.get("date"), p.get("value")
@@ -167,13 +168,27 @@ def rebucket_points(
             continue
         key = key_fn(str(d)[:10])
         by_date[key] += float(v)
+        counts[key] += 1
         # Keep symbol if uniform; drop panel flags (recomputed on sums).
         if key not in extras and p.get("symbol"):
             extras[key] = {"symbol": p["symbol"]}
+    # Quarterly→half expects 2 prints/half; native semi-annual stays at 1.
+    expected = 2 if (counts and max(counts.values()) >= 2) else 1
+    dates_sorted = sorted(by_date)
+    latest_d = dates_sorted[-1] if dates_sorted else ""
     out: list[dict[str, Any]] = []
-    for d, v in sorted(by_date.items()):
-        row: dict[str, Any] = {"date": d, "value": round(v, 4)}
+    for d in dates_sorted:
+        n_hit = counts.get(d, 0)
+        row: dict[str, Any] = {
+            "date": d,
+            "value": round(by_date[d], 4),
+            "n_contributors": n_hit,
+            "n_expected": expected,
+        }
         row.update(extras.get(d) or {})
+        # Trailing partial half only (e.g. TRI Q3 alone before Q4 prints).
+        if expected > 1 and n_hit < expected and d == latest_d:
+            row["incomplete"] = True
         out.append(row)
     return out
 

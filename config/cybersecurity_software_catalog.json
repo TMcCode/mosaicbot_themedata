@@ -663,6 +663,34 @@
       "serial_series_n": 1
     },
     {
+      "key": "ca_ag_breach_filings",
+      "source": "ca_ag_breaches",
+      "ca_start": "2018-01-01",
+      "label": "California AG data breach notifications (monthly)",
+      "official_name": "California DOJ OAG \u2014 monthly data security breach filings (>500 CA residents)",
+      "short_name": "CA AG breach filings",
+      "display_name": "US corporate data breach filings (CA AG, monthly)",
+      "frequency": "monthly",
+      "unit": "filings",
+      "derived": [
+        "m3_avg",
+        "yoy_pct",
+        "m3_avg_yoy_pct"
+      ],
+      "scope_default": "theme",
+      "usefulness": 4,
+      "dataset_id": "ca_ag_breach_filings",
+      "access": "file",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "notes": "Public + private US entities affecting >500 CA residents; high-N national monthly proxy for corporate cyber-incident & insurance claim volume. Chart-only beside SEC 1.05.",
+      "serial": "ca_ag_breaches-0000-0001-0001",
+      "serial_source": "ca_ag_breaches",
+      "serial_family": "0000",
+      "serial_dataset_n": 1,
+      "serial_series_n": 1
+    },
+    {
       "key": "cs_transcript_keywords",
       "source": "fmp_transcript_keywords",
       "fmp_symbols": [
