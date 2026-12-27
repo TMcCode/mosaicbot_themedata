@@ -1,0 +1,230 @@
+{
+  "schema_version": 0,
+  "description": "Alt-data provider logos keyed by datasets.json `provider`. Kept outside datasets.json rows so import_alt_data_map.py and the admin Datasets editor cannot drop them. Publish with scripts/publish_provider_logos.py.",
+  "base_url": "https://storage.stockthemes.ai/logos/providers/v0",
+  "aliases": {
+    "passby.com": "pass_by"
+  },
+  "providers": {
+    "Advan Research": {
+      "slug": "advan-research",
+      "file": "assets/provider_logos/advan-research.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/advan-research.png"
+    },
+    "AirDNA": {
+      "slug": "airdna",
+      "file": "assets/provider_logos/airdna.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/airdna.png"
+    },
+    "AlphaROC": {
+      "slug": "alpharoc",
+      "file": "assets/provider_logos/alpharoc.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/alpharoc.png"
+    },
+    "Aterio": {
+      "slug": "aterio",
+      "file": "assets/provider_logos/aterio.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/aterio.png"
+    },
+    "Babel Street": {
+      "slug": "babel-street",
+      "file": "assets/provider_logos/babel-street.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/babel-street.png"
+    },
+    "Carbon Arc": {
+      "slug": "carbon-arc",
+      "file": "assets/provider_logos/carbon-arc.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/carbon-arc.png"
+    },
+    "Circana": {
+      "slug": "circana",
+      "file": "assets/provider_logos/circana.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/circana.png"
+    },
+    "CivicScience": {
+      "slug": "civicscience",
+      "file": "assets/provider_logos/civicscience.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/civicscience.png"
+    },
+    "Clarivate": {
+      "slug": "clarivate",
+      "file": "assets/provider_logos/clarivate.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/clarivate.png"
+    },
+    "Coresignal": {
+      "slug": "coresignal",
+      "file": "assets/provider_logos/coresignal.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/coresignal.png"
+    },
+    "CoStar Group": {
+      "slug": "costar-group",
+      "file": "assets/provider_logos/costar-group.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/costar-group.png"
+    },
+    "DataBurning": {
+      "slug": "databurning",
+      "file": "assets/provider_logos/databurning.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/databurning.png"
+    },
+    "Dataminr": {
+      "slug": "dataminr",
+      "file": "assets/provider_logos/dataminr.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/dataminr.png"
+    },
+    "Datos / Semrush": {
+      "slug": "datos-semrush",
+      "file": "assets/provider_logos/datos-semrush.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/datos-semrush.png"
+    },
+    "Definitive Healthcare": {
+      "slug": "definitive-healthcare",
+      "file": "assets/provider_logos/definitive-healthcare.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/definitive-healthcare.png"
+    },
+    "Descartes Datamyne": {
+      "slug": "descartes-datamyne",
+      "file": "assets/provider_logos/descartes-datamyne.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/descartes-datamyne.png"
+    },
+    "Energy Aspects": {
+      "slug": "energy-aspects",
+      "file": "assets/provider_logos/energy-aspects.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/energy-aspects.png"
+    },
+    "Grips Intelligence": {
+      "slug": "grips-intelligence",
+      "file": "assets/provider_logos/grips-intelligence.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/grips-intelligence.png"
+    },
+    "Hatched Analytics": {
+      "slug": "hatched-analytics",
+      "file": "assets/provider_logos/hatched-analytics.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/hatched-analytics.png"
+    },
+    "HundredX": {
+      "slug": "hundredx",
+      "file": "assets/provider_logos/hundredx.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/hundredx.png"
+    },
+    "IQVIA": {
+      "slug": "iqvia",
+      "file": "assets/provider_logos/iqvia.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/iqvia.png"
+    },
+    "Komodo Health": {
+      "slug": "komodo-health",
+      "file": "assets/provider_logos/komodo-health.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/komodo-health.png"
+    },
+    "Lightcast": {
+      "slug": "lightcast",
+      "file": "assets/provider_logos/lightcast.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/lightcast.png"
+    },
+    "Linerlytica": {
+      "slug": "linerlytica",
+      "file": "assets/provider_logos/linerlytica.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/linerlytica.png"
+    },
+    "LinkUp": {
+      "slug": "linkup",
+      "file": "assets/provider_logos/linkup.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/linkup.png"
+    },
+    "M Science": {
+      "slug": "m-science",
+      "file": "assets/provider_logos/m-science.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/m-science.png"
+    },
+    "Maiden Century": {
+      "slug": "maiden-century",
+      "file": "assets/provider_logos/maiden-century.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/maiden-century.png"
+    },
+    "MarketPsych": {
+      "slug": "marketpsych",
+      "file": "assets/provider_logos/marketpsych.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/marketpsych.png"
+    },
+    "MFour": {
+      "slug": "mfour",
+      "file": "assets/provider_logos/mfour.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/mfour.png"
+    },
+    "Norstella": {
+      "slug": "norstella",
+      "file": "assets/provider_logos/norstella.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/norstella.png"
+    },
+    "pass_by": {
+      "slug": "pass-by",
+      "file": "assets/provider_logos/pass-by.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/pass-by.png"
+    },
+    "Planet": {
+      "slug": "planet",
+      "file": "assets/provider_logos/planet.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/planet.png"
+    },
+    "Privateer": {
+      "slug": "privateer",
+      "file": "assets/provider_logos/privateer.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/privateer.png"
+    },
+    "PurpleLab": {
+      "slug": "purplelab",
+      "file": "assets/provider_logos/purplelab.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/purplelab.png"
+    },
+    "QuantCube Technology": {
+      "slug": "quantcube-technology",
+      "file": "assets/provider_logos/quantcube-technology.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/quantcube-technology.png"
+    },
+    "RS Metrics": {
+      "slug": "rs-metrics",
+      "file": "assets/provider_logos/rs-metrics.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/rs-metrics.png"
+    },
+    "S&P Global": {
+      "slug": "sandp-global",
+      "file": "assets/provider_logos/sandp-global.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/sandp-global.png"
+    },
+    "SafeGraph": {
+      "slug": "safegraph",
+      "file": "assets/provider_logos/safegraph.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/safegraph.png"
+    },
+    "Shovels": {
+      "slug": "shovels",
+      "file": "assets/provider_logos/shovels.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/shovels.png"
+    },
+    "Ursa Space Systems": {
+      "slug": "ursa-space-systems",
+      "file": "assets/provider_logos/ursa-space-systems.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/ursa-space-systems.png"
+    },
+    "Vantor": {
+      "slug": "vantor",
+      "file": "assets/provider_logos/vantor.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/vantor.png"
+    },
+    "Veraset": {
+      "slug": "veraset",
+      "file": "assets/provider_logos/veraset.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/veraset.png"
+    },
+    "Veson Nautical": {
+      "slug": "veson-nautical",
+      "file": "assets/provider_logos/veson-nautical.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/veson-nautical.png"
+    },
+    "Vortexa": {
+      "slug": "vortexa",
+      "file": "assets/provider_logos/vortexa.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/vortexa.png"
+    }
+  }
+}

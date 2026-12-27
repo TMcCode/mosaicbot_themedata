@@ -32,10 +32,19 @@ def object_uri(key: str, *, bucket: str | None = None) -> str:
     return f"r2://{b}/{key.lstrip('/')}"
 
 
-def put_bytes(key: str, body: bytes, *, content_type: str = "application/octet-stream") -> str:
-    client, bucket = _client()
-    client.put_object(Bucket=bucket, Key=key, Body=body, ContentType=content_type)
-    return object_uri(key, bucket=bucket)
+def put_bytes(
+    key: str,
+    body: bytes,
+    *,
+    content_type: str = "application/octet-stream",
+    bucket: str | None = None,
+    cache_control: str | None = None,
+) -> str:
+    client, default_bucket = _client()
+    target = bucket or default_bucket
+    extra = {"CacheControl": cache_control} if cache_control else {}
+    client.put_object(Bucket=target, Key=key, Body=body, ContentType=content_type, **extra)
+    return object_uri(key, bucket=target)
 
 
 def put_json(key: str, payload: Any, *, indent: int | None = 2) -> str:
