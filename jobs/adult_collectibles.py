@@ -128,6 +128,28 @@ def _hydrate_jsonl_from_r2(local_path: Path, r2_name: str, *, skip_r2: bool) -> 
         pass
 
 
+# Scrape sources that can come back empty on hosts without Chrome / behind
+# Cloudflare; their last published points are carried forward instead of dropped.
+CARRY_FORWARD_SOURCES = frozenset({"gemrate", "pricecharting", "stockx_blindbox", "shopify_dtc"})
+
+
+def _load_prior_series(out_dir: Path, *, skip_r2: bool) -> dict[str, dict[str, Any]]:
+    """Last published series (R2, else local latest.json) for carry-forward."""
+    prior: Any = None
+    if not skip_r2:
+        try:
+            prior = r2lib.get_json(f"{R2_PREFIX}/latest.json")
+        except Exception:
+            prior = None
+    if not prior and (out_dir / "latest.json").exists():
+        try:
+            prior = json.loads((out_dir / "latest.json").read_text(encoding="utf-8"))
+        except Exception:
+            prior = None
+    series = (prior or {}).get("series") if isinstance(prior, dict) else None
+    return series if isinstance(series, dict) else {}
+
+
 def _mirror_jsonl_to_r2(local_path: Path, r2_name: str) -> str | None:
     if not local_path.exists():
         return None
@@ -443,6 +465,7 @@ def build_payload(
 
     series_out: dict[str, dict[str, Any]] = {}
     latest_date = ""
+    prior_series = _load_prior_series(out_dir, skip_r2=skip_r2)
 
     for meta in catalog["series"]:
         src = meta["source"]
@@ -555,9 +578,16 @@ def build_payload(
             else:
                 raise RuntimeError(f"Unsupported source {src!r}")
 
+            ser_fetched_at = fetched_at
+            if not pts and src in CARRY_FORWARD_SOURCES:
+                prev = prior_series.get(key) or {}
+                pts = list((prev.get("raw") or {}).get("points") or [])
+                if pts:
+                    ser_fetched_at = (prev.get("provenance") or {}).get("fetched_at") or fetched_at
+                    notes.append(f"{key}: carried forward {len(pts)} prior points (fetched_at={ser_fetched_at})")
             if not pts:
                 raise RuntimeError("no points")
-            series_out[key] = ps.series_shell(meta, points=pts, fetched_at=fetched_at)
+            series_out[key] = ps.series_shell(meta, points=pts, fetched_at=ser_fetched_at)
             lat = series_out[key]["raw"]["latest"]
             if lat and lat.get("date"):
                 latest_date = max(latest_date, str(lat["date"]))
