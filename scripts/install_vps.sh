@@ -40,6 +40,7 @@ rsync -az --delete \
   --exclude 'data/**/*.html' \
   --exclude 'data/**/*.csv' \
   --exclude 'data/**/*.xlsx' \
+  --exclude '.*chrome_profile/' \
   -e "ssh -i ${SSH_KEY} -o StrictHostKeyChecking=accept-new" \
   "${ROOT}/" "${VPS_USER}@${VPS_HOST}:${REMOTE_ROOT}/"
 
