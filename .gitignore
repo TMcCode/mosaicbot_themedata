@@ -8,7 +8,9 @@ venv/
 .env.local
 *.egg-info/
 .DS_Store
-.cursor/
+.cursor/*
+!.cursor/rules/
+!.cursor/skills/
 node_modules/
 .next/
 out/

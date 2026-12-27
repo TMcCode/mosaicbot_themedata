@@ -1,0 +1,19 @@
+---
+description: Theme data architecture — packs, attachments, web, naming, charts
+alwaysApply: true
+---
+
+# mosaicbot_themedata conventions
+
+Follow **`AGENTS.md`** at the repo root for architecture and formatting.
+
+Hard rules:
+
+- **Pack** = domain dataset (sources + series + derived). Not a release-day bucket.
+- **Attachments** = series → theme/ticker wiring only.
+- **Web** (`mosaicbot_themedata_web`) = presentation only; never call BLS/Census/AISI from the site.
+- Series naming: set `official_name`, `short_name`, `display_name`; UI prefers `display_name`.
+- Charts: constrained recipes/boards (not Tableau). Allow `line` | `bar` | `stacked_bar` (same units). Lock LW Charts (no zoom/pan) like stockthemes; stacked bars use the same locked shell.
+- Client-facing copy (`why_it_matters`, chart titles): keep brief, buttoned-up, and explain what the metric measures and signals — never mention Stockcontext, "reused"/"soft-attach", internal pack/file names, or hardcoded latest numbers.
+- Object storage: Cloudflare R2 under `themedata/<pack>/` only — no GCS.
+- History: take what the source has now; append going forward. Empty pre-existence windows are skips, not failures.
