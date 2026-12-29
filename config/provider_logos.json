@@ -3,23 +3,133 @@
   "description": "Alt-data provider logos keyed by datasets.json `provider`. Kept outside datasets.json rows so import_alt_data_map.py and the admin Datasets editor cannot drop them. Publish with scripts/publish_provider_logos.py.",
   "base_url": "https://storage.stockthemes.ai/logos/providers/v0",
   "aliases": {
-    "passby.com": "pass_by"
+    "451 Research": "S&P Global",
+    "Bloomberg Second Measure": "Bloomberg",
+    "Clarivate Life Sciences & Healthcare": "Clarivate",
+    "CoStar / STR": "CoStar Group",
+    "Datos": "Datos / Semrush",
+    "ForwardKeys / Amadeus": "ForwardKeys",
+    "FreightWaves SONAR": "FreightWaves",
+    "GlobalData Energy": "GlobalData Plc",
+    "GlobalData Healthcare": "GlobalData Plc",
+    "GlobalData Retail": "GlobalData Plc",
+    "IRI": "Circana",
+    "J.D. Power Automotive": "J.D. Power",
+    "Kantar Media": "Kantar Consulting",
+    "MarketPsych / LSEG": "MarketPsych",
+    "MFour Data Research": "MFour",
+    "NIQ Financial Services": "NielsenIQ",
+    "NIQ for Financial Services": "NielsenIQ",
+    "passby.com": "pass_by",
+    "S&P Global Mobility": "S&P Global",
+    "S&P Global Panjiva": "S&P Global"
   },
   "providers": {
+    "84.51°": {
+      "slug": "84-51",
+      "file": "assets/provider_logos/84-51.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/84-51.png",
+      "source": "site_icon",
+      "domain": "8451.com"
+    },
+    "AcuityMD": {
+      "slug": "acuitymd",
+      "file": "assets/provider_logos/acuitymd.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/acuitymd.png",
+      "source": "site_icon",
+      "domain": "acuitymd.com"
+    },
+    "Adbeat": {
+      "slug": "adbeat",
+      "file": "assets/provider_logos/adbeat.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/adbeat.png",
+      "source": "site_icon",
+      "domain": "adbeat.com"
+    },
+    "AdImpact": {
+      "slug": "adimpact",
+      "file": "assets/provider_logos/adimpact.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/adimpact.png",
+      "source": "site_icon",
+      "domain": "adimpact.com"
+    },
     "Advan Research": {
       "slug": "advan-research",
       "file": "assets/provider_logos/advan-research.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/advan-research.png"
+    },
+    "Affinity Solutions": {
+      "slug": "affinity-solutions",
+      "file": "assets/provider_logos/affinity-solutions.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/affinity-solutions.png",
+      "source": "site_icon",
+      "domain": "affinity.solutions"
     },
     "AirDNA": {
       "slug": "airdna",
       "file": "assets/provider_logos/airdna.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/airdna.png"
     },
+    "Airlines Reporting Corporation": {
+      "slug": "airlines-reporting-corporation",
+      "file": "assets/provider_logos/airlines-reporting-corporation.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/airlines-reporting-corporation.png",
+      "source": "site_icon",
+      "domain": "arccorp.com"
+    },
+    "All Ears": {
+      "slug": "all-ears",
+      "file": "assets/provider_logos/all-ears.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/all-ears.png",
+      "source": "site_icon",
+      "domain": "allears.ai"
+    },
     "AlphaROC": {
       "slug": "alpharoc",
       "file": "assets/provider_logos/alpharoc.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/alpharoc.png"
+    },
+    "AlphaSense": {
+      "slug": "alphasense",
+      "file": "assets/provider_logos/alphasense.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/alphasense.png",
+      "source": "site_icon",
+      "domain": "alpha-sense.com"
+    },
+    "AltHub": {
+      "slug": "althub",
+      "file": "assets/provider_logos/althub.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/althub.png",
+      "source": "site_icon",
+      "domain": "althub.com"
+    },
+    "Altus Group": {
+      "slug": "altus-group",
+      "file": "assets/provider_logos/altus-group.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/altus-group.png",
+      "source": "site_icon",
+      "domain": "altusgroup.com"
+    },
+    "Apptopia": {
+      "slug": "apptopia",
+      "file": "assets/provider_logos/apptopia.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/apptopia.png",
+      "source": "site_icon",
+      "domain": "apptopia.com"
+    },
+    "Argus Media": {
+      "slug": "argus-media",
+      "file": "assets/provider_logos/argus-media.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/argus-media.png",
+      "source": "site_icon",
+      "domain": "argusmedia.com"
+    },
+    "Artificial Analysis": {
+      "slug": "artificial-analysis",
+      "file": "assets/provider_logos/artificial-analysis.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/artificial-analysis.png",
+      "source": "site_icon",
+      "domain": "artificialanalysis.ai"
     },
     "Aterio": {
       "slug": "aterio",
@@ -31,15 +141,120 @@
       "file": "assets/provider_logos/babel-street.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/babel-street.png"
     },
+    "Baltic Exchange": {
+      "slug": "baltic-exchange",
+      "file": "assets/provider_logos/baltic-exchange.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/baltic-exchange.png",
+      "source": "site_icon",
+      "domain": "balticexchange.com"
+    },
+    "BattleFin": {
+      "slug": "battlefin",
+      "file": "assets/provider_logos/battlefin.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/battlefin.png",
+      "source": "site_icon",
+      "domain": "battlefin.com"
+    },
+    "BAV Group": {
+      "slug": "bav-group",
+      "file": "assets/provider_logos/bav-group.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/bav-group.png",
+      "source": "site_icon",
+      "domain": "bavgroup.com"
+    },
+    "Benchmark Mineral Intelligence": {
+      "slug": "benchmark-mineral-intelligence",
+      "file": "assets/provider_logos/benchmark-mineral-intelligence.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/benchmark-mineral-intelligence.png",
+      "source": "site_icon",
+      "domain": "benchmarkminerals.com"
+    },
+    "Bigdata.com": {
+      "slug": "bigdata-com",
+      "file": "assets/provider_logos/bigdata-com.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/bigdata-com.png",
+      "source": "site_icon",
+      "domain": "bigdata.com"
+    },
+    "Black Book": {
+      "slug": "black-book",
+      "file": "assets/provider_logos/black-book.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/black-book.png",
+      "source": "site_icon",
+      "domain": "blackbook.com"
+    },
+    "Black Box Intelligence": {
+      "slug": "black-box-intelligence",
+      "file": "assets/provider_logos/black-box-intelligence.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/black-box-intelligence.png",
+      "source": "site_icon",
+      "domain": "blackboxintelligence.com"
+    },
+    "Bloomberg": {
+      "slug": "bloomberg",
+      "file": "assets/provider_logos/bloomberg.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/bloomberg.png",
+      "source": "site_icon",
+      "domain": "bloomberg.com"
+    },
+    "C+R Research": {
+      "slug": "c-r-research",
+      "file": "assets/provider_logos/c-r-research.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/c-r-research.png",
+      "source": "site_icon",
+      "domain": "crresearch.com"
+    },
     "Carbon Arc": {
       "slug": "carbon-arc",
       "file": "assets/provider_logos/carbon-arc.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/carbon-arc.png"
     },
+    "Cardify": {
+      "slug": "cardify",
+      "file": "assets/provider_logos/cardify.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/cardify.png",
+      "source": "site_icon",
+      "domain": "cardify.ai"
+    },
+    "CB Insights": {
+      "slug": "cb-insights",
+      "file": "assets/provider_logos/cb-insights.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/cb-insights.png",
+      "source": "site_icon",
+      "domain": "cbinsights.com"
+    },
+    "CenterCheck": {
+      "slug": "centercheck",
+      "file": "assets/provider_logos/centercheck.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/centercheck.png",
+      "source": "site_icon",
+      "domain": "centercheck.com"
+    },
+    "Chartic": {
+      "slug": "chartic",
+      "file": "assets/provider_logos/chartic.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/chartic.png",
+      "source": "site_icon",
+      "domain": "chartic.com"
+    },
+    "Cignal AI": {
+      "slug": "cignal-ai",
+      "file": "assets/provider_logos/cignal-ai.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/cignal-ai.png",
+      "source": "site_icon",
+      "domain": "cignal.ai"
+    },
     "Circana": {
       "slug": "circana",
       "file": "assets/provider_logos/circana.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/circana.png"
+    },
+    "Cirium": {
+      "slug": "cirium",
+      "file": "assets/provider_logos/cirium.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/cirium.png",
+      "source": "site_icon",
+      "domain": "cirium.com"
     },
     "CivicScience": {
       "slug": "civicscience",
@@ -51,6 +266,55 @@
       "file": "assets/provider_logos/clarivate.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/clarivate.png"
     },
+    "Cleveland Research Company": {
+      "slug": "cleveland-research-company",
+      "file": "assets/provider_logos/cleveland-research-company.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/cleveland-research-company.png",
+      "source": "site_icon",
+      "domain": "clevelandresearch.com"
+    },
+    "CloudPrice": {
+      "slug": "cloudprice",
+      "file": "assets/provider_logos/cloudprice.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/cloudprice.png",
+      "source": "site_icon",
+      "domain": "cloudprice.net"
+    },
+    "Coloprice": {
+      "slug": "coloprice",
+      "file": "assets/provider_logos/coloprice.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/coloprice.png",
+      "source": "site_icon",
+      "domain": "coloprice.com"
+    },
+    "Consumer Edge": {
+      "slug": "consumer-edge",
+      "file": "assets/provider_logos/consumer-edge.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/consumer-edge.png",
+      "source": "site_icon",
+      "domain": "consumer-edge.com"
+    },
+    "Context Analytics": {
+      "slug": "context-analytics",
+      "file": "assets/provider_logos/context-analytics.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/context-analytics.png",
+      "source": "site_icon",
+      "domain": "contextanalytics-ai.com"
+    },
+    "CoreLogic": {
+      "slug": "corelogic",
+      "file": "assets/provider_logos/corelogic.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/corelogic.png",
+      "source": "site_icon",
+      "domain": "corelogic.com"
+    },
+    "Coresight Research": {
+      "slug": "coresight-research",
+      "file": "assets/provider_logos/coresight-research.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/coresight-research.png",
+      "source": "site_icon",
+      "domain": "coresight.com"
+    },
     "Coresignal": {
       "slug": "coresignal",
       "file": "assets/provider_logos/coresignal.png",
@@ -61,15 +325,43 @@
       "file": "assets/provider_logos/costar-group.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/costar-group.png"
     },
+    "Counterpoint Research": {
+      "slug": "counterpoint-research",
+      "file": "assets/provider_logos/counterpoint-research.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/counterpoint-research.png",
+      "source": "site_icon",
+      "domain": "counterpointresearch.com"
+    },
+    "Cox Automotive": {
+      "slug": "cox-automotive",
+      "file": "assets/provider_logos/cox-automotive.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/cox-automotive.png",
+      "source": "site_icon",
+      "domain": "coxautoinc.com"
+    },
     "DataBurning": {
       "slug": "databurning",
       "file": "assets/provider_logos/databurning.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/databurning.png"
     },
+    "datacenterHawk": {
+      "slug": "datacenterhawk",
+      "file": "assets/provider_logos/datacenterhawk.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/datacenterhawk.png",
+      "source": "site_icon",
+      "domain": "datacenterhawk.com"
+    },
     "Dataminr": {
       "slug": "dataminr",
       "file": "assets/provider_logos/dataminr.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/dataminr.png"
+    },
+    "Datavations": {
+      "slug": "datavations",
+      "file": "assets/provider_logos/datavations.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/datavations.png",
+      "source": "site_icon",
+      "domain": "datavations.com"
     },
     "Datos / Semrush": {
       "slug": "datos-semrush",
@@ -81,55 +373,426 @@
       "file": "assets/provider_logos/definitive-healthcare.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/definitive-healthcare.png"
     },
+    "Dell'Oro Group": {
+      "slug": "dell-oro-group",
+      "file": "assets/provider_logos/dell-oro-group.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/dell-oro-group.png",
+      "source": "site_icon",
+      "domain": "delloro.com"
+    },
     "Descartes Datamyne": {
       "slug": "descartes-datamyne",
       "file": "assets/provider_logos/descartes-datamyne.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/descartes-datamyne.png"
+    },
+    "Drop": {
+      "slug": "drop",
+      "file": "assets/provider_logos/drop.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/drop.png",
+      "source": "site_icon",
+      "domain": "joindrop.com"
+    },
+    "Dun & Bradstreet": {
+      "slug": "dun-and-bradstreet",
+      "file": "assets/provider_logos/dun-and-bradstreet.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/dun-and-bradstreet.png",
+      "source": "site_icon",
+      "domain": "dnb.com"
+    },
+    "Eagle Alpha": {
+      "slug": "eagle-alpha",
+      "file": "assets/provider_logos/eagle-alpha.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/eagle-alpha.png",
+      "source": "site_icon",
+      "domain": "eaglealpha.com"
+    },
+    "Eduvantis": {
+      "slug": "eduvantis",
+      "file": "assets/provider_logos/eduvantis.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/eduvantis.png",
+      "source": "site_icon",
+      "domain": "eduvantis.com"
     },
     "Energy Aspects": {
       "slug": "energy-aspects",
       "file": "assets/provider_logos/energy-aspects.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/energy-aspects.png"
     },
+    "Engineering News-Record": {
+      "slug": "engineering-news-record",
+      "file": "assets/provider_logos/engineering-news-record.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/engineering-news-record.png",
+      "source": "site_icon",
+      "domain": "enr.com"
+    },
+    "Equifax for Business": {
+      "slug": "equifax-for-business",
+      "file": "assets/provider_logos/equifax-for-business.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/equifax-for-business.png",
+      "source": "site_icon",
+      "domain": "equifax.com"
+    },
+    "Eurasia Group": {
+      "slug": "eurasia-group",
+      "file": "assets/provider_logos/eurasia-group.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/eurasia-group.png",
+      "source": "site_icon",
+      "domain": "eurasiagroup.net"
+    },
+    "Euromonitor International": {
+      "slug": "euromonitor-international",
+      "file": "assets/provider_logos/euromonitor-international.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/euromonitor-international.png",
+      "source": "site_icon",
+      "domain": "euromonitor.com"
+    },
+    "Expana": {
+      "slug": "expana",
+      "file": "assets/provider_logos/expana.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/expana.png",
+      "source": "site_icon",
+      "domain": "expana.com"
+    },
+    "Fable Data": {
+      "slug": "fable-data",
+      "file": "assets/provider_logos/fable-data.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/fable-data.png",
+      "source": "site_icon",
+      "domain": "fabledata.com"
+    },
+    "Facteus": {
+      "slug": "facteus",
+      "file": "assets/provider_logos/facteus.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/facteus.png",
+      "source": "site_icon",
+      "domain": "facteus.com"
+    },
+    "FactSet": {
+      "slug": "factset",
+      "file": "assets/provider_logos/factset.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/factset.png",
+      "source": "site_icon",
+      "domain": "factset.com"
+    },
+    "Fetch": {
+      "slug": "fetch",
+      "file": "assets/provider_logos/fetch.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/fetch.png",
+      "source": "site_icon",
+      "domain": "fetch.com"
+    },
+    "FirstParty": {
+      "slug": "firstparty",
+      "file": "assets/provider_logos/firstparty.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/firstparty.png",
+      "source": "site_icon",
+      "domain": "firstparty.com"
+    },
+    "Flightradar24": {
+      "slug": "flightradar24",
+      "file": "assets/provider_logos/flightradar24.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/flightradar24.png",
+      "source": "site_icon",
+      "domain": "flightradar24.com"
+    },
+    "Forrester": {
+      "slug": "forrester",
+      "file": "assets/provider_logos/forrester.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/forrester.png",
+      "source": "site_icon",
+      "domain": "forrester.com"
+    },
+    "ForwardKeys": {
+      "slug": "forwardkeys",
+      "file": "assets/provider_logos/forwardkeys.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/forwardkeys.png",
+      "source": "site_icon",
+      "domain": "forwardkeys.com"
+    },
+    "Foursquare": {
+      "slug": "foursquare",
+      "file": "assets/provider_logos/foursquare.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/foursquare.png",
+      "source": "site_icon",
+      "domain": "foursquare.com"
+    },
+    "Freightos": {
+      "slug": "freightos",
+      "file": "assets/provider_logos/freightos.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/freightos.png",
+      "source": "site_icon",
+      "domain": "freightos.com"
+    },
+    "FreightWaves": {
+      "slug": "freightwaves",
+      "file": "assets/provider_logos/freightwaves.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/freightwaves.png",
+      "source": "site_icon",
+      "domain": "freightwaves.com"
+    },
+    "Gartner": {
+      "slug": "gartner",
+      "file": "assets/provider_logos/gartner.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/gartner.png",
+      "source": "site_icon",
+      "domain": "gartner.com"
+    },
+    "Global Economics Group": {
+      "slug": "global-economics-group",
+      "file": "assets/provider_logos/global-economics-group.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/global-economics-group.png",
+      "source": "site_icon",
+      "domain": "globaleconomicsgroup.com"
+    },
+    "GlobalData Plc": {
+      "slug": "globaldata-plc",
+      "file": "assets/provider_logos/globaldata-plc.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/globaldata-plc.png",
+      "source": "site_icon",
+      "domain": "globaldata.com"
+    },
+    "Grand View Research": {
+      "slug": "grand-view-research",
+      "file": "assets/provider_logos/grand-view-research.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/grand-view-research.png",
+      "source": "site_icon",
+      "domain": "grandviewresearch.com"
+    },
+    "Green Street": {
+      "slug": "green-street",
+      "file": "assets/provider_logos/green-street.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/green-street.png",
+      "source": "site_icon",
+      "domain": "greenstreet.com"
+    },
     "Grips Intelligence": {
       "slug": "grips-intelligence",
       "file": "assets/provider_logos/grips-intelligence.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/grips-intelligence.png"
+    },
+    "Guideline": {
+      "slug": "guideline",
+      "file": "assets/provider_logos/guideline.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/guideline.png",
+      "source": "site_icon",
+      "domain": "guideline.ai"
+    },
+    "Guidepoint Qsight": {
+      "slug": "guidepoint-qsight",
+      "file": "assets/provider_logos/guidepoint-qsight.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/guidepoint-qsight.png",
+      "source": "site_icon",
+      "domain": "guidepoint.com"
     },
     "Hatched Analytics": {
       "slug": "hatched-analytics",
       "file": "assets/provider_logos/hatched-analytics.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/hatched-analytics.png"
     },
+    "HealthVerity": {
+      "slug": "healthverity",
+      "file": "assets/provider_logos/healthverity.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/healthverity.png",
+      "source": "site_icon",
+      "domain": "healthverity.com"
+    },
     "HundredX": {
       "slug": "hundredx",
       "file": "assets/provider_logos/hundredx.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/hundredx.png"
+    },
+    "ICEYE": {
+      "slug": "iceye",
+      "file": "assets/provider_logos/iceye.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/iceye.png",
+      "source": "site_icon",
+      "domain": "iceye.com"
+    },
+    "ICIS": {
+      "slug": "icis",
+      "file": "assets/provider_logos/icis.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/icis.png",
+      "source": "site_icon",
+      "domain": "icis.com"
+    },
+    "IDC": {
+      "slug": "idc",
+      "file": "assets/provider_logos/idc.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/idc.png",
+      "source": "site_icon",
+      "domain": "idc.com"
+    },
+    "Idem Est Research & Advisory": {
+      "slug": "idem-est-research-and-advisory",
+      "file": "assets/provider_logos/idem-est-research-and-advisory.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/idem-est-research-and-advisory.png",
+      "source": "site_icon",
+      "domain": "idemest.com"
+    },
+    "ImportGenius": {
+      "slug": "importgenius",
+      "file": "assets/provider_logos/importgenius.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/importgenius.png",
+      "source": "site_icon",
+      "domain": "importgenius.com"
+    },
+    "Indagari": {
+      "slug": "indagari",
+      "file": "assets/provider_logos/indagari.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/indagari.png",
+      "source": "site_icon",
+      "domain": "indagari.com"
+    },
+    "Industrial Info Resources": {
+      "slug": "industrial-info-resources",
+      "file": "assets/provider_logos/industrial-info-resources.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/industrial-info-resources.png",
+      "source": "site_icon",
+      "domain": "industrialinfo.com"
+    },
+    "Insight Strategy Group / MarketCast": {
+      "slug": "insight-strategy-group-marketcast",
+      "file": "assets/provider_logos/insight-strategy-group-marketcast.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/insight-strategy-group-marketcast.png",
+      "source": "site_icon",
+      "domain": "marketcast.com"
     },
     "IQVIA": {
       "slug": "iqvia",
       "file": "assets/provider_logos/iqvia.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/iqvia.png"
     },
+    "IWSR": {
+      "slug": "iwsr",
+      "file": "assets/provider_logos/iwsr.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/iwsr.png",
+      "source": "site_icon",
+      "domain": "theiwsr.com"
+    },
+    "J.D. Power": {
+      "slug": "j-d-power",
+      "file": "assets/provider_logos/j-d-power.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/j-d-power.png",
+      "source": "site_icon",
+      "domain": "jdpower.com"
+    },
+    "Janes": {
+      "slug": "janes",
+      "file": "assets/provider_logos/janes.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/janes.png",
+      "source": "site_icon",
+      "domain": "janes.com"
+    },
+    "JATO Dynamics": {
+      "slug": "jato-dynamics",
+      "file": "assets/provider_logos/jato-dynamics.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/jato-dynamics.png",
+      "source": "site_icon",
+      "domain": "jato.com"
+    },
+    "Kalibrate": {
+      "slug": "kalibrate",
+      "file": "assets/provider_logos/kalibrate.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/kalibrate.png",
+      "source": "site_icon",
+      "domain": "kalibrate.com"
+    },
+    "Kantar Consulting": {
+      "slug": "kantar-consulting",
+      "file": "assets/provider_logos/kantar-consulting.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/kantar-consulting.png",
+      "source": "site_icon",
+      "domain": "kantar.com"
+    },
     "Komodo Health": {
       "slug": "komodo-health",
       "file": "assets/provider_logos/komodo-health.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/komodo-health.png"
+    },
+    "Kpler": {
+      "slug": "kpler",
+      "file": "assets/provider_logos/kpler.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/kpler.png",
+      "source": "site_icon",
+      "domain": "kpler.com"
+    },
+    "Leger USA": {
+      "slug": "leger-usa",
+      "file": "assets/provider_logos/leger-usa.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/leger-usa.png",
+      "source": "site_icon",
+      "domain": "leger360.com"
+    },
+    "LegiScan": {
+      "slug": "legiscan",
+      "file": "assets/provider_logos/legiscan.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/legiscan.png",
+      "source": "site_icon",
+      "domain": "legiscan.com"
+    },
+    "Levels.fyi": {
+      "slug": "levels-fyi",
+      "file": "assets/provider_logos/levels-fyi.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/levels-fyi.png",
+      "source": "site_icon",
+      "domain": "levels.fyi"
+    },
+    "LexisNexis": {
+      "slug": "lexisnexis",
+      "file": "assets/provider_logos/lexisnexis.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/lexisnexis.png",
+      "source": "site_icon",
+      "domain": "lexisnexis.com"
+    },
+    "Life Science Intelligence": {
+      "slug": "life-science-intelligence",
+      "file": "assets/provider_logos/life-science-intelligence.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/life-science-intelligence.png",
+      "source": "site_icon",
+      "domain": "lifescienceintelligence.com"
     },
     "Lightcast": {
       "slug": "lightcast",
       "file": "assets/provider_logos/lightcast.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/lightcast.png"
     },
+    "LightCounting": {
+      "slug": "lightcounting",
+      "file": "assets/provider_logos/lightcounting.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/lightcounting.png",
+      "source": "site_icon",
+      "domain": "lightcounting.com"
+    },
     "Linerlytica": {
       "slug": "linerlytica",
       "file": "assets/provider_logos/linerlytica.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/linerlytica.png"
     },
+    "LinkedIn Economic Graph": {
+      "slug": "linkedin-economic-graph",
+      "file": "assets/provider_logos/linkedin-economic-graph.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/linkedin-economic-graph.png",
+      "source": "site_icon",
+      "domain": "linkedin.com"
+    },
     "LinkUp": {
       "slug": "linkup",
       "file": "assets/provider_logos/linkup.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/linkup.png"
+    },
+    "Lux Research": {
+      "slug": "lux-research",
+      "file": "assets/provider_logos/lux-research.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/lux-research.png",
+      "source": "site_icon",
+      "domain": "luxresearchinc.com"
+    },
+    "Luxury Institute": {
+      "slug": "luxury-institute",
+      "file": "assets/provider_logos/luxury-institute.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/luxury-institute.png",
+      "source": "site_icon",
+      "domain": "luxuryinstitute.com"
     },
     "M Science": {
       "slug": "m-science",
@@ -141,50 +804,281 @@
       "file": "assets/provider_logos/maiden-century.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/maiden-century.png"
     },
+    "MarineTraffic": {
+      "slug": "marinetraffic",
+      "file": "assets/provider_logos/marinetraffic.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/marinetraffic.png",
+      "source": "site_icon",
+      "domain": "marinetraffic.com"
+    },
     "MarketPsych": {
       "slug": "marketpsych",
       "file": "assets/provider_logos/marketpsych.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/marketpsych.png"
+    },
+    "Marsh": {
+      "slug": "marsh",
+      "file": "assets/provider_logos/marsh.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/marsh.png",
+      "source": "site_icon",
+      "domain": "marsh.com"
+    },
+    "MedScout": {
+      "slug": "medscout",
+      "file": "assets/provider_logos/medscout.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/medscout.png",
+      "source": "site_icon",
+      "domain": "medscout.io"
+    },
+    "MERICS": {
+      "slug": "merics",
+      "file": "assets/provider_logos/merics.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/merics.png",
+      "source": "site_icon",
+      "domain": "merics.org"
     },
     "MFour": {
       "slug": "mfour",
       "file": "assets/provider_logos/mfour.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/mfour.png"
     },
+    "Mintel": {
+      "slug": "mintel",
+      "file": "assets/provider_logos/mintel.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/mintel.png",
+      "source": "site_icon",
+      "domain": "mintel.com"
+    },
+    "MMR Research": {
+      "slug": "mmr-research",
+      "file": "assets/provider_logos/mmr-research.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/mmr-research.png",
+      "source": "site_icon",
+      "domain": "mmr-research.com"
+    },
+    "MoonFox Data": {
+      "slug": "moonfox-data",
+      "file": "assets/provider_logos/moonfox-data.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/moonfox-data.png",
+      "source": "site_icon",
+      "domain": "moonfox.cn"
+    },
+    "Nasdaq Data Link": {
+      "slug": "nasdaq-data-link",
+      "file": "assets/provider_logos/nasdaq-data-link.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/nasdaq-data-link.png",
+      "source": "site_icon",
+      "domain": "data.nasdaq.com"
+    },
+    "Neudata": {
+      "slug": "neudata",
+      "file": "assets/provider_logos/neudata.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/neudata.png",
+      "source": "site_icon",
+      "domain": "neudata.co"
+    },
+    "NewtonX": {
+      "slug": "newtonx",
+      "file": "assets/provider_logos/newtonx.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/newtonx.png",
+      "source": "site_icon",
+      "domain": "newtonx.com"
+    },
+    "NielsenIQ": {
+      "slug": "nielseniq",
+      "file": "assets/provider_logos/nielseniq.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/nielseniq.png",
+      "source": "site_icon",
+      "domain": "nielseniq.com"
+    },
     "Norstella": {
       "slug": "norstella",
       "file": "assets/provider_logos/norstella.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/norstella.png"
+    },
+    "Numerator": {
+      "slug": "numerator",
+      "file": "assets/provider_logos/numerator.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/numerator.png",
+      "source": "site_icon",
+      "domain": "numerator.com"
+    },
+    "OAG": {
+      "slug": "oag",
+      "file": "assets/provider_logos/oag.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/oag.png",
+      "source": "site_icon",
+      "domain": "oag.com"
+    },
+    "OPIS": {
+      "slug": "opis",
+      "file": "assets/provider_logos/opis.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/opis.png",
+      "source": "site_icon",
+      "domain": "opis.com"
+    },
+    "Orbital Insight": {
+      "slug": "orbital-insight",
+      "file": "assets/provider_logos/orbital-insight.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/orbital-insight.png",
+      "source": "site_icon",
+      "domain": "orbitalinsight.com"
+    },
+    "Paragon Intel": {
+      "slug": "paragon-intel",
+      "file": "assets/provider_logos/paragon-intel.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/paragon-intel.png",
+      "source": "site_icon",
+      "domain": "paragonintel.com"
     },
     "pass_by": {
       "slug": "pass-by",
       "file": "assets/provider_logos/pass-by.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/pass-by.png"
     },
+    "Pathmatics": {
+      "slug": "pathmatics",
+      "file": "assets/provider_logos/pathmatics.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/pathmatics.png",
+      "source": "site_icon",
+      "domain": "pathmatics.com"
+    },
+    "Pave": {
+      "slug": "pave",
+      "file": "assets/provider_logos/pave.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/pave.png",
+      "source": "site_icon",
+      "domain": "pave.com"
+    },
+    "Placer.ai": {
+      "slug": "placer-ai",
+      "file": "assets/provider_logos/placer-ai.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/placer-ai.png",
+      "source": "site_icon",
+      "domain": "placer.ai"
+    },
     "Planet": {
       "slug": "planet",
       "file": "assets/provider_logos/planet.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/planet.png"
+    },
+    "PredictHQ": {
+      "slug": "predicthq",
+      "file": "assets/provider_logos/predicthq.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/predicthq.png",
+      "source": "site_icon",
+      "domain": "predicthq.com"
+    },
+    "Preqin": {
+      "slug": "preqin",
+      "file": "assets/provider_logos/preqin.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/preqin.png",
+      "source": "site_icon",
+      "domain": "preqin.com"
     },
     "Privateer": {
       "slug": "privateer",
       "file": "assets/provider_logos/privateer.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/privateer.png"
     },
+    "Public First": {
+      "slug": "public-first",
+      "file": "assets/provider_logos/public-first.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/public-first.png",
+      "source": "site_icon",
+      "domain": "publicfirst.co.uk"
+    },
     "PurpleLab": {
       "slug": "purplelab",
       "file": "assets/provider_logos/purplelab.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/purplelab.png"
+    },
+    "QualSights": {
+      "slug": "qualsights",
+      "file": "assets/provider_logos/qualsights.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/qualsights.png",
+      "source": "site_icon",
+      "domain": "qualsights.com"
     },
     "QuantCube Technology": {
       "slug": "quantcube-technology",
       "file": "assets/provider_logos/quantcube-technology.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/quantcube-technology.png"
     },
+    "Quid": {
+      "slug": "quid",
+      "file": "assets/provider_logos/quid.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/quid.png",
+      "source": "site_icon",
+      "domain": "quid.com"
+    },
+    "Quiver Quantitative": {
+      "slug": "quiver-quantitative",
+      "file": "assets/provider_logos/quiver-quantitative.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/quiver-quantitative.png",
+      "source": "site_icon",
+      "domain": "quiverquant.com"
+    },
+    "Radius": {
+      "slug": "radius",
+      "file": "assets/provider_logos/radius.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/radius.png",
+      "source": "site_icon",
+      "domain": "radiusinsights.com"
+    },
+    "RavenPack": {
+      "slug": "ravenpack",
+      "file": "assets/provider_logos/ravenpack.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/ravenpack.png",
+      "source": "site_icon",
+      "domain": "ravenpack.com"
+    },
+    "Ravio": {
+      "slug": "ravio",
+      "file": "assets/provider_logos/ravio.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/ravio.png",
+      "source": "site_icon",
+      "domain": "ravio.com"
+    },
+    "Reputation Institute": {
+      "slug": "reputation-institute",
+      "file": "assets/provider_logos/reputation-institute.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/reputation-institute.png",
+      "source": "site_icon",
+      "domain": "reptrak.com"
+    },
+    "RetailStat": {
+      "slug": "retailstat",
+      "file": "assets/provider_logos/retailstat.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/retailstat.png",
+      "source": "site_icon",
+      "domain": "retailstat.com"
+    },
+    "Revelio Labs": {
+      "slug": "revelio-labs",
+      "file": "assets/provider_logos/revelio-labs.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/revelio-labs.png",
+      "source": "site_icon",
+      "domain": "reveliolabs.com"
+    },
+    "Rhodium Group": {
+      "slug": "rhodium-group",
+      "file": "assets/provider_logos/rhodium-group.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/rhodium-group.png",
+      "source": "site_icon",
+      "domain": "rhg.com"
+    },
     "RS Metrics": {
       "slug": "rs-metrics",
       "file": "assets/provider_logos/rs-metrics.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/rs-metrics.png"
+    },
+    "Rystad Energy": {
+      "slug": "rystad-energy",
+      "file": "assets/provider_logos/rystad-energy.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/rystad-energy.png",
+      "source": "site_icon",
+      "domain": "rystadenergy.com"
     },
     "S&P Global": {
       "slug": "sandp-global",
@@ -196,20 +1090,237 @@
       "file": "assets/provider_logos/safegraph.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/safegraph.png"
     },
+    "Sandalwood Advisors": {
+      "slug": "sandalwood-advisors",
+      "file": "assets/provider_logos/sandalwood-advisors.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/sandalwood-advisors.png",
+      "source": "site_icon",
+      "domain": "sandalwoodadvisors.com"
+    },
+    "Schoen Cooperman Research": {
+      "slug": "schoen-cooperman-research",
+      "file": "assets/provider_logos/schoen-cooperman-research.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/schoen-cooperman-research.png",
+      "source": "site_icon",
+      "domain": "schoencooperman.com"
+    },
+    "Sensor Tower": {
+      "slug": "sensor-tower",
+      "file": "assets/provider_logos/sensor-tower.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/sensor-tower.png",
+      "source": "site_icon",
+      "domain": "sensortower.com"
+    },
+    "Seurat Group": {
+      "slug": "seurat-group",
+      "file": "assets/provider_logos/seurat-group.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/seurat-group.png",
+      "source": "site_icon",
+      "domain": "seuratgroup.com"
+    },
     "Shovels": {
       "slug": "shovels",
       "file": "assets/provider_logos/shovels.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/shovels.png"
+    },
+    "Similarweb": {
+      "slug": "similarweb",
+      "file": "assets/provider_logos/similarweb.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/similarweb.png",
+      "source": "site_icon",
+      "domain": "similarweb.com"
+    },
+    "Sinolytics": {
+      "slug": "sinolytics",
+      "file": "assets/provider_logos/sinolytics.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/sinolytics.png",
+      "source": "site_icon",
+      "domain": "sinolytics.de"
+    },
+    "Slintel / 6sense": {
+      "slug": "slintel-6sense",
+      "file": "assets/provider_logos/slintel-6sense.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/slintel-6sense.png",
+      "source": "site_icon",
+      "domain": "6sense.com"
+    },
+    "SmartTRAK": {
+      "slug": "smarttrak",
+      "file": "assets/provider_logos/smarttrak.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/smarttrak.png",
+      "source": "site_icon",
+      "domain": "smarttrak.com"
+    },
+    "Sourceability": {
+      "slug": "sourceability",
+      "file": "assets/provider_logos/sourceability.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/sourceability.png",
+      "source": "site_icon",
+      "domain": "sourceability.com"
+    },
+    "SpaceKnow": {
+      "slug": "spaceknow",
+      "file": "assets/provider_logos/spaceknow.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/spaceknow.png",
+      "source": "site_icon",
+      "domain": "spaceknow.com"
+    },
+    "SpendHound": {
+      "slug": "spendhound",
+      "file": "assets/provider_logos/spendhound.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/spendhound.png",
+      "source": "site_icon",
+      "domain": "spendhound.com"
+    },
+    "Spherix Global Insights": {
+      "slug": "spherix-global-insights",
+      "file": "assets/provider_logos/spherix-global-insights.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/spherix-global-insights.png",
+      "source": "site_icon",
+      "domain": "spherixglobalinsights.com"
+    },
+    "SPINS": {
+      "slug": "spins",
+      "file": "assets/provider_logos/spins.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/spins.png",
+      "source": "site_icon",
+      "domain": "spins.com"
+    },
+    "Spire": {
+      "slug": "spire",
+      "file": "assets/provider_logos/spire.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/spire.png",
+      "source": "site_icon",
+      "domain": "spire.com"
+    },
+    "Supply Chain Insights": {
+      "slug": "supply-chain-insights",
+      "file": "assets/provider_logos/supply-chain-insights.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/supply-chain-insights.png",
+      "source": "site_icon",
+      "domain": "supplychaininsights.com"
+    },
+    "Supplyframe": {
+      "slug": "supplyframe",
+      "file": "assets/provider_logos/supplyframe.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/supplyframe.png",
+      "source": "site_icon",
+      "domain": "supplyframe.com"
+    },
+    "Symphony Health": {
+      "slug": "symphony-health",
+      "file": "assets/provider_logos/symphony-health.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/symphony-health.png",
+      "source": "site_icon",
+      "domain": "symphonyhealth.com"
+    },
+    "TechInsights": {
+      "slug": "techinsights",
+      "file": "assets/provider_logos/techinsights.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/techinsights.png",
+      "source": "site_icon",
+      "domain": "techinsights.com"
+    },
+    "Technomic": {
+      "slug": "technomic",
+      "file": "assets/provider_logos/technomic.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/technomic.png",
+      "source": "site_icon",
+      "domain": "technomic.com"
+    },
+    "TeleGeography": {
+      "slug": "telegeography",
+      "file": "assets/provider_logos/telegeography.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/telegeography.png",
+      "source": "site_icon",
+      "domain": "telegeography.com"
+    },
+    "TenderAlpha": {
+      "slug": "tenderalpha",
+      "file": "assets/provider_logos/tenderalpha.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/tenderalpha.png",
+      "source": "site_icon",
+      "domain": "tenderalpha.com"
+    },
+    "Thinknum Alternative Data": {
+      "slug": "thinknum-alternative-data",
+      "file": "assets/provider_logos/thinknum-alternative-data.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/thinknum-alternative-data.png",
+      "source": "site_icon",
+      "domain": "thinknum.com"
+    },
+    "TickerTrends": {
+      "slug": "tickertrends",
+      "file": "assets/provider_logos/tickertrends.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/tickertrends.png",
+      "source": "site_icon",
+      "domain": "tickertrends.io"
+    },
+    "Trading Economics": {
+      "slug": "trading-economics",
+      "file": "assets/provider_logos/trading-economics.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/trading-economics.png",
+      "source": "site_icon",
+      "domain": "tradingeconomics.com"
+    },
+    "TrendForce": {
+      "slug": "trendforce",
+      "file": "assets/provider_logos/trendforce.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/trendforce.png",
+      "source": "site_icon",
+      "domain": "trendforce.com"
+    },
+    "Trilliant Health": {
+      "slug": "trilliant-health",
+      "file": "assets/provider_logos/trilliant-health.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/trilliant-health.png",
+      "source": "site_icon",
+      "domain": "trillianthealth.com"
+    },
+    "Truveta": {
+      "slug": "truveta",
+      "file": "assets/provider_logos/truveta.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/truveta.png",
+      "source": "site_icon",
+      "domain": "truveta.com"
+    },
+    "Turquoise Health": {
+      "slug": "turquoise-health",
+      "file": "assets/provider_logos/turquoise-health.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/turquoise-health.png",
+      "source": "site_icon",
+      "domain": "turquoise.health"
+    },
+    "Umbra": {
+      "slug": "umbra",
+      "file": "assets/provider_logos/umbra.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/umbra.png",
+      "source": "site_icon",
+      "domain": "umbra.space"
     },
     "Ursa Space Systems": {
       "slug": "ursa-space-systems",
       "file": "assets/provider_logos/ursa-space-systems.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/ursa-space-systems.png"
     },
+    "UxC": {
+      "slug": "uxc",
+      "file": "assets/provider_logos/uxc.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/uxc.png",
+      "source": "site_icon",
+      "domain": "uxc.com"
+    },
     "Vantor": {
       "slug": "vantor",
       "file": "assets/provider_logos/vantor.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/vantor.png"
+    },
+    "Vendr": {
+      "slug": "vendr",
+      "file": "assets/provider_logos/vendr.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/vendr.png",
+      "source": "site_icon",
+      "domain": "vendr.com"
     },
     "Veraset": {
       "slug": "veraset",
@@ -221,10 +1332,87 @@
       "file": "assets/provider_logos/veson-nautical.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/veson-nautical.png"
     },
+    "VesselsValue": {
+      "slug": "vesselsvalue",
+      "file": "assets/provider_logos/vesselsvalue.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/vesselsvalue.png",
+      "source": "site_icon",
+      "domain": "vesselsvalue.com"
+    },
+    "Visible Alpha": {
+      "slug": "visible-alpha",
+      "file": "assets/provider_logos/visible-alpha.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/visible-alpha.png",
+      "source": "site_icon",
+      "domain": "visiblealpha.com"
+    },
+    "Vital Findings": {
+      "slug": "vital-findings",
+      "file": "assets/provider_logos/vital-findings.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/vital-findings.png",
+      "source": "site_icon",
+      "domain": "vitalfindings.com"
+    },
     "Vortexa": {
       "slug": "vortexa",
       "file": "assets/provider_logos/vortexa.png",
       "url": "https://storage.stockthemes.ai/logos/providers/v0/vortexa.png"
+    },
+    "Walmart Data Ventures": {
+      "slug": "walmart-data-ventures",
+      "file": "assets/provider_logos/walmart-data-ventures.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/walmart-data-ventures.png",
+      "source": "site_icon",
+      "domain": "walmartdataventures.com"
+    },
+    "WeatherOptics": {
+      "slug": "weatheroptics",
+      "file": "assets/provider_logos/weatheroptics.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/weatheroptics.png",
+      "source": "site_icon",
+      "domain": "weatheroptics.co"
+    },
+    "WSL Strategic Retail": {
+      "slug": "wsl-strategic-retail",
+      "file": "assets/provider_logos/wsl-strategic-retail.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/wsl-strategic-retail.png",
+      "source": "site_icon",
+      "domain": "wslstrategicretail.com"
+    },
+    "Xeneta": {
+      "slug": "xeneta",
+      "file": "assets/provider_logos/xeneta.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/xeneta.png",
+      "source": "site_icon",
+      "domain": "xeneta.com"
+    },
+    "xMap": {
+      "slug": "xmap",
+      "file": "assets/provider_logos/xmap.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/xmap.png",
+      "source": "site_icon",
+      "domain": "xmap.ai"
+    },
+    "YipitData": {
+      "slug": "yipitdata",
+      "file": "assets/provider_logos/yipitdata.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/yipitdata.png",
+      "source": "site_icon",
+      "domain": "yipitdata.com"
+    },
+    "Yodlee": {
+      "slug": "yodlee",
+      "file": "assets/provider_logos/yodlee.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/yodlee.png",
+      "source": "site_icon",
+      "domain": "yodlee.com"
+    },
+    "Yole Group": {
+      "slug": "yole-group",
+      "file": "assets/provider_logos/yole-group.png",
+      "url": "https://storage.stockthemes.ai/logos/providers/v0/yole-group.png",
+      "source": "site_icon",
+      "domain": "yolegroup.com"
     }
   }
 }
