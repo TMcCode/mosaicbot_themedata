@@ -3,6 +3,8 @@
 Conventions for agents and humans working in this repo (and the sibling web UI).
 Read this before adding packs, series, attachments, or chart UI.
 
+Theme-page build sequence (pack, forums sidecar, wiring, verify, R2, web sync): [`docs/theme_page_workflow.md`](docs/theme_page_workflow.md).
+
 ## Product split (do not collapse)
 
 | Layer | Owns | Does **not** |

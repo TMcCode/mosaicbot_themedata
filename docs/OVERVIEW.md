@@ -25,6 +25,8 @@ Mapping DB seed: `config/series_attachments.json` (`scope`: `theme` | `ticker`).
 
 See **[`../AGENTS.md`](../AGENTS.md)** — packs vs attachments vs web, naming fields, boards, R2 layout.
 
+Theme-page build sequence: **[`theme_page_workflow.md`](theme_page_workflow.md)**.
+
 ## Later
 
 - Admin: attachments editor + **theme score weights/polarity editor** + default boards

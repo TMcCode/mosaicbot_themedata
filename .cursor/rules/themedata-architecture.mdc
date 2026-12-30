@@ -7,6 +7,8 @@ alwaysApply: true
 
 Follow **`AGENTS.md`** at the repo root for architecture and formatting.
 
+When building or refreshing a theme data page, also follow **`docs/theme_page_workflow.md`**.
+
 Hard rules:
 
 - **Pack** = domain dataset (sources + series + derived). Not a release-day bucket.
