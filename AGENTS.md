@@ -315,10 +315,9 @@ A future “add forum pack” agent/LLM should be able to fill: theme + subreddi
 
 **Single writer:** `jobs/kalshi_company_kpi.py` only. Kalshi API + Carbon Prisms merge → `*_cc_monthly` / `kpi_view` on `company_dashboard`. Weekly schedule; publish to `themedata/kalshi_company_kpi/` on R2.
 
-**Readers (no live API):**
+**Production consumer:** **paid stockthemes** reads R2 themedata at build/sync (not a standalone themedata host). Theme/ticker Kalshi charts = attachments + boards; scores from `themedata/scores/`.
 
-- `mosaicbot_kpi_predictions_web` — primary KPI dashboard; `npm run sync` (R2-first).
-- `mosaicbot_themedata_web` — theme/ticker context via attachments + boards (`*_cc_monthly`).
+**Dev-only (no public deploy):** `mosaicbot_themedata_web` (chart preview), `mosaicbot_kpi_predictions_web` (internal KPI dashboard).
 
 Operator flow: **`docs/kalshi_kpi_workflow.md`**.
 
@@ -327,7 +326,8 @@ Operator flow: **`docs/kalshi_kpi_workflow.md`**.
 | Repo | Role |
 |------|------|
 | `mosaicbot_themedata` | Packs, jobs, attachments seed, R2 publish |
-| `mosaicbot_themedata_web` | Static Next.js UI |
-| `mosaicbot_kpi_predictions_web` | Kalshi company KPI UI (reads published pack only) |
+| `mosaicbot_stockthemes` | **Paid product** — presents themedata from published JSON |
+| `mosaicbot_themedata_web` | Dev preview UI only (not product hosting) |
+| `mosaicbot_kpi_predictions_web` | Internal Kalshi KPI dashboard (optional) |
 | `MosaicBotMain_Local_Dev` admin | Attachments / boards editor (planned) |
-| `mosaicbot_stockthemes` / `mosaicbot_stockcontext` | Pattern reference for static export + LW Charts |
+| `mosaicbot_stockcontext` | Pattern reference for static export + LW Charts |
