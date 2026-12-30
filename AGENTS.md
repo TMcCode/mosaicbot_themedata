@@ -326,7 +326,7 @@ Operator flow: **`docs/kalshi_kpi_workflow.md`**.
 | Layer | Role |
 |-------|------|
 | **Reported / official / filings** (FRED, BLS, MTA, FMP revenue, etc.) | **Primary** — should carry most of the chip (`theme_scores.json` component weights). |
-| **Carbon card `*_cc_index`** (`signal_map: carbon_index`) | **Light overlay** — high-frequency spend panel; anchor names only; **not** a substitute for reported comps. |
+| **Carbon card `*_cc_index`** (`signal_map: carbon_index`) | **Light overlay** — high-frequency spend panel; anchor names only; **not** a substitute for reported comps. Recipe uses `*_cc_index`; pack publishes `*_cc_monthly` — `lib/theme_score.pack_series_get` aliases at score time. |
 | **`*_cc_atm`** (`probability_centered`) | **Lighter than index** on the same merchant — forward odds, not settled spend. |
 | **`*_cc_monthly` / foot / POS / app boards** | **Charts first** — same signal as index where applicable; foot/POS/app **not** in scores until explicitly added at low weight. |
 | **Other Kalshi** (comps, margins, election markets) | **Chart-only** unless a deliberate score exception is documented. |

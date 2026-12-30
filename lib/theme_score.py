@@ -59,6 +59,26 @@ def component_source_pack(
     return comp.get("source_pack") or theme_cfg.get("pack")
 
 
+def score_series_alias_key(series_key: str) -> str:
+    """Recipe may say *_cc_index; pack publishes the same signal as *_cc_monthly."""
+    for suffix in ("_cc_index", "_ft_index", "_pos_index", "_app_index"):
+        if series_key.endswith(suffix):
+            return series_key[: -len(suffix)] + suffix.replace("_index", "_monthly")
+    return series_key
+
+
+def pack_series_get(
+    pack_series: dict[str, Any], series_key: str
+) -> dict[str, Any] | None:
+    ser = pack_series.get(series_key)
+    if ser:
+        return ser
+    alt = score_series_alias_key(series_key)
+    if alt != series_key:
+        return pack_series.get(alt)
+    return None
+
+
 def enrich_payload_series_for_theme(
     theme_cfg: dict[str, Any],
     pack_payload: dict[str, Any],
@@ -75,7 +95,7 @@ def enrich_payload_series_for_theme(
         if not comp.get("enabled", True):
             continue
         key = comp.get("series_key")
-        if not key or key in series:
+        if not key or pack_series_get(series, key):
             continue
         src_pack = component_source_pack(theme_cfg, comp)
         if not src_pack:
@@ -88,8 +108,11 @@ def enrich_payload_series_for_theme(
             continue
         other_series = other.get("series") or {}
         for key in keys:
-            if key in other_series:
-                series[key] = other_series[key]
+            if pack_series_get(series, key):
+                continue
+            ser = pack_series_get(other_series, key)
+            if ser:
+                series[key] = ser
 
     if series is pack_payload.get("series"):
         return pack_payload
@@ -409,7 +432,7 @@ def score_history(
         peak_w = max(peak_w, float(comp.get("weight") or 0.0))
         if peak_w <= 0 or polarity == 0:
             continue
-        ser = pack_series.get(key)
+        ser = pack_series_get(pack_series, key)
         if not ser:
             continue
         waiting, _, _ = _waiting_history(comp, ser)
@@ -518,7 +541,7 @@ def score_theme(
         if peak_w <= 0 or polarity == 0:
             continue
 
-        ser = pack_series.get(key)
+        ser = pack_series_get(pack_series, key)
         if not ser:
             missing.append(f"{key}:{metric}")
             components_out.append(
@@ -583,6 +606,11 @@ def score_theme(
         if date > as_of:
             as_of = date
 
+        mapping = str(comp.get("signal_map") or "yoy_clip").strip().lower()
+        display_yoy = yoy
+        if mapping in ("carbon_index", "carbon_yoy_index", "kalshi_carbon_index"):
+            display_yoy = yoy - 100.0
+
         components_out.append(
             {
                 "series_key": key,
@@ -592,7 +620,7 @@ def score_theme(
                 "metric": metric,
                 "weight": round(weight, 4),
                 "polarity": polarity,
-                "yoy_pct": round(yoy, 4),
+                "yoy_pct": round(display_yoy, 4),
                 "signal": round(signal, 4),
                 "contribution": round(contribution, 4),
                 "as_of": date,
