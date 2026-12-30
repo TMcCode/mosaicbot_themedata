@@ -41326,13 +41326,6 @@
       "ticker": "KLAR"
     },
     {
-      "series_key": "kalshi_rocc_cc_monthly",
-      "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
-      "ticker": "RO"
-    },
-    {
       "series_key": "kalshi_aalcc_cc_monthly",
       "scope": "ticker",
       "theme": "Consumer Trends '25: Experience Economy",

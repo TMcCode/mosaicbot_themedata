@@ -3,15 +3,25 @@
 from __future__ import annotations
 
 import calendar
+import json
 import re
 import unicodedata
 import urllib.request
+from functools import lru_cache
+from pathlib import Path
 from typing import Any
 
 from lib.kalshi_carbon_kpi import MetricKind
 
 _PUBLIC_URL = "https://api.carbonarc.co/v2/public-prisms"
 _USER_AGENT = "mosaicbot-themedata/1.0"
+_REGISTRY_PATH = (
+    Path(__file__).resolve().parents[1] / "config" / "kalshi_prism_entities.json"
+)
+
+# Substring fuzzy only; token-overlap scores topped out ~60 and caused false positives (e.g. Denny's → Kohl's).
+FUZZY_MIN_MERGE_SCORE = 100.0
+MIN_FUZZY_NAME_LEN = 5
 
 _METRIC_CATEGORY: dict[str, str] = {
     "credit_card_spend": "Credit Card",
@@ -20,6 +30,8 @@ _METRIC_CATEGORY: dict[str, str] = {
     "point_of_sale": "Point of Sale",
     "app_downloads": "App",
 }
+
+_SKIP_ENTITY_REPRESENTATIONS = frozenset({"category", "state", "title", "ticker"})
 
 _NAME_ALIASES: dict[tuple[str, str], str] = {
     # (kalshi company name, metric) → substring to prefer in Carbon entity_name
@@ -45,6 +57,11 @@ _STOP_TOKENS = frozenset(
         "international",
     }
 )
+
+
+def _entity_in_prism_pool(ent: dict[str, Any]) -> bool:
+    rep = str(ent.get("entity_representation") or "company").strip().lower()
+    return rep not in _SKIP_ENTITY_REPRESENTATIONS
 
 
 def _normalize_name(name: str) -> tuple[list[str], str]:
@@ -73,7 +90,27 @@ def fetch_public_prisms(*, timeout: float = 120.0) -> dict[str, Any]:
         headers={"User-Agent": _USER_AGENT, "Accept": "application/json"},
     )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return __import__("json").load(resp)
+        return json.load(resp)
+
+
+@lru_cache(maxsize=1)
+def load_prism_entity_registry() -> dict[tuple[str, str], int]:
+    """(kalshi_company_name, metric) → Carbon entity_id."""
+    if not _REGISTRY_PATH.is_file():
+        return {}
+    try:
+        doc = json.loads(_REGISTRY_PATH.read_text())
+    except (OSError, json.JSONDecodeError):
+        return {}
+    out: dict[tuple[str, str], int] = {}
+    for row in doc.get("entities") or []:
+        name = str(row.get("kalshi_company_name") or "").strip()
+        metric = str(row.get("metric") or "").strip()
+        eid = row.get("entity_id")
+        if not name or not metric or eid is None:
+            continue
+        out[(name, metric)] = int(eid)
+    return out
 
 
 class PrismsIndex:
@@ -82,16 +119,18 @@ class PrismsIndex:
     def __init__(self, payload: dict[str, Any]) -> None:
         self.prism_count = 0
         self._pool: dict[str, list[tuple[str, str, dict[str, Any]]]] = {}
+        self._by_entity_id: dict[tuple[str, int], dict[str, Any]] = {}
         for prism in payload.get("prisms") or []:
             self.prism_count += 1
             category = str(prism.get("category") or "")
             title = str(prism.get("title") or "")
             for ent in prism.get("entities") or []:
-                if str(ent.get("entity_representation") or "company") not in (
-                    "company",
-                    "",
-                ):
+                if not _entity_in_prism_pool(ent):
                     continue
+                eid = ent.get("entity_id")
+                if eid is not None:
+                    stamped = {**ent, "prism_title": title}
+                    self._by_entity_id[(category, int(eid))] = stamped
                 self._pool.setdefault(category, []).append(
                     (title, str(ent.get("entity_name") or ""), ent)
                 )
@@ -103,10 +142,40 @@ class PrismsIndex:
     def entity_count(self) -> int:
         return sum(len(v) for v in self._pool.values())
 
+    def _lookup_registry(
+        self, company_name: str, metric: str
+    ) -> dict[str, Any] | None:
+        eid = load_prism_entity_registry().get((str(company_name), str(metric)))
+        if eid is None:
+            return None
+        category = _METRIC_CATEGORY.get(str(metric or ""))
+        if not category:
+            return None
+        ent = self._by_entity_id.get((category, int(eid)))
+        if not ent:
+            return None
+        title = str(ent.get("prism_title") or "")
+        if not title:
+            for t, _ename, pool_ent in self._pool.get(category) or []:
+                if int(pool_ent.get("entity_id") or -1) == int(eid):
+                    title = t
+                    break
+        return {
+            **ent,
+            "prism_title": title,
+            "match_score": 1000.0,
+            "match_method": "registry",
+        }
+
     def match_entity(
         self, company_name: str, metric: str | MetricKind | None
     ) -> dict[str, Any] | None:
-        category = _METRIC_CATEGORY.get(str(metric or ""))
+        metric_s = str(metric or "")
+        reg = self._lookup_registry(company_name, metric_s)
+        if reg:
+            return reg
+
+        category = _METRIC_CATEGORY.get(metric_s)
         if not category:
             return None
         pool = self._pool.get(category) or []
@@ -116,37 +185,33 @@ class PrismsIndex:
         ctoks, cstr = _normalize_name(company_name)
         if not ctoks:
             return None
+        if len(cstr) < MIN_FUZZY_NAME_LEN:
+            return None
 
-        alias = _NAME_ALIASES.get((str(company_name), str(metric or "")))
+        alias = _NAME_ALIASES.get((str(company_name), metric_s))
         best_ent: dict[str, Any] | None = None
         best_score = 0.0
         best_title = ""
 
         for title, ename, ent in pool:
-            etoks, estr = _normalize_name(ename)
+            _etoks, estr = _normalize_name(ename)
             if alias and alias not in estr:
                 continue
-            score = 0.0
-            if cstr and (cstr in estr or estr in cstr):
-                score = 100.0 + min(len(cstr), len(estr))
-            else:
-                inter = set(ctoks) & set(etoks)
-                if not inter:
-                    continue
-                score = (len(inter) / max(len(ctoks), len(etoks))) * 50.0
-                if ctoks[:1] == etoks[:1]:
-                    score += 10.0
+            if not (cstr and (cstr in estr or estr in cstr)):
+                continue
+            score = 100.0 + min(len(cstr), len(estr))
             if score > best_score:
                 best_score = score
                 best_ent = ent
                 best_title = title
 
-        if best_ent is None or best_score < 15.0:
+        if best_ent is None or best_score < FUZZY_MIN_MERGE_SCORE:
             return None
         return {
             **best_ent,
             "prism_title": best_title,
             "match_score": round(best_score, 2),
+            "match_method": "fuzzy_substring",
         }
 
     def hist_yoy_points(

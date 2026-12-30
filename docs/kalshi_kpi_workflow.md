@@ -27,6 +27,8 @@ Kalshi on theme/ticker pages: **attachments + default boards** (`*_cc_monthly` /
 
 1. **Kalshi API** — ATM odds paths, settlements (`expiration_value`), open-month consensus.
 2. **Carbon Arc public Prisms** — one GET per run; `hist_yoy` backfill for `*_cc_monthly` (and siblings).
+   Entity match: `config/kalshi_prism_entities.json` registry first, then substring fuzzy only (no token-overlap).
+   Regenerate registry: `python scripts/seed_kalshi_prism_entities.py`; audit: `scripts/audit_kalshi_prism_matches.py`.
 3. Merged monthly series: Prisms history → Kalshi settlement overrides → open month estimate.
 
 Optional: `KALSHI_SKIP_CARBON_PRISMS=1` to skip Prisms (settlements + consensus only).

@@ -294,13 +294,6 @@
       "rationale": "BNPL / pay-later panel."
     },
     {
-      "kalshi_series": "KXROCC",
-      "series_key_atm": "kalshi_rocc_cc_atm",
-      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
-      "ticker": "RO",
-      "rationale": "DTC/subscription card spend."
-    },
-    {
       "kalshi_series": "KXAALCC",
       "series_key_atm": "kalshi_aalcc_cc_atm",
       "primary_theme_slug": "consumer-trends-25-experience-economy",

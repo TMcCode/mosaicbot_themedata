@@ -1,0 +1,1022 @@
+{
+  "version": 1,
+  "description": "Hard map Kalshi kalshi_company_name + kalshi_carbon_metric to Carbon Arc Prisms entity_id. Used before any fuzzy match; weak fuzzy never merges hist_yoy.",
+  "entities": [
+    {
+      "kalshi_company_name": "Abercrombie & Fitch",
+      "metric": "credit_card_spend",
+      "entity_id": 55642,
+      "entity_name": "Abercrombie & Fitch",
+      "prism_title": "Teen Apparel",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Abercrombie & Fitch",
+      "metric": "credit_card_spend_daily",
+      "entity_id": 55642,
+      "entity_name": "Abercrombie & Fitch",
+      "prism_title": "Teen Apparel",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Academy Sports + Outdoors",
+      "metric": "credit_card_spend",
+      "entity_id": 64138,
+      "entity_name": "Academy Sports + Outdoors",
+      "prism_title": "Athletic Wear",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Affirm",
+      "metric": "credit_card_spend",
+      "entity_id": 745,
+      "entity_name": "Affirm",
+      "prism_title": "Buy now, pay later (BNPL)",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Afterpay",
+      "metric": "credit_card_spend",
+      "entity_id": 30341,
+      "entity_name": "Afterpay",
+      "prism_title": "Buy now, pay later (BNPL)",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Alani Nu",
+      "metric": "point_of_sale",
+      "entity_id": 969,
+      "entity_name": "Alani Nu",
+      "prism_title": "Convenience Store Energy Drinks",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Amazon",
+      "metric": "credit_card_spend",
+      "entity_id": 1403,
+      "entity_name": "Amazon",
+      "prism_title": "E-commerce & Marketplaces",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Amazon",
+      "metric": "credit_card_spend_daily",
+      "entity_id": 1403,
+      "entity_name": "Amazon",
+      "prism_title": "E-commerce & Marketplaces",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "American Airlines",
+      "metric": "credit_card_spend",
+      "entity_id": 1464,
+      "entity_name": "American Airlines",
+      "prism_title": "Airline Credit Card Spend",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "American Eagle",
+      "metric": "credit_card_spend",
+      "entity_id": 1495,
+      "entity_name": "American Eagle Outfitters",
+      "prism_title": "Teen Apparel",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Applebee's",
+      "metric": "credit_card_spend",
+      "entity_id": 31179,
+      "entity_name": "Applebee's International",
+      "prism_title": "Casual Dining - Dinner",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "BJ's Wholesale Club",
+      "metric": "foot_traffic",
+      "entity_id": 3867,
+      "entity_name": "BJ's Wholesale Club",
+      "prism_title": "Wholesale Foot Traffic",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "BP",
+      "metric": "credit_card_spend",
+      "entity_id": 7930,
+      "entity_name": "BP (British Petroleum)",
+      "prism_title": "Gas Station Spend in Texas",
+      "map_source": "manual"
+    },
+    {
+      "kalshi_company_name": "Best Buy",
+      "metric": "credit_card_spend",
+      "entity_id": 64152,
+      "entity_name": "Best Buy Co",
+      "prism_title": "Big Box",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Best Buy",
+      "metric": "credit_card_spend_daily",
+      "entity_id": 64152,
+      "entity_name": "Best Buy Co",
+      "prism_title": "Big Box",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Bud Light",
+      "metric": "point_of_sale",
+      "entity_id": 4679,
+      "entity_name": "Bud Light",
+      "prism_title": "Light Beer Spend at Convenience Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Burger King",
+      "metric": "foot_traffic",
+      "entity_id": 4765,
+      "entity_name": "Burger King",
+      "prism_title": "QSR Foot Traffic",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "C4 Energy",
+      "metric": "point_of_sale",
+      "entity_id": 56161,
+      "entity_name": "C4 Energy",
+      "prism_title": "Convenience Store Energy Drinks",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Celsius",
+      "metric": "point_of_sale",
+      "entity_id": 5467,
+      "entity_name": "Celsius",
+      "prism_title": "Convenience Store Energy Drinks",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "ChatGPT",
+      "metric": "app_downloads",
+      "entity_id": 11823,
+      "entity_name": "ChatGPT",
+      "prism_title": "AI Chat Apps",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Chevron",
+      "metric": "credit_card_spend",
+      "entity_id": 34491,
+      "entity_name": "Chevron",
+      "prism_title": "Gas Station Spend in Texas",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Chick-fil-A",
+      "metric": "foot_traffic",
+      "entity_id": 34512,
+      "entity_name": "Chick-fil-A",
+      "prism_title": "Chicken QSR",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Chick-fil-a",
+      "metric": "credit_card_spend",
+      "entity_id": 11078,
+      "entity_name": "Chick-fil-A",
+      "prism_title": "QSR",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Chili's",
+      "metric": "credit_card_spend",
+      "entity_id": 34537,
+      "entity_name": "Chili's Grill & Bar",
+      "prism_title": "Casual Dining - Dinner",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Chipotle",
+      "metric": "credit_card_spend",
+      "entity_id": 64231,
+      "entity_name": "Chipotle Mexican Grill",
+      "prism_title": "QSR",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Chipotle",
+      "metric": "foot_traffic",
+      "entity_id": 34561,
+      "entity_name": "Chipotle Mexican Grill",
+      "prism_title": "Fast Casual",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Claude",
+      "metric": "app_downloads",
+      "entity_id": 11825,
+      "entity_name": "Claude by Anthropic",
+      "prism_title": "AI Chat Apps",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Coca-Cola",
+      "metric": "point_of_sale",
+      "entity_id": 6271,
+      "entity_name": "Coca-Cola",
+      "prism_title": "Soda brands POS sales at convenience stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Coors Light",
+      "metric": "point_of_sale",
+      "entity_id": 56160,
+      "entity_name": "Coors Light",
+      "prism_title": "Light Beer Spend at Convenience Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Costco",
+      "metric": "credit_card_spend",
+      "entity_id": 64236,
+      "entity_name": "Costco Wholesale Corporation",
+      "prism_title": "Big Box",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Costco",
+      "metric": "foot_traffic",
+      "entity_id": 35335,
+      "entity_name": "Costco Wholesale",
+      "prism_title": "Wholesale Foot Traffic",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Cracker Barrel",
+      "metric": "credit_card_spend",
+      "entity_id": 35425,
+      "entity_name": "Cracker Barrel",
+      "prism_title": "Casual Dining - Breakfast",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Culver's",
+      "metric": "foot_traffic",
+      "entity_id": 35625,
+      "entity_name": "Culver's",
+      "prism_title": "Better Burger Brands",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Delta Air Lines",
+      "metric": "credit_card_spend",
+      "entity_id": 36003,
+      "entity_name": "Delta Air Lines",
+      "prism_title": "Airline Credit Card Spend",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Denny's",
+      "metric": "credit_card_spend",
+      "entity_id": 7448,
+      "entity_name": "Denny's",
+      "prism_title": "Casual Dining - Breakfast",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Dick's Sporting Goods",
+      "metric": "credit_card_spend",
+      "entity_id": 64279,
+      "entity_name": "Dick's Sporting Goods",
+      "prism_title": "Athletic Wear",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Dillard's",
+      "metric": "foot_traffic",
+      "entity_id": 7670,
+      "entity_name": "Dillard's",
+      "prism_title": "Department Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Disney+",
+      "metric": "app_downloads",
+      "entity_id": 1514,
+      "entity_name": "Disney+",
+      "prism_title": "Streaming Apps",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Dollar General",
+      "metric": "credit_card_spend",
+      "entity_id": 36388,
+      "entity_name": "Dollar General",
+      "prism_title": "Dollar Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Dollar General",
+      "metric": "credit_card_spend_daily",
+      "entity_id": 36388,
+      "entity_name": "Dollar General",
+      "prism_title": "Dollar Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Dollar General",
+      "metric": "foot_traffic",
+      "entity_id": 36388,
+      "entity_name": "Dollar General",
+      "prism_title": "Dollar Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Dollar General Daily",
+      "metric": "foot_traffic",
+      "entity_id": 36388,
+      "entity_name": "Dollar General",
+      "prism_title": "Dollar Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Dollar Tree",
+      "metric": "credit_card_spend",
+      "entity_id": 7903,
+      "entity_name": "Dollar Tree",
+      "prism_title": "Dollar Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Dollar Tree",
+      "metric": "foot_traffic",
+      "entity_id": 7903,
+      "entity_name": "Dollar Tree",
+      "prism_title": "Dollar Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Dollar Tree Daily",
+      "metric": "foot_traffic",
+      "entity_id": 7903,
+      "entity_name": "Dollar Tree",
+      "prism_title": "Dollar Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Domino's",
+      "metric": "foot_traffic",
+      "entity_id": 36415,
+      "entity_name": "Domino's Pizza",
+      "prism_title": "QSR Foot Traffic",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "DoorDash",
+      "metric": "app_downloads",
+      "entity_id": 1561,
+      "entity_name": "DoorDash - Food Delivery",
+      "prism_title": "Order Delivery Apps",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Dr. Pepper",
+      "metric": "point_of_sale",
+      "entity_id": 8139,
+      "entity_name": "Dr. Pepper",
+      "prism_title": "Soda brands POS sales at convenience stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "DraftKings",
+      "metric": "app_downloads",
+      "entity_id": 1587,
+      "entity_name": "DraftKings Sportsbook & Casino",
+      "prism_title": "US Sportsbook Downloads",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Dutch Bros",
+      "metric": "foot_traffic",
+      "entity_id": 8242,
+      "entity_name": "Dutch Bros. Coffee",
+      "prism_title": "Coffee Foot Traffic",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "ESPN: Live Sports & Scores",
+      "metric": "app_downloads",
+      "entity_id": 1765,
+      "entity_name": "ESPN: Live Sports & Scores",
+      "prism_title": "Streaming Apps",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Eli Lilly",
+      "metric": "credit_card_spend",
+      "entity_id": 65006,
+      "entity_name": "Eli Lilly And Company",
+      "prism_title": "Online Pharmacy Spend",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "ExxonMobil",
+      "metric": "credit_card_spend",
+      "entity_id": 64790,
+      "entity_name": "ExxonMobil Corporation",
+      "prism_title": "Gas Station Spend in Texas",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Facebook",
+      "metric": "app_downloads",
+      "entity_id": 1832,
+      "entity_name": "Facebook",
+      "prism_title": "Social Media and Communications Apps Daily Active Users",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "FanDuel",
+      "metric": "app_downloads",
+      "entity_id": 1870,
+      "entity_name": "FanDuel Sportsbook & Casino",
+      "prism_title": "US Sportsbook Downloads",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Fanduel",
+      "metric": "app_downloads",
+      "entity_id": 1870,
+      "entity_name": "FanDuel Sportsbook & Casino",
+      "prism_title": "US Sportsbook Downloads",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Five Below",
+      "metric": "credit_card_spend",
+      "entity_id": 38141,
+      "entity_name": "Five Below",
+      "prism_title": "Dollar Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Five Below",
+      "metric": "foot_traffic",
+      "entity_id": 38141,
+      "entity_name": "Five Below",
+      "prism_title": "Dollar Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Five Guys",
+      "metric": "foot_traffic",
+      "entity_id": 38144,
+      "entity_name": "Five Guys",
+      "prism_title": "Better Burger Brands",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Foot Locker",
+      "metric": "credit_card_spend",
+      "entity_id": 38340,
+      "entity_name": "Foot Locker",
+      "prism_title": "Athletic Wear",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Gemini",
+      "metric": "app_downloads",
+      "entity_id": 11996,
+      "entity_name": "Google Gemini",
+      "prism_title": "AI Chat Apps",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Grubhub: Food Delivery",
+      "metric": "app_downloads",
+      "entity_id": 2421,
+      "entity_name": "Grubhub: Food Delivery",
+      "prism_title": "Order Delivery Apps",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Home Depot",
+      "metric": "credit_card_spend",
+      "entity_id": 64383,
+      "entity_name": "The Home Depot",
+      "prism_title": "Home Improvement",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Home Depot",
+      "metric": "foot_traffic",
+      "entity_id": 64383,
+      "entity_name": "The Home Depot",
+      "prism_title": "Home Improvement",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Hulu: Stream shows & movies",
+      "metric": "app_downloads",
+      "entity_id": 2667,
+      "entity_name": "Hulu: Stream shows & movies",
+      "prism_title": "Streaming Apps",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "In-N-Out Burger",
+      "metric": "foot_traffic",
+      "entity_id": 41050,
+      "entity_name": "In-N-Out Burger",
+      "prism_title": "Better Burger Brands",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Instacart",
+      "metric": "app_downloads",
+      "entity_id": 2784,
+      "entity_name": "Instacart: Grocery delivery",
+      "prism_title": "Order Delivery Apps",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Instagram",
+      "metric": "app_downloads",
+      "entity_id": 2786,
+      "entity_name": "Instagram",
+      "prism_title": "Social Media and Communications Apps Daily Active Users",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Kit Kat",
+      "metric": "point_of_sale",
+      "entity_id": 14490,
+      "entity_name": "Kit Kat",
+      "prism_title": "Candy brands POS sales at convenience stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Klarna",
+      "metric": "credit_card_spend",
+      "entity_id": 42208,
+      "entity_name": "Klarna",
+      "prism_title": "Buy now, pay later (BNPL)",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Kroger",
+      "metric": "credit_card_spend",
+      "entity_id": 65243,
+      "entity_name": "The Kroger Co",
+      "prism_title": "Grocery",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "LongHorn Steakhouse",
+      "metric": "credit_card_spend",
+      "entity_id": 43174,
+      "entity_name": "Longhorn Steakhouse",
+      "prism_title": "Casual Dining - Dinner",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Lowe's",
+      "metric": "credit_card_spend",
+      "entity_id": 64468,
+      "entity_name": "Lowe's Companies",
+      "prism_title": "Home Improvement",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Lowe's",
+      "metric": "foot_traffic",
+      "entity_id": 64468,
+      "entity_name": "Lowe's Companies",
+      "prism_title": "Home Improvement",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Lululemon",
+      "metric": "credit_card_spend",
+      "entity_id": 64471,
+      "entity_name": "lululemon athletica Inc.",
+      "prism_title": "Athletic Wear",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Lululemon",
+      "metric": "credit_card_spend_daily",
+      "entity_id": 64471,
+      "entity_name": "lululemon athletica Inc.",
+      "prism_title": "Athletic Wear",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Macy's",
+      "metric": "foot_traffic",
+      "entity_id": 43442,
+      "entity_name": "Macy's",
+      "prism_title": "Department Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Macy's Daily",
+      "metric": "foot_traffic",
+      "entity_id": 43442,
+      "entity_name": "Macy's",
+      "prism_title": "Department Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Max: Stream HBO, TV, & Movies",
+      "metric": "app_downloads",
+      "entity_id": 2502,
+      "entity_name": "Max: Stream HBO, TV, & Movies",
+      "prism_title": "Streaming Apps",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "McDonald's",
+      "metric": "credit_card_spend",
+      "entity_id": 64483,
+      "entity_name": "McDonald's Corporation",
+      "prism_title": "QSR",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "McDonald's",
+      "metric": "foot_traffic",
+      "entity_id": 43935,
+      "entity_name": "McDonald's",
+      "prism_title": "QSR Foot Traffic",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Miller Lite",
+      "metric": "point_of_sale",
+      "entity_id": 56086,
+      "entity_name": "Miller Lite",
+      "prism_title": "Light Beer Spend at Convenience Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Monster Energy Drinks",
+      "metric": "point_of_sale",
+      "entity_id": 44667,
+      "entity_name": "Monster Energy Drinks",
+      "prism_title": "Convenience Store Energy Drinks",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Mountain Dew",
+      "metric": "point_of_sale",
+      "entity_id": 17584,
+      "entity_name": "Mountain Dew",
+      "prism_title": "Soda brands POS sales at convenience stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Netflix",
+      "metric": "app_downloads",
+      "entity_id": 3913,
+      "entity_name": "Netflix",
+      "prism_title": "Streaming Apps",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Nordstrom",
+      "metric": "foot_traffic",
+      "entity_id": 45659,
+      "entity_name": "Nordstrom",
+      "prism_title": "Department Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Nordstrom Daily",
+      "metric": "foot_traffic",
+      "entity_id": 45659,
+      "entity_name": "Nordstrom",
+      "prism_title": "Department Stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Olive Garden",
+      "metric": "credit_card_spend",
+      "entity_id": 46070,
+      "entity_name": "Olive Garden",
+      "prism_title": "Casual Dining - Dinner",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Paramount+",
+      "metric": "app_downloads",
+      "entity_id": 4204,
+      "entity_name": "Paramount+",
+      "prism_title": "Streaming Apps",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Peacock TV: Stream TV & Movies",
+      "metric": "app_downloads",
+      "entity_id": 4261,
+      "entity_name": "Peacock TV: Stream TV & Movies",
+      "prism_title": "Streaming Apps",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Pepsi",
+      "metric": "point_of_sale",
+      "entity_id": 19988,
+      "entity_name": "Pepsi",
+      "prism_title": "Soda brands POS sales at convenience stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Pizza Hut",
+      "metric": "foot_traffic",
+      "entity_id": 47229,
+      "entity_name": "Pizza Hut",
+      "prism_title": "QSR Foot Traffic",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Popeyes",
+      "metric": "foot_traffic",
+      "entity_id": 20566,
+      "entity_name": "Popeyes Louisiana Kitchen",
+      "prism_title": "Chicken QSR",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Publix",
+      "metric": "credit_card_spend",
+      "entity_id": 47810,
+      "entity_name": "Publix Super Markets",
+      "prism_title": "Grocery",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Raising Cane's",
+      "metric": "foot_traffic",
+      "entity_id": 21361,
+      "entity_name": "Raising Cane's",
+      "prism_title": "Chicken QSR",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Red Bull",
+      "metric": "point_of_sale",
+      "entity_id": 48245,
+      "entity_name": "Red Bull",
+      "prism_title": "Convenience Store Energy Drinks",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Reese's",
+      "metric": "point_of_sale",
+      "entity_id": 21611,
+      "entity_name": "Reese's",
+      "prism_title": "Candy brands POS sales at convenience stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Regal",
+      "metric": "foot_traffic",
+      "entity_id": 21635,
+      "entity_name": "Regal Entertainment Group",
+      "prism_title": "Move theaters foot traffic",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Ro",
+      "metric": "credit_card_spend",
+      "entity_id": 47377,
+      "entity_name": "Ro",
+      "prism_title": "Online Pharmacy Spend",
+      "map_source": "manual"
+    },
+    {
+      "kalshi_company_name": "Rockstar Energy",
+      "metric": "point_of_sale",
+      "entity_id": 22067,
+      "entity_name": "Rockstar Energy",
+      "prism_title": "Convenience Store Energy Drinks",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Rogue",
+      "metric": "point_of_sale",
+      "entity_id": 57200,
+      "entity_name": "Rogue",
+      "prism_title": "Nicotine products point of sale spend",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Sephora",
+      "metric": "credit_card_spend",
+      "entity_id": 23074,
+      "entity_name": "Sephora",
+      "prism_title": "Beauty",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Sephora",
+      "metric": "credit_card_spend_daily",
+      "entity_id": 23074,
+      "entity_name": "Sephora",
+      "prism_title": "Beauty",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Shake Shack",
+      "metric": "foot_traffic",
+      "entity_id": 23156,
+      "entity_name": "Shake Shack",
+      "prism_title": "Fast Casual",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Shein",
+      "metric": "credit_card_spend",
+      "entity_id": 23219,
+      "entity_name": "Shein Group",
+      "prism_title": "E-commerce & Marketplaces",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Shein",
+      "metric": "credit_card_spend_daily",
+      "entity_id": 23219,
+      "entity_name": "Shein Group",
+      "prism_title": "E-commerce & Marketplaces",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Shell",
+      "metric": "credit_card_spend",
+      "entity_id": 47928,
+      "entity_name": "Royal Dutch Shell",
+      "prism_title": "Gas Station Spend in Texas",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Snickers",
+      "metric": "point_of_sale",
+      "entity_id": 23822,
+      "entity_name": "Snickers",
+      "prism_title": "Candy brands POS sales at convenience stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Southwest Airlines",
+      "metric": "credit_card_spend",
+      "entity_id": 50501,
+      "entity_name": "Southwest Airlines",
+      "prism_title": "Airline Credit Card Spend",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Sprite",
+      "metric": "point_of_sale",
+      "entity_id": 24317,
+      "entity_name": "Sprite",
+      "prism_title": "Soda brands POS sales at convenience stores",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Starbucks",
+      "metric": "credit_card_spend",
+      "entity_id": 64634,
+      "entity_name": "Starbucks Coffee Company",
+      "prism_title": "QSR",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Starbucks",
+      "metric": "foot_traffic",
+      "entity_id": 24406,
+      "entity_name": "Starbucks",
+      "prism_title": "Coffee Foot Traffic",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Sweetgreen",
+      "metric": "foot_traffic",
+      "entity_id": 51375,
+      "entity_name": "Sweetgreen",
+      "prism_title": "Fast Casual",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Taco Bell",
+      "metric": "foot_traffic",
+      "entity_id": 51470,
+      "entity_name": "Taco Bell",
+      "prism_title": "Fast Casual",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Target",
+      "metric": "credit_card_spend",
+      "entity_id": 64702,
+      "entity_name": "Target",
+      "prism_title": "Big Box",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Target",
+      "metric": "foot_traffic",
+      "entity_id": 25269,
+      "entity_name": "Target",
+      "prism_title": "Wholesale Foot Traffic",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Twitter",
+      "metric": "app_downloads",
+      "entity_id": 6037,
+      "entity_name": "Twitter",
+      "prism_title": "Social Media and Communications Apps Daily Active Users",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Uber - Request a ride",
+      "metric": "app_downloads",
+      "entity_id": 6047,
+      "entity_name": "Uber - Request a ride",
+      "prism_title": "Rideshare Apps",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Uber Eats",
+      "metric": "app_downloads",
+      "entity_id": 6049,
+      "entity_name": "Uber Eats: Food Delivery",
+      "prism_title": "Order Delivery Apps",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "United Airlines",
+      "metric": "credit_card_spend",
+      "entity_id": 53463,
+      "entity_name": "United Airlines",
+      "prism_title": "Airline Credit Card Spend",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Urban Outfitters",
+      "metric": "credit_card_spend",
+      "entity_id": 27660,
+      "entity_name": "Urban Outfitters",
+      "prism_title": "Teen Apparel",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Urban Outfitters",
+      "metric": "credit_card_spend_daily",
+      "entity_id": 27660,
+      "entity_name": "Urban Outfitters",
+      "prism_title": "Teen Apparel",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Walmart",
+      "metric": "credit_card_spend",
+      "entity_id": 64781,
+      "entity_name": "Walmart Inc.",
+      "prism_title": "Big Box",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Walmart",
+      "metric": "credit_card_spend_daily",
+      "entity_id": 64781,
+      "entity_name": "Walmart Inc.",
+      "prism_title": "Big Box",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Walmart",
+      "metric": "foot_traffic",
+      "entity_id": 28368,
+      "entity_name": "Walmart",
+      "prism_title": "Wholesale Foot Traffic",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Wendy's",
+      "metric": "credit_card_spend",
+      "entity_id": 64774,
+      "entity_name": "The Wendy's Company",
+      "prism_title": "QSR",
+      "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "WhatsApp Messenger",
+      "metric": "app_downloads",
+      "entity_id": 6468,
+      "entity_name": "WhatsApp Messenger",
+      "prism_title": "Social Media and Communications Apps Daily Active Users",
+      "map_source": "auto_substring"
+    }
+  ]
+}

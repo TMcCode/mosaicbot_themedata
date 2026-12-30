@@ -20457,8 +20457,7 @@
             "kalshi_afrmcc_cc_monthly",
             "kalshi_afterpaycc_cc_monthly",
             "kalshi_amzncc_cc_monthly",
-            "kalshi_klarcc_cc_monthly",
-            "kalshi_rocc_cc_monthly"
+            "kalshi_klarcc_cc_monthly"
           ],
           "section": "primary",
           "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
@@ -28016,19 +28015,6 @@
       "recipes": [
         {
           "series_key": "kalshi_klarcc_cc_monthly",
-          "metric": "raw",
-          "chart_type": "bar"
-        }
-      ]
-    },
-    {
-      "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
-      "ticker": "RO",
-      "recipes": [
-        {
-          "series_key": "kalshi_rocc_cc_monthly",
           "metric": "raw",
           "chart_type": "bar"
         }
