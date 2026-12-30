@@ -321,6 +321,20 @@ A future “add forum pack” agent/LLM should be able to fill: theme + subreddi
 
 Operator flow: **`docs/kalshi_kpi_workflow.md`**.
 
+### Theme backdrop scores vs charts (Carbon / Kalshi)
+
+| Layer | Role |
+|-------|------|
+| **Reported / official / filings** (FRED, BLS, MTA, FMP revenue, etc.) | **Primary** — should carry most of the chip (`theme_scores.json` component weights). |
+| **Carbon card `*_cc_index`** (`signal_map: carbon_index`) | **Light overlay** — high-frequency spend panel; anchor names only; **not** a substitute for reported comps. |
+| **`*_cc_atm`** (`probability_centered`) | **Lighter than index** on the same merchant — forward odds, not settled spend. |
+| **`*_cc_monthly` / foot / POS / app boards** | **Charts first** — same signal as index where applicable; foot/POS/app **not** in scores until explicitly added at low weight. |
+| **Other Kalshi** (comps, margins, election markets) | **Chart-only** unless a deliberate score exception is documented. |
+
+**Weight budget (enabled components):** Kalshi/Carbon (`source_pack: kalshi_company_kpi` or `kalshi_*` keys) should land in **~10–20%** of total component weight per theme — reported/structural inputs keep the rest. Typical per-series: index **0.03–0.06**, ATM **0.03–0.04**; do not stack duplicate merchants without a story (e.g. two anchors max per sub-theme).
+
+Seed / audit: `scripts/patch_kalshi_cc_scores.py` (`python3 scripts/patch_kalshi_cc_scores.py` audits; `--write` to append missing rows). UI: themedata_web treats `*_cc_monthly` as the same score-input family as `*_cc_index` for the “Backdrop score inputs” section.
+
 ## Related repos
 
 | Repo | Role |

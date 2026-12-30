@@ -1,5 +1,16 @@
 #!/usr/bin/env python3
-"""Add Kalshi CC score components to config/theme_scores.json (themes[] only)."""
+"""Add Kalshi CC score components to config/theme_scores.json (themes[] only).
+
+Editorial (backdrop chip):
+- Reported / official series dominate component weights.
+- Kalshi × Carbon card index + ATM odds are a light overlay (~10–20% of enabled
+  component weight per theme).
+- Prefer *_cc_index + optional *_cc_atm in scores; *_cc_monthly is for charts.
+- Foot / POS / app: boards first; score only with explicit low weights.
+
+Audit: python3 scripts/patch_kalshi_cc_scores.py
+Apply:  python3 scripts/patch_kalshi_cc_scores.py --write
+"""
 
 from __future__ import annotations
 
@@ -10,6 +21,79 @@ from pathlib import Path
 _ROOT = Path(__file__).resolve().parents[1]
 _RECIPE = _ROOT / "config" / "theme_scores.json"
 _SRC = "kalshi_company_kpi"
+
+# Share of enabled component weights from kalshi_company_kpi / kalshi_* keys.
+KALSHI_SHARE_TARGET_LO = 0.08
+KALSHI_SHARE_TARGET_HI = 0.22
+WEIGHT_INDEX_LO, WEIGHT_INDEX_HI = 0.03, 0.06
+WEIGHT_ATM_LO, WEIGHT_ATM_HI = 0.03, 0.04
+
+
+def _is_carbon_card_component(comp: dict) -> bool:
+    """Kalshi × Carbon backdrop inputs only (not election / LLM prediction markets)."""
+    if comp.get("source_pack") != _SRC:
+        return False
+    sm = comp.get("signal_map")
+    sk = str(comp.get("series_key") or "")
+    if sm == "carbon_index" or sk.endswith("_cc_index"):
+        return True
+    if sm == "probability_centered" and sk.endswith("_cc_atm"):
+        return True
+    return False
+
+
+def _enabled_components(theme: dict) -> list[dict]:
+    out: list[dict] = []
+    for c in theme.get("components") or []:
+        if c.get("status") in ("disabled", "skipped"):
+            continue
+        if c.get("enabled") is False:
+            continue
+        out.append(c)
+    return out
+
+
+def audit_kalshi_weights(data: dict) -> list[str]:
+    warnings: list[str] = []
+    for theme in data.get("themes") or []:
+        slug = theme.get("theme_slug") or "?"
+        comps = _enabled_components(theme)
+        if not comps:
+            continue
+        carbon = [c for c in comps if _is_carbon_card_component(c)]
+        if not carbon:
+            continue
+        total = sum(float(c.get("weight") or 0) for c in comps)
+        ksum = sum(float(c.get("weight") or 0) for c in carbon)
+        if total <= 0:
+            continue
+        share = ksum / total
+        if share < KALSHI_SHARE_TARGET_LO:
+            warnings.append(
+                f"{slug}: carbon card share {share:.0%} below ~{KALSHI_SHARE_TARGET_LO:.0%} "
+                f"(carbon {ksum:.2f} / total {total:.2f})"
+            )
+        elif share > KALSHI_SHARE_TARGET_HI:
+            warnings.append(
+                f"{slug}: carbon card share {share:.0%} above ~{KALSHI_SHARE_TARGET_HI:.0%} "
+                f"(carbon {ksum:.2f} / total {total:.2f}) — reported should dominate"
+            )
+        for c in carbon:
+            w = float(c.get("weight") or 0)
+            sk = c.get("series_key") or ""
+            if c.get("signal_map") == "carbon_index" or sk.endswith("_cc_index"):
+                if w < WEIGHT_INDEX_LO or w > WEIGHT_INDEX_HI:
+                    warnings.append(
+                        f"{slug}: {sk} weight {w} outside index band "
+                        f"{WEIGHT_INDEX_LO}–{WEIGHT_INDEX_HI}"
+                    )
+            if c.get("signal_map") == "probability_centered" or sk.endswith("_cc_atm"):
+                if w < WEIGHT_ATM_LO or w > WEIGHT_ATM_HI:
+                    warnings.append(
+                        f"{slug}: {sk} weight {w} outside ATM band "
+                        f"{WEIGHT_ATM_LO}–{WEIGHT_ATM_HI}"
+                    )
+    return warnings
 
 
 def _idx(series_key: str, weight: float, rationale: str) -> dict:
@@ -112,11 +196,20 @@ def main() -> int:
             added += 1
             print("add", comp["series_key"], "->", slug)
     print(f"components_added={added}")
+
+    warnings = audit_kalshi_weights(data)
+    if warnings:
+        print("audit:")
+        for w in warnings:
+            print(" ", w)
+    else:
+        print("audit: ok (carbon card shares within editorial bands)")
+
     if write and added:
         _RECIPE.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
         print("wrote", _RECIPE)
     elif not write:
-        print("dry-run; pass --write")
+        print("dry-run; pass --write to persist")
     return 0
 
 
