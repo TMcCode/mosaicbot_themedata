@@ -52,7 +52,6 @@ _SOFT_FAIL = frozenset(
     {
         "arcadis_revenue",
         "intertek_revenue",
-        "kalshi_state_dc_moratorium",
         "kalshi_tn_dc_water_law",
         "kalshi_me_dc_restriction_law",
         "meg_assessment_permitting_annual",
