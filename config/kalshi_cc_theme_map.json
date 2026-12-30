@@ -4,7 +4,13 @@
   "metric_pairs": {
     "odds_series_suffix": "_cc_atm",
     "index_series_suffix": "_cc_index",
-    "monthly_series_suffix": "_cc_monthly"
+    "monthly_series_suffix": "_cc_monthly",
+    "legacy_board_series_re": "kalshi_.+_cc_(atm|index)$"
+  },
+  "chart_defaults": {
+    "theme_display_name": "Card spend index by merchant",
+    "theme_why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate.",
+    "ticker_why_it_matters": "Monthly card-spend index: settled months plus open-month estimate (100 \u2248 flat YoY)."
   },
   "assignments": [
     {

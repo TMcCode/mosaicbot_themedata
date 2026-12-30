@@ -12,7 +12,7 @@ What stockthemes will use (when wired):
 - Editorial: `themedata/series_attachments.json`, `themedata/boards.json`, `themedata/scores/…`
 - Theme slugs aligned with `config/themes.json` (stockthemes join keys)
 
-Kalshi on theme/ticker pages: **attachments + default boards** (`*_cc_monthly` multi-line compare, score chips from anchor `*_cc_index`).
+Kalshi on theme/ticker pages: **attachments + default boards** (`*_cc_monthly` / `*_ft_monthly` / `*_pos_monthly` / `*_app_monthly` multi-line compare; score chips today use anchor `*_cc_index` only).
 
 ## Writer (this repo)
 
@@ -41,6 +41,18 @@ Anchor components use settled index signal (`*_cc_index` / monthly tail); recomp
 |------|---------|
 | **`mosaicbot_themedata_web`** | Local preview of theme/ticker charts + boards (`npm run sync` + `npm run dev`, port 3002). **Do not deploy** as a public themedata product. |
 | **`mosaicbot_kpi_predictions_web`** | Internal Kalshi company KPI dashboard (`npm run sync` + `npm run dev`, port 3003). Optional; not required for stockthemes. CI workflow = **build/sync smoke test** only. |
+
+## Editorial maps (attachments + boards)
+
+| Map | Metrics |
+|-----|---------|
+| `config/kalshi_cc_theme_map.json` | Credit-card spend |
+| `config/kalshi_ft_theme_map.json` | Foot traffic |
+| `config/kalshi_pos_theme_map.json` | Point-of-sale scans |
+| `config/kalshi_app_theme_map.json` | App downloads |
+
+Apply: `python3 scripts/apply_kalshi_carbon_metric_maps.py --write`  
+Boards: `python3 scripts/patch_kalshi_carbon_metric_boards.py --write`
 
 ## Operator checklist
 

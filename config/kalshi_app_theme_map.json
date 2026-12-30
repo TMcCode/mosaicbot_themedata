@@ -1,0 +1,170 @@
+{
+  "schema_version": 0,
+  "description": "Kalshi \u00d7 Carbon Arc monthly app download index by app.",
+  "metric_pairs": {
+    "odds_series_suffix": "_app_atm",
+    "index_series_suffix": "_app_index",
+    "monthly_series_suffix": "_app_monthly",
+    "legacy_board_series_re": "kalshi_.+_app_(atm|index)$"
+  },
+  "chart_defaults": {
+    "theme_display_name": "App download index",
+    "theme_why_it_matters": "Each line is one app's Carbon Arc download index (100 \u2248 flat YoY vs last year); dashed month is an estimate.",
+    "ticker_why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+  },
+  "secondary_by_kalshi_series": {
+    "KXUBERAPP": [
+      "payments-24-integrated-pos"
+    ],
+    "KXDASHAPP": [
+      "payments-24-integrated-pos"
+    ],
+    "KXCARTAPP": [
+      "payments-24-integrated-pos"
+    ]
+  },
+  "assignments": [
+    {
+      "series_key_atm": "kalshi_uberapp_app_atm",
+      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "UBER",
+      "rationale": "Ride-hail downloads",
+      "kalshi_series": "KXUBERAPP"
+    },
+    {
+      "series_key_atm": "kalshi_ubereapp_app_atm",
+      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "UBER",
+      "rationale": "Uber Eats downloads"
+    },
+    {
+      "series_key_atm": "kalshi_lyftapp_app_atm",
+      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "LYFT",
+      "rationale": "Lyft downloads"
+    },
+    {
+      "series_key_atm": "kalshi_dashapp_app_atm",
+      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "DASH",
+      "rationale": "DoorDash downloads"
+    },
+    {
+      "series_key_atm": "kalshi_grubhubapp_app_atm",
+      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "GRUB",
+      "rationale": "Grubhub downloads"
+    },
+    {
+      "series_key_atm": "kalshi_cartapp_app_atm",
+      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "CART",
+      "rationale": "Instacart downloads"
+    },
+    {
+      "series_key_atm": "kalshi_nflxapp_app_atm",
+      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "NFLX",
+      "rationale": "Netflix downloads"
+    },
+    {
+      "series_key_atm": "kalshi_disneyapp_app_atm",
+      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "DIS",
+      "rationale": "Disney+ downloads"
+    },
+    {
+      "series_key_atm": "kalshi_huluapp_app_atm",
+      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "rationale": "Hulu downloads"
+    },
+    {
+      "series_key_atm": "kalshi_maxapp_app_atm",
+      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "WBD",
+      "rationale": "Max downloads"
+    },
+    {
+      "series_key_atm": "kalshi_peacockapp_app_atm",
+      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "CMCSA",
+      "rationale": "Peacock downloads"
+    },
+    {
+      "series_key_atm": "kalshi_paramountapp_app_atm",
+      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "PARA",
+      "rationale": "Paramount+ downloads"
+    },
+    {
+      "series_key_atm": "kalshi_espnapp_app_atm",
+      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "DIS",
+      "rationale": "ESPN app downloads"
+    },
+    {
+      "series_key_atm": "kalshi_dkngapp_app_atm",
+      "primary_theme_slug": "brokerages-exchanges-26-crypto-brokerages-trading",
+      "ticker": "DKNG",
+      "rationale": "DraftKings downloads"
+    },
+    {
+      "series_key_atm": "kalshi_fanduelapp_app_atm",
+      "primary_theme_slug": "brokerages-exchanges-26-crypto-brokerages-trading",
+      "ticker": "FLUT",
+      "rationale": "FanDuel downloads"
+    },
+    {
+      "series_key_atm": "kalshi_gptapp_app_atm",
+      "primary_theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null,
+      "rationale": "ChatGPT downloads"
+    },
+    {
+      "series_key_atm": "kalshi_claudeapp_app_atm",
+      "primary_theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null,
+      "rationale": "Claude downloads",
+      "secondary_theme_slugs": [
+        "megatech-26-anthropic-ecosystem"
+      ]
+    },
+    {
+      "series_key_atm": "kalshi_geminiapp_app_atm",
+      "primary_theme_slug": "ai-25-model-developers-platforms",
+      "ticker": "GOOGL",
+      "rationale": "Gemini downloads"
+    },
+    {
+      "series_key_atm": "kalshi_grokapp_app_atm",
+      "primary_theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null,
+      "rationale": "Grok downloads"
+    },
+    {
+      "series_key_atm": "kalshi_facebookapp_app_atm",
+      "primary_theme_slug": "ai-25-distribution-monetization",
+      "ticker": "META",
+      "rationale": "Facebook downloads"
+    },
+    {
+      "series_key_atm": "kalshi_instagramapp_app_atm",
+      "primary_theme_slug": "ai-25-distribution-monetization",
+      "ticker": "META",
+      "rationale": "Instagram downloads"
+    },
+    {
+      "series_key_atm": "kalshi_twitterapp_app_atm",
+      "primary_theme_slug": "ai-25-distribution-monetization",
+      "ticker": null,
+      "rationale": "Twitter/X downloads"
+    },
+    {
+      "series_key_atm": "kalshi_whatsappapp_app_atm",
+      "primary_theme_slug": "ai-25-distribution-monetization",
+      "ticker": "META",
+      "rationale": "WhatsApp downloads"
+    }
+  ]
+}

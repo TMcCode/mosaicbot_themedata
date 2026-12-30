@@ -313,7 +313,7 @@ A future “add forum pack” agent/LLM should be able to fill: theme + subreddi
 
 ## Kalshi company KPI (Carbon Arc)
 
-**Single writer:** `jobs/kalshi_company_kpi.py` only. Kalshi API + Carbon Prisms merge → `*_cc_monthly` / `kpi_view` on `company_dashboard`. Weekly schedule; publish to `themedata/kalshi_company_kpi/` on R2.
+**Single writer:** `jobs/kalshi_company_kpi.py` only. Kalshi API + Carbon Prisms merge → `*_cc_monthly` / `*_ft_monthly` / `*_pos_monthly` / `*_app_monthly` (+ `kpi_view` on `company_dashboard`). Editorial maps: `config/kalshi_{cc,ft,pos,app}_theme_map.json` → `scripts/apply_kalshi_carbon_metric_maps.py` + `patch_kalshi_carbon_metric_boards.py`. Weekly schedule; publish to `themedata/kalshi_company_kpi/` on R2.
 
 **Production consumer:** **paid stockthemes** reads R2 themedata at build/sync (not a standalone themedata host). Theme/ticker Kalshi charts = attachments + boards; scores from `themedata/scores/`.
 

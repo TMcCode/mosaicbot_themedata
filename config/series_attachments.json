@@ -41394,6 +41394,615 @@
       "theme": "GLP-1 Long '24: GLP-1 Producers & Obesity Therapeutics",
       "theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
       "ticker": "LLY"
+    },
+    {
+      "series_key": "kalshi_sbuxft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "SBUX"
+    },
+    {
+      "series_key": "kalshi_cmgft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "CMG"
+    },
+    {
+      "series_key": "kalshi_cavaft_ft_monthly",
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_sgft_ft_monthly",
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_shakft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "SHAK"
+    },
+    {
+      "series_key": "kalshi_brosft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "BROS"
+    },
+    {
+      "series_key": "kalshi_mcdft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": "MCD"
+    },
+    {
+      "series_key": "kalshi_mcdft_ft_monthly",
+      "scope": "theme",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_cfilft_ft_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_canesft_ft_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_popeyesft_ft_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_kfcft_ft_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_yumtbft_ft_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_bkft_ft_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_culversft_ft_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_fiveguysft_ft_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_innoutft_ft_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_dpzft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": "DPZ"
+    },
+    {
+      "series_key": "kalshi_yumphft_ft_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_hdft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Home Improvement '26: Home Improvement Retailers",
+      "theme_slug": "home-improvement-26-home-improvement-retailers",
+      "ticker": "HD"
+    },
+    {
+      "series_key": "kalshi_lowft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Home Improvement '26: Home Improvement Retailers",
+      "theme_slug": "home-improvement-26-home-improvement-retailers",
+      "ticker": "LOW"
+    },
+    {
+      "series_key": "kalshi_costft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Payments '24: Integrated POS",
+      "theme_slug": "payments-24-integrated-pos",
+      "ticker": "COST"
+    },
+    {
+      "series_key": "kalshi_costft_ft_monthly",
+      "scope": "theme",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_wmtft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Payments '24: Integrated POS",
+      "theme_slug": "payments-24-integrated-pos",
+      "ticker": "WMT"
+    },
+    {
+      "series_key": "kalshi_wmtft_ft_monthly",
+      "scope": "theme",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_tgtft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Payments '24: Integrated POS",
+      "theme_slug": "payments-24-integrated-pos",
+      "ticker": "TGT"
+    },
+    {
+      "series_key": "kalshi_tgtft_ft_monthly",
+      "scope": "theme",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_dgft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Payments '24: Integrated POS",
+      "theme_slug": "payments-24-integrated-pos",
+      "ticker": "DG"
+    },
+    {
+      "series_key": "kalshi_dgft_ft_monthly",
+      "scope": "theme",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_dltrft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Payments '24: Integrated POS",
+      "theme_slug": "payments-24-integrated-pos",
+      "ticker": "DLTR"
+    },
+    {
+      "series_key": "kalshi_dltrft_ft_monthly",
+      "scope": "theme",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_bjft_ft_monthly",
+      "scope": "theme",
+      "theme": "Payments '24: Integrated POS",
+      "theme_slug": "payments-24-integrated-pos",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_nordstromft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Fashion Styles '24: Streetwear, Sportstyle & Sneaker Culture",
+      "theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": "JWN"
+    },
+    {
+      "series_key": "kalshi_ddsft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Fashion Styles '24: Streetwear, Sportstyle & Sneaker Culture",
+      "theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": "DDS"
+    },
+    {
+      "series_key": "kalshi_mft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Fashion Styles '24: Streetwear, Sportstyle & Sneaker Culture",
+      "theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": "M"
+    },
+    {
+      "series_key": "kalshi_fiveft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Consumer Behavior '25: Adult Collectibles & Kidulting",
+      "theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "ticker": "FIVE"
+    },
+    {
+      "series_key": "kalshi_amcft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "AMC"
+    },
+    {
+      "series_key": "kalshi_cnkft_ft_monthly",
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "CNK"
+    },
+    {
+      "series_key": "kalshi_regalft_ft_monthly",
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_budlightpos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurants '26: Pubs & Bars",
+      "theme_slug": "restaurants-26-pubs-bars",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_coorslightpos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurants '26: Pubs & Bars",
+      "theme_slug": "restaurants-26-pubs-bars",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_millerlitepos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurants '26: Pubs & Bars",
+      "theme_slug": "restaurants-26-pubs-bars",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_zynpos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurants '26: Pubs & Bars",
+      "theme_slug": "restaurants-26-pubs-bars",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_velopos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurants '26: Pubs & Bars",
+      "theme_slug": "restaurants-26-pubs-bars",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_onpos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurants '26: Pubs & Bars",
+      "theme_slug": "restaurants-26-pubs-bars",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_cocacolapos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_pepsipos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_drpepperpos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_mountaindewpos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_spritepos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_monsterpos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_redbullpos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_celsiuspos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_c4pos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_rockstarpos_pos_monthly",
+      "scope": "theme",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_hersheyspos_pos_monthly",
+      "scope": "theme",
+      "theme": "Consumer Behavior '25: Adult Collectibles & Kidulting",
+      "theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_reesespos_pos_monthly",
+      "scope": "theme",
+      "theme": "Consumer Behavior '25: Adult Collectibles & Kidulting",
+      "theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_snickerspos_pos_monthly",
+      "scope": "theme",
+      "theme": "Consumer Behavior '25: Adult Collectibles & Kidulting",
+      "theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_kitkatpos_pos_monthly",
+      "scope": "theme",
+      "theme": "Consumer Behavior '25: Adult Collectibles & Kidulting",
+      "theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_twixpos_pos_monthly",
+      "scope": "theme",
+      "theme": "Consumer Behavior '25: Adult Collectibles & Kidulting",
+      "theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_alanipos_pos_monthly",
+      "scope": "theme",
+      "theme": "Beauty '26: Prestige Beauty",
+      "theme_slug": "beauty-26-prestige-beauty",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_roguepos_pos_monthly",
+      "scope": "theme",
+      "theme": "Beauty '26: Prestige Beauty",
+      "theme_slug": "beauty-26-prestige-beauty",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_uberapp_app_monthly",
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "UBER"
+    },
+    {
+      "series_key": "kalshi_uberapp_app_monthly",
+      "scope": "theme",
+      "theme": "Payments '24: Integrated POS",
+      "theme_slug": "payments-24-integrated-pos",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_ubereapp_app_monthly",
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "UBER"
+    },
+    {
+      "series_key": "kalshi_lyftapp_app_monthly",
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "LYFT"
+    },
+    {
+      "series_key": "kalshi_dashapp_app_monthly",
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "DASH"
+    },
+    {
+      "series_key": "kalshi_grubhubapp_app_monthly",
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "GRUB"
+    },
+    {
+      "series_key": "kalshi_cartapp_app_monthly",
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "CART"
+    },
+    {
+      "series_key": "kalshi_nflxapp_app_monthly",
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "NFLX"
+    },
+    {
+      "series_key": "kalshi_disneyapp_app_monthly",
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "DIS"
+    },
+    {
+      "series_key": "kalshi_huluapp_app_monthly",
+      "scope": "theme",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_maxapp_app_monthly",
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "WBD"
+    },
+    {
+      "series_key": "kalshi_peacockapp_app_monthly",
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "CMCSA"
+    },
+    {
+      "series_key": "kalshi_paramountapp_app_monthly",
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "PARA"
+    },
+    {
+      "series_key": "kalshi_espnapp_app_monthly",
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "DIS"
+    },
+    {
+      "series_key": "kalshi_dkngapp_app_monthly",
+      "scope": "ticker",
+      "theme": "Brokerages & Exchanges '26: Crypto Brokerages & Trading",
+      "theme_slug": "brokerages-exchanges-26-crypto-brokerages-trading",
+      "ticker": "DKNG"
+    },
+    {
+      "series_key": "kalshi_fanduelapp_app_monthly",
+      "scope": "ticker",
+      "theme": "Brokerages & Exchanges '26: Crypto Brokerages & Trading",
+      "theme_slug": "brokerages-exchanges-26-crypto-brokerages-trading",
+      "ticker": "FLUT"
+    },
+    {
+      "series_key": "kalshi_gptapp_app_monthly",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_claudeapp_app_monthly",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_claudeapp_app_monthly",
+      "scope": "theme",
+      "theme": "MegaTech '26: Anthropic Ecosystem",
+      "theme_slug": "megatech-26-anthropic-ecosystem",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_geminiapp_app_monthly",
+      "scope": "ticker",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": "GOOGL"
+    },
+    {
+      "series_key": "kalshi_grokapp_app_monthly",
+      "scope": "theme",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_facebookapp_app_monthly",
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "META"
+    },
+    {
+      "series_key": "kalshi_instagramapp_app_monthly",
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "META"
+    },
+    {
+      "series_key": "kalshi_twitterapp_app_monthly",
+      "scope": "theme",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": null
+    },
+    {
+      "series_key": "kalshi_whatsappapp_app_monthly",
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "META"
     }
   ]
 }

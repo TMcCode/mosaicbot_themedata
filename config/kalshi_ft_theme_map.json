@@ -1,0 +1,243 @@
+{
+  "schema_version": 0,
+  "description": "Kalshi \u00d7 Carbon Arc monthly foot traffic: theme/ticker attachments and boards.",
+  "metric_pairs": {
+    "odds_series_suffix": "_ft_atm",
+    "index_series_suffix": "_ft_index",
+    "monthly_series_suffix": "_ft_monthly",
+    "legacy_board_series_re": "kalshi_.+_ft_(atm|index)$"
+  },
+  "chart_defaults": {
+    "theme_display_name": "Foot traffic index by merchant",
+    "theme_why_it_matters": "Each line is one merchant's Carbon Arc foot-traffic index (100 \u2248 flat YoY vs last year); dashed month is an estimate.",
+    "ticker_why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+  },
+  "secondary_by_kalshi_series": {
+    "KXWMTFT": [
+      "agentic-utilities-26-agentic-payments"
+    ],
+    "KXTGTFT": [
+      "agentic-utilities-26-agentic-payments"
+    ],
+    "KXCOSTFT": [
+      "agentic-utilities-26-agentic-payments"
+    ],
+    "KXDGFT": [
+      "agentic-utilities-26-agentic-payments"
+    ],
+    "KXDLTRFT": [
+      "agentic-utilities-26-agentic-payments"
+    ]
+  },
+  "assignments": [
+    {
+      "series_key_atm": "kalshi_sbuxft_ft_atm",
+      "primary_theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "SBUX",
+      "rationale": "Starbucks foot traffic",
+      "kalshi_series": "KXSBUXFT"
+    },
+    {
+      "series_key_atm": "kalshi_cmgft_ft_atm",
+      "primary_theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "CMG",
+      "rationale": "Chipotle foot traffic",
+      "kalshi_series": "KXCMGFT"
+    },
+    {
+      "series_key_atm": "kalshi_cavaft_ft_atm",
+      "primary_theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "rationale": "Cava traffic"
+    },
+    {
+      "series_key_atm": "kalshi_sgft_ft_atm",
+      "primary_theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": null,
+      "rationale": "Sweetgreen traffic"
+    },
+    {
+      "series_key_atm": "kalshi_shakft_ft_atm",
+      "primary_theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "SHAK",
+      "rationale": "Shake Shack traffic"
+    },
+    {
+      "series_key_atm": "kalshi_brosft_ft_atm",
+      "primary_theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "BROS",
+      "rationale": "Dutch Bros traffic"
+    },
+    {
+      "series_key_atm": "kalshi_mcdft_ft_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": "MCD",
+      "rationale": "McDonald's traffic",
+      "kalshi_series": "KXMCDFT",
+      "secondary_theme_slugs": [
+        "return-to-office-24-downtown-lunch-coffee"
+      ]
+    },
+    {
+      "series_key_atm": "kalshi_cfilft_ft_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Chick-fil-A traffic"
+    },
+    {
+      "series_key_atm": "kalshi_canesft_ft_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Raising Cane's traffic"
+    },
+    {
+      "series_key_atm": "kalshi_popeyesft_ft_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Popeyes traffic"
+    },
+    {
+      "series_key_atm": "kalshi_kfcft_ft_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "KFC traffic"
+    },
+    {
+      "series_key_atm": "kalshi_yumtbft_ft_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Taco Bell traffic"
+    },
+    {
+      "series_key_atm": "kalshi_bkft_ft_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Burger King traffic"
+    },
+    {
+      "series_key_atm": "kalshi_culversft_ft_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Culver's traffic"
+    },
+    {
+      "series_key_atm": "kalshi_fiveguysft_ft_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Five Guys traffic"
+    },
+    {
+      "series_key_atm": "kalshi_innoutft_ft_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "In-N-Out traffic"
+    },
+    {
+      "series_key_atm": "kalshi_dpzft_ft_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": "DPZ",
+      "rationale": "Domino's traffic"
+    },
+    {
+      "series_key_atm": "kalshi_yumphft_ft_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Pizza Hut traffic"
+    },
+    {
+      "series_key_atm": "kalshi_hdft_ft_atm",
+      "primary_theme_slug": "home-improvement-26-home-improvement-retailers",
+      "ticker": "HD",
+      "rationale": "Home Depot traffic"
+    },
+    {
+      "series_key_atm": "kalshi_lowft_ft_atm",
+      "primary_theme_slug": "home-improvement-26-home-improvement-retailers",
+      "ticker": "LOW",
+      "rationale": "Lowe's traffic"
+    },
+    {
+      "series_key_atm": "kalshi_costft_ft_atm",
+      "primary_theme_slug": "payments-24-integrated-pos",
+      "ticker": "COST",
+      "rationale": "Costco traffic",
+      "kalshi_series": "KXCOSTFT"
+    },
+    {
+      "series_key_atm": "kalshi_wmtft_ft_atm",
+      "primary_theme_slug": "payments-24-integrated-pos",
+      "ticker": "WMT",
+      "rationale": "Walmart traffic",
+      "kalshi_series": "KXWMTFT"
+    },
+    {
+      "series_key_atm": "kalshi_tgtft_ft_atm",
+      "primary_theme_slug": "payments-24-integrated-pos",
+      "ticker": "TGT",
+      "rationale": "Target traffic",
+      "kalshi_series": "KXTGTFT"
+    },
+    {
+      "series_key_atm": "kalshi_dgft_ft_atm",
+      "primary_theme_slug": "payments-24-integrated-pos",
+      "ticker": "DG",
+      "rationale": "Dollar General traffic",
+      "kalshi_series": "KXDGFT"
+    },
+    {
+      "series_key_atm": "kalshi_dltrft_ft_atm",
+      "primary_theme_slug": "payments-24-integrated-pos",
+      "ticker": "DLTR",
+      "rationale": "Dollar Tree traffic",
+      "kalshi_series": "KXDLTRFT"
+    },
+    {
+      "series_key_atm": "kalshi_bjft_ft_atm",
+      "primary_theme_slug": "payments-24-integrated-pos",
+      "ticker": null,
+      "rationale": "BJ's club traffic"
+    },
+    {
+      "series_key_atm": "kalshi_nordstromft_ft_atm",
+      "primary_theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": "JWN",
+      "rationale": "Nordstrom traffic"
+    },
+    {
+      "series_key_atm": "kalshi_ddsft_ft_atm",
+      "primary_theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": "DDS",
+      "rationale": "Dillard's traffic"
+    },
+    {
+      "series_key_atm": "kalshi_mft_ft_atm",
+      "primary_theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": "M",
+      "rationale": "Macy's traffic"
+    },
+    {
+      "series_key_atm": "kalshi_fiveft_ft_atm",
+      "primary_theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "ticker": "FIVE",
+      "rationale": "Five Below traffic"
+    },
+    {
+      "series_key_atm": "kalshi_amcft_ft_atm",
+      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "AMC",
+      "rationale": "AMC attendance proxy"
+    },
+    {
+      "series_key_atm": "kalshi_cnkft_ft_atm",
+      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "CNK",
+      "rationale": "Cinemark traffic"
+    },
+    {
+      "series_key_atm": "kalshi_regalft_ft_atm",
+      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": null,
+      "rationale": "Regal traffic"
+    }
+  ]
+}

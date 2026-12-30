@@ -1,0 +1,155 @@
+{
+  "schema_version": 0,
+  "description": "Kalshi \u00d7 Carbon Arc monthly point-of-sale scan volume by brand.",
+  "metric_pairs": {
+    "odds_series_suffix": "_pos_atm",
+    "index_series_suffix": "_pos_index",
+    "monthly_series_suffix": "_pos_monthly",
+    "legacy_board_series_re": "kalshi_.+_pos_(atm|index)$"
+  },
+  "chart_defaults": {
+    "theme_display_name": "POS scan index by brand",
+    "theme_why_it_matters": "Each line is one brand's Carbon Arc point-of-sale scan index (100 \u2248 flat YoY vs last year); dashed month is an estimate.",
+    "ticker_why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+  },
+  "assignments": [
+    {
+      "series_key_atm": "kalshi_budlightpos_pos_atm",
+      "primary_theme_slug": "restaurants-26-pubs-bars",
+      "ticker": null,
+      "rationale": "Beer scan share"
+    },
+    {
+      "series_key_atm": "kalshi_coorslightpos_pos_atm",
+      "primary_theme_slug": "restaurants-26-pubs-bars",
+      "ticker": null,
+      "rationale": "Beer scan share"
+    },
+    {
+      "series_key_atm": "kalshi_millerlitepos_pos_atm",
+      "primary_theme_slug": "restaurants-26-pubs-bars",
+      "ticker": null,
+      "rationale": "Beer scan share"
+    },
+    {
+      "series_key_atm": "kalshi_zynpos_pos_atm",
+      "primary_theme_slug": "restaurants-26-pubs-bars",
+      "ticker": null,
+      "rationale": "Nicotine pouch POS"
+    },
+    {
+      "series_key_atm": "kalshi_velopos_pos_atm",
+      "primary_theme_slug": "restaurants-26-pubs-bars",
+      "ticker": null,
+      "rationale": "Nicotine pouch POS"
+    },
+    {
+      "series_key_atm": "kalshi_onpos_pos_atm",
+      "primary_theme_slug": "restaurants-26-pubs-bars",
+      "ticker": null,
+      "rationale": "Nicotine pouch POS"
+    },
+    {
+      "series_key_atm": "kalshi_cocacolapos_pos_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Fountain soda POS"
+    },
+    {
+      "series_key_atm": "kalshi_pepsipos_pos_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Fountain soda POS"
+    },
+    {
+      "series_key_atm": "kalshi_drpepperpos_pos_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Fountain soda POS"
+    },
+    {
+      "series_key_atm": "kalshi_mountaindewpos_pos_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Fountain soda POS"
+    },
+    {
+      "series_key_atm": "kalshi_spritepos_pos_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Fountain soda POS"
+    },
+    {
+      "series_key_atm": "kalshi_monsterpos_pos_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Energy drink POS"
+    },
+    {
+      "series_key_atm": "kalshi_redbullpos_pos_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Energy drink POS"
+    },
+    {
+      "series_key_atm": "kalshi_celsiuspos_pos_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Energy drink POS"
+    },
+    {
+      "series_key_atm": "kalshi_c4pos_pos_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Energy drink POS"
+    },
+    {
+      "series_key_atm": "kalshi_rockstarpos_pos_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Energy drink POS"
+    },
+    {
+      "series_key_atm": "kalshi_hersheyspos_pos_atm",
+      "primary_theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "ticker": null,
+      "rationale": "Confection POS"
+    },
+    {
+      "series_key_atm": "kalshi_reesespos_pos_atm",
+      "primary_theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "ticker": null,
+      "rationale": "Confection POS"
+    },
+    {
+      "series_key_atm": "kalshi_snickerspos_pos_atm",
+      "primary_theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "ticker": null,
+      "rationale": "Confection POS"
+    },
+    {
+      "series_key_atm": "kalshi_kitkatpos_pos_atm",
+      "primary_theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "ticker": null,
+      "rationale": "Confection POS"
+    },
+    {
+      "series_key_atm": "kalshi_twixpos_pos_atm",
+      "primary_theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "ticker": null,
+      "rationale": "Confection POS"
+    },
+    {
+      "series_key_atm": "kalshi_alanipos_pos_atm",
+      "primary_theme_slug": "beauty-26-prestige-beauty",
+      "ticker": null,
+      "rationale": "Better-for-you beverage POS"
+    },
+    {
+      "series_key_atm": "kalshi_roguepos_pos_atm",
+      "primary_theme_slug": "beauty-26-prestige-beauty",
+      "ticker": null,
+      "rationale": "Energy drink POS adjacency"
+    }
+  ]
+}

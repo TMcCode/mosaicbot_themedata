@@ -1224,6 +1224,46 @@
           ],
           "section": "primary",
           "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic index by merchant",
+          "series_keys": [
+            "kalshi_bkft_ft_monthly",
+            "kalshi_canesft_ft_monthly",
+            "kalshi_cfilft_ft_monthly",
+            "kalshi_culversft_ft_monthly",
+            "kalshi_dpzft_ft_monthly",
+            "kalshi_fiveguysft_ft_monthly",
+            "kalshi_innoutft_ft_monthly",
+            "kalshi_kfcft_ft_monthly",
+            "kalshi_mcdft_ft_monthly",
+            "kalshi_popeyesft_ft_monthly",
+            "kalshi_yumphft_ft_monthly",
+            "kalshi_yumtbft_ft_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one merchant's Carbon Arc foot-traffic index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "POS scan index by brand",
+          "series_keys": [
+            "kalshi_c4pos_pos_monthly",
+            "kalshi_celsiuspos_pos_monthly",
+            "kalshi_cocacolapos_pos_monthly",
+            "kalshi_drpepperpos_pos_monthly",
+            "kalshi_monsterpos_pos_monthly",
+            "kalshi_mountaindewpos_pos_monthly",
+            "kalshi_pepsipos_pos_monthly",
+            "kalshi_redbullpos_pos_monthly",
+            "kalshi_rockstarpos_pos_monthly",
+            "kalshi_spritepos_pos_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one brand's Carbon Arc point-of-sale scan index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -1701,6 +1741,17 @@
           ],
           "section": "primary",
           "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic index by merchant",
+          "series_keys": [
+            "kalshi_hdft_ft_monthly",
+            "kalshi_lowft_ft_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one merchant's Carbon Arc foot-traffic index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -1755,6 +1806,12 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly card-spend index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_hdft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -1809,6 +1866,12 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly card-spend index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_lowft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -5252,6 +5315,17 @@
           ],
           "section": "primary",
           "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "POS scan index by brand",
+          "series_keys": [
+            "kalshi_alanipos_pos_monthly",
+            "kalshi_roguepos_pos_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one brand's Carbon Arc point-of-sale scan index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -5649,6 +5723,17 @@
             "crypto_broker_brand_sentiment"
           ],
           "why_it_matters": "Combined brand sentiment tracks whether users are warming to major brokers or venting about fees, custody, and regulation \u2014 an early warning for churn and net deposit trends."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App download index",
+          "series_keys": [
+            "kalshi_dkngapp_app_monthly",
+            "kalshi_fanduelapp_app_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one app's Carbon Arc download index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -6385,6 +6470,21 @@
           ],
           "section": "primary",
           "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic index by merchant",
+          "series_keys": [
+            "kalshi_bjft_ft_monthly",
+            "kalshi_costft_ft_monthly",
+            "kalshi_dgft_ft_monthly",
+            "kalshi_dltrft_ft_monthly",
+            "kalshi_tgtft_ft_monthly",
+            "kalshi_wmtft_ft_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one merchant's Carbon Arc foot-traffic index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -6693,6 +6793,18 @@
           ],
           "section": "primary",
           "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic index by merchant",
+          "series_keys": [
+            "kalshi_ddsft_ft_monthly",
+            "kalshi_mft_ft_monthly",
+            "kalshi_nordstromft_ft_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one merchant's Carbon Arc foot-traffic index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -10377,6 +10489,21 @@
           ],
           "section": "primary",
           "why_it_matters": "Combined brand sentiment from pub communities flags whether operators and venues are winning on experience and value or facing rising guest pushback."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "POS scan index by brand",
+          "series_keys": [
+            "kalshi_budlightpos_pos_monthly",
+            "kalshi_coorslightpos_pos_monthly",
+            "kalshi_millerlitepos_pos_monthly",
+            "kalshi_onpos_pos_monthly",
+            "kalshi_velopos_pos_monthly",
+            "kalshi_zynpos_pos_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one brand's Carbon Arc point-of-sale scan index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -20335,6 +20462,21 @@
           ],
           "section": "primary",
           "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App download index",
+          "series_keys": [
+            "kalshi_cartapp_app_monthly",
+            "kalshi_dashapp_app_monthly",
+            "kalshi_grubhubapp_app_monthly",
+            "kalshi_lyftapp_app_monthly",
+            "kalshi_uberapp_app_monthly",
+            "kalshi_ubereapp_app_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one app's Carbon Arc download index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -20893,6 +21035,19 @@
             "dbx_ai_user_spend_p99"
           ],
           "why_it_matters": "Spend distribution shows how concentrated enterprise AI budgets are \u2014 relevant for platform ARPU and routing products."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App download index",
+          "series_keys": [
+            "kalshi_claudeapp_app_monthly",
+            "kalshi_geminiapp_app_monthly",
+            "kalshi_gptapp_app_monthly",
+            "kalshi_grokapp_app_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one app's Carbon Arc download index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -22290,6 +22445,19 @@
           "chart_type": "line",
           "section": "forum",
           "why_it_matters": "Polarity over posts hitting named distribution products."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App download index",
+          "series_keys": [
+            "kalshi_facebookapp_app_monthly",
+            "kalshi_instagramapp_app_monthly",
+            "kalshi_twitterapp_app_monthly",
+            "kalshi_whatsappapp_app_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one app's Carbon Arc download index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -22609,6 +22777,21 @@
           ],
           "section": "primary",
           "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic index by merchant",
+          "series_keys": [
+            "kalshi_brosft_ft_monthly",
+            "kalshi_cavaft_ft_monthly",
+            "kalshi_cmgft_ft_monthly",
+            "kalshi_sbuxft_ft_monthly",
+            "kalshi_sgft_ft_monthly",
+            "kalshi_shakft_ft_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one merchant's Carbon Arc foot-traffic index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -22659,6 +22842,12 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly card-spend index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_sbuxft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -24686,6 +24875,34 @@
           ],
           "section": "primary",
           "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic index by merchant",
+          "series_keys": [
+            "kalshi_amcft_ft_monthly",
+            "kalshi_cnkft_ft_monthly",
+            "kalshi_regalft_ft_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one merchant's Carbon Arc foot-traffic index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App download index",
+          "series_keys": [
+            "kalshi_disneyapp_app_monthly",
+            "kalshi_espnapp_app_monthly",
+            "kalshi_huluapp_app_monthly",
+            "kalshi_maxapp_app_monthly",
+            "kalshi_nflxapp_app_monthly",
+            "kalshi_paramountapp_app_monthly",
+            "kalshi_peacockapp_app_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one app's Carbon Arc download index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -26986,6 +27203,30 @@
           ],
           "section": "primary",
           "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic index by merchant",
+          "series_keys": [
+            "kalshi_fiveft_ft_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one merchant's Carbon Arc foot-traffic index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "POS scan index by brand",
+          "series_keys": [
+            "kalshi_hersheyspos_pos_monthly",
+            "kalshi_kitkatpos_pos_monthly",
+            "kalshi_reesespos_pos_monthly",
+            "kalshi_snickerspos_pos_monthly",
+            "kalshi_twixpos_pos_monthly"
+          ],
+          "section": "primary",
+          "why_it_matters": "Each line is one brand's Carbon Arc point-of-sale scan index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -27430,6 +27671,12 @@
           "series_key": "kalshi_cmgcc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        },
+        {
+          "series_key": "kalshi_cmgft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -27443,6 +27690,12 @@
           "series_key": "kalshi_mcdcc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        },
+        {
+          "series_key": "kalshi_mcdft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -27612,6 +27865,12 @@
           "series_key": "kalshi_fivecc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        },
+        {
+          "series_key": "kalshi_fiveft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -27625,6 +27884,12 @@
           "series_key": "kalshi_wmtcc_cc_monthly",
           "metric": "raw",
           "chart_type": "bar"
+        },
+        {
+          "series_key": "kalshi_wmtft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -27638,6 +27903,12 @@
           "series_key": "kalshi_tgtcc_cc_monthly",
           "metric": "raw",
           "chart_type": "bar"
+        },
+        {
+          "series_key": "kalshi_tgtft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -27651,6 +27922,12 @@
           "series_key": "kalshi_costcc_cc_monthly",
           "metric": "raw",
           "chart_type": "bar"
+        },
+        {
+          "series_key": "kalshi_costft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -27664,6 +27941,12 @@
           "series_key": "kalshi_dgcc_cc_monthly",
           "metric": "raw",
           "chart_type": "bar"
+        },
+        {
+          "series_key": "kalshi_dgft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -27677,6 +27960,12 @@
           "series_key": "kalshi_dltrcc_cc_monthly",
           "metric": "raw",
           "chart_type": "bar"
+        },
+        {
+          "series_key": "kalshi_dltrft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -27846,6 +28135,314 @@
           "series_key": "kalshi_shelcc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "SHAK",
+      "recipes": [
+        {
+          "series_key": "kalshi_shakft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "BROS",
+      "recipes": [
+        {
+          "series_key": "kalshi_brosft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Restaurant Inputs '26: Chicken Buyers",
+      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": "DPZ",
+      "recipes": [
+        {
+          "series_key": "kalshi_dpzft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Fashion Styles '24: Streetwear, Sportstyle & Sneaker Culture",
+      "theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": "JWN",
+      "recipes": [
+        {
+          "series_key": "kalshi_nordstromft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Fashion Styles '24: Streetwear, Sportstyle & Sneaker Culture",
+      "theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": "DDS",
+      "recipes": [
+        {
+          "series_key": "kalshi_ddsft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Fashion Styles '24: Streetwear, Sportstyle & Sneaker Culture",
+      "theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": "M",
+      "recipes": [
+        {
+          "series_key": "kalshi_mft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "AMC",
+      "recipes": [
+        {
+          "series_key": "kalshi_amcft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "CNK",
+      "recipes": [
+        {
+          "series_key": "kalshi_cnkft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "UBER",
+      "recipes": [
+        {
+          "series_key": "kalshi_ubereapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "LYFT",
+      "recipes": [
+        {
+          "series_key": "kalshi_lyftapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "DASH",
+      "recipes": [
+        {
+          "series_key": "kalshi_dashapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "GRUB",
+      "recipes": [
+        {
+          "series_key": "kalshi_grubhubapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Agentic Utilities '26: Agentic Payments",
+      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "CART",
+      "recipes": [
+        {
+          "series_key": "kalshi_cartapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "NFLX",
+      "recipes": [
+        {
+          "series_key": "kalshi_nflxapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "DIS",
+      "recipes": [
+        {
+          "series_key": "kalshi_espnapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "WBD",
+      "recipes": [
+        {
+          "series_key": "kalshi_maxapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "CMCSA",
+      "recipes": [
+        {
+          "series_key": "kalshi_peacockapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Consumer Trends '25: Experience Economy",
+      "theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "PARA",
+      "recipes": [
+        {
+          "series_key": "kalshi_paramountapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Brokerages & Exchanges '26: Crypto Brokerages & Trading",
+      "theme_slug": "brokerages-exchanges-26-crypto-brokerages-trading",
+      "ticker": "DKNG",
+      "recipes": [
+        {
+          "series_key": "kalshi_dkngapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Brokerages & Exchanges '26: Crypto Brokerages & Trading",
+      "theme_slug": "brokerages-exchanges-26-crypto-brokerages-trading",
+      "ticker": "FLUT",
+      "recipes": [
+        {
+          "series_key": "kalshi_fanduelapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Model Developers & Platforms",
+      "theme_slug": "ai-25-model-developers-platforms",
+      "ticker": "GOOGL",
+      "recipes": [
+        {
+          "series_key": "kalshi_geminiapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "AI '25: Distribution & Monetization",
+      "theme_slug": "ai-25-distribution-monetization",
+      "ticker": "META",
+      "recipes": [
+        {
+          "series_key": "kalshi_whatsappapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
         }
       ]
     }
