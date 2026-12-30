@@ -1,0 +1,2185 @@
+{
+  "schema_version": 0,
+  "fetched_at": "2026-12-30T13:22:08.974531+00:00",
+  "settlement_vendor": "Carbon Arc",
+  "companies": [
+    {
+      "id": "abercrombie-fitch",
+      "name": "Abercrombie & Fitch",
+      "tickers": [
+        "ANF"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_anfcc_cc_atm",
+          "kalshi_series": "KXANFCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "credit_card_spend_daily",
+          "metric_label": "Credit card spend (daily)",
+          "series_key": "kalshi_anfccd_ccd_atm",
+          "kalshi_series": "KXANFCCD",
+          "why_it_matters": "Implied odds on daily credit card spend growth versus the prior year (higher-frequency panel)."
+        }
+      ]
+    },
+    {
+      "id": "academy-sports-outdoors",
+      "name": "Academy Sports + Outdoors",
+      "tickers": [
+        "ASO"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_asocc_cc_atm",
+          "kalshi_series": "KXASOCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "affirm",
+      "name": "Affirm",
+      "tickers": [
+        "AFRM"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_afrmcc_cc_atm",
+          "kalshi_series": "KXAFRMCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "afterpay",
+      "name": "Afterpay",
+      "tickers": [
+        "XYZ"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_afterpaycc_cc_atm",
+          "kalshi_series": "KXAFTERPAYCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "alani-nu",
+      "name": "Alani Nu",
+      "tickers": [
+        "CELH"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_alanipos_pos_atm",
+          "kalshi_series": "KXALANIPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "aldi",
+      "name": "ALDI",
+      "tickers": [
+        "ALDI"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_aldicc_cc_atm",
+          "kalshi_series": "KXALDICC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "tickers": [
+        "AMZN"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_amzncc_cc_atm",
+          "kalshi_series": "KXAMZNCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "credit_card_spend_daily",
+          "metric_label": "Credit card spend (daily)",
+          "series_key": "kalshi_amznccd_ccd_atm",
+          "kalshi_series": "KXAMZNCCD",
+          "why_it_matters": "Implied odds on daily credit card spend growth versus the prior year (higher-frequency panel)."
+        }
+      ]
+    },
+    {
+      "id": "amc",
+      "name": "AMC",
+      "tickers": [
+        "AMC"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_amcft_ft_atm",
+          "kalshi_series": "KXAMCFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "american-airlines",
+      "name": "American Airlines",
+      "tickers": [
+        "AAL"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_aalcc_cc_atm",
+          "kalshi_series": "KXAALCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "american-eagle",
+      "name": "American Eagle",
+      "tickers": [
+        "AEO"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_aeocc_cc_atm",
+          "kalshi_series": "KXAEOCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "applebee-s",
+      "name": "Applebee's",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_applebeescc_cc_atm",
+          "kalshi_series": "KXAPPLEBEESCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "best-buy",
+      "name": "Best Buy",
+      "tickers": [
+        "BBY"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_bbycc_cc_atm",
+          "kalshi_series": "KXBBYCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "credit_card_spend_daily",
+          "metric_label": "Credit card spend (daily)",
+          "series_key": "kalshi_bbyccd_ccd_atm",
+          "kalshi_series": "KXBBYCCD",
+          "why_it_matters": "Implied odds on daily credit card spend growth versus the prior year (higher-frequency panel)."
+        }
+      ]
+    },
+    {
+      "id": "bj-s-wholesale-club",
+      "name": "BJ's Wholesale Club",
+      "tickers": [
+        "BJ"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_bjft_ft_atm",
+          "kalshi_series": "KXBJFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "bp",
+      "name": "BP",
+      "tickers": [
+        "BP"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_bpcc_cc_atm",
+          "kalshi_series": "KXBPCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "bud-light",
+      "name": "Bud Light",
+      "tickers": [
+        "BUD"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_budlightpos_pos_atm",
+          "kalshi_series": "KXBUDLIGHTPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "burger-king",
+      "name": "Burger King",
+      "tickers": [
+        "BK"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_bkft_ft_atm",
+          "kalshi_series": "KXBKFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "c4-energy",
+      "name": "C4 Energy",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_c4pos_pos_atm",
+          "kalshi_series": "KXC4POS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "cava",
+      "name": "Cava",
+      "tickers": [
+        "CAVA"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_cavaft_ft_atm",
+          "kalshi_series": "KXCAVAFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "celsius",
+      "name": "Celsius",
+      "tickers": [
+        "CELH"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_celsiuspos_pos_atm",
+          "kalshi_series": "KXCELSIUSPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_gptapp_app_atm",
+          "kalshi_series": "KXGPTAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "chevron",
+      "name": "Chevron",
+      "tickers": [
+        "CVX"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_cvxcc_cc_atm",
+          "kalshi_series": "KXCVXCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "chick-fil-a",
+      "name": "Chick-fil-A",
+      "tickers": [
+        "CFIL"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_cfilcc_cc_atm",
+          "kalshi_series": "KXCFILCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_cfilft_ft_atm",
+          "kalshi_series": "KXCFILFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "chili-s",
+      "name": "Chili's",
+      "tickers": [
+        "EAT"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_chiliscc_cc_atm",
+          "kalshi_series": "KXCHILISCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "chipotle",
+      "name": "Chipotle",
+      "tickers": [
+        "CMG"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_cmgcc_cc_atm",
+          "kalshi_series": "KXCMGCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_cmgft_ft_atm",
+          "kalshi_series": "KXCMGFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "cinemark",
+      "name": "Cinemark",
+      "tickers": [
+        "CNK"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_cnkft_ft_atm",
+          "kalshi_series": "KXCNKFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_claudeapp_app_atm",
+          "kalshi_series": "KXCLAUDEAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "coca-cola",
+      "name": "Coca-Cola",
+      "tickers": [
+        "KO"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_cocacolapos_pos_atm",
+          "kalshi_series": "KXCOCACOLAPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "coors-light",
+      "name": "Coors Light",
+      "tickers": [
+        "TAP"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_coorslightpos_pos_atm",
+          "kalshi_series": "KXCOORSLIGHTPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "costco",
+      "name": "Costco",
+      "tickers": [
+        "COST"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_costcc_cc_atm",
+          "kalshi_series": "KXCOSTCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_costft_ft_atm",
+          "kalshi_series": "KXCOSTFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "cracker-barrel",
+      "name": "Cracker Barrel",
+      "tickers": [
+        "CBRL"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_cbrlcc_cc_atm",
+          "kalshi_series": "KXCBRLCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "culver-s",
+      "name": "Culver's",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_culversft_ft_atm",
+          "kalshi_series": "KXCULVERSFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "delta-air-lines",
+      "name": "Delta Air Lines",
+      "tickers": [
+        "DAL"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_dalcc_cc_atm",
+          "kalshi_series": "KXDALCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "denny-s",
+      "name": "Denny's",
+      "tickers": [
+        "DENN"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_denncc_cc_atm",
+          "kalshi_series": "KXDENNCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "dick-s-sporting-goods",
+      "name": "Dick's Sporting Goods",
+      "tickers": [
+        "DKS"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_dkscc_cc_atm",
+          "kalshi_series": "KXDKSCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "dillard-s",
+      "name": "Dillard's",
+      "tickers": [
+        "DDS"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_ddsft_ft_atm",
+          "kalshi_series": "KXDDSFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "disney",
+      "name": "Disney+",
+      "tickers": [
+        "DIS"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_disneyapp_app_atm",
+          "kalshi_series": "KXDISNEYAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "dollar-general",
+      "name": "Dollar General",
+      "tickers": [
+        "DG"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_dgcc_cc_atm",
+          "kalshi_series": "KXDGCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "credit_card_spend_daily",
+          "metric_label": "Credit card spend (daily)",
+          "series_key": "kalshi_dgccd_ccd_atm",
+          "kalshi_series": "KXDGCCD",
+          "why_it_matters": "Implied odds on daily credit card spend growth versus the prior year (higher-frequency panel)."
+        },
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_dgft_ft_atm",
+          "kalshi_series": "KXDGFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "dollar-general-daily",
+      "name": "Dollar General Daily",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_dgftd_ft_atm",
+          "kalshi_series": "KXDGFTD",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "dollar-tree",
+      "name": "Dollar Tree",
+      "tickers": [
+        "DLTR"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_dltrcc_cc_atm",
+          "kalshi_series": "KXDLTRCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_dltrft_ft_atm",
+          "kalshi_series": "KXDLTRFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "dollar-tree-daily",
+      "name": "Dollar Tree Daily",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_dltrftd_ft_atm",
+          "kalshi_series": "KXDLTRFTD",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "domino-s",
+      "name": "Domino's",
+      "tickers": [
+        "DPZ"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_dpzft_ft_atm",
+          "kalshi_series": "KXDPZFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "doordash",
+      "name": "DoorDash",
+      "tickers": [
+        "DASH"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_dashapp_app_atm",
+          "kalshi_series": "KXDASHAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "dr-pepper",
+      "name": "Dr. Pepper",
+      "tickers": [
+        "KDP"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_drpepperpos_pos_atm",
+          "kalshi_series": "KXDRPEPPERPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "draftkings",
+      "name": "DraftKings",
+      "tickers": [
+        "DKNG"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_dkngapp_app_atm",
+          "kalshi_series": "KXDKNGAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "dutch-bros",
+      "name": "Dutch Bros",
+      "tickers": [
+        "BROS"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_brosft_ft_atm",
+          "kalshi_series": "KXBROSFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "eli-lilly",
+      "name": "Eli Lilly",
+      "tickers": [
+        "LLY"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_llycc_cc_atm",
+          "kalshi_series": "KXLLYCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "espn-live-sports-scores",
+      "name": "ESPN: Live Sports & Scores",
+      "tickers": [
+        "ESPN"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_espnapp_app_atm",
+          "kalshi_series": "KXESPNAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "exxonmobil",
+      "name": "ExxonMobil",
+      "tickers": [
+        "XOM"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_exxoncc_cc_atm",
+          "kalshi_series": "KXEXXONCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "tickers": [
+        "META"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_facebookapp_app_atm",
+          "kalshi_series": "KXFACEBOOKAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "fanduel",
+      "name": "FanDuel",
+      "tickers": [
+        "FLUT"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_fanduelapp_app_atm",
+          "kalshi_series": "KXFANDUELAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        },
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_fanduel_app_atm",
+          "kalshi_series": "KXFANDUEL",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "five-below",
+      "name": "Five Below",
+      "tickers": [
+        "FIVE"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_fivecc_cc_atm",
+          "kalshi_series": "KXFIVECC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_fiveft_ft_atm",
+          "kalshi_series": "KXFIVEFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "five-guys",
+      "name": "Five Guys",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_fiveguysft_ft_atm",
+          "kalshi_series": "KXFIVEGUYSFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "foot-locker",
+      "name": "Foot Locker",
+      "tickers": [
+        "FL"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_flcc_cc_atm",
+          "kalshi_series": "KXFLCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_geminiapp_app_atm",
+          "kalshi_series": "KXGEMINIAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "tickers": [
+        "GROK"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_grokapp_app_atm",
+          "kalshi_series": "KXGROKAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "grubhub-food-delivery",
+      "name": "Grubhub: Food Delivery",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_grubhubapp_app_atm",
+          "kalshi_series": "KXGRUBHUBAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "hershey-s",
+      "name": "Hershey's",
+      "tickers": [
+        "HSY"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_hersheyspos_pos_atm",
+          "kalshi_series": "KXHERSHEYSPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "hims",
+      "name": "Hims",
+      "tickers": [
+        "HIMS"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_himscc_cc_atm",
+          "kalshi_series": "KXHIMSCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "home-depot",
+      "name": "Home Depot",
+      "tickers": [
+        "HD"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_hdcc_cc_atm",
+          "kalshi_series": "KXHDCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_hdft_ft_atm",
+          "kalshi_series": "KXHDFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "hulu-stream-shows-movies",
+      "name": "Hulu: Stream shows & movies",
+      "tickers": [
+        "HULU"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_huluapp_app_atm",
+          "kalshi_series": "KXHULUAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "ihop",
+      "name": "IHOP",
+      "tickers": [
+        "IHOP"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_ihopcc_cc_atm",
+          "kalshi_series": "KXIHOPCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "in-n-out-burger",
+      "name": "In-N-Out Burger",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_innoutft_ft_atm",
+          "kalshi_series": "KXINNOUTFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "instacart",
+      "name": "Instacart",
+      "tickers": [
+        "CART"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_cartapp_app_atm",
+          "kalshi_series": "KXCARTAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "tickers": [
+        "META"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_instagramapp_app_atm",
+          "kalshi_series": "KXINSTAGRAMAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "kfc",
+      "name": "KFC",
+      "tickers": [
+        "KFC"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_kfcft_ft_atm",
+          "kalshi_series": "KXKFCFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "kit-kat",
+      "name": "Kit Kat",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_kitkatpos_pos_atm",
+          "kalshi_series": "KXKITKATPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "klarna",
+      "name": "Klarna",
+      "tickers": [
+        "KLAR"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_klarcc_cc_atm",
+          "kalshi_series": "KXKLARCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "kroger",
+      "name": "Kroger",
+      "tickers": [
+        "KR"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_krcc_cc_atm",
+          "kalshi_series": "KXKRCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "longhorn-steakhouse",
+      "name": "LongHorn Steakhouse",
+      "tickers": [
+        "DRI"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_longhorncc_cc_atm",
+          "kalshi_series": "KXLONGHORNCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "lowe-s",
+      "name": "Lowe's",
+      "tickers": [
+        "LOW"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_lowcc_cc_atm",
+          "kalshi_series": "KXLOWCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_lowft_ft_atm",
+          "kalshi_series": "KXLOWFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "lululemon",
+      "name": "Lululemon",
+      "tickers": [
+        "LULU"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_lulucc_cc_atm",
+          "kalshi_series": "KXLULUCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "credit_card_spend_daily",
+          "metric_label": "Credit card spend (daily)",
+          "series_key": "kalshi_luluccd_ccd_atm",
+          "kalshi_series": "KXLULUCCD",
+          "why_it_matters": "Implied odds on daily credit card spend growth versus the prior year (higher-frequency panel)."
+        }
+      ]
+    },
+    {
+      "id": "lyft",
+      "name": "Lyft",
+      "tickers": [
+        "LYFT"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_lyftapp_app_atm",
+          "kalshi_series": "KXLYFTAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "macy-s",
+      "name": "Macy's",
+      "tickers": [
+        "M"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_mft_ft_atm",
+          "kalshi_series": "KXMFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "macy-s-daily",
+      "name": "Macy's Daily",
+      "tickers": [
+        "M"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_mftd_ft_atm",
+          "kalshi_series": "KXMFTD",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "max-stream-hbo-tv-movies",
+      "name": "Max: Stream HBO, TV, & Movies",
+      "tickers": [
+        "MAX"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_maxapp_app_atm",
+          "kalshi_series": "KXMAXAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "mcdonald-s",
+      "name": "McDonald's",
+      "tickers": [
+        "MCD"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_mcdcc_cc_atm",
+          "kalshi_series": "KXMCDCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_mcdft_ft_atm",
+          "kalshi_series": "KXMCDFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "miller-lite",
+      "name": "Miller Lite",
+      "tickers": [
+        "TAP"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_millerlitepos_pos_atm",
+          "kalshi_series": "KXMILLERLITEPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "monster-energy-drinks",
+      "name": "Monster Energy Drinks",
+      "tickers": [
+        "MNST"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_monsterpos_pos_atm",
+          "kalshi_series": "KXMONSTERPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "mountain-dew",
+      "name": "Mountain Dew",
+      "tickers": [
+        "PEP"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_mountaindewpos_pos_atm",
+          "kalshi_series": "KXMOUNTAINDEWPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "tickers": [
+        "NFLX"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_nflxapp_app_atm",
+          "kalshi_series": "KXNFLXAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "nordstrom",
+      "name": "Nordstrom",
+      "tickers": [
+        "JWN"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_nordstromft_ft_atm",
+          "kalshi_series": "KXNORDSTROMFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "nordstrom-daily",
+      "name": "Nordstrom Daily",
+      "tickers": [
+        "JWN"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_nordstromftd_ft_atm",
+          "kalshi_series": "KXNORDSTROMFTD",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "olive-garden",
+      "name": "Olive Garden",
+      "tickers": [
+        "DRI"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_olivegardencc_cc_atm",
+          "kalshi_series": "KXOLIVEGARDENCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "on",
+      "name": "on!",
+      "tickers": [
+        "ON"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_onpos_pos_atm",
+          "kalshi_series": "KXONPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "paramount",
+      "name": "Paramount+",
+      "tickers": [
+        "PARA"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_paramountapp_app_atm",
+          "kalshi_series": "KXPARAMOUNTAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "peacock-tv-stream-tv-movies",
+      "name": "Peacock TV: Stream TV & Movies",
+      "tickers": [
+        "CMCSA"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_peacockapp_app_atm",
+          "kalshi_series": "KXPEACOCKAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "pepsi",
+      "name": "Pepsi",
+      "tickers": [
+        "PEP"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_pepsipos_pos_atm",
+          "kalshi_series": "KXPEPSIPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "pizza-hut",
+      "name": "Pizza Hut",
+      "tickers": [
+        "YUMPH"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_yumphft_ft_atm",
+          "kalshi_series": "KXYUMPHFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "popeyes",
+      "name": "Popeyes",
+      "tickers": [
+        "QSR"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_popeyesft_ft_atm",
+          "kalshi_series": "KXPOPEYESFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "publix",
+      "name": "Publix",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_publixcc_cc_atm",
+          "kalshi_series": "KXPUBLIXCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "raising-cane-s",
+      "name": "Raising Cane's",
+      "tickers": [
+        "CANES"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_canesft_ft_atm",
+          "kalshi_series": "KXCANESFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "red-bull",
+      "name": "Red Bull",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_redbullpos_pos_atm",
+          "kalshi_series": "KXREDBULLPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "reese-s",
+      "name": "Reese's",
+      "tickers": [
+        "HSY"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_reesespos_pos_atm",
+          "kalshi_series": "KXREESESPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "regal",
+      "name": "Regal",
+      "tickers": [
+        "REGAL"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_regalft_ft_atm",
+          "kalshi_series": "KXREGALFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "ro",
+      "name": "Ro",
+      "tickers": [
+        "RO"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_rocc_cc_atm",
+          "kalshi_series": "KXROCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "rockstar-energy",
+      "name": "Rockstar Energy",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_rockstarpos_pos_atm",
+          "kalshi_series": "KXROCKSTARPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "rogue",
+      "name": "Rogue",
+      "tickers": [
+        "ROGUE"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_roguepos_pos_atm",
+          "kalshi_series": "KXROGUEPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "sephora",
+      "name": "Sephora",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_sephoracc_cc_atm",
+          "kalshi_series": "KXSEPHORACC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "credit_card_spend_daily",
+          "metric_label": "Credit card spend (daily)",
+          "series_key": "kalshi_sephoraccd_ccd_atm",
+          "kalshi_series": "KXSEPHORACCD",
+          "why_it_matters": "Implied odds on daily credit card spend growth versus the prior year (higher-frequency panel)."
+        }
+      ]
+    },
+    {
+      "id": "shake-shack",
+      "name": "Shake Shack",
+      "tickers": [
+        "SHAK"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_shakft_ft_atm",
+          "kalshi_series": "KXSHAKFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "shein",
+      "name": "Shein",
+      "tickers": [
+        "SHEIN"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_sheincc_cc_atm",
+          "kalshi_series": "KXSHEINCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "credit_card_spend_daily",
+          "metric_label": "Credit card spend (daily)",
+          "series_key": "kalshi_sheinccd_ccd_atm",
+          "kalshi_series": "KXSHEINCCD",
+          "why_it_matters": "Implied odds on daily credit card spend growth versus the prior year (higher-frequency panel)."
+        }
+      ]
+    },
+    {
+      "id": "shell",
+      "name": "Shell",
+      "tickers": [
+        "SHEL"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_shelcc_cc_atm",
+          "kalshi_series": "KXSHELCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "snickers",
+      "name": "Snickers",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_snickerspos_pos_atm",
+          "kalshi_series": "KXSNICKERSPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "southwest-airlines",
+      "name": "Southwest Airlines",
+      "tickers": [
+        "LUV"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_luvcc_cc_atm",
+          "kalshi_series": "KXLUVCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_spritepos_pos_atm",
+          "kalshi_series": "KXSPRITEPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "starbucks",
+      "name": "Starbucks",
+      "tickers": [
+        "SBUX"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_sbuxcc_cc_atm",
+          "kalshi_series": "KXSBUXCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_sbuxft_ft_atm",
+          "kalshi_series": "KXSBUXFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "sweetgreen",
+      "name": "Sweetgreen",
+      "tickers": [
+        "SG"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_sgft_ft_atm",
+          "kalshi_series": "KXSGFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "taco-bell",
+      "name": "Taco Bell",
+      "tickers": [
+        "YUMTB"
+      ],
+      "metrics": [
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_yumtbft_ft_atm",
+          "kalshi_series": "KXYUMTBFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "target",
+      "name": "Target",
+      "tickers": [
+        "TGT"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_tgtcc_cc_atm",
+          "kalshi_series": "KXTGTCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_tgtft_ft_atm",
+          "kalshi_series": "KXTGTFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "temu",
+      "name": "Temu",
+      "tickers": [
+        "TEMU"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_temucc_cc_atm",
+          "kalshi_series": "KXTEMUCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "credit_card_spend_daily",
+          "metric_label": "Credit card spend (daily)",
+          "series_key": "kalshi_temuccd_ccd_atm",
+          "kalshi_series": "KXTEMUCCD",
+          "why_it_matters": "Implied odds on daily credit card spend growth versus the prior year (higher-frequency panel)."
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "Twitter",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_twitterapp_app_atm",
+          "kalshi_series": "KXTWITTERAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "twix",
+      "name": "Twix",
+      "tickers": [
+        "TWIX"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_twixpos_pos_atm",
+          "kalshi_series": "KXTWIXPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "uber-request-a-ride",
+      "name": "Uber - Request a ride",
+      "tickers": [
+        "UBER"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_uberapp_app_atm",
+          "kalshi_series": "KXUBERAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "uber-eats",
+      "name": "Uber Eats",
+      "tickers": [
+        "UBERE"
+      ],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_ubereapp_app_atm",
+          "kalshi_series": "KXUBEREAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "ulta",
+      "name": "Ulta",
+      "tickers": [
+        "ULTA"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_ultacc_cc_atm",
+          "kalshi_series": "KXULTACC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "credit_card_spend_daily",
+          "metric_label": "Credit card spend (daily)",
+          "series_key": "kalshi_ultaccd_ccd_atm",
+          "kalshi_series": "KXULTACCD",
+          "why_it_matters": "Implied odds on daily credit card spend growth versus the prior year (higher-frequency panel)."
+        }
+      ]
+    },
+    {
+      "id": "united-airlines",
+      "name": "United Airlines",
+      "tickers": [
+        "UAL"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_ualcc_cc_atm",
+          "kalshi_series": "KXUALCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "urban-outfitters",
+      "name": "Urban Outfitters",
+      "tickers": [
+        "URBN"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_urbncc_cc_atm",
+          "kalshi_series": "KXURBNCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "credit_card_spend_daily",
+          "metric_label": "Credit card spend (daily)",
+          "series_key": "kalshi_urbnccd_ccd_atm",
+          "kalshi_series": "KXURBNCCD",
+          "why_it_matters": "Implied odds on daily credit card spend growth versus the prior year (higher-frequency panel)."
+        }
+      ]
+    },
+    {
+      "id": "velo",
+      "name": "Velo",
+      "tickers": [
+        "VELO"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_velopos_pos_atm",
+          "kalshi_series": "KXVELOPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "walmart",
+      "name": "Walmart",
+      "tickers": [
+        "WMT"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_wmtcc_cc_atm",
+          "kalshi_series": "KXWMTCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        },
+        {
+          "metric": "credit_card_spend_daily",
+          "metric_label": "Credit card spend (daily)",
+          "series_key": "kalshi_wmtccd_ccd_atm",
+          "kalshi_series": "KXWMTCCD",
+          "why_it_matters": "Implied odds on daily credit card spend growth versus the prior year (higher-frequency panel)."
+        },
+        {
+          "metric": "foot_traffic",
+          "metric_label": "Foot traffic",
+          "series_key": "kalshi_wmtft_ft_atm",
+          "kalshi_series": "KXWMTFT",
+          "why_it_matters": "Implied odds on year-over-year store visits versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "wendy-s",
+      "name": "Wendy's",
+      "tickers": [
+        "WEN"
+      ],
+      "metrics": [
+        {
+          "metric": "credit_card_spend",
+          "metric_label": "Credit card spend",
+          "series_key": "kalshi_wencc_cc_atm",
+          "kalshi_series": "KXWENCC",
+          "why_it_matters": "Implied odds on year-over-year credit card spend versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-messenger",
+      "name": "WhatsApp Messenger",
+      "tickers": [],
+      "metrics": [
+        {
+          "metric": "app_downloads",
+          "metric_label": "App downloads",
+          "series_key": "kalshi_whatsappapp_app_atm",
+          "kalshi_series": "KXWHATSAPPAPP",
+          "why_it_matters": "Implied odds on year-over-year mobile app download growth versus the same month a year ago."
+        }
+      ]
+    },
+    {
+      "id": "zyn",
+      "name": "Zyn",
+      "tickers": [
+        "ZYN"
+      ],
+      "metrics": [
+        {
+          "metric": "point_of_sale",
+          "metric_label": "Point of sale",
+          "series_key": "kalshi_zynpos_pos_atm",
+          "kalshi_series": "KXZYNPOS",
+          "why_it_matters": "Implied odds on year-over-year retail scanner sales versus the same month a year ago."
+        }
+      ]
+    }
+  ],
+  "sector_arrays": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "series_key": "kalshi_aiapparray_array_atm",
+      "kalshi_series": "KXAIAPPARRAY",
+      "metric": "sector_array",
+      "metric_label": "Sector composite"
+    },
+    {
+      "id": "big-box",
+      "name": "Big box",
+      "series_key": "kalshi_bigboxarray_array_atm",
+      "kalshi_series": "KXBIGBOXARRAY",
+      "metric": "sector_array",
+      "metric_label": "Sector composite"
+    },
+    {
+      "id": "coffee-chain",
+      "name": "Coffee chain",
+      "series_key": "kalshi_coffeearray_array_atm",
+      "kalshi_series": "KXCOFFEEARRAY",
+      "metric": "sector_array",
+      "metric_label": "Sector composite"
+    },
+    {
+      "id": "delivery",
+      "name": "Delivery",
+      "series_key": "kalshi_delivarray_array_atm",
+      "kalshi_series": "KXDELIVARRAY",
+      "metric": "sector_array",
+      "metric_label": "Sector composite"
+    },
+    {
+      "id": "energy-drink",
+      "name": "Energy drink",
+      "series_key": "kalshi_energyarray_array_atm",
+      "kalshi_series": "KXENERGYARRAY",
+      "metric": "sector_array",
+      "metric_label": "Sector composite"
+    },
+    {
+      "id": "fast-food",
+      "name": "Fast food",
+      "series_key": "kalshi_fastarray_array_atm",
+      "kalshi_series": "KXFASTARRAY",
+      "metric": "sector_array",
+      "metric_label": "Sector composite"
+    },
+    {
+      "id": "gas-station",
+      "name": "Gas station",
+      "series_key": "kalshi_gasarray_array_atm",
+      "kalshi_series": "KXGASARRAY",
+      "metric": "sector_array",
+      "metric_label": "Sector composite"
+    },
+    {
+      "id": "light-beer",
+      "name": "Light beer",
+      "series_key": "kalshi_beerarray_array_atm",
+      "kalshi_series": "KXBEERARRAY",
+      "metric": "sector_array",
+      "metric_label": "Sector composite"
+    },
+    {
+      "id": "nicotine",
+      "name": "Nicotine",
+      "series_key": "kalshi_nicotinearray_array_atm",
+      "kalshi_series": "KXNICOTINEARRAY",
+      "metric": "sector_array",
+      "metric_label": "Sector composite"
+    },
+    {
+      "id": "rideshare",
+      "name": "Rideshare",
+      "series_key": "kalshi_ridearray_array_atm",
+      "kalshi_series": "KXRIDEARRAY",
+      "metric": "sector_array",
+      "metric_label": "Sector composite"
+    },
+    {
+      "id": "soda",
+      "name": "Soda",
+      "series_key": "kalshi_sodaarray_array_atm",
+      "kalshi_series": "KXSODAARRAY",
+      "metric": "sector_array",
+      "metric_label": "Sector composite"
+    },
+    {
+      "id": "streaming",
+      "name": "Streaming",
+      "series_key": "kalshi_streamarray_array_atm",
+      "kalshi_series": "KXSTREAMARRAY",
+      "metric": "sector_array",
+      "metric_label": "Sector composite"
+    },
+    {
+      "id": "teen-apparel",
+      "name": "Teen apparel",
+      "series_key": "kalshi_teenarray_array_atm",
+      "kalshi_series": "KXTEENARRAY",
+      "metric": "sector_array",
+      "metric_label": "Sector composite"
+    }
+  ],
+  "metric_labels": {
+    "credit_card_spend": "Credit card spend",
+    "credit_card_spend_daily": "Credit card spend (daily)",
+    "foot_traffic": "Foot traffic",
+    "point_of_sale": "Point of sale",
+    "app_downloads": "App downloads",
+    "sector_array": "Sector composite"
+  }
+}

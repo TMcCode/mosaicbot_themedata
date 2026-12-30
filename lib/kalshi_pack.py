@@ -16,9 +16,15 @@ Catalog fields:
     like a year roll — does not stitch odds across strikes.
   - ``kalshi_ladder_family`` optional override (default: infer from match)
   - ``kalshi_auto_roll`` default True
+  - ``kalshi_stitch_periods`` if true, same-``match`` period rolls (e.g. monthly
+    credit-card spend ``…-05JAN27B-T100`` → ``…-05FEB27B-T100``) **append** the
+    prior path instead of chart reset. Ladder strike retargets still reset.
+  - ``kalshi_chain_settled`` if true, backfill from settled markets on the same
+    series+match (oldest → newest) before the live contract — one-time depth.
 
 If no open successor matches, raises so the pack omits the series (page drop).
-On roll: archives prior contract offline and resets live history to the new ticker.
+On roll: archives prior contract offline and resets live history to the new ticker
+unless ``kalshi_stitch_periods`` (period roll only).
 """
 
 from __future__ import annotations
@@ -33,6 +39,8 @@ from lib import kalshi as kalshilib
 from lib import r2 as r2lib
 
 _DATE_PART = re.compile(r"^\d{2}[A-Z]{3}\d{0,2}$")  # 26NOV / 26NOV02 / 27FEB28
+# Kalshi reporting-period event tokens (credit-card spend, arrays): 26DEC07, 05JAN27B
+_KALSHI_PERIOD_EVENT = re.compile(r"^\d{2}[A-Z]{3}\d{2}[A-Z]?$")
 _YEAR = re.compile(r"^20\d{2}$")
 _YY = re.compile(r"^\d{2}$")
 # Annual event suffix: bare YY (26) or YY + letter variant (26B / 27A).
@@ -62,6 +70,7 @@ def infer_roll_match(series_ticker: str, market_ticker: str) -> str | None:
             continue
         if (
             _DATE_PART.fullmatch(part)
+            or _KALSHI_PERIOD_EVENT.fullmatch(part)
             or _YEAR.fullmatch(part)
             or _YY.fullmatch(part)
             or _YY_EVENT.fullmatch(part)
@@ -96,6 +105,13 @@ def resolve_match(meta: dict[str, Any]) -> str | None:
 
 
 _T_STRIKE = re.compile(r"^T\d+(\.\d+)?$")
+# Kalshi index ladders encode decimals as ``P``: ``T100P5`` = above 100.5
+_KALSHI_T_INDEX = re.compile(r"^T\d+(?:P\d+)?$")
+
+
+def _is_t_index_fragment(frag: str) -> bool:
+    f = str(frag or "").strip().upper()
+    return bool(_T_STRIKE.fullmatch(f) or _KALSHI_T_INDEX.fullmatch(f))
 
 
 def ladder_family(match: str | None) -> str | None:
@@ -103,7 +119,7 @@ def ladder_family(match: str | None) -> str | None:
     m = str(match or "").strip().upper()
     if not m or m in ("*", "ANY", "SERIES"):
         return None
-    if _T_STRIKE.fullmatch(m):
+    if _is_t_index_fragment(m):
         return "T"
     parts = [p for p in m.split("-") if p]
     if len(parts) >= 2 and _NUMERIC_STRIKE.fullmatch(parts[-1]):
@@ -130,7 +146,7 @@ def _fragment_in_family(frag: str | None, family: str) -> bool:
     f = frag.upper()
     fam = family.upper()
     if fam in ("T", "TSTRIKE"):
-        return bool(_T_STRIKE.fullmatch(f))
+        return _is_t_index_fragment(f)
     if f == fam:
         return True
     if not f.startswith(fam + "-"):
@@ -543,6 +559,104 @@ def _merge_chain_segment(
     return pred + live, note
 
 
+def chain_settled_periods(
+    live_pts: list[dict[str, Any]],
+    meta: dict[str, Any],
+    *,
+    resolved_ticker: str | None = None,
+) -> tuple[list[dict[str, Any]], str | None]:
+    """Prepend settled markets on the same series+match (credit-card spend periods)."""
+    if not meta.get("kalshi_chain_settled"):
+        return live_pts, None
+    series_t = str(meta.get("kalshi_series") or "").strip()
+    match = resolve_match(meta)
+    if not series_t:
+        return live_pts, None
+    lookback = int(meta.get("kalshi_chain_lookback_days") or 900)
+    live_ticker = str(resolved_ticker or meta.get("kalshi_ticker") or "").strip().upper()
+    settled = kalshilib.list_all_series_markets(series_t, status="settled", limit=200)
+    matched = [m for m in settled if kalshilib.market_matches_roll(m, match)]
+    if not matched:
+        return live_pts, None
+
+    def _event_key(m: dict[str, Any]) -> str:
+        t = str(m.get("ticker") or "")
+        parts = t.split("-")
+        return parts[1] if len(parts) >= 3 else t
+
+    def _sort_key(m: dict[str, Any]) -> str:
+        return str(m.get("close_time") or m.get("expiration_time") or m.get("ticker") or "")
+
+    # One representative market per reporting period (event), oldest first.
+    by_event: dict[str, dict[str, Any]] = {}
+    for m in matched:
+        ev = _event_key(m)
+        prior = by_event.get(ev)
+        if prior is None or _sort_key(m) < _sort_key(prior):
+            by_event[ev] = m
+    events = sorted(by_event.values(), key=_sort_key)
+    if live_ticker:
+        events = [
+            m
+            for m in events
+            if str(m.get("ticker") or "").upper() != live_ticker
+        ]
+    if not events:
+        return live_pts, None
+
+    from datetime import date, timedelta
+
+    segments: list[tuple[str, list[dict[str, Any]]]] = []
+    notes: list[str] = []
+    for m in events:
+        ticker = str(m.get("ticker") or "").strip()
+        if not ticker:
+            continue
+        try:
+            pred_pts, _mm = kalshilib.fetch_daily_probability(
+                series_ticker=series_t,
+                market_ticker=ticker,
+                lookback_days=lookback,
+            )
+            segments.append((ticker, pred_pts))
+        except Exception as e:
+            notes.append(f"settled skip {ticker}: {e}")
+    if not segments:
+        return live_pts, None
+
+    segments.append(("live", list(live_pts)))
+    merged: list[dict[str, Any]] = []
+    for i, (label, seg) in enumerate(segments):
+        norm = [
+            {"date": str(p["date"])[:10], "value": float(p["value"])}
+            for p in seg
+            if p.get("date") is not None and p.get("value") is not None
+        ]
+        if i + 1 < len(segments):
+            nxt = segments[i + 1][1]
+            next_dates = [str(p.get("date") or "")[:10] for p in nxt if p.get("date")]
+            if next_dates:
+                first_next = min(next_dates)
+                try:
+                    until = (
+                        date.fromisoformat(first_next) - timedelta(days=1)
+                    ).isoformat()
+                except ValueError:
+                    until = first_next
+                norm = [p for p in norm if p["date"] <= until]
+        merged.extend(norm)
+        if label != "live" and norm:
+            notes.append(f"settled {label} through {norm[-1]['date']} ({len(norm)} pts)")
+
+    by_day: dict[str, float] = {}
+    for p in merged:
+        by_day[p["date"]] = p["value"]
+    pts = [{"date": d, "value": by_day[d]} for d in sorted(by_day)]
+    if len(pts) <= len(live_pts):
+        return live_pts, None
+    return pts, "; ".join(notes)
+
+
 def chain_predecessor_history(
     live_pts: list[dict[str, Any]],
     meta: dict[str, Any],
@@ -668,6 +782,11 @@ def fetch_from_meta(
         stamp_contract_close(meta, mm)
         if start:
             pts = [p for p in pts if p["date"] >= start]
+        pts, settled_note = chain_settled_periods(pts, meta, resolved_ticker=ticker)
+        settled_notes: list[str] = []
+        if settled_note:
+            settled_notes.append(settled_note)
+            write_history(out_dir, key, r2_prefix, pts)
         chained, chain_note = chain_predecessor_history(
             pts,
             meta,
@@ -675,7 +794,7 @@ def fetch_from_meta(
             r2_prefix=r2_prefix,
             series_key=key,
         )
-        notes = []
+        notes = list(settled_notes)
         if chain_note:
             pts = chained
             notes.append(chain_note)
@@ -705,6 +824,7 @@ def fetch_from_meta(
         ticker = ticker_pref
 
     lookback = int(meta.get("kalshi_lookback_days") or 400)
+    stitch_periods = bool(meta.get("kalshi_stitch_periods"))
     pts, mm = kalshilib.fetch_daily_probability_auto(
         series_ticker=series_t,
         strike=meta.get("kalshi_strike"),
@@ -713,21 +833,36 @@ def fetch_from_meta(
         lookback_days=lookback,
         prior_ticker=prior_ticker,
         prior_points=prior_pts,
+        stitch_on_roll=stitch_periods,
     )
     resolved = str(mm.get("resolved_ticker") or "")
     notes: list[str] = []
     if mm.get("rolled") or ladder_state.get("ladder_retarget"):
-        archive_contract(
-            out_dir,
-            key,
-            r2_prefix,
-            ticker=str(prior_ticker or ""),
-            points=list(mm.get("archived_points") or prior_pts),
-        )
-        why = "ladder ATM retarget" if ladder_state.get("ladder_retarget") else "rolled"
-        notes.append(
-            f"{key}: Kalshi {why} {prior_ticker} → {resolved}; chart reset (prior archived)"
-        )
+        ladder_roll = bool(ladder_state.get("ladder_retarget"))
+        stitched_roll = bool(mm.get("stitched")) and stitch_periods and not ladder_roll
+        if ladder_roll or not stitched_roll:
+            archive_contract(
+                out_dir,
+                key,
+                r2_prefix,
+                ticker=str(prior_ticker or ""),
+                points=list(mm.get("archived_points") or prior_pts),
+            )
+        if ladder_roll:
+            notes.append(
+                f"{key}: Kalshi ladder ATM retarget {prior_ticker} → {resolved}; "
+                "chart reset (prior archived)"
+            )
+        elif stitched_roll:
+            notes.append(
+                f"{key}: Kalshi period stitch {prior_ticker} → {resolved}; "
+                "history appended"
+            )
+        else:
+            notes.append(
+                f"{key}: Kalshi rolled {prior_ticker} → {resolved}; "
+                "chart reset (prior archived)"
+            )
         mm["rolled"] = True
     write_history(out_dir, key, r2_prefix, pts)
     if fetched_at:
@@ -757,6 +892,14 @@ def fetch_from_meta(
             )
     if start:
         pts = [p for p in pts if p["date"] >= start]
+
+    settled_pts, settled_note = chain_settled_periods(
+        pts, meta, resolved_ticker=resolved
+    )
+    if settled_note:
+        pts = settled_pts
+        notes.append(settled_note)
+        write_history(out_dir, key, r2_prefix, pts)
 
     chained, chain_note = chain_predecessor_history(
         pts,

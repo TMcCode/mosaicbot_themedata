@@ -113,6 +113,23 @@ def derive_metrics(
                 "points": series,
                 "latest": tx.latest(series),
             }
+        elif name == "yoy_index_pct":
+            series = []
+            for p in points:
+                if p.get("value") is None:
+                    continue
+                row: dict[str, Any] = {
+                    "date": p["date"],
+                    "value": round(float(p["value"]) - 100.0, 4),
+                }
+                if p.get("incomplete"):
+                    row["incomplete"] = True
+                series.append(row)
+            metrics[name] = {
+                "unit": "pct",
+                "points": series,
+                "latest": tx.latest(series),
+            }
         elif name == "yoy_4y_pct":
             # Same calendar point ~4 years prior (midterm↔midterm / prez↔prez).
             if frequency == "daily":
@@ -240,4 +257,6 @@ def series_shell(
     # Prediction-market contract end (Kalshi); chart caption only.
     if meta.get("contract_close"):
         out["contract_close"] = str(meta["contract_close"])[:10]
+    if meta.get("kalshi_company_name"):
+        out["kalshi_company_name"] = meta["kalshi_company_name"]
     return out

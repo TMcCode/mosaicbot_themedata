@@ -201,6 +201,9 @@ def component_signal(
         center = float(comp.get("probability_center") or 50.0)
         half = float(comp.get("probability_half_range") or 50.0)
         return probability_to_signal(value, center=center, half_range=half)
+    if mapping in ("carbon_index", "carbon_yoy_index", "kalshi_carbon_index"):
+        # Kalshi/Carbon Arc spend index: 100 ≈ flat YoY vs prior-year month.
+        return yoy_to_signal(float(value) - 100.0, clip_pct=clip_pct)
     return yoy_to_signal(value, clip_pct=clip_pct)
 
 

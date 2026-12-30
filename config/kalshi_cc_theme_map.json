@@ -1,0 +1,361 @@
+{
+  "schema_version": 0,
+  "description": "Editorial wiring for Kalshi monthly credit-card spend (Carbon Arc): which theme/ticker gets ATM odds + settled index. One primary theme per merchant; ticker scope when public equity exists.",
+  "metric_pairs": {
+    "odds_series_suffix": "_cc_atm",
+    "index_series_suffix": "_cc_index",
+    "monthly_series_suffix": "_cc_monthly"
+  },
+  "assignments": [
+    {
+      "kalshi_series": "KXSBUXCC",
+      "series_key_atm": "kalshi_sbuxcc_cc_atm",
+      "primary_theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "SBUX",
+      "rationale": "CBD lunch/coffee anchor; pairs with existing SBUX Kalshi comps series."
+    },
+    {
+      "kalshi_series": "KXCMGCC",
+      "series_key_atm": "kalshi_cmgcc_cc_atm",
+      "primary_theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "CMG",
+      "rationale": "Fast-casual downtown lunch cohort."
+    },
+    {
+      "kalshi_series": "KXMCDCC",
+      "series_key_atm": "kalshi_mcdcc_cc_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": "MCD",
+      "rationale": "QSR traffic; chicken-theme operator exposure."
+    },
+    {
+      "kalshi_series": "KXWENCC",
+      "series_key_atm": "kalshi_wencc_cc_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": "WEN",
+      "rationale": "QSR chicken-heavy operator."
+    },
+    {
+      "kalshi_series": "KXCFILCC",
+      "series_key_atm": "kalshi_cfilcc_cc_atm",
+      "primary_theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "ticker": null,
+      "rationale": "Private QSR; chicken demand proxy (theme context only)."
+    },
+    {
+      "kalshi_series": "KXCBRLCC",
+      "series_key_atm": "kalshi_cbrlcc_cc_atm",
+      "primary_theme_slug": "restaurants-26-value-sit-down",
+      "ticker": "CBRL",
+      "rationale": "Value sit-down anchor name."
+    },
+    {
+      "kalshi_series": "KXDENNCC",
+      "series_key_atm": "kalshi_denncc_cc_atm",
+      "primary_theme_slug": "restaurants-26-value-sit-down",
+      "ticker": "DENN",
+      "rationale": "Value sit-down."
+    },
+    {
+      "kalshi_series": "KXIHOPCC",
+      "series_key_atm": "kalshi_ihopcc_cc_atm",
+      "primary_theme_slug": "restaurants-26-value-sit-down",
+      "ticker": "IHOP",
+      "rationale": "Family dining / value sit-down."
+    },
+    {
+      "kalshi_series": "KXAPPLEBEESCC",
+      "series_key_atm": "kalshi_applebeescc_cc_atm",
+      "primary_theme_slug": "restaurants-26-value-sit-down",
+      "ticker": null,
+      "rationale": "Casual dining brand; no single US ticker."
+    },
+    {
+      "kalshi_series": "KXOLIVEGARDENCC",
+      "series_key_atm": "kalshi_olivegardencc_cc_atm",
+      "primary_theme_slug": "restaurants-26-value-sit-down",
+      "ticker": null,
+      "rationale": "Darden brand; theme-level casual dining signal."
+    },
+    {
+      "kalshi_series": "KXLONGHORNCC",
+      "series_key_atm": "kalshi_longhorncc_cc_atm",
+      "primary_theme_slug": "restaurants-26-value-sit-down",
+      "ticker": null,
+      "rationale": "Darden steakhouse; theme-level."
+    },
+    {
+      "kalshi_series": "KXCHILISCC",
+      "series_key_atm": "kalshi_chiliscc_cc_atm",
+      "primary_theme_slug": "restaurants-26-value-sit-down",
+      "ticker": null,
+      "rationale": "Casual dining brand."
+    },
+    {
+      "kalshi_series": "KXSEPHORACC",
+      "series_key_atm": "kalshi_sephoracc_cc_atm",
+      "primary_theme_slug": "beauty-26-prestige-beauty",
+      "ticker": null,
+      "rationale": "Prestige beauty retail proxy (private US listing)."
+    },
+    {
+      "kalshi_series": "KXULTACC",
+      "series_key_atm": "kalshi_ultacc_cc_atm",
+      "primary_theme_slug": "beauty-26-prestige-beauty",
+      "ticker": "ULTA",
+      "rationale": "US specialty beauty retail."
+    },
+    {
+      "kalshi_series": "KXHIMSCC",
+      "series_key_atm": "kalshi_himscc_cc_atm",
+      "primary_theme_slug": "beauty-26-prestige-beauty",
+      "ticker": "HIMS",
+      "rationale": "DTC beauty/wellness spend panel."
+    },
+    {
+      "kalshi_series": "KXLULUCC",
+      "series_key_atm": "kalshi_lulucc_cc_atm",
+      "primary_theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": "LULU",
+      "rationale": "Athleisure spend."
+    },
+    {
+      "kalshi_series": "KXANFCC",
+      "series_key_atm": "kalshi_anfcc_cc_atm",
+      "primary_theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": "ANF",
+      "rationale": "Mall specialty apparel."
+    },
+    {
+      "kalshi_series": "KXAEOCC",
+      "series_key_atm": "kalshi_aeocc_cc_atm",
+      "primary_theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": "AEO",
+      "rationale": "Mall specialty apparel."
+    },
+    {
+      "kalshi_series": "KXURBNCC",
+      "series_key_atm": "kalshi_urbncc_cc_atm",
+      "primary_theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": "URBN",
+      "rationale": "Urban apparel retail."
+    },
+    {
+      "kalshi_series": "KXFLCC",
+      "series_key_atm": "kalshi_flcc_cc_atm",
+      "primary_theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": "FL",
+      "rationale": "Sneaker specialty retail."
+    },
+    {
+      "kalshi_series": "KXSHEINCC",
+      "series_key_atm": "kalshi_sheincc_cc_atm",
+      "primary_theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": null,
+      "rationale": "Ultra-fast-fashion demand (private)."
+    },
+    {
+      "kalshi_series": "KXTEMUCC",
+      "series_key_atm": "kalshi_temucc_cc_atm",
+      "primary_theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "ticker": null,
+      "rationale": "Discount marketplace apparel import pressure."
+    },
+    {
+      "kalshi_series": "KXHDCC",
+      "series_key_atm": "kalshi_hdcc_cc_atm",
+      "primary_theme_slug": "home-improvement-26-home-improvement-retailers",
+      "ticker": "HD",
+      "rationale": "Big-box home improvement spend."
+    },
+    {
+      "kalshi_series": "KXLOWCC",
+      "series_key_atm": "kalshi_lowcc_cc_atm",
+      "primary_theme_slug": "home-improvement-26-home-improvement-retailers",
+      "ticker": "LOW",
+      "rationale": "Big-box home improvement spend."
+    },
+    {
+      "kalshi_series": "KXBBYCC",
+      "series_key_atm": "kalshi_bbycc_cc_atm",
+      "primary_theme_slug": "video-games-25-premium-pc-console-publishers",
+      "ticker": "BBY",
+      "rationale": "Consumer electronics / games retail traffic."
+    },
+    {
+      "kalshi_series": "KXDKSCC",
+      "series_key_atm": "kalshi_dkscc_cc_atm",
+      "primary_theme_slug": "video-games-25-premium-pc-console-publishers",
+      "ticker": "DKS",
+      "rationale": "Sporting goods + gaming adjacency."
+    },
+    {
+      "kalshi_series": "KXASOCC",
+      "series_key_atm": "kalshi_asocc_cc_atm",
+      "primary_theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "ticker": "ASO",
+      "rationale": "Outdoor/hobby retail spend."
+    },
+    {
+      "kalshi_series": "KXFIVECC",
+      "series_key_atm": "kalshi_fivecc_cc_atm",
+      "primary_theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "ticker": "FIVE",
+      "rationale": "Kidult / value novelty retail."
+    },
+    {
+      "kalshi_series": "KXWMTCC",
+      "series_key_atm": "kalshi_wmtcc_cc_atm",
+      "primary_theme_slug": "payments-24-integrated-pos",
+      "ticker": "WMT",
+      "rationale": "Mass retail card panel; POS theme cohort anchor."
+    },
+    {
+      "kalshi_series": "KXTGTCC",
+      "series_key_atm": "kalshi_tgtcc_cc_atm",
+      "primary_theme_slug": "payments-24-integrated-pos",
+      "ticker": "TGT",
+      "rationale": "General merchandise retail spend."
+    },
+    {
+      "kalshi_series": "KXCOSTCC",
+      "series_key_atm": "kalshi_costcc_cc_atm",
+      "primary_theme_slug": "payments-24-integrated-pos",
+      "ticker": "COST",
+      "rationale": "Warehouse club spend."
+    },
+    {
+      "kalshi_series": "KXDGCC",
+      "series_key_atm": "kalshi_dgcc_cc_atm",
+      "primary_theme_slug": "payments-24-integrated-pos",
+      "ticker": "DG",
+      "rationale": "Small-box value retail."
+    },
+    {
+      "kalshi_series": "KXDLTRCC",
+      "series_key_atm": "kalshi_dltrcc_cc_atm",
+      "primary_theme_slug": "payments-24-integrated-pos",
+      "ticker": "DLTR",
+      "rationale": "Dollar store spend."
+    },
+    {
+      "kalshi_series": "KXKRCC",
+      "series_key_atm": "kalshi_krcc_cc_atm",
+      "primary_theme_slug": "payments-24-integrated-pos",
+      "ticker": "KR",
+      "rationale": "Grocery spend."
+    },
+    {
+      "kalshi_series": "KXAMZNCC",
+      "series_key_atm": "kalshi_amzncc_cc_atm",
+      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "AMZN",
+      "rationale": "E-commerce card share vs physical retail."
+    },
+    {
+      "kalshi_series": "KXALDICC",
+      "series_key_atm": "kalshi_aldicc_cc_atm",
+      "primary_theme_slug": "payments-24-integrated-pos",
+      "ticker": null,
+      "rationale": "Hard-discount grocery (private US listing)."
+    },
+    {
+      "kalshi_series": "KXPUBLIXCC",
+      "series_key_atm": "kalshi_publixcc_cc_atm",
+      "primary_theme_slug": "payments-24-integrated-pos",
+      "ticker": null,
+      "rationale": "Regional grocery panel."
+    },
+    {
+      "kalshi_series": "KXAFRMCC",
+      "series_key_atm": "kalshi_afrmcc_cc_atm",
+      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "AFRM",
+      "rationale": "BNPL transaction panel."
+    },
+    {
+      "kalshi_series": "KXAFTERPAYCC",
+      "series_key_atm": "kalshi_afterpaycc_cc_atm",
+      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": null,
+      "rationale": "BNPL brand spend (Block subsidiary)."
+    },
+    {
+      "kalshi_series": "KXKLARCC",
+      "series_key_atm": "kalshi_klarcc_cc_atm",
+      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "KLAR",
+      "rationale": "BNPL / pay-later panel."
+    },
+    {
+      "kalshi_series": "KXROCC",
+      "series_key_atm": "kalshi_rocc_cc_atm",
+      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "ticker": "RO",
+      "rationale": "DTC/subscription card spend."
+    },
+    {
+      "kalshi_series": "KXAALCC",
+      "series_key_atm": "kalshi_aalcc_cc_atm",
+      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "AAL",
+      "rationale": "Airline ticket/spend proxy."
+    },
+    {
+      "kalshi_series": "KXDALCC",
+      "series_key_atm": "kalshi_dalcc_cc_atm",
+      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "DAL",
+      "rationale": "Airline card spend."
+    },
+    {
+      "kalshi_series": "KXUALCC",
+      "series_key_atm": "kalshi_ualcc_cc_atm",
+      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "UAL",
+      "rationale": "Airline card spend."
+    },
+    {
+      "kalshi_series": "KXLUVCC",
+      "series_key_atm": "kalshi_luvcc_cc_atm",
+      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "ticker": "LUV",
+      "rationale": "Airline card spend."
+    },
+    {
+      "kalshi_series": "KXBPCC",
+      "series_key_atm": "kalshi_bpcc_cc_atm",
+      "primary_theme_slug": "energy-bottleneck-26-us-refiners",
+      "ticker": "BP",
+      "rationale": "Fuel retail card spend."
+    },
+    {
+      "kalshi_series": "KXCVXCC",
+      "series_key_atm": "kalshi_cvxcc_cc_atm",
+      "primary_theme_slug": "energy-bottleneck-26-us-refiners",
+      "ticker": "CVX",
+      "rationale": "Fuel retail card spend."
+    },
+    {
+      "kalshi_series": "KXEXXONCC",
+      "series_key_atm": "kalshi_exxoncc_cc_atm",
+      "primary_theme_slug": "energy-bottleneck-26-us-refiners",
+      "ticker": "XOM",
+      "rationale": "Fuel retail card spend."
+    },
+    {
+      "kalshi_series": "KXSHELCC",
+      "series_key_atm": "kalshi_shelcc_cc_atm",
+      "primary_theme_slug": "energy-bottleneck-26-us-refiners",
+      "ticker": "SHEL",
+      "rationale": "Fuel retail card spend."
+    },
+    {
+      "kalshi_series": "KXLLYCC",
+      "series_key_atm": "kalshi_llycc_cc_atm",
+      "primary_theme_slug": "glp-1-long-24-glp-1-producers-obesity-therapeutics",
+      "ticker": "LLY",
+      "rationale": "Pharma card spend — GLP-1 adjacent signal only (not script data)."
+    }
+  ]
+}

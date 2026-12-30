@@ -311,11 +311,23 @@ Do **not** mix practice-management brands (e.g. Clio) into a legal-AI product st
 
 A future “add forum pack” agent/LLM should be able to fill: theme + subreddits + brand lexicon + category lexicon → catalog keys + job config + board recipes + attachments, then run pack → R2 → web sync. Keep series keys and digest shape stable so UI (`multi_line` + expand digest) stays generic.
 
+## Kalshi company KPI (Carbon Arc)
+
+**Single writer:** `jobs/kalshi_company_kpi.py` only. Kalshi API + Carbon Prisms merge → `*_cc_monthly` / `kpi_view` on `company_dashboard`. Weekly schedule; publish to `themedata/kalshi_company_kpi/` on R2.
+
+**Readers (no live API):**
+
+- `mosaicbot_kpi_predictions_web` — primary KPI dashboard; `npm run sync` (R2-first).
+- `mosaicbot_themedata_web` — theme/ticker context via attachments + boards (`*_cc_monthly`).
+
+Operator flow: **`docs/kalshi_kpi_workflow.md`**.
+
 ## Related repos
 
 | Repo | Role |
 |------|------|
 | `mosaicbot_themedata` | Packs, jobs, attachments seed, R2 publish |
 | `mosaicbot_themedata_web` | Static Next.js UI |
+| `mosaicbot_kpi_predictions_web` | Kalshi company KPI UI (reads published pack only) |
 | `MosaicBotMain_Local_Dev` admin | Attachments / boards editor (planned) |
 | `mosaicbot_stockthemes` / `mosaicbot_stockcontext` | Pattern reference for static export + LW Charts |

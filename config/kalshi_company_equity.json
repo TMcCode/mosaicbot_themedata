@@ -1,0 +1,41 @@
+{
+  "schema_version": 0,
+  "description": "Editorial map from KPI brand (company id / display name) to listed equity tickers when Kalshi series slugs are wrong, too long, or name a subsidiary. Merge on pack build; extend as you find gaps — not a live securities master.",
+  "by_company_id": {
+    "alani-nu": ["CELH"],
+    "celsius": ["CELH"],
+    "exxonmobil": ["XOM"],
+    "afterpay": ["XYZ"],
+    "chili-s": ["EAT"],
+    "longhorn-steakhouse": ["DRI"],
+    "olive-garden": ["DRI"],
+    "coca-cola": ["KO"],
+    "coors-light": ["TAP"],
+    "miller-lite": ["TAP"],
+    "bud-light": ["BUD"],
+    "dr-pepper": ["KDP"],
+    "mountain-dew": ["PEP"],
+    "pepsi": ["PEP"],
+    "monster-energy-drinks": ["MNST"],
+    "hershey-s": ["HSY"],
+    "reese-s": ["HSY"],
+    "macy-s": ["M"],
+    "macy-s-daily": ["M"],
+    "nordstrom": ["JWN"],
+    "nordstrom-daily": ["JWN"],
+    "popeyes": ["QSR"],
+    "facebook": ["META"],
+    "instagram": ["META"],
+    "disney": ["DIS"],
+    "paramount": ["PARA"],
+    "peacock-tv-stream-tv-movies": ["CMCSA"],
+    "fanduel": ["FLUT"]
+  },
+  "suppress_guess": {
+    "alani-nu": ["ALANI"],
+    "exxonmobil": ["EXXON"],
+    "chatgpt": ["GPT"],
+    "gemini": ["GEMINI"],
+    "claude": ["CLAUDE"]
+  }
+}

@@ -113,14 +113,31 @@ def list_series_markets(
     limit: int = 100,
 ) -> list[dict[str, Any]]:
     """List markets under a series (status ``open`` ≈ active contracts)."""
-    params: dict[str, Any] = {
-        "series_ticker": str(series_ticker).strip().upper(),
-        "limit": int(limit),
-    }
-    if status:
-        params["status"] = status
-    body = _get_json("/markets", params)
-    return list(body.get("markets") or [])
+    return list_all_series_markets(series_ticker, status=status, limit=limit)
+
+
+def list_all_series_markets(
+    series_ticker: str,
+    *,
+    status: str | None = "open",
+    limit: int = 200,
+) -> list[dict[str, Any]]:
+    """Paginate markets under a series."""
+    series = str(series_ticker).strip().upper()
+    out: list[dict[str, Any]] = []
+    cursor: str | None = None
+    while True:
+        params: dict[str, Any] = {"series_ticker": series, "limit": int(limit)}
+        if status:
+            params["status"] = status
+        if cursor:
+            params["cursor"] = cursor
+        body = _get_json("/markets", params)
+        out.extend(body.get("markets") or [])
+        cursor = body.get("cursor") or None
+        if not cursor:
+            break
+    return out
 
 
 def market_matches_strike(market: dict[str, Any], strike: str) -> bool:
@@ -332,6 +349,38 @@ def fetch_daily_probability(
     return pts, mm
 
 
+def _merge_stitched_periods(
+    prior_points: list[dict[str, Any]],
+    new_points: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Keep prior through the day before the first new-contract print."""
+    from datetime import date, timedelta
+
+    live = [
+        {"date": str(p["date"])[:10], "value": float(p["value"])}
+        for p in new_points
+        if p.get("date") is not None and p.get("value") is not None
+    ]
+    if not live:
+        return [
+            {"date": str(p["date"])[:10], "value": float(p["value"])}
+            for p in prior_points
+            if p.get("date") is not None and p.get("value") is not None
+        ]
+    first = str(live[0]["date"])[:10]
+    try:
+        until = (date.fromisoformat(first) - timedelta(days=1)).isoformat()
+    except ValueError:
+        until = first
+    pred = [
+        {"date": str(p["date"])[:10], "value": float(p["value"])}
+        for p in prior_points
+        if str(p.get("date") or "")[:10] <= until
+    ]
+    tail = [p for p in live if str(p["date"])[:10] > until]
+    return pred + tail
+
+
 def fetch_daily_probability_auto(
     *,
     series_ticker: str,
@@ -341,6 +390,7 @@ def fetch_daily_probability_auto(
     lookback_days: int = 400,
     prior_ticker: str | None = None,
     prior_points: list[dict[str, Any]] | None = None,
+    stitch_on_roll: bool = False,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     """Resolve open market for series+strike/match and pull that contract's path.
 
@@ -369,12 +419,16 @@ def fetch_daily_probability_auto(
     )
     rolled = bool(prev and prev != ticker.upper())
     archived: list[dict[str, Any]] = []
+    stitched = False
     if rolled and prior_points:
         archived = [
             {"date": str(p.get("date") or "")[:10], "value": float(p["value"])}
             for p in prior_points
             if p.get("date") and p.get("value") is not None
         ]
+        if stitch_on_roll and archived:
+            pts = _merge_stitched_periods(archived, pts)
+            stitched = True
     mm = {
         **mm,
         "resolved_ticker": ticker,
@@ -383,8 +437,9 @@ def fetch_daily_probability_auto(
         "strike": _norm_strike(strike),
         "match": str(match or _norm_strike(strike) or "").strip().upper() or None,
         "rolled": rolled,
-        "reset_on_roll": True,
-        "archived_points": archived,
+        "reset_on_roll": rolled and not stitched,
+        "stitched": stitched,
+        "archived_points": archived if rolled and not stitched else [],
         "title": resolved.get("title")
         or resolved.get("yes_sub_title")
         or mm.get("title"),

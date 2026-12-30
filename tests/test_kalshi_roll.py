@@ -43,6 +43,16 @@ class InferRollMatchTests(unittest.TestCase):
             infer_roll_match("KXSPOTA", "KXSPOTA-28JANMAU-820000000"),
             "MAU-820000000",
         )
+
+    def test_credit_card_period_event_stripped(self):
+        self.assertEqual(
+            infer_roll_match("KXSBUXCC", "KXSBUXCC-05JAN27B-T100"),
+            "T100",
+        )
+        self.assertEqual(
+            infer_roll_match("KXSBUXCC", "KXSBUXCC-26DEC07-T100"),
+            "T100",
+        )
         self.assertEqual(
             infer_roll_match("KXFOO", "KXFOO-26NOV-COMP-6"),
             "COMP-6",
@@ -171,6 +181,8 @@ class LadderAtmTests(unittest.TestCase):
     def test_ladder_family(self):
         self.assertEqual(ladder_family("MAU-820000000"), "MAU")
         self.assertEqual(ladder_family("COMP-6"), "COMP")
+        self.assertEqual(ladder_family("T100P5"), "T")
+        self.assertEqual(ladder_family("T98"), "T")
         self.assertIsNone(ladder_family("*"))
 
     def test_pick_atm_closest_to_half(self):
