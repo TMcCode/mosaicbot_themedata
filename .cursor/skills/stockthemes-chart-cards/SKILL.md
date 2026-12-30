@@ -9,6 +9,8 @@ description: >-
 
 # Stockthemes chart cards
 
+Human-readable playbook (TimBot studio + daily/weekend + all franchises): `MosaicBotMain_Local_Dev/docs/MARKETING_PLAYBOOK.md` (§9 chart cards, §4–§5 daily/weekend).
+
 ## Where cards go
 
 - Always a Cursor canvas: `~/.cursor/projects/<workspace-slug>/canvases/<kebab-name>.canvas.tsx`. Read Cursor's built-in `canvas` skill before writing.
