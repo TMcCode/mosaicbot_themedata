@@ -1,14 +1,14 @@
 {
   "schema_version": 0,
   "description": "Provider directory for TimBot. Built from datasets.json. Does not replace datasets.json. Paid map names stay distinct; free/public aliases fold into one display name. Internal FMP and derived rows are omitted.",
-  "generated_at": "2026-12-29T18:18:37+00:00",
+  "generated_at": "2026-12-30T18:11:39+00:00",
   "counts": {
-    "providers": 351,
-    "paid": 245,
-    "mixed": 2,
-    "free": 104,
+    "providers": 341,
+    "paid": 244,
+    "mixed": 3,
+    "free": 94,
     "with_logo": 231,
-    "skipped_internal_rows": 1379,
+    "skipped_internal_rows": 1380,
     "skipped_blank_rows": 0
   },
   "providers": [
@@ -4603,27 +4603,6 @@
       "logo_url": "https://storage.stockthemes.ai/logos/providers/v0/tickertrends.png"
     },
     {
-      "id": "trendforce",
-      "name": "TrendForce",
-      "aliases": [],
-      "kind": "paid",
-      "status": "tracked",
-      "dataset_count": 3,
-      "dataset_ids": [
-        "trendforce_supply_demand_industry_forecasts",
-        "trendforce_dram_nand_pricing",
-        "trendforce_technology_shipments_market_share"
-      ],
-      "licenses": [
-        "paid"
-      ],
-      "sources": [
-        "trendforce"
-      ],
-      "domain": "trendforce.com",
-      "logo_url": "https://storage.stockthemes.ai/logos/providers/v0/trendforce.png"
-    },
-    {
       "id": "trilliant-health",
       "name": "Trilliant Health",
       "aliases": [],
@@ -5229,9 +5208,46 @@
       "logo_url": "https://storage.stockthemes.ai/logos/providers/v0/trading-economics.png"
     },
     {
-      "id": "abicom-parity",
-      "name": "abicom_parity",
-      "aliases": [],
+      "id": "trendforce",
+      "name": "TrendForce",
+      "aliases": [
+        "dramexchange",
+        "DRAMeXchange / TrendForce (public board)"
+      ],
+      "kind": "mixed",
+      "status": "tracked",
+      "dataset_count": 12,
+      "dataset_ids": [
+        "trendforce_supply_demand_industry_forecasts",
+        "trendforce_dram_nand_pricing",
+        "trendforce_technology_shipments_market_share",
+        "ddr5_rdimm_32gb_spot",
+        "ddr5_16gb_die_spot",
+        "nand_512gb_tlc_spot",
+        "nand_256gb_tlc_spot",
+        "microsd_128gb_spot",
+        "ddr4_16gb_die_spot",
+        "ddr5_udimm_16gb_spot",
+        "gddr6_8gb_spot",
+        "gddr5_8gb_spot"
+      ],
+      "licenses": [
+        "free",
+        "paid"
+      ],
+      "sources": [
+        "dramexchange",
+        "trendforce"
+      ],
+      "domain": "trendforce.com",
+      "logo_url": "https://storage.stockthemes.ai/logos/providers/v0/trendforce.png"
+    },
+    {
+      "id": "abicom",
+      "name": "Abicom",
+      "aliases": [
+        "abicom_parity"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 1,
@@ -5243,30 +5259,6 @@
       ],
       "sources": [
         "abicom_parity"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "aem-tractor-combine",
-      "name": "aem_tractor_combine",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 6,
-      "dataset_ids": [
-        "aem_total_farm_tractors",
-        "aem_hp_100_plus",
-        "aem_4wd",
-        "aem_combines",
-        "aem_under_40_hp",
-        "aem_hp_40_100"
-      ],
-      "licenses": [
-        "free"
-      ],
-      "sources": [
-        "aem_tractor_combine"
       ],
       "domain": null,
       "logo_url": null
@@ -5292,9 +5284,11 @@
       "logo_url": null
     },
     {
-      "id": "amazon-bestsellers",
-      "name": "amazon_bestsellers",
-      "aliases": [],
+      "id": "amazon",
+      "name": "Amazon",
+      "aliases": [
+        "amazon_bestsellers"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 1,
@@ -5311,51 +5305,60 @@
       "logo_url": null
     },
     {
-      "id": "anp-presalt-field",
-      "name": "anp_presalt_field",
-      "aliases": [],
+      "id": "anp",
+      "name": "ANP",
+      "aliases": [
+        "anp_presalt_field",
+        "anp_santos_bulletin"
+      ],
       "kind": "free",
       "status": "tracked",
-      "dataset_count": 5,
+      "dataset_count": 6,
       "dataset_ids": [
         "anp_buzios_oil",
         "anp_tupi_oil",
         "anp_mero_oil",
         "anp_atapu_oil",
-        "anp_sepia_oil"
-      ],
-      "licenses": [
-        "open"
-      ],
-      "sources": [
-        "anp_presalt_field"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "anp-santos-bulletin",
-      "name": "anp_santos_bulletin",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 1,
-      "dataset_ids": [
+        "anp_sepia_oil",
         "brazil_santos_oil"
       ],
       "licenses": [
         "open"
       ],
       "sources": [
+        "anp_presalt_field",
         "anp_santos_bulletin"
       ],
       "domain": null,
       "logo_url": null
     },
     {
-      "id": "artemis",
-      "name": "artemis",
+      "id": "apple",
+      "name": "Apple",
       "aliases": [
+        "itunes_ratings"
+      ],
+      "kind": "free",
+      "status": "tracked",
+      "dataset_count": 2,
+      "dataset_ids": [
+        "itunes_shop_app_ratings",
+        "itunes_ratings_basket"
+      ],
+      "licenses": [
+        "free"
+      ],
+      "sources": [
+        "itunes_ratings"
+      ],
+      "domain": null,
+      "logo_url": null
+    },
+    {
+      "id": "artemis",
+      "name": "Artemis",
+      "aliases": [
+        "artemis",
         "artemis_public"
       ],
       "kind": "free",
@@ -5373,6 +5376,32 @@
       ],
       "sources": [
         "artemis_public"
+      ],
+      "domain": null,
+      "logo_url": null
+    },
+    {
+      "id": "association-of-equipment-manufacturers",
+      "name": "Association of Equipment Manufacturers",
+      "aliases": [
+        "aem_tractor_combine"
+      ],
+      "kind": "free",
+      "status": "tracked",
+      "dataset_count": 6,
+      "dataset_ids": [
+        "aem_total_farm_tractors",
+        "aem_hp_100_plus",
+        "aem_4wd",
+        "aem_combines",
+        "aem_under_40_hp",
+        "aem_hp_40_100"
+      ],
+      "licenses": [
+        "free"
+      ],
+      "sources": [
+        "aem_tractor_combine"
       ],
       "domain": null,
       "logo_url": null
@@ -5397,29 +5426,6 @@
       ],
       "sources": [
         "fred"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "bgg",
-      "name": "bgg",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 4,
-      "dataset_ids": [
-        "bgg_family_own_sum",
-        "bgg_family_hot_count",
-        "bgg_hobby_own_sum",
-        "bgg_hobby_hot_count"
-      ],
-      "licenses": [
-        "free",
-        "public"
-      ],
-      "sources": [
-        "bgg"
       ],
       "domain": null,
       "logo_url": null
@@ -5495,6 +5501,31 @@
       "logo_url": null
     },
     {
+      "id": "boardgamegeek",
+      "name": "BoardGameGeek",
+      "aliases": [
+        "bgg"
+      ],
+      "kind": "free",
+      "status": "tracked",
+      "dataset_count": 4,
+      "dataset_ids": [
+        "bgg_family_own_sum",
+        "bgg_family_hot_count",
+        "bgg_hobby_own_sum",
+        "bgg_hobby_hot_count"
+      ],
+      "licenses": [
+        "free",
+        "public"
+      ],
+      "sources": [
+        "bgg"
+      ],
+      "domain": null,
+      "logo_url": null
+    },
+    {
       "id": "bts",
       "name": "BTS",
       "aliases": [
@@ -5517,9 +5548,32 @@
       "logo_url": null
     },
     {
-      "id": "ca-ag-breaches",
-      "name": "ca_ag_breaches",
-      "aliases": [],
+      "id": "caldara-iacoviello-gpr",
+      "name": "Caldara-Iacoviello GPR",
+      "aliases": [
+        "gpr"
+      ],
+      "kind": "free",
+      "status": "tracked",
+      "dataset_count": 1,
+      "dataset_ids": [
+        "gpr_index"
+      ],
+      "licenses": [
+        "free"
+      ],
+      "sources": [
+        "gpr"
+      ],
+      "domain": null,
+      "logo_url": null
+    },
+    {
+      "id": "california-department-of-justice",
+      "name": "California Department of Justice",
+      "aliases": [
+        "ca_ag_breaches"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 1,
@@ -5536,41 +5590,28 @@
       "logo_url": null
     },
     {
-      "id": "cdc-nis-frvm",
-      "name": "cdc_nis_frvm",
-      "aliases": [],
+      "id": "cdc",
+      "name": "CDC",
+      "aliases": [
+        "cdc_nis_frvm",
+        "cdc_overdose"
+      ],
       "kind": "free",
       "status": "tracked",
-      "dataset_count": 4,
+      "dataset_count": 5,
       "dataset_ids": [
         "cdc_nis_flu_coverage",
         "cdc_nis_covid_coverage",
         "cdc_nis_rsv_coverage",
-        "cdc_nis_flu_refusal"
-      ],
-      "licenses": [
-        "public"
-      ],
-      "sources": [
-        "cdc_nis_frvm"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "cdc-overdose",
-      "name": "cdc_overdose",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 1,
-      "dataset_ids": [
+        "cdc_nis_flu_refusal",
         "cdc_overdose_deaths"
       ],
       "licenses": [
-        "free"
+        "free",
+        "public"
       ],
       "sources": [
+        "cdc_nis_frvm",
         "cdc_overdose"
       ],
       "domain": null,
@@ -5597,8 +5638,8 @@
       "logo_url": null
     },
     {
-      "id": "china-data",
-      "name": "China Data",
+      "id": "china-customs",
+      "name": "China Customs",
       "aliases": [
         "chinadata",
         "chinadata_trade"
@@ -5743,7 +5784,7 @@
     },
     {
       "id": "coingecko",
-      "name": "coingecko",
+      "name": "CoinGecko",
       "aliases": [],
       "kind": "free",
       "status": "tracked",
@@ -5761,9 +5802,11 @@
       "logo_url": null
     },
     {
-      "id": "cpsc-recalls",
-      "name": "cpsc_recalls",
-      "aliases": [],
+      "id": "cpsc",
+      "name": "CPSC",
+      "aliases": [
+        "cpsc_recalls"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 1,
@@ -5817,7 +5860,7 @@
     },
     {
       "id": "defillama",
-      "name": "defillama",
+      "name": "DefiLlama",
       "aliases": [],
       "kind": "free",
       "status": "tracked",
@@ -5836,70 +5879,6 @@
       ],
       "sources": [
         "defillama"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "dramexchange-trendforce-public-board",
-      "name": "DRAMeXchange / TrendForce (public board)",
-      "aliases": [
-        "dramexchange"
-      ],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 9,
-      "dataset_ids": [
-        "ddr5_rdimm_32gb_spot",
-        "ddr5_16gb_die_spot",
-        "nand_512gb_tlc_spot",
-        "nand_256gb_tlc_spot",
-        "microsd_128gb_spot",
-        "ddr4_16gb_die_spot",
-        "ddr5_udimm_16gb_spot",
-        "gddr6_8gb_spot",
-        "gddr5_8gb_spot"
-      ],
-      "licenses": [
-        "free"
-      ],
-      "sources": [
-        "dramexchange"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "edgar-consulting",
-      "name": "edgar_consulting",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 17,
-      "dataset_ids": [
-        "hurn_consulting_utilization",
-        "hurn_digital_utilization",
-        "hurn_revenue_generating_professionals",
-        "hurn_managed_services_professionals",
-        "fcn_cf_utilization",
-        "fcn_flc_utilization",
-        "fcn_econ_utilization",
-        "fcn_cf_bill_rate",
-        "fcn_cf_billable_headcount",
-        "crai_utilization",
-        "crai_consultant_headcount",
-        "crai_officers",
-        "crai_senior_staff",
-        "crai_junior_staff",
-        "expo_utilization",
-        "expo_billable_hours",
-        "expo_technical_fte"
-      ],
-      "licenses": [
-        "free"
-      ],
-      "sources": [
-        "edgar_consulting"
       ],
       "domain": null,
       "logo_url": null
@@ -5957,7 +5936,7 @@
     },
     {
       "id": "eu-ted",
-      "name": "eu_ted",
+      "name": "EU TED",
       "aliases": [],
       "kind": "free",
       "status": "tracked",
@@ -6030,9 +6009,11 @@
       "logo_url": null
     },
     {
-      "id": "faa-part137",
-      "name": "faa_part137",
-      "aliases": [],
+      "id": "faa",
+      "name": "FAA",
+      "aliases": [
+        "faa_part137"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 3,
@@ -6105,12 +6086,15 @@
     },
     {
       "id": "federal-register",
-      "name": "federal_register",
-      "aliases": [],
+      "name": "Federal Register",
+      "aliases": [
+        "federal_register_bis"
+      ],
       "kind": "free",
       "status": "tracked",
-      "dataset_count": 7,
+      "dataset_count": 8,
       "dataset_ids": [
+        "bis_entity_list_rules",
         "lri_reg_mandate_docs",
         "bh_reg_mandate_docs",
         "dc_env_fr_permitting_docs",
@@ -6123,34 +6107,18 @@
         "free"
       ],
       "sources": [
-        "federal_register"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "federal-register-bis",
-      "name": "federal_register_bis",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 1,
-      "dataset_ids": [
-        "bis_entity_list_rules"
-      ],
-      "licenses": [
-        "free"
-      ],
-      "sources": [
+        "federal_register",
         "federal_register_bis"
       ],
       "domain": null,
       "logo_url": null
     },
     {
-      "id": "fedramp-marketplace",
-      "name": "fedramp_marketplace",
-      "aliases": [],
+      "id": "fedramp",
+      "name": "FedRAMP",
+      "aliases": [
+        "fedramp_marketplace"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 1,
@@ -6359,9 +6327,11 @@
       "logo_url": null
     },
     {
-      "id": "gassco-exit",
-      "name": "gassco_exit",
-      "aliases": [],
+      "id": "gassco",
+      "name": "Gassco",
+      "aliases": [
+        "gassco_exit"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 1,
@@ -6379,7 +6349,7 @@
     },
     {
       "id": "gemrate",
-      "name": "gemrate",
+      "name": "GemRate",
       "aliases": [],
       "kind": "free",
       "status": "tracked",
@@ -6455,25 +6425,6 @@
       "logo_url": null
     },
     {
-      "id": "gmcvb-portmiami",
-      "name": "gmcvb_portmiami",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 1,
-      "dataset_ids": [
-        "portmiami_cruise_passengers"
-      ],
-      "licenses": [
-        "scrape"
-      ],
-      "sources": [
-        "gmcvb_portmiami"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
       "id": "google-political-ads-transparency-report",
       "name": "Google Political Ads Transparency Report",
       "aliases": [
@@ -6495,28 +6446,11 @@
       "logo_url": null
     },
     {
-      "id": "gpr",
-      "name": "gpr",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 1,
-      "dataset_ids": [
-        "gpr_index"
+      "id": "have-i-been-pwned",
+      "name": "Have I Been Pwned",
+      "aliases": [
+        "hibp_breaches"
       ],
-      "licenses": [
-        "free"
-      ],
-      "sources": [
-        "gpr"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "hibp-breaches",
-      "name": "hibp_breaches",
-      "aliases": [],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 2,
@@ -6534,9 +6468,11 @@
       "logo_url": null
     },
     {
-      "id": "hk-csd",
-      "name": "hk_csd",
-      "aliases": [],
+      "id": "hong-kong-census-and-statistics-department",
+      "name": "Hong Kong Census and Statistics Department",
+      "aliases": [
+        "hk_csd"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 1,
@@ -6548,6 +6484,35 @@
       ],
       "sources": [
         "hk_csd"
+      ],
+      "domain": null,
+      "logo_url": null
+    },
+    {
+      "id": "imf-portwatch",
+      "name": "IMF PortWatch",
+      "aliases": [
+        "hormuz_transits",
+        "portwatch_chokepoint",
+        "straits_live"
+      ],
+      "kind": "free",
+      "status": "tracked",
+      "dataset_count": 6,
+      "dataset_ids": [
+        "hormuz_tanker_transits_weekly",
+        "hormuz_tanker_transits_monthly",
+        "cape_tanker_transits_weekly",
+        "cape_tanker_transits_monthly",
+        "bab_tanker_transits_weekly",
+        "bab_tanker_transits_monthly"
+      ],
+      "licenses": [
+        "redistributable"
+      ],
+      "sources": [
+        "hormuz_transits",
+        "portwatch_chokepoint"
       ],
       "domain": null,
       "logo_url": null
@@ -6581,26 +6546,6 @@
       ],
       "sources": [
         "indeed_hiring_lab"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "itunes-ratings",
-      "name": "itunes_ratings",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 2,
-      "dataset_ids": [
-        "itunes_shop_app_ratings",
-        "itunes_ratings_basket"
-      ],
-      "licenses": [
-        "free"
-      ],
-      "sources": [
-        "itunes_ratings"
       ],
       "domain": null,
       "logo_url": null
@@ -6694,8 +6639,10 @@
     },
     {
       "id": "kaufman-hall",
-      "name": "kaufman_hall",
-      "aliases": [],
+      "name": "Kaufman Hall",
+      "aliases": [
+        "kaufman_hall"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 1,
@@ -6712,9 +6659,11 @@
       "logo_url": null
     },
     {
-      "id": "kickstarter-atom",
-      "name": "kickstarter_atom",
-      "aliases": [],
+      "id": "kickstarter",
+      "name": "Kickstarter",
+      "aliases": [
+        "kickstarter_atom"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 2,
@@ -6733,7 +6682,7 @@
     },
     {
       "id": "launch-library",
-      "name": "launch_library",
+      "name": "Launch Library",
       "aliases": [],
       "kind": "free",
       "status": "tracked",
@@ -6774,28 +6723,11 @@
       "logo_url": null
     },
     {
-      "id": "mnso-overseas-geo",
-      "name": "mnso_overseas_geo",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 1,
-      "dataset_ids": [
-        "mnso_overseas_revenue"
+      "id": "mta",
+      "name": "MTA",
+      "aliases": [
+        "mta_ridership"
       ],
-      "licenses": [
-        "free"
-      ],
-      "sources": [
-        "mnso_overseas_geo"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "mta-ridership",
-      "name": "mta_ridership",
-      "aliases": [],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 4,
@@ -6815,10 +6747,10 @@
       "logo_url": null
     },
     {
-      "id": "national-association-of-home-builders-nahb-wells-fargo",
-      "name": "National Association of Home Builders (NAHB) / Wells Fargo",
+      "id": "nahb",
+      "name": "NAHB",
       "aliases": [
-        "nahb"
+        "National Association of Home Builders (NAHB) / Wells Fargo"
       ],
       "kind": "free",
       "status": "tracked",
@@ -6857,38 +6789,25 @@
       "logo_url": null
     },
     {
-      "id": "nhs-oap",
-      "name": "nhs_oap",
-      "aliases": [],
+      "id": "nhs-england",
+      "name": "NHS England",
+      "aliases": [
+        "nhs_oap",
+        "nhs_rtt"
+      ],
       "kind": "free",
       "status": "tracked",
-      "dataset_count": 1,
+      "dataset_count": 2,
       "dataset_ids": [
+        "nhs_rtt_incomplete",
         "nhs_oap_bed_days"
       ],
       "licenses": [
-        "free"
-      ],
-      "sources": [
-        "nhs_oap"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "nhs-rtt",
-      "name": "nhs_rtt",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 1,
-      "dataset_ids": [
-        "nhs_rtt_incomplete"
-      ],
-      "licenses": [
+        "free",
         "public"
       ],
       "sources": [
+        "nhs_oap",
         "nhs_rtt"
       ],
       "domain": null,
@@ -6896,8 +6815,10 @@
     },
     {
       "id": "nih-reporter",
-      "name": "nih_reporter",
-      "aliases": [],
+      "name": "NIH RePORTER",
+      "aliases": [
+        "nih_reporter"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 3,
@@ -6939,9 +6860,11 @@
       "logo_url": null
     },
     {
-      "id": "nod-field",
-      "name": "nod_field",
-      "aliases": [],
+      "id": "norwegian-offshore-directorate",
+      "name": "Norwegian Offshore Directorate",
+      "aliases": [
+        "nod_field"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 4,
@@ -6961,9 +6884,11 @@
       "logo_url": null
     },
     {
-      "id": "npm-downloads",
-      "name": "npm_downloads",
-      "aliases": [],
+      "id": "npm",
+      "name": "npm",
+      "aliases": [
+        "npm_downloads"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 2,
@@ -6981,9 +6906,11 @@
       "logo_url": null
     },
     {
-      "id": "nrc-nuclear-outages",
-      "name": "nrc_nuclear_outages",
-      "aliases": [],
+      "id": "nrc",
+      "name": "NRC",
+      "aliases": [
+        "nrc_nuclear_outages"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 1,
@@ -7094,8 +7021,10 @@
     },
     {
       "id": "ornn",
-      "name": "ornn",
-      "aliases": [],
+      "name": "Ornn",
+      "aliases": [
+        "ornn"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 2,
@@ -7170,9 +7099,11 @@
       "logo_url": null
     },
     {
-      "id": "port-of-seattle-tableau",
-      "name": "port_of_seattle_tableau",
-      "aliases": [],
+      "id": "port-of-seattle",
+      "name": "Port of Seattle",
+      "aliases": [
+        "port_of_seattle_tableau"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 1,
@@ -7190,7 +7121,7 @@
     },
     {
       "id": "portcount",
-      "name": "portcount",
+      "name": "PortCount",
       "aliases": [],
       "kind": "free",
       "status": "tracked",
@@ -7208,30 +7139,29 @@
       "logo_url": null
     },
     {
-      "id": "portwatch-chokepoint",
-      "name": "portwatch_chokepoint",
-      "aliases": [],
+      "id": "portmiami",
+      "name": "PortMiami",
+      "aliases": [
+        "gmcvb_portmiami"
+      ],
       "kind": "free",
       "status": "tracked",
-      "dataset_count": 4,
+      "dataset_count": 1,
       "dataset_ids": [
-        "cape_tanker_transits_weekly",
-        "cape_tanker_transits_monthly",
-        "bab_tanker_transits_weekly",
-        "bab_tanker_transits_monthly"
+        "portmiami_cruise_passengers"
       ],
       "licenses": [
-        "redistributable"
+        "scrape"
       ],
       "sources": [
-        "portwatch_chokepoint"
+        "gmcvb_portmiami"
       ],
       "domain": null,
       "logo_url": null
     },
     {
       "id": "pricecharting",
-      "name": "pricecharting",
+      "name": "PriceCharting",
       "aliases": [],
       "kind": "free",
       "status": "tracked",
@@ -7304,38 +7234,19 @@
       "logo_url": null
     },
     {
-      "id": "ramp-census-btos",
-      "name": "Ramp / Census BTOS",
+      "id": "ramp",
+      "name": "Ramp",
       "aliases": [
-        "ramp"
+        "Ramp / Census BTOS",
+        "Ramp Economics Lab"
       ],
       "kind": "free",
       "status": "tracked",
-      "dataset_count": 1,
-      "dataset_ids": [
-        "ramp_census_ai_adoption"
-      ],
-      "licenses": [
-        "free"
-      ],
-      "sources": [
-        "ramp"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "ramp-economics-lab",
-      "name": "Ramp Economics Lab",
-      "aliases": [
-        "ramp"
-      ],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 5,
+      "dataset_count": 6,
       "dataset_ids": [
         "ramp_ai_adoption",
         "ramp_ai_spend_pepm",
+        "ramp_census_ai_adoption",
         "ramp_openai_adoption",
         "ramp_anthropic_adoption",
         "ramp_information_adoption"
@@ -7351,8 +7262,10 @@
     },
     {
       "id": "ransomware-live",
-      "name": "ransomware_live",
-      "aliases": [],
+      "name": "ransomware.live",
+      "aliases": [
+        "ransomware_live"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 1,
@@ -8356,7 +8269,7 @@
     },
     {
       "id": "scryfall",
-      "name": "scryfall",
+      "name": "Scryfall",
       "aliases": [],
       "kind": "free",
       "status": "tracked",
@@ -8378,6 +8291,7 @@
       "id": "sec",
       "name": "SEC",
       "aliases": [
+        "edgar_consulting",
         "sec_edgar",
         "sec_efts_compliance",
         "sec_efts_form_sd",
@@ -8386,9 +8300,26 @@
       ],
       "kind": "free",
       "status": "tracked",
-      "dataset_count": 7,
+      "dataset_count": 24,
       "dataset_ids": [
         "sec_item105_8k_count",
+        "hurn_consulting_utilization",
+        "hurn_digital_utilization",
+        "hurn_revenue_generating_professionals",
+        "hurn_managed_services_professionals",
+        "fcn_cf_utilization",
+        "fcn_flc_utilization",
+        "fcn_econ_utilization",
+        "fcn_cf_bill_rate",
+        "fcn_cf_billable_headcount",
+        "crai_utilization",
+        "crai_consultant_headcount",
+        "crai_officers",
+        "crai_senior_staff",
+        "crai_junior_staff",
+        "expo_utilization",
+        "expo_billable_hours",
+        "expo_technical_fte",
         "edgar_trump_dilution_filings",
         "sec_edgar_nvda_complex_8k_101",
         "lri_edgar_compliance_filings",
@@ -8401,6 +8332,7 @@
         "public"
       ],
       "sources": [
+        "edgar_consulting",
         "sec_edgar",
         "sec_efts_compliance",
         "sec_efts_form_sd",
@@ -8411,9 +8343,11 @@
       "logo_url": null
     },
     {
-      "id": "shopify-app-store",
-      "name": "shopify_app_store",
-      "aliases": [],
+      "id": "shopify",
+      "name": "Shopify",
+      "aliases": [
+        "shopify_app_store"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 3,
@@ -8432,9 +8366,11 @@
       "logo_url": null
     },
     {
-      "id": "shopify-dtc",
-      "name": "shopify_dtc",
-      "aliases": [],
+      "id": "shopify-storefronts",
+      "name": "Shopify storefronts",
+      "aliases": [
+        "shopify_dtc"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 5,
@@ -8456,7 +8392,7 @@
     },
     {
       "id": "sipri",
-      "name": "sipri",
+      "name": "SIPRI",
       "aliases": [],
       "kind": "free",
       "status": "tracked",
@@ -8506,9 +8442,11 @@
       "logo_url": null
     },
     {
-      "id": "statcan",
-      "name": "statcan",
-      "aliases": [],
+      "id": "statistics-canada",
+      "name": "Statistics Canada",
+      "aliases": [
+        "statcan"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 1,
@@ -8525,9 +8463,11 @@
       "logo_url": null
     },
     {
-      "id": "steam-top100",
-      "name": "steam_top100",
-      "aliases": [],
+      "id": "steam",
+      "name": "Steam",
+      "aliases": [
+        "steam_top100"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 1,
@@ -8545,7 +8485,7 @@
     },
     {
       "id": "steamcharts",
-      "name": "steamcharts",
+      "name": "SteamCharts",
       "aliases": [],
       "kind": "free",
       "status": "tracked",
@@ -8564,69 +8504,57 @@
     },
     {
       "id": "stockx",
-      "name": "stockx",
-      "aliases": [],
+      "name": "StockX",
+      "aliases": [
+        "stockx_blindbox"
+      ],
       "kind": "free",
       "status": "tracked",
-      "dataset_count": 2,
+      "dataset_count": 4,
       "dataset_ids": [
         "stockx_hero_premium_pct",
-        "stockx_hero_last_sale_index"
-      ],
-      "licenses": [
-        "scrape"
-      ],
-      "sources": [
-        "stockx"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "stockx-blindbox",
-      "name": "stockx_blindbox",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 2,
-      "dataset_ids": [
+        "stockx_hero_last_sale_index",
         "stockx_labubu_premium_pct",
         "stockx_labubu_last_sale_usd"
       ],
       "licenses": [
-        "free"
+        "free",
+        "scrape"
       ],
       "sources": [
+        "stockx",
         "stockx_blindbox"
       ],
       "domain": null,
       "logo_url": null
     },
     {
-      "id": "straits-live",
-      "name": "straits_live",
+      "id": "taiwan-stock-exchange",
+      "name": "Taiwan Stock Exchange",
       "aliases": [
-        "hormuz_transits"
+        "twse_monthly_revenue"
       ],
       "kind": "free",
       "status": "tracked",
-      "dataset_count": 2,
+      "dataset_count": 4,
       "dataset_ids": [
-        "hormuz_tanker_transits_weekly",
-        "hormuz_tanker_transits_monthly"
+        "twse_mops_2317_monthly_rev",
+        "twse_mops_2382_monthly_rev",
+        "twse_mops_3231_monthly_rev",
+        "twse_mops_2308_monthly_rev"
       ],
       "licenses": [
-        "redistributable"
+        "free"
       ],
       "sources": [
-        "hormuz_transits"
+        "twse_monthly_revenue"
       ],
       "domain": null,
       "logo_url": null
     },
     {
       "id": "tcgdex",
-      "name": "tcgdex",
+      "name": "TCGdex",
       "aliases": [],
       "kind": "free",
       "status": "tracked",
@@ -8645,9 +8573,11 @@
       "logo_url": null
     },
     {
-      "id": "tonies-catalog",
-      "name": "tonies_catalog",
-      "aliases": [],
+      "id": "tonies",
+      "name": "Tonies",
+      "aliases": [
+        "tonies_catalog"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 2,
@@ -8679,28 +8609,6 @@
       ],
       "sources": [
         "tsa"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "twse-monthly-revenue",
-      "name": "twse_monthly_revenue",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 4,
-      "dataset_ids": [
-        "twse_mops_2317_monthly_rev",
-        "twse_mops_2382_monthly_rev",
-        "twse_mops_3231_monthly_rev",
-        "twse_mops_2308_monthly_rev"
-      ],
-      "licenses": [
-        "free"
-      ],
-      "sources": [
-        "twse_monthly_revenue"
       ],
       "domain": null,
       "logo_url": null
@@ -8795,6 +8703,89 @@
       "logo_url": null
     },
     {
+      "id": "u-s-courts",
+      "name": "U.S. Courts",
+      "aliases": [
+        "us_courts_bankruptcy"
+      ],
+      "kind": "free",
+      "status": "tracked",
+      "dataset_count": 2,
+      "dataset_ids": [
+        "us_business_bankruptcy_filings",
+        "us_business_chapter11_filings"
+      ],
+      "licenses": [
+        "free"
+      ],
+      "sources": [
+        "us_courts_bankruptcy"
+      ],
+      "domain": null,
+      "logo_url": null
+    },
+    {
+      "id": "u-s-drought-monitor",
+      "name": "U.S. Drought Monitor",
+      "aliases": [
+        "usdm"
+      ],
+      "kind": "free",
+      "status": "tracked",
+      "dataset_count": 1,
+      "dataset_ids": [
+        "se_drought_d1_pct"
+      ],
+      "licenses": [
+        "free"
+      ],
+      "sources": [
+        "usdm"
+      ],
+      "domain": null,
+      "logo_url": null
+    },
+    {
+      "id": "uk-contracts-finder",
+      "name": "UK Contracts Finder",
+      "aliases": [],
+      "kind": "free",
+      "status": "tracked",
+      "dataset_count": 1,
+      "dataset_ids": [
+        "uk_mod_defense_notices"
+      ],
+      "licenses": [
+        "free"
+      ],
+      "sources": [
+        "uk_contracts_finder"
+      ],
+      "domain": null,
+      "logo_url": null
+    },
+    {
+      "id": "uk-desnz",
+      "name": "UK DESNZ",
+      "aliases": [
+        "uk_et31"
+      ],
+      "kind": "free",
+      "status": "tracked",
+      "dataset_count": 1,
+      "dataset_ids": [
+        "uk_indigenous_oil"
+      ],
+      "licenses": [
+        "open"
+      ],
+      "sources": [
+        "uk_et31"
+      ],
+      "domain": null,
+      "logo_url": null
+    },
+    {
       "id": "uk-office-for-national-statistics",
       "name": "UK Office for National Statistics",
       "aliases": [
@@ -8826,69 +8817,11 @@
       "logo_url": null
     },
     {
-      "id": "uk-contracts-finder",
-      "name": "uk_contracts_finder",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 1,
-      "dataset_ids": [
-        "uk_mod_defense_notices"
-      ],
-      "licenses": [
-        "free"
-      ],
-      "sources": [
-        "uk_contracts_finder"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "uk-et31",
-      "name": "uk_et31",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 1,
-      "dataset_ids": [
-        "uk_indigenous_oil"
-      ],
-      "licenses": [
-        "open"
-      ],
-      "sources": [
-        "uk_et31"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "us-courts-bankruptcy",
-      "name": "us_courts_bankruptcy",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 2,
-      "dataset_ids": [
-        "us_business_bankruptcy_filings",
-        "us_business_chapter11_filings"
-      ],
-      "licenses": [
-        "free"
-      ],
-      "sources": [
-        "us_courts_bankruptcy"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
       "id": "usaspending-gov",
       "name": "USASpending.gov",
       "aliases": [
-        "usaspending",
-        "USASpending"
+        "USASpending",
+        "usaspending"
       ],
       "kind": "free",
       "status": "tracked",
@@ -8984,28 +8917,11 @@
       "logo_url": null
     },
     {
-      "id": "usdm",
-      "name": "usdm",
-      "aliases": [],
-      "kind": "free",
-      "status": "tracked",
-      "dataset_count": 1,
-      "dataset_ids": [
-        "se_drought_d1_pct"
+      "id": "usgs",
+      "name": "USGS",
+      "aliases": [
+        "usgs_mcs"
       ],
-      "licenses": [
-        "free"
-      ],
-      "sources": [
-        "usdm"
-      ],
-      "domain": null,
-      "logo_url": null
-    },
-    {
-      "id": "usgs-mcs",
-      "name": "usgs_mcs",
-      "aliases": [],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 1,
@@ -9022,9 +8938,11 @@
       "logo_url": null
     },
     {
-      "id": "uspto-dashboard",
-      "name": "uspto_dashboard",
-      "aliases": [],
+      "id": "uspto",
+      "name": "USPTO",
+      "aliases": [
+        "uspto_dashboard"
+      ],
       "kind": "free",
       "status": "tracked",
       "dataset_count": 1,

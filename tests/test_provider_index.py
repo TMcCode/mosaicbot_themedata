@@ -19,10 +19,16 @@ class ProviderIndexTests(unittest.TestCase):
         self.assertEqual(canonical_free_name("BLS / FRED"), "BLS")
         self.assertEqual(canonical_free_name("US Census Bureau"), "U.S. Census Bureau")
         self.assertEqual(canonical_free_name("Arctic Shift / Reddit"), "Reddit")
+        self.assertEqual(canonical_free_name("pricecharting"), "PriceCharting")
+        self.assertEqual(canonical_free_name("federal_register_bis"), "Federal Register")
+        self.assertEqual(canonical_free_name("Ramp / Census BTOS"), "Ramp")
+        self.assertEqual(canonical_free_name("DRAMeXchange / TrendForce (public board)"), "TrendForce")
+        self.assertEqual(canonical_free_name("edgar_consulting"), "SEC")
 
     def test_internal_pulls_are_flagged(self):
         self.assertTrue(is_internal_name("fmp_revenue_ticker"))
         self.assertTrue(is_internal_name("derived_sum"))
+        self.assertTrue(is_internal_name("mnso_overseas_geo"))
         self.assertFalse(is_internal_name("FRED"))
         self.assertFalse(is_internal_name("Consumer Edge"))
 
