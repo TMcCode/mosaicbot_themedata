@@ -20,9 +20,9 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from dotenv import load_dotenv
+from lib.env import load_env
 
-load_dotenv(ROOT / ".env")
+load_env()
 
 from lib import pack_series as ps
 from lib import r2 as r2lib
