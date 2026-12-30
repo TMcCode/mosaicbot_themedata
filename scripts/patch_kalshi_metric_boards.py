@@ -52,23 +52,30 @@ def patch_boards(map_path: Path, *, write: bool) -> int:
     by_theme: dict[str, list[dict]] = defaultdict(list)
     by_ticker: dict[tuple[str, str], dict] = {}
     for row in mapping.get("assignments") or []:
-        slug = row["primary_theme_slug"]
+        slug = row.get("primary_theme_slug") or None
         atm = row["series_key_atm"]
         mon = atm.replace(atm_suffix, suffix)
-        by_theme[slug].append(
-            {
-                "mon": mon,
-                "ticker": row.get("ticker"),
-            }
-        )
+        if slug:
+            by_theme[slug].append(
+                {
+                    "mon": mon,
+                    "ticker": row.get("ticker"),
+                }
+            )
         tick = row.get("ticker")
         if tick:
-            by_ticker[(slug, str(tick).upper())] = {
-                "theme": themes.get(slug, ""),
-                "theme_slug": slug,
-                "ticker": tick,
-                "mon": mon,
-            }
+            key = (slug, str(tick).upper())
+            info = by_ticker.setdefault(
+                key,
+                {
+                    "theme": themes.get(slug, "") if slug else None,
+                    "theme_slug": slug,
+                    "ticker": tick,
+                    "mons": [],
+                },
+            )
+            if mon not in info["mons"]:
+                info["mons"].append(mon)
 
     boards = json.loads(_BOARDS.read_text(encoding="utf-8"))
     added = 0
@@ -111,38 +118,56 @@ def patch_boards(map_path: Path, *, write: bool) -> int:
             "why_it_matters": theme_why,
         }
         recipes = board.setdefault("recipes", [])
-        if not any(
-            r.get("series_keys") == mon_keys
-            and r.get("chart_type") in ("multi_line", "stacked_bar")
-            and r.get("display_name") == theme_display
-            for r in recipes
-            if isinstance(r, dict)
-        ):
+        existing = next(
+            (
+                r
+                for r in recipes
+                if isinstance(r, dict)
+                and r.get("chart_type") in ("multi_line", "stacked_bar")
+                and r.get("display_name") == theme_display
+            ),
+            None,
+        )
+        if existing is None:
             recipes.append(stack_recipe)
             added += 1
+        else:
+            keys = list(existing.get("series_keys") or [])
+            missing = [k for k in mon_keys if k not in keys]
+            if missing:
+                existing["series_keys"] = keys + missing
+                existing["chart_type"] = "multi_line"
+                existing["metric"] = "raw"
+                added += 1
 
     for (slug, tick), info in by_ticker.items():
         found = False
+        chart_type = "bar" if slug in _BAR_THEMES else "line"
         for board in boards.get("boards") or []:
             if (
                 board.get("scope") == "ticker"
-                and board.get("theme_slug") == slug
+                and (board.get("theme_slug") or None) == slug
                 and str(board.get("ticker") or "").upper() == tick
             ):
                 found = True
                 recipes = board.setdefault("recipes", [])
-                mon = info["mon"]
-                if any(r.get("series_key") == mon for r in recipes if isinstance(r, dict)):
-                    break
-                recipes.append(
-                    {
-                        "series_key": mon,
-                        "metric": "raw",
-                        "chart_type": "bar" if slug in _BAR_THEMES else "line",
-                        "why_it_matters": ticker_why,
-                    }
-                )
-                added += 1
+                have = {
+                    r.get("series_key")
+                    for r in recipes
+                    if isinstance(r, dict) and r.get("series_key")
+                }
+                for mon in info["mons"]:
+                    if mon in have:
+                        continue
+                    recipes.append(
+                        {
+                            "series_key": mon,
+                            "metric": "raw",
+                            "chart_type": chart_type,
+                            "why_it_matters": ticker_why,
+                        }
+                    )
+                    added += 1
                 break
         if not found:
             boards.setdefault("boards", []).append(
@@ -153,11 +178,12 @@ def patch_boards(map_path: Path, *, write: bool) -> int:
                     "ticker": tick,
                     "recipes": [
                         {
-                            "series_key": info["mon"],
+                            "series_key": mon,
                             "metric": "raw",
-                            "chart_type": "bar" if slug in _BAR_THEMES else "line",
+                            "chart_type": chart_type,
                             "why_it_matters": ticker_why,
                         }
+                        for mon in info["mons"]
                     ],
                 }
             )

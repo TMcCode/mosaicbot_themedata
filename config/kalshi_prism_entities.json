@@ -27,6 +27,14 @@
       "map_source": "auto_substring"
     },
     {
+      "kalshi_company_name": "AMC",
+      "metric": "foot_traffic",
+      "entity_id": 1441,
+      "entity_name": "AMC Entertainment",
+      "prism_title": "Move theaters foot traffic",
+      "map_source": "manual"
+    },
+    {
       "kalshi_company_name": "Affirm",
       "metric": "credit_card_spend",
       "entity_id": 745,
@@ -499,6 +507,14 @@
       "map_source": "auto_substring"
     },
     {
+      "kalshi_company_name": "Hershey's",
+      "metric": "point_of_sale",
+      "entity_id": 1087,
+      "entity_name": "Hersheys",
+      "prism_title": "Candy brands POS sales at convenience stores",
+      "map_source": "manual"
+    },
+    {
       "kalshi_company_name": "Home Depot",
       "metric": "credit_card_spend",
       "entity_id": 64383,
@@ -937,6 +953,14 @@
       "entity_name": "Twitter",
       "prism_title": "Social Media and Communications Apps Daily Active Users",
       "map_source": "auto_substring"
+    },
+    {
+      "kalshi_company_name": "Twix",
+      "metric": "point_of_sale",
+      "entity_id": 27339,
+      "entity_name": "Twix",
+      "prism_title": "Candy brands POS sales at convenience stores",
+      "map_source": "manual"
     },
     {
       "kalshi_company_name": "Uber - Request a ride",

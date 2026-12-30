@@ -67,13 +67,35 @@ def apply_map(map_path: Path, *, write: bool) -> int:
         )
 
     for row in mapping.get("assignments") or []:
-        slug = row["primary_theme_slug"]
+        slug = row.get("primary_theme_slug")
         atm_key = row["series_key_atm"]
         ticker = row.get("ticker")
-        primary_scope = "ticker" if ticker else "theme"
-        _attach_rows(
-            slug=slug, atm_key=atm_key, ticker=ticker, scope=primary_scope
-        )
+        mon_key = atm_key.replace(suffix_odds, suffix_monthly)
+        if not slug:
+            # Ticker-only: keep the company chart without attaching a theme.
+            if ticker:
+                new_rows.append(
+                    {
+                        "series_key": mon_key,
+                        "scope": "ticker",
+                        "theme": None,
+                        "theme_slug": None,
+                        "ticker": ticker,
+                    }
+                )
+            continue
+        if ticker:
+            # Company chart on the ticker page, plus theme-scoped context.
+            _attach_rows(
+                slug=slug, atm_key=atm_key, ticker=ticker, scope="ticker"
+            )
+            _attach_rows(
+                slug=slug, atm_key=atm_key, ticker=None, scope="theme"
+            )
+        else:
+            _attach_rows(
+                slug=slug, atm_key=atm_key, ticker=None, scope="theme"
+            )
         for extra in row.get("secondary_theme_slugs") or []:
             _attach_rows(slug=extra, atm_key=atm_key, ticker=None, scope="theme")
         kalshi_id = str(row.get("kalshi_series") or "")
@@ -82,6 +104,7 @@ def apply_map(map_path: Path, *, write: bool) -> int:
                 _attach_rows(slug=extra, atm_key=atm_key, ticker=None, scope="theme")
 
     att = json.loads(_ATTACH.read_text(encoding="utf-8"))
+    original_n = len(att.get("attachments") or [])
     map_atm_keys = {
         str(r.get("series_key_atm") or "") for r in mapping.get("assignments") or []
     }
@@ -113,7 +136,8 @@ def apply_map(map_path: Path, *, write: bool) -> int:
         print("add", r["series_key"], "->", r["theme_slug"], r["scope"], r.get("ticker"))
 
     print(f"map={map_path.name} would_add={added} total_new_rows={len(new_rows)}")
-    if write and added:
+    stripped = original_n - len(att.get("attachments") or [])
+    if write and (added or stripped):
         _ATTACH.write_text(json.dumps(att, indent=2) + "\n", encoding="utf-8")
         print("wrote", _ATTACH)
     elif not write:

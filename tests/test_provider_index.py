@@ -10,7 +10,13 @@ _ROOT = Path(__file__).resolve().parents[1]
 if str(_ROOT) not in sys.path:
     sys.path.insert(0, str(_ROOT))
 
-from lib.provider_index import build_provider_index, canonical_free_name, is_internal_name
+from lib.provider_index import (
+    build_provider_index,
+    canonical_free_name,
+    dataset_in_themedata,
+    is_internal_name,
+    map_alias_parts,
+)
 
 
 class ProviderIndexTests(unittest.TestCase):
@@ -60,6 +66,82 @@ class ProviderIndexTests(unittest.TestCase):
         fred = next(p for p in doc["providers"] if p["name"] == "FRED")
         self.assertEqual(set(fred["dataset_ids"]), {"unrate", "cpi"})
         self.assertGreaterEqual(doc["counts"]["skipped_internal_rows"], 1)
+
+    def test_themedata_pulls_are_flagged_and_paid_map_rows_are_not(self):
+        self.assertTrue(dataset_in_themedata({"status": "pull", "pack": "aisi_weekly", "series_keys": ["aisi"]}))
+        self.assertTrue(dataset_in_themedata({"status": "active", "pack": "crypto_brokerages"}))
+        self.assertFalse(dataset_in_themedata({"status": "map_only", "pack": None, "series_keys": []}))
+        doc = build_provider_index(
+            datasets_doc={
+                "datasets": [
+                    {
+                        "id": "ce_spend",
+                        "license": "paid",
+                        "status": "map_only",
+                        "provider": "Consumer Edge",
+                        "source": "consumer_edge",
+                    },
+                    {
+                        "id": "unrate",
+                        "license": "free",
+                        "status": "pull",
+                        "provider": "FRED",
+                        "source": "fred",
+                        "pack": "dew_defense",
+                        "series_keys": ["unrate"],
+                    },
+                    {
+                        "id": "sipri_map",
+                        "license": "free",
+                        "status": "map_only",
+                        "provider": "SIPRI",
+                        "source": "sipri",
+                    },
+                ]
+            },
+            logos_doc={"providers": {}, "aliases": {}},
+            domains_doc={"domains": {}},
+        )
+        by_name = {p["name"]: p for p in doc["providers"]}
+        self.assertFalse(by_name["Consumer Edge"]["in_themedata"])
+        self.assertTrue(by_name["FRED"]["in_themedata"])
+        self.assertFalse(by_name["SIPRI"]["in_themedata"])
+        self.assertEqual(doc["counts"]["in_themedata"], 1)
+
+    def test_map_qualifiers_are_copied_onto_the_provider(self):
+        self.assertEqual(map_alias_parts("Semrush"), ["Semrush"])
+        doc = build_provider_index(
+            datasets_doc={
+                "datasets": [
+                    {
+                        "id": "datos_clickstream_browsing_behavior",
+                        "license": "paid",
+                        "status": "map_only",
+                        "provider": "Datos",
+                        "source": "datos",
+                        "aliases": "Semrush",
+                        "sector": "Consumer & Retail",
+                        "canonical_data_type": "Web / App / Clickstream",
+                        "data_type": "Clickstream / browsing behavior",
+                        "region": "Global",
+                        "description": "Anonymized browsing paths.",
+                        "provider_description": "Clickstream provider.",
+                        "panel": "No reliable public panel-size figure located in the sources reviewed.",
+                    }
+                ]
+            },
+            logos_doc={"providers": {}, "aliases": {}},
+            domains_doc={"domains": {}},
+        )
+        datos = doc["providers"][0]
+        self.assertEqual(datos["aliases"], ["Semrush"])
+        self.assertEqual(datos["provider_description"], "Clickstream provider.")
+        self.assertEqual(datos["sectors"], ["Consumer & Retail"])
+        self.assertEqual(datos["canonical_data_types"], ["Web / App / Clickstream"])
+        self.assertEqual(datos["data_types"], ["Clickstream / browsing behavior"])
+        self.assertEqual(datos["datasets"][0]["data_type"], "Clickstream / browsing behavior")
+        self.assertEqual(datos["datasets"][0]["description"], "Anonymized browsing paths.")
+        self.assertNotIn("panel", datos["datasets"][0])
 
 
 if __name__ == "__main__":

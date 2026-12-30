@@ -423,6 +423,34 @@
       "serial_series_n": 1
     },
     {
+      "key": "ulta_revenue",
+      "source": "fmp_revenue_ticker",
+      "fmp_symbol": "ULTA",
+      "fmp_limit": 40,
+      "label": "Ulta Beauty revenue",
+      "official_name": "FMP income-statement revenue \u2014 ULTA",
+      "short_name": "Ulta revenue",
+      "display_name": "Ulta Beauty revenue",
+      "frequency": "quarterly",
+      "unit": "usd_billions",
+      "derived": [
+        "yoy_pct",
+        "m3_avg_yoy_pct"
+      ],
+      "scope_default": "ticker",
+      "usefulness": 5,
+      "dataset_id": "ulta_revenue",
+      "access": "api",
+      "cadence": "quarterly",
+      "as_of_semantics": "period_end",
+      "notes": "US specialty beauty retail. Kept off the EL+IPAR+WALD brand stack.",
+      "serial": "fmp-revenue-0961-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 961,
+      "serial_series_n": 1
+    },
+    {
       "key": "lvmh_revenue",
       "source": "fmp_revenue_ticker",
       "fmp_symbol": "MC.PA",

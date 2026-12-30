@@ -149,10 +149,7 @@ _ADDITIONS: dict[str, list[dict]] = {
         _idx("kalshi_wmtcc_cc_index", 0.04, "Walmart settled card index → brick spend (duplicate rail read)."),
         _idx("kalshi_afrmcc_cc_index", 0.04, "Affirm settled card index → BNPL spend panel."),
     ],
-    "beauty-26-prestige-beauty": [
-        _idx("kalshi_ultacc_cc_index", 0.06, "Ulta settled card index → specialty beauty spend."),
-        _idx("kalshi_himscc_cc_index", 0.03, "Hims settled card index → DTC beauty/wellness spend."),
-    ],
+    # prestige beauty: Ulta FMP on chip; Sephora/Ulta card chart-only.
     "fashion-styles-24-streetwear-sportstyle-sneaker-culture": [
         _idx("kalshi_lulucc_cc_index", 0.05, "Lululemon settled card index → athleisure spend."),
         _idx("kalshi_flcc_cc_index", 0.05, "Foot Locker settled card index → sneaker spend."),

@@ -215,7 +215,7 @@
     "fmp|income": 12,
     "fmp|inv_to_sales": 3,
     "fmp|operating_margin": 1,
-    "fmp|revenue": 960,
+    "fmp|revenue": 961,
     "fmp|revenue_per_employee": 5,
     "fmp|segment_share": 2,
     "fmp|transcript": 70,
@@ -58918,6 +58918,22 @@
         }
       ]
     },
+    "ulta_revenue": {
+      "serial": "fmp-revenue-0961-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 961,
+      "series_keys": [
+        "ulta_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "ulta_revenue",
+          "serial": "fmp-revenue-0961-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "umac_revenue": {
       "serial": "fmp-revenue-0775-0001",
       "source": "fmp",
@@ -68562,6 +68578,7 @@
     "uk_real_fb_output": "derived-ratio-0011-0001",
     "uk_revolut_restaurants_spend": "ons_revolut-0000-0001-0001",
     "uk_unemployment_rate": "trading_economics-indicator-0011-0001",
+    "ulta_revenue": "fmp-revenue-0961-0001",
     "umac_revenue": "fmp-revenue-0775-0001",
     "umbra_maritime_infrastructure_monitoring": "umbra-0000-0001-0001",
     "umbra_sar_satellite_imagery": "umbra-0000-0002-0001",

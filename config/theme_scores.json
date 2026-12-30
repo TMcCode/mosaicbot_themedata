@@ -774,31 +774,9 @@
           "polarity": 1.0,
           "enabled": true,
           "rationale": "Theme-member retailer revenue growth \u2192 home-improvement demand."
-        },
-        {
-          "series_key": "kalshi_hdcc_cc_index",
-          "metric": "raw",
-          "weight": 0.06,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Home Depot settled card index \u2192 project spend."
-        },
-        {
-          "series_key": "kalshi_lowcc_cc_index",
-          "metric": "raw",
-          "weight": 0.05,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Lowe's settled card index \u2192 project spend."
         }
       ],
-      "notes": "Existing home sales hero (archive + FRED). NAHB HMI public Table 2 scrape. Forums + SE drought not in score."
+      "notes": "Existing home sales hero (archive + FRED). NAHB HMI public Table 2 scrape. Forums + SE drought not in score. Kalshi card spend stays on the board; HD and LOW use FMP revenue."
     },
     {
       "theme": "Agentic Utilities '26: Agentic Payments",
@@ -878,50 +856,6 @@
           "enabled": true,
           "source_pack": "crypto_brokerages",
           "rationale": "Total stablecoin circulating rising \u2192 broader programmable-money rail (light vs USDC)."
-        },
-        {
-          "series_key": "kalshi_amzncc_cc_index",
-          "metric": "raw",
-          "weight": 0.06,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Amazon settled card index \u2192 e-commerce spend rail."
-        },
-        {
-          "series_key": "kalshi_amzncc_cc_atm",
-          "metric": "raw",
-          "weight": 0.04,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "probability_centered",
-          "min_history_points": 3,
-          "rationale": "Amazon ATM card odds \u2192 next period e-com spend."
-        },
-        {
-          "series_key": "kalshi_wmtcc_cc_index",
-          "metric": "raw",
-          "weight": 0.04,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Walmart settled card index \u2192 brick spend (duplicate rail read)."
-        },
-        {
-          "series_key": "kalshi_afrmcc_cc_index",
-          "metric": "raw",
-          "weight": 0.04,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Affirm settled card index \u2192 BNPL spend panel."
         }
       ],
       "notes": "v2 score: macro spend + USDC + card networks (V/MA) + PayPal + light total stablecoin. Transcripts / Kalshi / forums / fed funds / Shop revenue chart-only (Shop YoY too lumpy to weight)."
@@ -1791,6 +1725,14 @@
           "rationale": "EL+IPAR+WALD revenue \u2192 realized prestige demand."
         },
         {
+          "series_key": "ulta_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.15,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Ulta FMP revenue \u2192 US specialty beauty retail demand."
+        },
+        {
           "series_key": "ecommerce_mail_order_sales",
           "metric": "m3_avg_yoy_pct",
           "weight": 0.1,
@@ -1805,28 +1747,6 @@
           "polarity": -1.0,
           "enabled": true,
           "rationale": "Toilet-prep PPI rising \u2192 COGS / margin pressure."
-        },
-        {
-          "series_key": "kalshi_ultacc_cc_index",
-          "metric": "raw",
-          "weight": 0.06,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Ulta settled card index \u2192 specialty beauty spend."
-        },
-        {
-          "series_key": "kalshi_himscc_cc_index",
-          "metric": "raw",
-          "weight": 0.03,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Hims settled card index \u2192 DTC beauty/wellness spend."
         }
       ],
       "notes": "Forums/transcripts chart-only. Cosmetics-specific = GACC HS 3304 via chinadata; NBS domestic cosmetics retail still map_only."
@@ -2076,39 +1996,6 @@
           "polarity": 1.0,
           "enabled": true,
           "rationale": "Core capex new orders (NEWORDER) \u2192 soft SMB hardware / kit investment pulse."
-        },
-        {
-          "series_key": "kalshi_wmtcc_cc_index",
-          "metric": "raw",
-          "weight": 0.05,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Walmart settled card index \u2192 mass retail volume."
-        },
-        {
-          "series_key": "kalshi_tgtcc_cc_index",
-          "metric": "raw",
-          "weight": 0.05,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Target settled card index \u2192 general merchandise spend."
-        },
-        {
-          "series_key": "kalshi_costcc_cc_index",
-          "metric": "raw",
-          "weight": 0.04,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Costco settled card index \u2192 warehouse club spend."
         }
       ],
       "notes": "Fed funds + forums chart-only. SHOP reused on board (not in score sum)."
@@ -2174,31 +2061,9 @@
           "polarity": 1.0,
           "enabled": true,
           "rationale": "Footwear CPI \u2192 brand pricing power."
-        },
-        {
-          "series_key": "kalshi_lulucc_cc_index",
-          "metric": "raw",
-          "weight": 0.05,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Lululemon settled card index \u2192 athleisure spend."
-        },
-        {
-          "series_key": "kalshi_flcc_cc_index",
-          "metric": "raw",
-          "weight": 0.05,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Foot Locker settled card index \u2192 sneaker spend."
         }
       ],
-      "notes": "StockX hero premium chart-only until multi-month history. Cotton/rubber PPI + forums chart-only. Shoe/sporting FRED may miss during Fed site maintenance."
+      "notes": "StockX hero premium chart-only until multi-month history. Cotton/rubber PPI + forums chart-only. Kalshi card spend stays on the board; public reporters use FMP revenue, and Shein/Temu stay chart-only. Shoe/sporting FRED may miss during Fed site maintenance."
     },
     {
       "theme": "Experiences '24: Cruises",
@@ -8046,28 +7911,6 @@
           "enabled": true,
           "yoy_clip_pct": 50.0,
           "rationale": "Secondary-market appreciation across sealed Pokemon and One Piece TCG collector boxes."
-        },
-        {
-          "series_key": "kalshi_fivecc_cc_index",
-          "metric": "raw",
-          "weight": 0.05,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Five Below settled card index \u2192 value novelty retail."
-        },
-        {
-          "series_key": "kalshi_asocc_cc_index",
-          "metric": "raw",
-          "weight": 0.04,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Academy settled card index \u2192 hobby/outdoor retail."
         }
       ],
       "notes": "Blends pure-play collector & OEM revenue growth, US specialty collectibles channel momentum, Disney licensing, physical trading-card imports, US & HK discretionary retail, toys CPI pricing power, and collector IP mindshare, offset by -1.0 polarity on channel inventory-to-sales overhang."
@@ -8168,17 +8011,6 @@
           "enabled": true,
           "yoy_clip_pct": 30.0,
           "rationale": "Bear-case AAA development-budget escalation risk \u2014 rising R&D as % of revenue pressures pre-launch ROIC."
-        },
-        {
-          "series_key": "kalshi_bbycc_cc_index",
-          "metric": "raw",
-          "weight": 0.04,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Best Buy settled card index \u2192 CE / games retail."
         }
       ],
       "notes": "Blends Western AAA, Japan Big-6, and European mid-tier PC publisher revenue growth, SteamCharts AAA & mid-tier PC concurrent player momentum, Take-Two deferred-revenue RCS backlog, US Census console hardware imports, Software Publishers PPI pricing power, and tentpole Wikipedia mindshare, offset by -1.0 polarity on AAA R&D intensity inflation."
@@ -9865,6 +9697,14 @@
           "polarity": 1.0,
           "enabled": true,
           "rationale": "EL+IPAR+WALD revenue \u2192 realized prestige demand."
+        },
+        {
+          "series_key": "ulta_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.15,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Ulta FMP revenue \u2192 US specialty beauty retail demand."
         },
         {
           "series_key": "ecommerce_mail_order_sales",

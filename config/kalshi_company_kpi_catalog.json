@@ -171,8 +171,8 @@
       "notes": "Implied odds on the equal-weight sector composite for this metric family.",
       "kalshi_carbon_metric": "sector_array",
       "kalshi_company_name": "AI",
-      "kalshi_ticker": "KXAIAPPARRAY-10JAN27-T457",
-      "kalshi_match": "T457"
+      "kalshi_ticker": "KXAIAPPARRAY-10JAN27-T517P5",
+      "kalshi_match": "T517P5"
     },
     {
       "key": "kalshi_alanipos_pos_atm",
@@ -1923,8 +1923,8 @@
       "notes": "Implied odds on year-over-year store visits versus the same month a year ago.",
       "kalshi_carbon_metric": "foot_traffic",
       "kalshi_company_name": "Dollar Tree",
-      "kalshi_ticker": "KXDLTRFT-06JAN27-T89P5",
-      "kalshi_match": "T89P5"
+      "kalshi_ticker": "KXDLTRFT-06JAN27-T84P5",
+      "kalshi_match": "T84P5"
     },
     {
       "key": "kalshi_dltrftd_ft_atm",
@@ -2695,8 +2695,8 @@
       "notes": "Implied odds on year-over-year credit card spend versus the same month a year ago.",
       "kalshi_carbon_metric": "credit_card_spend",
       "kalshi_company_name": "Hims",
-      "kalshi_ticker": "KXHIMSCC-05JAN27B-T97P5",
-      "kalshi_match": "T97P5"
+      "kalshi_ticker": "KXHIMSCC-05JAN27B-T103P5",
+      "kalshi_match": "T103P5"
     },
     {
       "key": "kalshi_huluapp_app_atm",
@@ -3809,8 +3809,8 @@
       "notes": "Implied odds on year-over-year retail scanner sales versus the same month a year ago.",
       "kalshi_carbon_metric": "point_of_sale",
       "kalshi_company_name": "Pepsi",
-      "kalshi_ticker": "KXPEPSIPOS-03JAN27B-T100P5",
-      "kalshi_match": "T100P5"
+      "kalshi_ticker": "KXPEPSIPOS-03JAN27B-T102",
+      "kalshi_match": "T102"
     },
     {
       "key": "kalshi_popeyesft_ft_atm",

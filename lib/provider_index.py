@@ -298,6 +298,46 @@ def _kind_for(licenses: set[str], paid: bool) -> str:
     return "free"
 
 
+def _clean(value: Any) -> str:
+    return str(value or "").strip()
+
+
+def map_alias_parts(raw: Any) -> list[str]:
+    text = _clean(raw)
+    if not text:
+        return []
+    return [part.strip() for part in re.split(r"\s*[,;]\s*", text) if part.strip()]
+
+
+def dataset_summary(row: dict[str, Any]) -> dict[str, Any]:
+    panel = _clean(row.get("panel"))
+    if panel.lower().startswith("no reliable public panel-size"):
+        panel = ""
+    description = re.sub(r"\s*\(aliases:\s*.*?\)\s*$", "", _clean(row.get("description"))).strip()
+    summary = {
+        "id": _clean(row.get("id")),
+        "data_type": _clean(row.get("data_type")) or None,
+        "canonical_data_type": _clean(row.get("canonical_data_type")) or None,
+        "sector": _clean(row.get("sector")) or None,
+        "region": _clean(row.get("region")) or None,
+        "description": description or None,
+        "panel": panel or None,
+    }
+    return {k: v for k, v in summary.items() if v}
+
+
+def dataset_in_themedata(row: dict[str, Any]) -> bool:
+    """True when the registry row is an ingested themedata series, not a map-only placeholder."""
+    if str(row.get("status") or "").strip() == "map_only":
+        return False
+    if str(row.get("pack") or "").strip():
+        return True
+    keys = row.get("series_keys")
+    if isinstance(keys, list) and any(str(k).strip() for k in keys):
+        return True
+    return str(row.get("status") or "").strip() in {"pull", "active"}
+
+
 def build_provider_index(
     datasets_doc: dict[str, Any] | None = None,
     logos_doc: dict[str, Any] | None = None,
@@ -332,7 +372,13 @@ def build_provider_index(
                 "paid": paid,
                 "licenses": set(),
                 "dataset_ids": [],
+                "datasets": [],
                 "sources": set(),
+                "in_themedata": False,
+                "provider_description": "",
+                "sectors": set(),
+                "canonical_data_types": set(),
+                "data_types": set(),
             }
             buckets[name] = rec
         rec["paid"] = rec["paid"] or paid
@@ -370,9 +416,25 @@ def build_provider_index(
         ):
             rec["aliases"].add(source)
         rec["licenses"].add(str(row.get("license") or ""))
+        rec["in_themedata"] = rec["in_themedata"] or dataset_in_themedata(row)
+        for alias in map_alias_parts(row.get("aliases")):
+            if _norm_key(alias) != _norm_key(display):
+                rec["aliases"].add(alias)
+        if not rec["provider_description"]:
+            rec["provider_description"] = _clean(row.get("provider_description"))
+        sector = _clean(row.get("sector"))
+        if sector:
+            rec["sectors"].add(sector)
+        canonical = _clean(row.get("canonical_data_type"))
+        if canonical:
+            rec["canonical_data_types"].add(canonical)
+        data_type = _clean(row.get("data_type"))
+        if data_type:
+            rec["data_types"].add(data_type)
         ds_id = str(row.get("id") or "").strip()
         if ds_id and ds_id not in rec["dataset_ids"]:
             rec["dataset_ids"].append(ds_id)
+            rec["datasets"].append(dataset_summary(row))
         if source:
             rec["sources"].add(source)
 
@@ -402,8 +464,14 @@ def build_provider_index(
                 "status": "tracked",
                 "dataset_count": len(rec["dataset_ids"]),
                 "dataset_ids": rec["dataset_ids"],
+                "datasets": rec["datasets"],
                 "licenses": sorted(licenses),
                 "sources": sorted(rec["sources"]),
+                "in_themedata": bool(rec["in_themedata"]),
+                "provider_description": rec["provider_description"] or None,
+                "sectors": sorted(rec["sectors"], key=str.lower),
+                "canonical_data_types": sorted(rec["canonical_data_types"], key=str.lower),
+                "data_types": sorted(rec["data_types"], key=str.lower),
                 "domain": domain,
                 "logo_url": logo.get("url") if isinstance(logo, dict) else None,
             }
@@ -424,6 +492,7 @@ def build_provider_index(
             "mixed": sum(1 for p in providers if p["kind"] == "mixed"),
             "free": sum(1 for p in providers if p["kind"] == "free"),
             "with_logo": sum(1 for p in providers if p.get("logo_url")),
+            "in_themedata": sum(1 for p in providers if p.get("in_themedata")),
             "skipped_internal_rows": skipped_internal,
             "skipped_blank_rows": skipped_blank,
         },

@@ -776,11 +776,6 @@
           "chart_type": "bar"
         },
         {
-          "series_key": "communications_equipment_new_orders",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "cien_revenue",
           "metric": "raw",
           "chart_type": "bar"
@@ -1219,8 +1214,7 @@
           "display_name": "Card spend index by merchant",
           "series_keys": [
             "kalshi_cfilcc_cc_monthly",
-            "kalshi_mcdcc_cc_monthly",
-            "kalshi_wencc_cc_monthly"
+            "kalshi_mcdcc_cc_monthly"
           ],
           "section": "primary",
           "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
@@ -1230,40 +1224,13 @@
           "metric": "raw",
           "display_name": "Foot traffic index by merchant",
           "series_keys": [
-            "kalshi_bkft_ft_monthly",
             "kalshi_canesft_ft_monthly",
             "kalshi_cfilft_ft_monthly",
-            "kalshi_culversft_ft_monthly",
-            "kalshi_dpzft_ft_monthly",
-            "kalshi_fiveguysft_ft_monthly",
-            "kalshi_innoutft_ft_monthly",
             "kalshi_kfcft_ft_monthly",
-            "kalshi_mcdft_ft_monthly",
-            "kalshi_popeyesft_ft_monthly",
-            "kalshi_yumphft_ft_monthly",
-            "kalshi_yumtbft_ft_monthly"
+            "kalshi_popeyesft_ft_monthly"
           ],
           "section": "primary",
-          "why_it_matters": "Each line is one merchant's Carbon Arc foot-traffic index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "POS scan index by brand",
-          "series_keys": [
-            "kalshi_c4pos_pos_monthly",
-            "kalshi_celsiuspos_pos_monthly",
-            "kalshi_cocacolapos_pos_monthly",
-            "kalshi_drpepperpos_pos_monthly",
-            "kalshi_monsterpos_pos_monthly",
-            "kalshi_mountaindewpos_pos_monthly",
-            "kalshi_pepsipos_pos_monthly",
-            "kalshi_redbullpos_pos_monthly",
-            "kalshi_rockstarpos_pos_monthly",
-            "kalshi_spritepos_pos_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one brand's Carbon Arc point-of-sale scan index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
+          "why_it_matters": "Each line is one chicken QSR merchant's Carbon Arc foot-traffic index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -1381,6 +1348,51 @@
           "series_key": "food_services_retail_sales",
           "metric": "m3_avg_yoy_pct",
           "chart_type": "bar"
+        },
+        {
+          "series_key": "kalshi_kfcft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_yumphft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_yumtbft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_kfcft_ft_monthly",
+            "kalshi_mcdft_ft_monthly",
+            "kalshi_cfilft_ft_monthly",
+            "kalshi_canesft_ft_monthly",
+            "kalshi_popeyesft_ft_monthly",
+            "kalshi_bkft_ft_monthly",
+            "kalshi_culversft_ft_monthly",
+            "kalshi_fiveguysft_ft_monthly",
+            "kalshi_innoutft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_yumphft_ft_monthly",
+            "kalshi_dpzft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -1414,6 +1426,35 @@
           "series_key": "food_services_retail_sales",
           "metric": "m3_avg_yoy_pct",
           "chart_type": "bar"
+        },
+        {
+          "series_key": "kalshi_popeyesft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_bkft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_popeyesft_ft_monthly",
+            "kalshi_bkft_ft_monthly",
+            "kalshi_mcdft_ft_monthly",
+            "kalshi_cfilft_ft_monthly",
+            "kalshi_canesft_ft_monthly",
+            "kalshi_kfcft_ft_monthly",
+            "kalshi_culversft_ft_monthly",
+            "kalshi_fiveguysft_ft_monthly",
+            "kalshi_innoutft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -1812,6 +1853,26 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_hdcc_cc_monthly",
+            "kalshi_lowcc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_hdft_ft_monthly",
+            "kalshi_lowft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -1872,6 +1933,26 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_lowcc_cc_monthly",
+            "kalshi_hdcc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_lowft_ft_monthly",
+            "kalshi_hdft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -2536,7 +2617,6 @@
             "kalshi_applebeescc_cc_monthly",
             "kalshi_cbrlcc_cc_monthly",
             "kalshi_chiliscc_cc_monthly",
-            "kalshi_denncc_cc_monthly",
             "kalshi_ihopcc_cc_monthly",
             "kalshi_longhorncc_cc_monthly",
             "kalshi_olivegardencc_cc_monthly"
@@ -2571,6 +2651,26 @@
           "series_key": "beef_ppi",
           "metric": "m3_avg_yoy_pct",
           "chart_type": "bar"
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_ihopcc_cc_monthly",
+            "kalshi_cbrlcc_cc_monthly",
+            "kalshi_applebeescc_cc_monthly",
+            "kalshi_olivegardencc_cc_monthly",
+            "kalshi_longhorncc_cc_monthly",
+            "kalshi_chiliscc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_ihopcc_cc_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly card-spend index: settled months plus open-month estimate (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -2600,13 +2700,27 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly card-spend index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_cbrlcc_cc_monthly",
+            "kalshi_ihopcc_cc_monthly",
+            "kalshi_applebeescc_cc_monthly",
+            "kalshi_olivegardencc_cc_monthly",
+            "kalshi_longhorncc_cc_monthly",
+            "kalshi_chiliscc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Restaurants '26: Value Sit Down",
-      "theme_slug": "restaurants-26-value-sit-down",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "DENN",
       "recipes": [
         {
@@ -2615,20 +2729,25 @@
           "chart_type": "bar"
         },
         {
-          "series_key": "value_deal_mentions",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "cpi_food_away_from_home",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "kalshi_denncc_cc_monthly",
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly card-spend index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_denncc_cc_monthly",
+            "kalshi_cbrlcc_cc_monthly",
+            "kalshi_ihopcc_cc_monthly",
+            "kalshi_applebeescc_cc_monthly",
+            "kalshi_olivegardencc_cc_monthly",
+            "kalshi_longhorncc_cc_monthly",
+            "kalshi_chiliscc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -4009,11 +4128,6 @@
       "ticker": "WDC",
       "recipes": [
         {
-          "series_key": "wdc_mentions",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
           "chart_type": "multi_line",
           "metric": "raw",
           "display_name": "Enterprise SSD brand sentiment (weekly)",
@@ -4035,11 +4149,6 @@
       "ticker": "SIMO",
       "recipes": [
         {
-          "series_key": "simo_mentions",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
           "chart_type": "multi_line",
           "metric": "raw",
           "display_name": "Enterprise SSD brand sentiment (weekly)",
@@ -4060,11 +4169,6 @@
       "theme_slug": "memory-26-enterprise-ssd-managed-storage",
       "ticker": "SNDK",
       "recipes": [
-        {
-          "series_key": "sandisk_mentions",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
         {
           "chart_type": "multi_line",
           "metric": "raw",
@@ -4121,11 +4225,6 @@
           "series_key": "mu_dram_revenue",
           "metric": "raw",
           "chart_type": "bar"
-        },
-        {
-          "series_key": "hyperscaler_capex",
-          "metric": "raw",
-          "chart_type": "bar"
         }
       ]
     },
@@ -4135,11 +4234,6 @@
       "theme_slug": "memory-26-dram",
       "ticker": "RMBS",
       "recipes": [
-        {
-          "series_key": "rambus_mentions",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
         {
           "series_key": "ddr5_rdimm_32gb_spot",
           "metric": "raw",
@@ -4992,16 +5086,6 @@
           "chart_type": "bar"
         },
         {
-          "series_key": "hyperscaler_capex",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "korea_semiconductor_exports",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "hbm_pkg_transcript_keywords",
           "metric": "raw",
           "chart_type": "bar"
@@ -5220,6 +5304,12 @@
           "why_it_matters": "Listed prestige revenue stacks show whether Est\u00e9e Lauder, fragrance specialists, and emerging luxury platforms are growing through premium mix \u2014 the direct equity read on the theme."
         },
         {
+          "series_key": "ulta_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Ulta Beauty reported revenue is the US specialty-beauty retail read for prestige and mass brands at a public banner."
+        },
+        {
           "series_key": "beauty_makeup_import_value",
           "metric": "m3_avg_yoy_pct",
           "chart_type": "bar",
@@ -5303,29 +5393,6 @@
             "prestige_brand_sentiment"
           ],
           "why_it_matters": "Aggregate sentiment on prestige brands captures buzz versus backlash on pricing, reformulations, and exclusivity \u2014 useful when macro retail looks fine but social mood turns."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Card spend index by merchant",
-          "series_keys": [
-            "kalshi_himscc_cc_monthly",
-            "kalshi_sephoracc_cc_monthly",
-            "kalshi_ultacc_cc_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "POS scan index by brand",
-          "series_keys": [
-            "kalshi_alanipos_pos_monthly",
-            "kalshi_roguepos_pos_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one brand's Carbon Arc point-of-sale scan index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -5723,17 +5790,6 @@
             "crypto_broker_brand_sentiment"
           ],
           "why_it_matters": "Combined brand sentiment tracks whether users are warming to major brokers or venting about fees, custody, and regulation \u2014 an early warning for churn and net deposit trends."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "App download index",
-          "series_keys": [
-            "kalshi_dkngapp_app_monthly",
-            "kalshi_fanduelapp_app_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one app's Carbon Arc download index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -5970,11 +6026,6 @@
       "ticker": "CDNS",
       "recipes": [
         {
-          "series_key": "cdns_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "hyperscaler_capex",
           "metric": "yoy_pct",
           "chart_type": "bar"
@@ -6002,11 +6053,6 @@
       "theme_slug": "regulatory-testing-26-compliance-software",
       "ticker": "BSY",
       "recipes": [
-        {
-          "series_key": "bsy_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
         {
           "series_key": "industrial_production",
           "metric": "m3_avg_yoy_pct",
@@ -6207,11 +6253,6 @@
       "ticker": "ASX",
       "recipes": [
         {
-          "series_key": "asx_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "taiwan_industrial_production_yoy",
           "metric": "m3_avg",
           "chart_type": "bar"
@@ -6225,11 +6266,6 @@
           "series_key": "taiwan_semiconductor_exports",
           "metric": "m3_avg_yoy_pct",
           "chart_type": "bar"
-        },
-        {
-          "series_key": "hyperscaler_capex",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
         }
       ]
     },
@@ -6240,23 +6276,8 @@
       "ticker": "AMKR",
       "recipes": [
         {
-          "series_key": "amkr_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "cowos_transcript_keywords",
           "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "hyperscaler_capex",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "korea_semiconductor_exports",
-          "metric": "m3_avg_yoy_pct",
           "chart_type": "bar"
         }
       ]
@@ -6268,18 +6289,8 @@
       "ticker": "CAMT",
       "recipes": [
         {
-          "series_key": "camt_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "semi_measuring_instrument_import_value",
           "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "hyperscaler_capex",
-          "metric": "yoy_pct",
           "chart_type": "bar"
         }
       ]
@@ -6291,18 +6302,8 @@
       "ticker": "ONTO",
       "recipes": [
         {
-          "series_key": "onto_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "semi_measuring_instrument_import_value",
           "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "hyperscaler_capex",
-          "metric": "yoy_pct",
           "chart_type": "bar"
         }
       ]
@@ -6312,23 +6313,7 @@
       "theme": "AI '25: Advanced Packaging",
       "theme_slug": "ai-25-advanced-packaging",
       "ticker": "BESI.AS",
-      "recipes": [
-        {
-          "series_key": "besi_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "hbm_pkg_transcript_keywords",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "hyperscaler_capex",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
@@ -6336,11 +6321,6 @@
       "theme_slug": "ai-25-advanced-packaging",
       "ticker": "FORM",
       "recipes": [
-        {
-          "series_key": "form_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
         {
           "series_key": "hbm_category_mentions",
           "metric": "raw",
@@ -6453,38 +6433,6 @@
             "pos_brand_sentiment"
           ],
           "why_it_matters": "Combined POS product sentiment captures merchant satisfaction with fees, uptime, and support; deteriorating tone can precede churn to rival integrated stacks."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Card spend index by merchant",
-          "series_keys": [
-            "kalshi_aldicc_cc_monthly",
-            "kalshi_costcc_cc_monthly",
-            "kalshi_dgcc_cc_monthly",
-            "kalshi_dltrcc_cc_monthly",
-            "kalshi_krcc_cc_monthly",
-            "kalshi_publixcc_cc_monthly",
-            "kalshi_tgtcc_cc_monthly",
-            "kalshi_wmtcc_cc_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Foot traffic index by merchant",
-          "series_keys": [
-            "kalshi_bjft_ft_monthly",
-            "kalshi_costft_ft_monthly",
-            "kalshi_dgft_ft_monthly",
-            "kalshi_dltrft_ft_monthly",
-            "kalshi_tgtft_ft_monthly",
-            "kalshi_wmtft_ft_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one merchant's Carbon Arc foot-traffic index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -6627,6 +6575,23 @@
           "series_key": "pos_transcript_keywords",
           "metric": "raw",
           "chart_type": "bar"
+        },
+        {
+          "series_key": "kalshi_afterpaycc_cc_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly card-spend index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_afterpaycc_cc_monthly",
+            "kalshi_afrmcc_cc_monthly",
+            "kalshi_klarcc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -6636,11 +6601,6 @@
       "theme_slug": "payments-24-integrated-pos",
       "ticker": "SHOP",
       "recipes": [
-        {
-          "series_key": "shop_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
         {
           "series_key": "retail_sales",
           "metric": "m3_avg_yoy_pct",
@@ -6779,32 +6739,12 @@
           "why_it_matters": "Aggregate sneaker-brand forum sentiment captures whether enthusiasts are bullish on new lines or pushing back on quality, price, and saturation."
         },
         {
-          "chart_type": "multi_line",
+          "series_key": "kalshi_lulucc_cc_monthly",
           "metric": "raw",
-          "display_name": "Card spend index by merchant",
-          "series_keys": [
-            "kalshi_aeocc_cc_monthly",
-            "kalshi_anfcc_cc_monthly",
-            "kalshi_flcc_cc_monthly",
-            "kalshi_lulucc_cc_monthly",
-            "kalshi_sheincc_cc_monthly",
-            "kalshi_temucc_cc_monthly",
-            "kalshi_urbncc_cc_monthly"
-          ],
+          "chart_type": "line",
+          "display_name": "Lululemon card spend index",
           "section": "primary",
-          "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Foot traffic index by merchant",
-          "series_keys": [
-            "kalshi_ddsft_ft_monthly",
-            "kalshi_mft_ft_monthly",
-            "kalshi_nordstromft_ft_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one merchant's Carbon Arc foot-traffic index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
+          "why_it_matters": "Lululemon card-spend index tracks whether athletic apparel spend is running above or below last year (100 \u2248 flat YoY); dashed month is an estimate."
         }
       ]
     },
@@ -6894,6 +6834,12 @@
           "series_key": "footwear_import_value",
           "metric": "m3_avg_yoy_pct",
           "chart_type": "bar"
+        },
+        {
+          "series_key": "kalshi_dkscc_cc_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly card-spend index: settled months plus open-month estimate (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -7515,11 +7461,6 @@
       "theme_slug": "industry-specific-software-24-construction-aec-trades-software",
       "ticker": "BSY",
       "recipes": [
-        {
-          "series_key": "bsy_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
         {
           "series_key": "bentley_mentions",
           "metric": "raw",
@@ -8257,11 +8198,6 @@
       "ticker": "PL",
       "recipes": [
         {
-          "series_key": "pl_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "hs8806_import_value",
           "metric": "raw",
           "chart_type": "bar"
@@ -8273,13 +8209,7 @@
       "theme": "AgTech '26: Ag Drones & Aerial Applications",
       "theme_slug": "agtech-26-ag-drones-aerial-applications",
       "ticker": "TRMB",
-      "recipes": [
-        {
-          "series_key": "trmb_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "theme",
@@ -9971,19 +9901,6 @@
           ],
           "display_name": "Community volume by subreddit",
           "why_it_matters": "Subreddit volume shows where downstream investors and operators debate product balances \u2014 more EnergyTrading heat usually means margin and arb narratives are moving near-term sentiment."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Card spend index by merchant",
-          "series_keys": [
-            "kalshi_bpcc_cc_monthly",
-            "kalshi_cvxcc_cc_monthly",
-            "kalshi_exxoncc_cc_monthly",
-            "kalshi_shelcc_cc_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -10497,10 +10414,7 @@
           "series_keys": [
             "kalshi_budlightpos_pos_monthly",
             "kalshi_coorslightpos_pos_monthly",
-            "kalshi_millerlitepos_pos_monthly",
-            "kalshi_onpos_pos_monthly",
-            "kalshi_velopos_pos_monthly",
-            "kalshi_zynpos_pos_monthly"
+            "kalshi_millerlitepos_pos_monthly"
           ],
           "section": "primary",
           "why_it_matters": "Each line is one brand's Carbon Arc point-of-sale scan index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
@@ -11144,11 +11058,6 @@
           "chart_type": "bar"
         },
         {
-          "series_key": "bwet_price",
-          "metric": "m3_avg",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "eia_us_crude_exports",
           "metric": "wma4",
           "chart_type": "bar"
@@ -11305,11 +11214,6 @@
         },
         {
           "series_key": "cohr_materials_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "cohr_revenue",
           "metric": "raw",
           "chart_type": "bar"
         },
@@ -12403,11 +12307,6 @@
       "ticker": "GTLB",
       "recipes": [
         {
-          "series_key": "gtlb_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "devops_platform_revenue",
           "metric": "yoy_pct",
           "chart_type": "bar"
@@ -12679,11 +12578,6 @@
       "ticker": "TEAM",
       "recipes": [
         {
-          "series_key": "team_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "work_mgmt_revenue",
           "metric": "yoy_pct",
           "chart_type": "bar"
@@ -12706,11 +12600,6 @@
       "theme_slug": "enterprise-software-24-collaboration-productivity-work-management-software",
       "ticker": "MNDY",
       "recipes": [
-        {
-          "series_key": "mndy_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
         {
           "series_key": "work_mgmt_revenue",
           "metric": "yoy_pct",
@@ -13083,11 +12972,6 @@
       "ticker": "CRM",
       "recipes": [
         {
-          "series_key": "crm_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "ramp_anthropic_adoption",
           "metric": "raw",
           "chart_type": "line"
@@ -13100,11 +12984,6 @@
       "theme_slug": "megatech-26-anthropic-ecosystem",
       "ticker": "GTLB",
       "recipes": [
-        {
-          "series_key": "gtlb_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
         {
           "series_key": "ae_gitlab_mentions",
           "metric": "wma4",
@@ -13120,11 +12999,6 @@
       "recipes": [
         {
           "series_key": "intu_gbs_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "intu_revenue",
           "metric": "yoy_pct",
           "chart_type": "bar"
         }
@@ -13174,26 +13048,14 @@
       "theme": "MegaTech '26: Anthropic Ecosystem",
       "theme_slug": "megatech-26-anthropic-ecosystem",
       "ticker": "ASAN",
-      "recipes": [
-        {
-          "series_key": "asan_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
       "theme": "MegaTech '26: Anthropic Ecosystem",
       "theme_slug": "megatech-26-anthropic-ecosystem",
       "ticker": "ZM",
-      "recipes": [
-        {
-          "series_key": "zm_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "theme",
@@ -13597,11 +13459,6 @@
       "ticker": "OKTA",
       "recipes": [
         {
-          "series_key": "okta_subscription_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "ag_transcript_keywords",
           "metric": "raw",
           "chart_type": "bar"
@@ -13632,11 +13489,6 @@
       "theme_slug": "agentic-utilities-26-agent-identity-governance-zerotrust",
       "ticker": "ZS",
       "recipes": [
-        {
-          "series_key": "zs_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
         {
           "series_key": "zt_cloud_revenue",
           "metric": "yoy_pct",
@@ -13702,11 +13554,6 @@
       "theme_slug": "agentic-utilities-26-agent-identity-governance-zerotrust",
       "ticker": "DDOG",
       "recipes": [
-        {
-          "series_key": "ddog_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
         {
           "series_key": "openrouter_total_tokens",
           "metric": "wma4",
@@ -14537,6 +14384,39 @@
           "series_key": "uber_freight_revenue",
           "metric": "yoy_pct",
           "chart_type": "bar"
+        },
+        {
+          "series_key": "kalshi_uberapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_ubereapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App downloads vs peers",
+          "series_keys": [
+            "kalshi_uberapp_app_monthly",
+            "kalshi_lyftapp_app_monthly"
+          ],
+          "why_it_matters": "Peer app-download indexes show whether this app's downloads are moving with competitors or independently (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App downloads vs peers",
+          "series_keys": [
+            "kalshi_ubereapp_app_monthly",
+            "kalshi_dashapp_app_monthly",
+            "kalshi_grubhubapp_app_monthly"
+          ],
+          "why_it_matters": "Peer app-download indexes show whether this app's downloads are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -15024,23 +14904,7 @@
       "theme": "Diagnostics '26: Precision Oncology & Tumor Profiling",
       "theme_slug": "diagnostics-26-precision-oncology-tumor-profiling",
       "ticker": "GH",
-      "recipes": [
-        {
-          "series_key": "gh_oncology_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "gh_biopharma_data_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "gh_screening_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
@@ -15084,11 +14948,6 @@
       "theme_slug": "diagnostics-26-precision-oncology-tumor-profiling",
       "ticker": "VCYT",
       "recipes": [
-        {
-          "series_key": "vcyt_testing_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
         {
           "series_key": "po_decipher_mentions",
           "metric": "raw",
@@ -15567,16 +15426,6 @@
       "ticker": "CRWD",
       "recipes": [
         {
-          "series_key": "crwd_subscription_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "crwd_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "xdr_challenger_stack",
           "metric": "yoy_pct",
           "chart_type": "bar"
@@ -15588,36 +15437,14 @@
       "theme": "Enterprise Software '24: Cybersecurity Software",
       "theme_slug": "enterprise-software-24-cybersecurity-software",
       "ticker": "PANW",
-      "recipes": [
-        {
-          "series_key": "panw_subscription_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "panw_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
       "theme": "Enterprise Software '24: Cybersecurity Software",
       "theme_slug": "enterprise-software-24-cybersecurity-software",
       "ticker": "FTNT",
-      "recipes": [
-        {
-          "series_key": "ftnt_security_subscription_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "ftnt_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
@@ -15642,13 +15469,7 @@
       "theme": "Enterprise Software '24: Cybersecurity Software",
       "theme_slug": "enterprise-software-24-cybersecurity-software",
       "ticker": "ZS",
-      "recipes": [
-        {
-          "series_key": "zs_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
@@ -15701,13 +15522,7 @@
       "theme": "Enterprise Software '24: Cybersecurity Software",
       "theme_slug": "enterprise-software-24-cybersecurity-software",
       "ticker": "NET",
-      "recipes": [
-        {
-          "series_key": "net_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
@@ -15969,16 +15784,6 @@
           "series_key": "gtlb_saas_share",
           "metric": "raw",
           "chart_type": "line"
-        },
-        {
-          "series_key": "gtlb_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "kalshi_gitlab_100k_customers",
-          "metric": "raw",
-          "chart_type": "line"
         }
       ]
     },
@@ -15988,11 +15793,6 @@
       "theme_slug": "tech-trends-26-open-source-commercialization",
       "ticker": "ESTC",
       "recipes": [
-        {
-          "series_key": "estc_subscription_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
         {
           "series_key": "estc_revenue",
           "metric": "yoy_pct",
@@ -16046,6 +15846,23 @@
           "series_key": "amzn_aws_revenue",
           "metric": "yoy_pct",
           "chart_type": "bar"
+        },
+        {
+          "series_key": "kalshi_amzncc_cc_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly card-spend index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_amzncc_cc_monthly",
+            "kalshi_wmtcc_cc_monthly",
+            "kalshi_tgtcc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -16093,13 +15910,7 @@
       "theme": "Tech Trends '26: Open-Source Commercialization",
       "theme_slug": "tech-trends-26-open-source-commercialization",
       "ticker": "ORCL",
-      "recipes": [
-        {
-          "series_key": "orcl_cloud_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "theme",
@@ -16269,13 +16080,6 @@
           "why_it_matters": "Cape tanker diversion sets the macro employment backdrop for every VLCC owner \u2014 longer voyages lift utilization even when cargo counts stall."
         },
         {
-          "series_key": "bwet_price",
-          "metric": "m3_avg",
-          "chart_type": "bar",
-          "section": "primary",
-          "why_it_matters": "BWET is the traded freight proxy that marks TCE regimes into public markets between earnings prints."
-        },
-        {
           "chart_type": "stacked_bar",
           "metric": "raw",
           "display_name": "Frontline voyage vs time (annual)",
@@ -16307,13 +16111,6 @@
           "chart_type": "bar",
           "section": "primary",
           "why_it_matters": "Cape tanker diversion sets the macro employment backdrop for every VLCC owner \u2014 longer voyages lift utilization even when cargo counts stall."
-        },
-        {
-          "series_key": "bwet_price",
-          "metric": "m3_avg",
-          "chart_type": "bar",
-          "section": "primary",
-          "why_it_matters": "BWET is the traded freight proxy that marks TCE regimes into public markets between earnings prints."
         },
         {
           "chart_type": "stacked_bar",
@@ -16350,20 +16147,6 @@
           "why_it_matters": "Cape tanker diversion sets the macro employment backdrop for every VLCC owner \u2014 longer voyages lift utilization even when cargo counts stall."
         },
         {
-          "series_key": "bwet_price",
-          "metric": "m3_avg",
-          "chart_type": "bar",
-          "section": "primary",
-          "why_it_matters": "BWET is the traded freight proxy that marks TCE regimes into public markets between earnings prints."
-        },
-        {
-          "series_key": "eco_revenue",
-          "metric": "raw",
-          "chart_type": "bar",
-          "section": "primary",
-          "why_it_matters": "ECO revenue is a pure-play eco-VLCC earnings print \u2014 high spot exposure with a modern fleet."
-        },
-        {
           "series_key": "eco_dividends_paid",
           "metric": "raw",
           "chart_type": "bar",
@@ -16384,13 +16167,6 @@
           "chart_type": "bar",
           "section": "primary",
           "why_it_matters": "Cape tanker diversion sets the macro employment backdrop for every VLCC owner \u2014 longer voyages lift utilization even when cargo counts stall."
-        },
-        {
-          "series_key": "bwet_price",
-          "metric": "m3_avg",
-          "chart_type": "bar",
-          "section": "primary",
-          "why_it_matters": "BWET is the traded freight proxy that marks TCE regimes into public markets between earnings prints."
         },
         {
           "chart_type": "stacked_bar",
@@ -18374,13 +18150,7 @@
       "theme": "AI Bottleneck '26: Upstream AI Materials",
       "theme_slug": "ai-bottleneck-26-upstream-ai-materials",
       "ticker": "GLW",
-      "recipes": [
-        {
-          "series_key": "glw_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "theme",
@@ -18549,26 +18319,14 @@
       "theme": "Cybersecurity '26: Identity & Access Security",
       "theme_slug": "cybersecurity-26-identity-access-security",
       "ticker": "OKTA",
-      "recipes": [
-        {
-          "series_key": "okta_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
       "theme": "Cybersecurity '26: Identity & Access Security",
       "theme_slug": "cybersecurity-26-identity-access-security",
       "ticker": "SAIL",
-      "recipes": [
-        {
-          "series_key": "sail_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
@@ -18619,13 +18377,7 @@
       "theme": "Cybersecurity '26: Identity & Access Security",
       "theme_slug": "cybersecurity-26-identity-access-security",
       "ticker": "TENB",
-      "recipes": [
-        {
-          "series_key": "tenb_subscription_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "theme",
@@ -18858,39 +18610,21 @@
       "theme": "Cybersecurity '26: Data Security & Recovery",
       "theme_slug": "cybersecurity-26-data-security-recovery",
       "ticker": "RBRK",
-      "recipes": [
-        {
-          "series_key": "rbrk_subscription_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
       "theme": "Cybersecurity '26: Data Security & Recovery",
       "theme_slug": "cybersecurity-26-data-security-recovery",
       "ticker": "CVLT",
-      "recipes": [
-        {
-          "series_key": "cvlt_subscription_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
       "theme": "Cybersecurity '26: Data Security & Recovery",
       "theme_slug": "cybersecurity-26-data-security-recovery",
       "ticker": "VRNS",
-      "recipes": [
-        {
-          "series_key": "vrns_saas_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "theme",
@@ -19932,13 +19666,7 @@
       "theme": "AI '26: Data Sovereignty",
       "theme_slug": "ai-26-data-sovereignty",
       "ticker": "FFIV",
-      "recipes": [
-        {
-          "series_key": "ffiv_product_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
@@ -19958,44 +19686,21 @@
       "theme": "AI '26: Data Sovereignty",
       "theme_slug": "ai-26-data-sovereignty",
       "ticker": "P",
-      "recipes": [
-        {
-          "series_key": "pstg_product_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
       "theme": "AI '26: Data Sovereignty",
       "theme_slug": "ai-26-data-sovereignty",
       "ticker": "PLTR",
-      "recipes": [
-        {
-          "series_key": "pltr_government_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "pltr_commercial_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
       "theme": "AI '26: Data Sovereignty",
       "theme_slug": "ai-26-data-sovereignty",
       "ticker": "IBM",
-      "recipes": [
-        {
-          "series_key": "ibm_software_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "theme",
@@ -20448,34 +20153,6 @@
             "agentic_brand_sentiment"
           ],
           "why_it_matters": "Reddit (r/fintech + r/CryptoCurrency): sentiment on posts mentioning named agent-payment products \u2014 tone toward those rails among builders/users."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Card spend index by merchant",
-          "series_keys": [
-            "kalshi_afrmcc_cc_monthly",
-            "kalshi_afterpaycc_cc_monthly",
-            "kalshi_amzncc_cc_monthly",
-            "kalshi_klarcc_cc_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "App download index",
-          "series_keys": [
-            "kalshi_cartapp_app_monthly",
-            "kalshi_dashapp_app_monthly",
-            "kalshi_grubhubapp_app_monthly",
-            "kalshi_lyftapp_app_monthly",
-            "kalshi_uberapp_app_monthly",
-            "kalshi_ubereapp_app_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one app's Carbon Arc download index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -20547,11 +20224,6 @@
       "ticker": "SHOP",
       "recipes": [
         {
-          "series_key": "shop_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "shop_pay_mentions",
           "metric": "raw",
           "chart_type": "bar"
@@ -20559,11 +20231,6 @@
         {
           "series_key": "ecommerce_sales_share",
           "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "retail_sales",
-          "metric": "m3_avg_yoy_pct",
           "chart_type": "bar"
         }
       ]
@@ -20578,16 +20245,6 @@
           "series_key": "x402_real_volume_30d",
           "metric": "raw",
           "chart_type": "line"
-        },
-        {
-          "series_key": "coin_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "base_tvl",
-          "metric": "m3_avg_yoy_pct",
-          "chart_type": "bar"
         },
         {
           "series_key": "base_mentions",
@@ -20607,11 +20264,6 @@
       "theme_slug": "agentic-utilities-26-agentic-payments",
       "ticker": "HOOD",
       "recipes": [
-        {
-          "series_key": "hood_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
         {
           "series_key": "usdc_circulating",
           "metric": "m3_avg_yoy_pct",
@@ -21057,11 +20709,6 @@
       "ticker": "GOOG",
       "recipes": [
         {
-          "series_key": "googl_cloud_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "googl_cloud_share",
           "metric": "raw",
           "chart_type": "line"
@@ -21085,11 +20732,6 @@
       "ticker": "MSFT",
       "recipes": [
         {
-          "series_key": "msft_server_cloud_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
-        {
           "series_key": "md_msft_capex",
           "metric": "yoy_pct",
           "chart_type": "bar"
@@ -21107,11 +20749,6 @@
       "theme_slug": "ai-25-model-developers-platforms",
       "ticker": "AMZN",
       "recipes": [
-        {
-          "series_key": "amzn_aws_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        },
         {
           "series_key": "aws_revenue_share",
           "metric": "raw",
@@ -21497,13 +21134,7 @@
       "theme": "US Political Regimes '26: GOP President / Dem Congress",
       "theme_slug": "us-political-regimes-26-gop-president-dem-congress",
       "ticker": "FLNC",
-      "recipes": [
-        {
-          "series_key": "flnc_product_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
@@ -21876,18 +21507,6 @@
       "ticker": "BABA",
       "recipes": [
         {
-          "series_key": "baba_ai_cloud_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar",
-          "section": "primary"
-        },
-        {
-          "series_key": "baba_ai_labs_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar",
-          "section": "primary"
-        },
-        {
           "series_key": "baba_capex",
           "metric": "yoy_pct",
           "chart_type": "bar",
@@ -22244,20 +21863,7 @@
       "theme": "AI '25: Data Center Buildout",
       "theme_slug": "ai-25-data-center-buildout",
       "ticker": "APLD",
-      "recipes": [
-        {
-          "series_key": "apld_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar",
-          "section": "primary"
-        },
-        {
-          "series_key": "apld_capex",
-          "metric": "yoy_pct",
-          "chart_type": "bar",
-          "section": "primary"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "theme",
@@ -22465,20 +22071,7 @@
       "theme": "AI '25: Distribution & Monetization",
       "theme_slug": "ai-25-distribution-monetization",
       "ticker": "CRM",
-      "recipes": [
-        {
-          "series_key": "crm_sales_cloud_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar",
-          "section": "primary"
-        },
-        {
-          "series_key": "crm_service_cloud_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar",
-          "section": "primary"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
@@ -22505,14 +22098,7 @@
       "theme": "AI '25: Distribution & Monetization",
       "theme_slug": "ai-25-distribution-monetization",
       "ticker": "MSFT",
-      "recipes": [
-        {
-          "series_key": "msft_m365_commercial_revenue",
-          "metric": "yoy_pct",
-          "chart_type": "bar",
-          "section": "primary"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
@@ -22804,6 +22390,24 @@
           "series_key": "cava_revenue",
           "metric": "raw",
           "chart_type": "bar"
+        },
+        {
+          "series_key": "kalshi_cavaft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_cavaft_ft_monthly",
+            "kalshi_cmgft_ft_monthly",
+            "kalshi_sgft_ft_monthly",
+            "kalshi_shakft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -22817,6 +22421,24 @@
           "series_key": "sg_revenue",
           "metric": "raw",
           "chart_type": "bar"
+        },
+        {
+          "series_key": "kalshi_sgft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_sgft_ft_monthly",
+            "kalshi_cmgft_ft_monthly",
+            "kalshi_cavaft_ft_monthly",
+            "kalshi_shakft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -22847,6 +22469,16 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_sbuxft_ft_monthly",
+            "kalshi_brosft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -23095,18 +22727,7 @@
       "theme": "Toys & Hobbies '25: Board & Card Games",
       "theme_slug": "toys-hobbies-25-board-card-games",
       "ticker": "HAS",
-      "recipes": [
-        {
-          "series_key": "has_wizards",
-          "metric": "raw",
-          "chart_type": "bar"
-        },
-        {
-          "series_key": "has_revenue",
-          "metric": "raw",
-          "chart_type": "bar"
-        }
-      ]
+      "recipes": []
     },
     {
       "scope": "ticker",
@@ -24865,19 +24486,6 @@
         {
           "chart_type": "multi_line",
           "metric": "raw",
-          "display_name": "Card spend index by merchant",
-          "series_keys": [
-            "kalshi_aalcc_cc_monthly",
-            "kalshi_dalcc_cc_monthly",
-            "kalshi_luvcc_cc_monthly",
-            "kalshi_ualcc_cc_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
           "display_name": "Foot traffic index by merchant",
           "series_keys": [
             "kalshi_amcft_ft_monthly",
@@ -24886,22 +24494,6 @@
           ],
           "section": "primary",
           "why_it_matters": "Each line is one merchant's Carbon Arc foot-traffic index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "App download index",
-          "series_keys": [
-            "kalshi_disneyapp_app_monthly",
-            "kalshi_espnapp_app_monthly",
-            "kalshi_huluapp_app_monthly",
-            "kalshi_maxapp_app_monthly",
-            "kalshi_nflxapp_app_monthly",
-            "kalshi_paramountapp_app_monthly",
-            "kalshi_peacockapp_app_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one app's Carbon Arc download index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -27191,41 +26783,6 @@
           "metric": "level",
           "series_key": "psa_tcg_share_pct",
           "why_it_matters": "Weekly TCG share of trailing-30-day PSA grading volume (GemRate) \u2014 measures how heavily TCGs dominate overall card authentication throughput."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Card spend index by merchant",
-          "series_keys": [
-            "kalshi_asocc_cc_monthly",
-            "kalshi_fivecc_cc_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Foot traffic index by merchant",
-          "series_keys": [
-            "kalshi_fiveft_ft_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one merchant's Carbon Arc foot-traffic index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "POS scan index by brand",
-          "series_keys": [
-            "kalshi_hersheyspos_pos_monthly",
-            "kalshi_kitkatpos_pos_monthly",
-            "kalshi_reesespos_pos_monthly",
-            "kalshi_snickerspos_pos_monthly",
-            "kalshi_twixpos_pos_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one brand's Carbon Arc point-of-sale scan index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -27646,17 +27203,6 @@
           "metric": "level",
           "series_key": "steam_top100_premium_title_count",
           "why_it_matters": "Weekly count of paid premium titles holding slots inside Steam's Top 100 most-played games vs. F2P incumbents."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Card spend index by merchant",
-          "series_keys": [
-            "kalshi_bbycc_cc_monthly",
-            "kalshi_dkscc_cc_monthly"
-          ],
-          "section": "primary",
-          "why_it_matters": "Each line is one merchant's Carbon Arc card-spend index (100 \u2248 flat YoY vs last year); dashed month is an estimate."
         }
       ]
     },
@@ -27676,6 +27222,18 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_cmgft_ft_monthly",
+            "kalshi_cavaft_ft_monthly",
+            "kalshi_sgft_ft_monthly",
+            "kalshi_shakft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -27695,19 +27253,57 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_mcdcc_cc_monthly",
+            "kalshi_cfilcc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_mcdft_ft_monthly",
+            "kalshi_cfilft_ft_monthly",
+            "kalshi_canesft_ft_monthly",
+            "kalshi_popeyesft_ft_monthly",
+            "kalshi_kfcft_ft_monthly",
+            "kalshi_bkft_ft_monthly",
+            "kalshi_culversft_ft_monthly",
+            "kalshi_fiveguysft_ft_monthly",
+            "kalshi_innoutft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Restaurant Inputs '26: Chicken Buyers",
-      "theme_slug": "restaurant-inputs-26-chicken-buyers",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "WEN",
       "recipes": [
         {
           "series_key": "kalshi_wencc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_wencc_cc_monthly",
+            "kalshi_mcdcc_cc_monthly",
+            "kalshi_cfilcc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -27721,32 +27317,72 @@
           "series_key": "kalshi_ihopcc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_ihopcc_cc_monthly",
+            "kalshi_cbrlcc_cc_monthly",
+            "kalshi_applebeescc_cc_monthly",
+            "kalshi_olivegardencc_cc_monthly",
+            "kalshi_longhorncc_cc_monthly",
+            "kalshi_chiliscc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Beauty '26: Prestige Beauty",
-      "theme_slug": "beauty-26-prestige-beauty",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "ULTA",
       "recipes": [
+        {
+          "series_key": "ulta_revenue",
+          "metric": "raw",
+          "chart_type": "bar"
+        },
         {
           "series_key": "kalshi_ultacc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_ultacc_cc_monthly",
+            "kalshi_sephoracc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Beauty '26: Prestige Beauty",
-      "theme_slug": "beauty-26-prestige-beauty",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "HIMS",
       "recipes": [
         {
           "series_key": "kalshi_himscc_cc_monthly",
           "metric": "raw",
-          "chart_type": "line"
+          "chart_type": "line",
+          "why_it_matters": "Monthly card-spend index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_himscc_cc_monthly",
+            "kalshi_rocc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -27760,65 +27396,140 @@
           "series_key": "kalshi_lulucc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_lulucc_cc_monthly",
+            "kalshi_anfcc_cc_monthly",
+            "kalshi_aeocc_cc_monthly",
+            "kalshi_urbncc_cc_monthly",
+            "kalshi_flcc_cc_monthly",
+            "kalshi_sheincc_cc_monthly",
+            "kalshi_temucc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Fashion Styles '24: Streetwear, Sportstyle & Sneaker Culture",
-      "theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "ANF",
       "recipes": [
         {
           "series_key": "kalshi_anfcc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_anfcc_cc_monthly",
+            "kalshi_lulucc_cc_monthly",
+            "kalshi_aeocc_cc_monthly",
+            "kalshi_urbncc_cc_monthly",
+            "kalshi_flcc_cc_monthly",
+            "kalshi_sheincc_cc_monthly",
+            "kalshi_temucc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Fashion Styles '24: Streetwear, Sportstyle & Sneaker Culture",
-      "theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "AEO",
       "recipes": [
         {
           "series_key": "kalshi_aeocc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_aeocc_cc_monthly",
+            "kalshi_lulucc_cc_monthly",
+            "kalshi_anfcc_cc_monthly",
+            "kalshi_urbncc_cc_monthly",
+            "kalshi_flcc_cc_monthly",
+            "kalshi_sheincc_cc_monthly",
+            "kalshi_temucc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Fashion Styles '24: Streetwear, Sportstyle & Sneaker Culture",
-      "theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "URBN",
       "recipes": [
         {
           "series_key": "kalshi_urbncc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_urbncc_cc_monthly",
+            "kalshi_lulucc_cc_monthly",
+            "kalshi_anfcc_cc_monthly",
+            "kalshi_aeocc_cc_monthly",
+            "kalshi_flcc_cc_monthly",
+            "kalshi_sheincc_cc_monthly",
+            "kalshi_temucc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Fashion Styles '24: Streetwear, Sportstyle & Sneaker Culture",
-      "theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "FL",
       "recipes": [
         {
           "series_key": "kalshi_flcc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_flcc_cc_monthly",
+            "kalshi_lulucc_cc_monthly",
+            "kalshi_anfcc_cc_monthly",
+            "kalshi_aeocc_cc_monthly",
+            "kalshi_urbncc_cc_monthly",
+            "kalshi_sheincc_cc_monthly",
+            "kalshi_temucc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Video Games '25: Premium PC & Console Publishers",
-      "theme_slug": "video-games-25-premium-pc-console-publishers",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "BBY",
       "recipes": [
         {
@@ -27830,21 +27541,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Video Games '25: Premium PC & Console Publishers",
-      "theme_slug": "video-games-25-premium-pc-console-publishers",
-      "ticker": "DKS",
-      "recipes": [
-        {
-          "series_key": "kalshi_dkscc_cc_monthly",
-          "metric": "raw",
-          "chart_type": "line"
-        }
-      ]
-    },
-    {
-      "scope": "ticker",
-      "theme": "Consumer Behavior '25: Adult Collectibles & Kidulting",
-      "theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "ASO",
       "recipes": [
         {
@@ -27856,8 +27554,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Consumer Behavior '25: Adult Collectibles & Kidulting",
-      "theme_slug": "consumer-behavior-25-adult-collectibles-kidulting",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "FIVE",
       "recipes": [
         {
@@ -27875,8 +27573,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Payments '24: Integrated POS",
-      "theme_slug": "payments-24-integrated-pos",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "WMT",
       "recipes": [
         {
@@ -27889,13 +27587,34 @@
           "metric": "raw",
           "chart_type": "bar",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_wmtcc_cc_monthly",
+            "kalshi_tgtcc_cc_monthly",
+            "kalshi_amzncc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_wmtft_ft_monthly",
+            "kalshi_tgtft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Payments '24: Integrated POS",
-      "theme_slug": "payments-24-integrated-pos",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "TGT",
       "recipes": [
         {
@@ -27908,13 +27627,34 @@
           "metric": "raw",
           "chart_type": "bar",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_tgtcc_cc_monthly",
+            "kalshi_wmtcc_cc_monthly",
+            "kalshi_amzncc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_tgtft_ft_monthly",
+            "kalshi_wmtft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Payments '24: Integrated POS",
-      "theme_slug": "payments-24-integrated-pos",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "COST",
       "recipes": [
         {
@@ -27927,13 +27667,23 @@
           "metric": "raw",
           "chart_type": "bar",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_costft_ft_monthly",
+            "kalshi_bjft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Payments '24: Integrated POS",
-      "theme_slug": "payments-24-integrated-pos",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "DG",
       "recipes": [
         {
@@ -27946,13 +27696,33 @@
           "metric": "raw",
           "chart_type": "bar",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_dgcc_cc_monthly",
+            "kalshi_dltrcc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_dgft_ft_monthly",
+            "kalshi_dltrft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Payments '24: Integrated POS",
-      "theme_slug": "payments-24-integrated-pos",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "DLTR",
       "recipes": [
         {
@@ -27965,117 +27735,211 @@
           "metric": "raw",
           "chart_type": "bar",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_dltrcc_cc_monthly",
+            "kalshi_dgcc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_dltrft_ft_monthly",
+            "kalshi_dgft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Payments '24: Integrated POS",
-      "theme_slug": "payments-24-integrated-pos",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "KR",
       "recipes": [
         {
           "series_key": "kalshi_krcc_cc_monthly",
           "metric": "raw",
           "chart_type": "bar"
-        }
-      ]
-    },
-    {
-      "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
-      "ticker": "AMZN",
-      "recipes": [
+        },
         {
-          "series_key": "kalshi_amzncc_cc_monthly",
+          "chart_type": "multi_line",
           "metric": "raw",
-          "chart_type": "bar"
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_krcc_cc_monthly",
+            "kalshi_aldicc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "theme": null,
+      "theme_slug": null,
+      "ticker": "AMZN",
+      "recipes": []
+    },
+    {
+      "scope": "ticker",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "AFRM",
       "recipes": [
         {
           "series_key": "kalshi_afrmcc_cc_monthly",
           "metric": "raw",
           "chart_type": "bar"
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_afrmcc_cc_monthly",
+            "kalshi_afterpaycc_cc_monthly",
+            "kalshi_klarcc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "KLAR",
       "recipes": [
         {
           "series_key": "kalshi_klarcc_cc_monthly",
           "metric": "raw",
           "chart_type": "bar"
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_klarcc_cc_monthly",
+            "kalshi_afrmcc_cc_monthly",
+            "kalshi_afterpaycc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Consumer Trends '25: Experience Economy",
-      "theme_slug": "consumer-trends-25-experience-economy",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "AAL",
       "recipes": [
         {
           "series_key": "kalshi_aalcc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_aalcc_cc_monthly",
+            "kalshi_dalcc_cc_monthly",
+            "kalshi_ualcc_cc_monthly",
+            "kalshi_luvcc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Consumer Trends '25: Experience Economy",
-      "theme_slug": "consumer-trends-25-experience-economy",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "DAL",
       "recipes": [
         {
           "series_key": "kalshi_dalcc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_dalcc_cc_monthly",
+            "kalshi_aalcc_cc_monthly",
+            "kalshi_ualcc_cc_monthly",
+            "kalshi_luvcc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Consumer Trends '25: Experience Economy",
-      "theme_slug": "consumer-trends-25-experience-economy",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "UAL",
       "recipes": [
         {
           "series_key": "kalshi_ualcc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_ualcc_cc_monthly",
+            "kalshi_aalcc_cc_monthly",
+            "kalshi_dalcc_cc_monthly",
+            "kalshi_luvcc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Consumer Trends '25: Experience Economy",
-      "theme_slug": "consumer-trends-25-experience-economy",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "LUV",
       "recipes": [
         {
           "series_key": "kalshi_luvcc_cc_monthly",
           "metric": "raw",
           "chart_type": "line"
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_luvcc_cc_monthly",
+            "kalshi_aalcc_cc_monthly",
+            "kalshi_dalcc_cc_monthly",
+            "kalshi_ualcc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Energy Bottleneck '26: US Refiners",
-      "theme_slug": "energy-bottleneck-26-us-refiners",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "BP",
       "recipes": [
         {
@@ -28087,8 +27951,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Energy Bottleneck '26: US Refiners",
-      "theme_slug": "energy-bottleneck-26-us-refiners",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "CVX",
       "recipes": [
         {
@@ -28100,8 +27964,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Energy Bottleneck '26: US Refiners",
-      "theme_slug": "energy-bottleneck-26-us-refiners",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "XOM",
       "recipes": [
         {
@@ -28113,8 +27977,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Energy Bottleneck '26: US Refiners",
-      "theme_slug": "energy-bottleneck-26-us-refiners",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "SHEL",
       "recipes": [
         {
@@ -28135,6 +27999,18 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_shakft_ft_monthly",
+            "kalshi_cmgft_ft_monthly",
+            "kalshi_cavaft_ft_monthly",
+            "kalshi_sgft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -28149,27 +28025,23 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
-        }
-      ]
-    },
-    {
-      "scope": "ticker",
-      "theme": "Restaurant Inputs '26: Chicken Buyers",
-      "theme_slug": "restaurant-inputs-26-chicken-buyers",
-      "ticker": "DPZ",
-      "recipes": [
+        },
         {
-          "series_key": "kalshi_dpzft_ft_monthly",
+          "chart_type": "multi_line",
           "metric": "raw",
-          "chart_type": "line",
-          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_brosft_ft_monthly",
+            "kalshi_sbuxft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Fashion Styles '24: Streetwear, Sportstyle & Sneaker Culture",
-      "theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "JWN",
       "recipes": [
         {
@@ -28177,13 +28049,24 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_nordstromft_ft_monthly",
+            "kalshi_ddsft_ft_monthly",
+            "kalshi_mft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Fashion Styles '24: Streetwear, Sportstyle & Sneaker Culture",
-      "theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "DDS",
       "recipes": [
         {
@@ -28191,13 +28074,24 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_ddsft_ft_monthly",
+            "kalshi_nordstromft_ft_monthly",
+            "kalshi_mft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Fashion Styles '24: Streetwear, Sportstyle & Sneaker Culture",
-      "theme_slug": "fashion-styles-24-streetwear-sportstyle-sneaker-culture",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "M",
       "recipes": [
         {
@@ -28205,6 +28099,17 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_mft_ft_monthly",
+            "kalshi_nordstromft_ft_monthly",
+            "kalshi_ddsft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -28219,6 +28124,17 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_amcft_ft_monthly",
+            "kalshi_cnkft_ft_monthly",
+            "kalshi_regalft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -28233,27 +28149,31 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
-        }
-      ]
-    },
-    {
-      "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
-      "ticker": "UBER",
-      "recipes": [
+        },
         {
-          "series_key": "kalshi_ubereapp_app_monthly",
+          "chart_type": "multi_line",
           "metric": "raw",
-          "chart_type": "bar",
-          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_cnkft_ft_monthly",
+            "kalshi_amcft_ft_monthly",
+            "kalshi_regalft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "theme": null,
+      "theme_slug": null,
+      "ticker": "UBER",
+      "recipes": []
+    },
+    {
+      "scope": "ticker",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "LYFT",
       "recipes": [
         {
@@ -28261,13 +28181,23 @@
           "metric": "raw",
           "chart_type": "bar",
           "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App downloads vs peers",
+          "series_keys": [
+            "kalshi_lyftapp_app_monthly",
+            "kalshi_uberapp_app_monthly"
+          ],
+          "why_it_matters": "Peer app-download indexes show whether this app's downloads are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "DASH",
       "recipes": [
         {
@@ -28275,13 +28205,24 @@
           "metric": "raw",
           "chart_type": "bar",
           "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App downloads vs peers",
+          "series_keys": [
+            "kalshi_dashapp_app_monthly",
+            "kalshi_ubereapp_app_monthly",
+            "kalshi_grubhubapp_app_monthly"
+          ],
+          "why_it_matters": "Peer app-download indexes show whether this app's downloads are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "GRUB",
       "recipes": [
         {
@@ -28294,8 +28235,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Agentic Utilities '26: Agentic Payments",
-      "theme_slug": "agentic-utilities-26-agentic-payments",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "CART",
       "recipes": [
         {
@@ -28308,8 +28249,8 @@
     },
     {
       "scope": "ticker",
-      "theme": "Consumer Trends '25: Experience Economy",
-      "theme_slug": "consumer-trends-25-experience-economy",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "NFLX",
       "recipes": [
         {
@@ -28317,13 +28258,27 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App downloads vs peers",
+          "series_keys": [
+            "kalshi_nflxapp_app_monthly",
+            "kalshi_disneyapp_app_monthly",
+            "kalshi_huluapp_app_monthly",
+            "kalshi_maxapp_app_monthly",
+            "kalshi_peacockapp_app_monthly",
+            "kalshi_paramountapp_app_monthly"
+          ],
+          "why_it_matters": "Peer app-download indexes show whether this app's downloads are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Consumer Trends '25: Experience Economy",
-      "theme_slug": "consumer-trends-25-experience-economy",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "DIS",
       "recipes": [
         {
@@ -28331,13 +28286,39 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_disneyapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_huluapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App downloads vs peers",
+          "series_keys": [
+            "kalshi_disneyapp_app_monthly",
+            "kalshi_huluapp_app_monthly",
+            "kalshi_nflxapp_app_monthly",
+            "kalshi_maxapp_app_monthly",
+            "kalshi_peacockapp_app_monthly",
+            "kalshi_paramountapp_app_monthly"
+          ],
+          "why_it_matters": "Peer app-download indexes show whether this app's downloads are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Consumer Trends '25: Experience Economy",
-      "theme_slug": "consumer-trends-25-experience-economy",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "WBD",
       "recipes": [
         {
@@ -28345,13 +28326,27 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App downloads vs peers",
+          "series_keys": [
+            "kalshi_maxapp_app_monthly",
+            "kalshi_nflxapp_app_monthly",
+            "kalshi_disneyapp_app_monthly",
+            "kalshi_huluapp_app_monthly",
+            "kalshi_peacockapp_app_monthly",
+            "kalshi_paramountapp_app_monthly"
+          ],
+          "why_it_matters": "Peer app-download indexes show whether this app's downloads are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Consumer Trends '25: Experience Economy",
-      "theme_slug": "consumer-trends-25-experience-economy",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "CMCSA",
       "recipes": [
         {
@@ -28359,13 +28354,27 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App downloads vs peers",
+          "series_keys": [
+            "kalshi_peacockapp_app_monthly",
+            "kalshi_nflxapp_app_monthly",
+            "kalshi_disneyapp_app_monthly",
+            "kalshi_huluapp_app_monthly",
+            "kalshi_maxapp_app_monthly",
+            "kalshi_paramountapp_app_monthly"
+          ],
+          "why_it_matters": "Peer app-download indexes show whether this app's downloads are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Consumer Trends '25: Experience Economy",
-      "theme_slug": "consumer-trends-25-experience-economy",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "PARA",
       "recipes": [
         {
@@ -28373,13 +28382,27 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App downloads vs peers",
+          "series_keys": [
+            "kalshi_paramountapp_app_monthly",
+            "kalshi_nflxapp_app_monthly",
+            "kalshi_disneyapp_app_monthly",
+            "kalshi_huluapp_app_monthly",
+            "kalshi_maxapp_app_monthly",
+            "kalshi_peacockapp_app_monthly"
+          ],
+          "why_it_matters": "Peer app-download indexes show whether this app's downloads are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Brokerages & Exchanges '26: Crypto Brokerages & Trading",
-      "theme_slug": "brokerages-exchanges-26-crypto-brokerages-trading",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "DKNG",
       "recipes": [
         {
@@ -28387,13 +28410,23 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App downloads vs peers",
+          "series_keys": [
+            "kalshi_dkngapp_app_monthly",
+            "kalshi_fanduelapp_app_monthly"
+          ],
+          "why_it_matters": "Peer app-download indexes show whether this app's downloads are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
     {
       "scope": "ticker",
-      "theme": "Brokerages & Exchanges '26: Crypto Brokerages & Trading",
-      "theme_slug": "brokerages-exchanges-26-crypto-brokerages-trading",
+      "theme": null,
+      "theme_slug": null,
       "ticker": "FLUT",
       "recipes": [
         {
@@ -28401,6 +28434,16 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "App downloads vs peers",
+          "series_keys": [
+            "kalshi_fanduelapp_app_monthly",
+            "kalshi_dkngapp_app_monthly"
+          ],
+          "why_it_matters": "Peer app-download indexes show whether this app's downloads are moving with competitors or independently (100 \u2248 flat YoY)."
         }
       ]
     },
@@ -28429,6 +28472,484 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_facebookapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_instagramapp_app_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Restaurants '26: Value Sit Down",
+      "theme_slug": "restaurants-26-value-sit-down",
+      "ticker": "DRI",
+      "recipes": [
+        {
+          "series_key": "kalshi_olivegardencc_cc_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly card-spend index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_longhorncc_cc_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly card-spend index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_olivegardencc_cc_monthly",
+            "kalshi_longhorncc_cc_monthly",
+            "kalshi_cbrlcc_cc_monthly",
+            "kalshi_ihopcc_cc_monthly",
+            "kalshi_applebeescc_cc_monthly",
+            "kalshi_chiliscc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Restaurants '26: Value Sit Down",
+      "theme_slug": "restaurants-26-value-sit-down",
+      "ticker": "EAT",
+      "recipes": [
+        {
+          "series_key": "kalshi_chiliscc_cc_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly card-spend index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Card spend vs peers",
+          "series_keys": [
+            "kalshi_chiliscc_cc_monthly",
+            "kalshi_cbrlcc_cc_monthly",
+            "kalshi_ihopcc_cc_monthly",
+            "kalshi_applebeescc_cc_monthly",
+            "kalshi_olivegardencc_cc_monthly",
+            "kalshi_longhorncc_cc_monthly"
+          ],
+          "why_it_matters": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": null,
+      "theme_slug": null,
+      "ticker": "XYZ",
+      "recipes": []
+    },
+    {
+      "scope": "ticker",
+      "theme": "Return to Office '24: Downtown Lunch & Coffee",
+      "theme_slug": "return-to-office-24-downtown-lunch-coffee",
+      "ticker": "MCD",
+      "recipes": []
+    },
+    {
+      "scope": "ticker",
+      "theme": null,
+      "theme_slug": null,
+      "ticker": "BJ",
+      "recipes": [
+        {
+          "series_key": "kalshi_bjft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_bjft_ft_monthly",
+            "kalshi_costft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Restaurants '26: Pubs & Bars",
+      "theme_slug": "restaurants-26-pubs-bars",
+      "ticker": "BUD",
+      "recipes": [
+        {
+          "series_key": "kalshi_budlightpos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Beer POS scan vs peers",
+          "series_keys": [
+            "kalshi_budlightpos_pos_monthly",
+            "kalshi_coorslightpos_pos_monthly",
+            "kalshi_millerlitepos_pos_monthly"
+          ],
+          "why_it_matters": "Peer POS scan indexes show whether this brand's sell-through is moving with competitors or independently (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Restaurants '26: Pubs & Bars",
+      "theme_slug": "restaurants-26-pubs-bars",
+      "ticker": "TAP",
+      "recipes": [
+        {
+          "series_key": "kalshi_coorslightpos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_millerlitepos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Beer POS scan vs peers",
+          "series_keys": [
+            "kalshi_coorslightpos_pos_monthly",
+            "kalshi_millerlitepos_pos_monthly",
+            "kalshi_budlightpos_pos_monthly"
+          ],
+          "why_it_matters": "Peer POS scan indexes show whether this brand's sell-through is moving with competitors or independently (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": null,
+      "theme_slug": null,
+      "ticker": "PM",
+      "recipes": [
+        {
+          "series_key": "kalshi_zynpos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Nicotine pouch POS scan vs peers",
+          "series_keys": [
+            "kalshi_zynpos_pos_monthly",
+            "kalshi_velopos_pos_monthly",
+            "kalshi_onpos_pos_monthly",
+            "kalshi_roguepos_pos_monthly"
+          ],
+          "why_it_matters": "Peer POS scan indexes show whether this brand's sell-through is moving with competitors or independently (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": null,
+      "theme_slug": null,
+      "ticker": "BTI",
+      "recipes": [
+        {
+          "series_key": "kalshi_velopos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Nicotine pouch POS scan vs peers",
+          "series_keys": [
+            "kalshi_velopos_pos_monthly",
+            "kalshi_zynpos_pos_monthly",
+            "kalshi_onpos_pos_monthly",
+            "kalshi_roguepos_pos_monthly"
+          ],
+          "why_it_matters": "Peer POS scan indexes show whether this brand's sell-through is moving with competitors or independently (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": null,
+      "theme_slug": null,
+      "ticker": "MO",
+      "recipes": [
+        {
+          "series_key": "kalshi_onpos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Nicotine pouch POS scan vs peers",
+          "series_keys": [
+            "kalshi_onpos_pos_monthly",
+            "kalshi_zynpos_pos_monthly",
+            "kalshi_velopos_pos_monthly",
+            "kalshi_roguepos_pos_monthly"
+          ],
+          "why_it_matters": "Peer POS scan indexes show whether this brand's sell-through is moving with competitors or independently (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": null,
+      "theme_slug": null,
+      "ticker": "HSY",
+      "recipes": [
+        {
+          "series_key": "kalshi_hersheyspos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_reesespos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Confection POS scan vs peers",
+          "series_keys": [
+            "kalshi_hersheyspos_pos_monthly",
+            "kalshi_reesespos_pos_monthly",
+            "kalshi_kitkatpos_pos_monthly",
+            "kalshi_snickerspos_pos_monthly",
+            "kalshi_twixpos_pos_monthly"
+          ],
+          "why_it_matters": "Peer POS scan indexes show whether this brand's sell-through is moving with competitors or independently (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": null,
+      "theme_slug": null,
+      "ticker": "CELH",
+      "recipes": [
+        {
+          "series_key": "kalshi_alanipos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_celsiuspos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Energy drink POS scan vs peers",
+          "series_keys": [
+            "kalshi_celsiuspos_pos_monthly",
+            "kalshi_alanipos_pos_monthly",
+            "kalshi_monsterpos_pos_monthly",
+            "kalshi_c4pos_pos_monthly",
+            "kalshi_redbullpos_pos_monthly",
+            "kalshi_rockstarpos_pos_monthly"
+          ],
+          "why_it_matters": "Peer POS scan indexes show whether this brand's sell-through is moving with competitors or independently (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": null,
+      "theme_slug": null,
+      "ticker": "DPZ",
+      "recipes": [
+        {
+          "series_key": "kalshi_dpzft_ft_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly foot-traffic index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Foot traffic vs peers",
+          "series_keys": [
+            "kalshi_dpzft_ft_monthly",
+            "kalshi_yumphft_ft_monthly"
+          ],
+          "why_it_matters": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": null,
+      "theme_slug": null,
+      "ticker": "KDP",
+      "recipes": [
+        {
+          "series_key": "kalshi_drpepperpos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Soda POS scan vs peers",
+          "series_keys": [
+            "kalshi_drpepperpos_pos_monthly",
+            "kalshi_cocacolapos_pos_monthly",
+            "kalshi_spritepos_pos_monthly",
+            "kalshi_pepsipos_pos_monthly",
+            "kalshi_mountaindewpos_pos_monthly"
+          ],
+          "why_it_matters": "Peer POS scan indexes show whether this brand's sell-through is moving with competitors or independently (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": null,
+      "theme_slug": null,
+      "ticker": "KO",
+      "recipes": [
+        {
+          "series_key": "kalshi_cocacolapos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Soda POS scan vs peers",
+          "series_keys": [
+            "kalshi_cocacolapos_pos_monthly",
+            "kalshi_spritepos_pos_monthly",
+            "kalshi_pepsipos_pos_monthly",
+            "kalshi_mountaindewpos_pos_monthly",
+            "kalshi_drpepperpos_pos_monthly"
+          ],
+          "why_it_matters": "Peer POS scan indexes show whether this brand's sell-through is moving with competitors or independently (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_spritepos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": null,
+      "theme_slug": null,
+      "ticker": "MNST",
+      "recipes": [
+        {
+          "series_key": "kalshi_monsterpos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Energy drink POS scan vs peers",
+          "series_keys": [
+            "kalshi_monsterpos_pos_monthly",
+            "kalshi_celsiuspos_pos_monthly",
+            "kalshi_alanipos_pos_monthly",
+            "kalshi_c4pos_pos_monthly",
+            "kalshi_redbullpos_pos_monthly",
+            "kalshi_rockstarpos_pos_monthly"
+          ],
+          "why_it_matters": "Peer POS scan indexes show whether this brand's sell-through is moving with competitors or independently (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": null,
+      "theme_slug": null,
+      "ticker": "PEP",
+      "recipes": [
+        {
+          "series_key": "kalshi_mountaindewpos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_pepsipos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Soda POS scan vs peers",
+          "series_keys": [
+            "kalshi_pepsipos_pos_monthly",
+            "kalshi_mountaindewpos_pos_monthly",
+            "kalshi_cocacolapos_pos_monthly",
+            "kalshi_spritepos_pos_monthly",
+            "kalshi_drpepperpos_pos_monthly"
+          ],
+          "why_it_matters": "Peer POS scan indexes show whether this brand's sell-through is moving with competitors or independently (100 \u2248 flat YoY)."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Energy drink POS scan vs peers",
+          "series_keys": [
+            "kalshi_rockstarpos_pos_monthly",
+            "kalshi_celsiuspos_pos_monthly",
+            "kalshi_alanipos_pos_monthly",
+            "kalshi_monsterpos_pos_monthly",
+            "kalshi_c4pos_pos_monthly",
+            "kalshi_redbullpos_pos_monthly"
+          ],
+          "why_it_matters": "Peer POS scan indexes show whether this brand's sell-through is moving with competitors or independently (100 \u2248 flat YoY)."
+        },
+        {
+          "series_key": "kalshi_rockstarpos_pos_monthly",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
         }
       ]
     }

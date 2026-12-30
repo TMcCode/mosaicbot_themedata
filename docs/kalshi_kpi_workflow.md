@@ -33,6 +33,8 @@ Kalshi on theme/ticker pages: **attachments + default boards** (`*_cc_monthly` /
 
 Optional: `KALSHI_SKIP_CARBON_PRISMS=1` to skip Prisms (settlements + consensus only).
 
+**Web copy (themedata_web):** Kalshi `*_cc_monthly` (and ft/pos/app) compare cards show a single footnote — solid months = settled, dashed = open-period estimate. YoY % tabs default to settled-only; **Open month** toggles the estimate bar/point. No second backdrop chip.
+
 ### Theme backdrop scores
 
 Anchor components use settled index signal (`*_cc_index` / monthly tail); recompute via `lib.theme_score.recompute_and_publish` at end of pack run.
@@ -57,6 +59,8 @@ Anchor components use settled index signal (`*_cc_index` / monthly tail); recomp
 
 Apply: `python3 scripts/apply_kalshi_carbon_metric_maps.py --write`  
 Boards: `python3 scripts/patch_kalshi_carbon_metric_boards.py --write`
+
+New theme or pack builds should scan this catalog and wire a Kalshi series onto a theme only when it is useful and the merchant/brand belongs on that theme. Company charts stay on the ticker page. Do not `--write` apply after a manual unmap.
 
 ## Operator checklist
 

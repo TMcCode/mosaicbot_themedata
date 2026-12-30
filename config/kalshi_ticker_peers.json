@@ -1,0 +1,335 @@
+{
+  "schema_version": 0,
+  "description": "Peer sets for listed-ticker Kalshi monthly compares. Private brands can appear as compare layers; they do not get ticker pages.",
+  "why_it_matters": {
+    "cc": "Peer card-spend indexes show whether this company's spend is moving with competitors or independently (100 ≈ flat YoY).",
+    "ft": "Peer foot-traffic indexes show whether this company's visits are moving with competitors or independently (100 ≈ flat YoY).",
+    "pos": "Peer POS scan indexes show whether this brand's sell-through is moving with competitors or independently (100 ≈ flat YoY).",
+    "app": "Peer app-download indexes show whether this app's downloads are moving with competitors or independently (100 ≈ flat YoY)."
+  },
+  "display_name": {
+    "cc": "Card spend vs peers",
+    "ft": "Foot traffic vs peers",
+    "pos": "POS scan vs peers",
+    "app": "App downloads vs peers"
+  },
+  "groups": [
+    {
+      "id": "telehealth_cc",
+      "metric": "cc",
+      "series_keys": [
+        "kalshi_himscc_cc_monthly",
+        "kalshi_rocc_cc_monthly"
+      ]
+    },
+    {
+      "id": "prestige_beauty_cc",
+      "metric": "cc",
+      "series_keys": [
+        "kalshi_ultacc_cc_monthly",
+        "kalshi_sephoracc_cc_monthly"
+      ]
+    },
+    {
+      "id": "home_improvement_cc",
+      "metric": "cc",
+      "series_keys": [
+        "kalshi_hdcc_cc_monthly",
+        "kalshi_lowcc_cc_monthly"
+      ]
+    },
+    {
+      "id": "home_improvement_ft",
+      "metric": "ft",
+      "series_keys": [
+        "kalshi_hdft_ft_monthly",
+        "kalshi_lowft_ft_monthly"
+      ]
+    },
+    {
+      "id": "airlines_cc",
+      "metric": "cc",
+      "series_keys": [
+        "kalshi_aalcc_cc_monthly",
+        "kalshi_dalcc_cc_monthly",
+        "kalshi_ualcc_cc_monthly",
+        "kalshi_luvcc_cc_monthly"
+      ]
+    },
+    {
+      "id": "bnpl_cc",
+      "metric": "cc",
+      "series_keys": [
+        "kalshi_afrmcc_cc_monthly",
+        "kalshi_afterpaycc_cc_monthly",
+        "kalshi_klarcc_cc_monthly"
+      ]
+    },
+    {
+      "id": "casual_sitdown_cc",
+      "metric": "cc",
+      "series_keys": [
+        "kalshi_cbrlcc_cc_monthly",
+        "kalshi_denncc_cc_monthly",
+        "kalshi_ihopcc_cc_monthly",
+        "kalshi_applebeescc_cc_monthly",
+        "kalshi_olivegardencc_cc_monthly",
+        "kalshi_longhorncc_cc_monthly",
+        "kalshi_chiliscc_cc_monthly"
+      ]
+    },
+    {
+      "id": "qsr_cc",
+      "metric": "cc",
+      "series_keys": [
+        "kalshi_mcdcc_cc_monthly",
+        "kalshi_wencc_cc_monthly",
+        "kalshi_cfilcc_cc_monthly"
+      ]
+    },
+    {
+      "id": "apparel_cc",
+      "metric": "cc",
+      "series_keys": [
+        "kalshi_lulucc_cc_monthly",
+        "kalshi_anfcc_cc_monthly",
+        "kalshi_aeocc_cc_monthly",
+        "kalshi_urbncc_cc_monthly",
+        "kalshi_flcc_cc_monthly",
+        "kalshi_sheincc_cc_monthly",
+        "kalshi_temucc_cc_monthly"
+      ]
+    },
+    {
+      "id": "mass_retail_cc",
+      "metric": "cc",
+      "series_keys": [
+        "kalshi_wmtcc_cc_monthly",
+        "kalshi_tgtcc_cc_monthly",
+        "kalshi_amzncc_cc_monthly"
+      ]
+    },
+    {
+      "id": "club_cc",
+      "metric": "cc",
+      "series_keys": [
+        "kalshi_costcc_cc_monthly"
+      ]
+    },
+    {
+      "id": "dollar_cc",
+      "metric": "cc",
+      "series_keys": [
+        "kalshi_dgcc_cc_monthly",
+        "kalshi_dltrcc_cc_monthly"
+      ]
+    },
+    {
+      "id": "grocery_cc",
+      "metric": "cc",
+      "series_keys": [
+        "kalshi_krcc_cc_monthly",
+        "kalshi_aldicc_cc_monthly",
+        "kalshi_publixcc_cc_monthly"
+      ]
+    },
+    {
+      "id": "fuel_cc",
+      "metric": "cc",
+      "series_keys": [
+        "kalshi_bpcc_cc_monthly",
+        "kalshi_cvxcc_cc_monthly",
+        "kalshi_exxoncc_cc_monthly",
+        "kalshi_shelcc_cc_monthly"
+      ]
+    },
+    {
+      "id": "coffee_ft",
+      "metric": "ft",
+      "series_keys": [
+        "kalshi_sbuxft_ft_monthly",
+        "kalshi_brosft_ft_monthly"
+      ]
+    },
+    {
+      "id": "fast_casual_ft",
+      "metric": "ft",
+      "series_keys": [
+        "kalshi_cmgft_ft_monthly",
+        "kalshi_cavaft_ft_monthly",
+        "kalshi_sgft_ft_monthly",
+        "kalshi_shakft_ft_monthly"
+      ]
+    },
+    {
+      "id": "qsr_ft",
+      "metric": "ft",
+      "series_keys": [
+        "kalshi_mcdft_ft_monthly",
+        "kalshi_cfilft_ft_monthly",
+        "kalshi_canesft_ft_monthly",
+        "kalshi_popeyesft_ft_monthly",
+        "kalshi_kfcft_ft_monthly",
+        "kalshi_bkft_ft_monthly",
+        "kalshi_culversft_ft_monthly",
+        "kalshi_fiveguysft_ft_monthly",
+        "kalshi_innoutft_ft_monthly"
+      ]
+    },
+    {
+      "id": "pizza_ft",
+      "metric": "ft",
+      "series_keys": [
+        "kalshi_dpzft_ft_monthly",
+        "kalshi_yumphft_ft_monthly"
+      ]
+    },
+    {
+      "id": "club_ft",
+      "metric": "ft",
+      "series_keys": [
+        "kalshi_costft_ft_monthly",
+        "kalshi_bjft_ft_monthly"
+      ]
+    },
+    {
+      "id": "mass_retail_ft",
+      "metric": "ft",
+      "series_keys": [
+        "kalshi_wmtft_ft_monthly",
+        "kalshi_tgtft_ft_monthly"
+      ]
+    },
+    {
+      "id": "dollar_ft",
+      "metric": "ft",
+      "series_keys": [
+        "kalshi_dgft_ft_monthly",
+        "kalshi_dltrft_ft_monthly"
+      ]
+    },
+    {
+      "id": "department_ft",
+      "metric": "ft",
+      "series_keys": [
+        "kalshi_nordstromft_ft_monthly",
+        "kalshi_ddsft_ft_monthly",
+        "kalshi_mft_ft_monthly"
+      ]
+    },
+    {
+      "id": "theaters_ft",
+      "metric": "ft",
+      "series_keys": [
+        "kalshi_amcft_ft_monthly",
+        "kalshi_cnkft_ft_monthly",
+        "kalshi_regalft_ft_monthly"
+      ]
+    },
+    {
+      "id": "ride_hail_app",
+      "metric": "app",
+      "series_keys": [
+        "kalshi_uberapp_app_monthly",
+        "kalshi_lyftapp_app_monthly"
+      ]
+    },
+    {
+      "id": "delivery_app",
+      "metric": "app",
+      "series_keys": [
+        "kalshi_ubereapp_app_monthly",
+        "kalshi_dashapp_app_monthly",
+        "kalshi_grubhubapp_app_monthly"
+      ]
+    },
+    {
+      "id": "streaming_app",
+      "metric": "app",
+      "series_keys": [
+        "kalshi_nflxapp_app_monthly",
+        "kalshi_disneyapp_app_monthly",
+        "kalshi_huluapp_app_monthly",
+        "kalshi_maxapp_app_monthly",
+        "kalshi_peacockapp_app_monthly",
+        "kalshi_paramountapp_app_monthly"
+      ]
+    },
+    {
+      "id": "sportsbook_app",
+      "metric": "app",
+      "series_keys": [
+        "kalshi_dkngapp_app_monthly",
+        "kalshi_fanduelapp_app_monthly"
+      ]
+    },
+    {
+      "id": "genai_app",
+      "metric": "app",
+      "series_keys": [
+        "kalshi_geminiapp_app_monthly",
+        "kalshi_gptapp_app_monthly",
+        "kalshi_claudeapp_app_monthly",
+        "kalshi_grokapp_app_monthly"
+      ]
+    },
+    {
+      "id": "beer_pos",
+      "metric": "pos",
+      "display_name": "Beer POS scan vs peers",
+      "series_keys": [
+        "kalshi_budlightpos_pos_monthly",
+        "kalshi_coorslightpos_pos_monthly",
+        "kalshi_millerlitepos_pos_monthly"
+      ]
+    },
+    {
+      "id": "nicotine_pos",
+      "metric": "pos",
+      "display_name": "Nicotine pouch POS scan vs peers",
+      "series_keys": [
+        "kalshi_zynpos_pos_monthly",
+        "kalshi_velopos_pos_monthly",
+        "kalshi_onpos_pos_monthly",
+        "kalshi_roguepos_pos_monthly"
+      ]
+    },
+    {
+      "id": "energy_pos",
+      "metric": "pos",
+      "display_name": "Energy drink POS scan vs peers",
+      "series_keys": [
+        "kalshi_celsiuspos_pos_monthly",
+        "kalshi_alanipos_pos_monthly",
+        "kalshi_monsterpos_pos_monthly",
+        "kalshi_c4pos_pos_monthly",
+        "kalshi_redbullpos_pos_monthly",
+        "kalshi_rockstarpos_pos_monthly"
+      ]
+    },
+    {
+      "id": "soda_pos",
+      "metric": "pos",
+      "display_name": "Soda POS scan vs peers",
+      "series_keys": [
+        "kalshi_cocacolapos_pos_monthly",
+        "kalshi_spritepos_pos_monthly",
+        "kalshi_pepsipos_pos_monthly",
+        "kalshi_mountaindewpos_pos_monthly",
+        "kalshi_drpepperpos_pos_monthly"
+      ]
+    },
+    {
+      "id": "confection_pos",
+      "metric": "pos",
+      "display_name": "Confection POS scan vs peers",
+      "series_keys": [
+        "kalshi_hersheyspos_pos_monthly",
+        "kalshi_reesespos_pos_monthly",
+        "kalshi_kitkatpos_pos_monthly",
+        "kalshi_snickerspos_pos_monthly",
+        "kalshi_twixpos_pos_monthly"
+      ]
+    }
+  ]
+}

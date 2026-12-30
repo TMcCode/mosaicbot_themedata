@@ -6,7 +6,8 @@ Theme: Beauty '26: Prestige Beauty
 
 US health/personal-care retail + toilet-prep PPI + cosmetics CPI + sentiment +
 e-commerce + Census HS 330499/330300 + FMP CapEx/revenue (EL+IPAR+WALD USD;
-MC.PA/OR.PA/etc. ticker-local) + transcript keywords. Forums separate.
+ULTA specialty retail; MC.PA/OR.PA/etc. ticker-local) + transcript keywords.
+Forums separate.
 """
 
 from __future__ import annotations

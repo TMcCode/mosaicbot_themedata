@@ -1,0 +1,5 @@
+{
+  "schema_version": 0,
+  "description": "TimBot and other manual registry adds. Merged after alt_data_map.csv import so paid map_only rebuilds keep these rows.",
+  "datasets": []
+}

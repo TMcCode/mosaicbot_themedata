@@ -12,106 +12,96 @@
     "theme_why_it_matters": "Each line is one app's Carbon Arc download index (100 \u2248 flat YoY vs last year); dashed month is an estimate.",
     "ticker_why_it_matters": "Monthly app-download index: settled months plus open-month estimate (100 \u2248 flat YoY)."
   },
-  "secondary_by_kalshi_series": {
-    "KXUBERAPP": [
-      "payments-24-integrated-pos"
-    ],
-    "KXDASHAPP": [
-      "payments-24-integrated-pos"
-    ],
-    "KXCARTAPP": [
-      "payments-24-integrated-pos"
-    ]
-  },
+  "secondary_by_kalshi_series": {},
   "assignments": [
     {
       "series_key_atm": "kalshi_uberapp_app_atm",
-      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "primary_theme_slug": null,
       "ticker": "UBER",
       "rationale": "Ride-hail downloads",
       "kalshi_series": "KXUBERAPP"
     },
     {
       "series_key_atm": "kalshi_ubereapp_app_atm",
-      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "primary_theme_slug": null,
       "ticker": "UBER",
       "rationale": "Uber Eats downloads"
     },
     {
       "series_key_atm": "kalshi_lyftapp_app_atm",
-      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "primary_theme_slug": null,
       "ticker": "LYFT",
       "rationale": "Lyft downloads"
     },
     {
       "series_key_atm": "kalshi_dashapp_app_atm",
-      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "primary_theme_slug": null,
       "ticker": "DASH",
       "rationale": "DoorDash downloads"
     },
     {
       "series_key_atm": "kalshi_grubhubapp_app_atm",
-      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "primary_theme_slug": null,
       "ticker": "GRUB",
       "rationale": "Grubhub downloads"
     },
     {
       "series_key_atm": "kalshi_cartapp_app_atm",
-      "primary_theme_slug": "agentic-utilities-26-agentic-payments",
+      "primary_theme_slug": null,
       "ticker": "CART",
       "rationale": "Instacart downloads"
     },
     {
       "series_key_atm": "kalshi_nflxapp_app_atm",
-      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "primary_theme_slug": null,
       "ticker": "NFLX",
       "rationale": "Netflix downloads"
     },
     {
       "series_key_atm": "kalshi_disneyapp_app_atm",
-      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "primary_theme_slug": null,
       "ticker": "DIS",
       "rationale": "Disney+ downloads"
     },
     {
       "series_key_atm": "kalshi_huluapp_app_atm",
-      "primary_theme_slug": "consumer-trends-25-experience-economy",
-      "ticker": null,
+      "primary_theme_slug": null,
+      "ticker": "DIS",
       "rationale": "Hulu downloads"
     },
     {
       "series_key_atm": "kalshi_maxapp_app_atm",
-      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "primary_theme_slug": null,
       "ticker": "WBD",
       "rationale": "Max downloads"
     },
     {
       "series_key_atm": "kalshi_peacockapp_app_atm",
-      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "primary_theme_slug": null,
       "ticker": "CMCSA",
       "rationale": "Peacock downloads"
     },
     {
       "series_key_atm": "kalshi_paramountapp_app_atm",
-      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "primary_theme_slug": null,
       "ticker": "PARA",
       "rationale": "Paramount+ downloads"
     },
     {
       "series_key_atm": "kalshi_espnapp_app_atm",
-      "primary_theme_slug": "consumer-trends-25-experience-economy",
+      "primary_theme_slug": null,
       "ticker": "DIS",
       "rationale": "ESPN app downloads"
     },
     {
       "series_key_atm": "kalshi_dkngapp_app_atm",
-      "primary_theme_slug": "brokerages-exchanges-26-crypto-brokerages-trading",
+      "primary_theme_slug": null,
       "ticker": "DKNG",
       "rationale": "DraftKings downloads"
     },
     {
       "series_key_atm": "kalshi_fanduelapp_app_atm",
-      "primary_theme_slug": "brokerages-exchanges-26-crypto-brokerages-trading",
+      "primary_theme_slug": null,
       "ticker": "FLUT",
       "rationale": "FanDuel downloads"
     },

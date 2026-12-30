@@ -20,6 +20,7 @@ from pathlib import Path
 _ROOT = Path(__file__).resolve().parents[1]
 _DEFAULT_CSV = _ROOT / "alt_data_map.csv"
 _DATASETS = _ROOT / "config" / "datasets.json"
+_MANUAL = _ROOT / "config" / "datasets_manual.json"
 
 _PAID_NOTES = (
     "Paid map — from alt_data_map.csv; do not pull/publish until redistribution license."
@@ -106,7 +107,43 @@ def _unique_ids(rows: list[dict]) -> list[dict]:
     return out
 
 
-def import_map(csv_path: Path, datasets_path: Path) -> dict:
+def _load_manual_rows(manual_path: Path, *, include_r2: bool = False) -> list[dict]:
+    rows: list[dict] = []
+    if manual_path.is_file():
+        raw = json.loads(manual_path.read_text(encoding="utf-8"))
+        rows.extend(d for d in (raw.get("datasets") or []) if isinstance(d, dict) and d.get("id"))
+    if include_r2:
+        try:
+            from lib.env import load_env
+            from lib import r2
+
+            load_env()
+            remote = r2.get_json("themedata/datasets_manual.json")
+            if isinstance(remote, dict):
+                seen = {str(r.get("id")) for r in rows}
+                for row in remote.get("datasets") or []:
+                    if isinstance(row, dict) and row.get("id") and str(row["id"]) not in seen:
+                        rows.append(row)
+                        seen.add(str(row["id"]))
+        except Exception:
+            pass
+    return rows
+
+
+def merge_manual_rows(doc: dict, manual_rows: list[dict]) -> int:
+    existing = {str(d.get("id")) for d in (doc.get("datasets") or []) if d.get("id")}
+    added = 0
+    for row in manual_rows:
+        rid = str(row.get("id") or "").strip()
+        if not rid or rid in existing:
+            continue
+        doc["datasets"].append({k: v for k, v in row.items() if v is not None and v != ""})
+        existing.add(rid)
+        added += 1
+    return added
+
+
+def import_map(csv_path: Path, datasets_path: Path, manual_path: Path | None = None) -> dict:
     with csv_path.open(newline="", encoding="utf-8-sig") as f:
         raw = list(csv.DictReader(f))
     paid = _unique_ids([r for r in (_row_from_csv(x) for x in raw) if r])
@@ -124,6 +161,11 @@ def import_map(csv_path: Path, datasets_path: Path) -> dict:
         cleaned_paid.append(cleaned)
 
     doc["datasets"] = keep + cleaned_paid
+    resolved_manual = manual_path or datasets_path.with_name("datasets_manual.json")
+    manual_added = merge_manual_rows(
+        doc,
+        _load_manual_rows(resolved_manual, include_r2=resolved_manual.resolve() == _MANUAL.resolve()),
+    )
     doc["description"] = (
         "Global dataset registry for mosaicbot_themedata. Includes free API/scrape pulls "
         "and paid map-only commercial data (alt_data_map.csv). Theme/ticker wiring lives in "
@@ -150,6 +192,7 @@ def import_map(csv_path: Path, datasets_path: Path) -> dict:
         "paid": len(cleaned_paid),
         "total": len(doc["datasets"]),
         "csv_rows": len(raw),
+        "manual": manual_added,
     }
 
 
@@ -157,14 +200,16 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--csv", type=Path, default=_DEFAULT_CSV)
     ap.add_argument("--datasets", type=Path, default=_DATASETS)
+    ap.add_argument("--manual", type=Path, default=_MANUAL)
     args = ap.parse_args()
     if not args.csv.is_file():
         raise SystemExit(f"CSV not found: {args.csv}")
-    stats = import_map(args.csv, args.datasets)
+    stats = import_map(args.csv, args.datasets, args.manual)
     print(
         f"Wrote {args.datasets}: kept {stats['kept']} non-paid, "
         f"imported {stats['paid']} paid map_only "
-        f"(from {stats['csv_rows']} CSV rows) → total {stats['total']}"
+        f"(from {stats['csv_rows']} CSV rows), "
+        f"manual {stats['manual']} → total {stats['total']}"
     )
 
 

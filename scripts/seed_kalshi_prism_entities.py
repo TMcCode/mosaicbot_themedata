@@ -29,8 +29,11 @@ CATALOG_PATH = _ROOT / "config" / "kalshi_company_kpi_catalog.json"
 
 # Overrides when auto substring match fails or is wrong (kalshi_company_name, metric) -> entity_id
 MANUAL_ENTITY_ID: dict[tuple[str, str], int] = {
+    ("AMC", "foot_traffic"): 1441,
     ("BP", "credit_card_spend"): 7930,
+    ("Hershey's", "point_of_sale"): 1087,
     ("Ro", "credit_card_spend"): 47377,
+    ("Twix", "point_of_sale"): 27339,
 }
 
 

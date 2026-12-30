@@ -81,33 +81,27 @@ def build_carbon_monthly_points(
     ]
     mkts = kalshilib.list_all_series_markets(series, status="open", limit=200)
     live = [m for m in mkts if not kalshilib.market_close_passed(m)]
-    if not live:
-        return points
-    atm = pick_atm_ladder_market(live, series_ticker=series, family="T")
-    if atm is None and atm_match:
+    atm = pick_atm_ladder_market(live, series_ticker=series, family="T") if live else None
+    if atm is None and live and atm_match:
         matched = [m for m in live if kalshilib.market_matches_roll(m, atm_match)]
         atm = matched[0] if matched else None
-    if atm is None:
-        return points
-    frag = infer_roll_match(series, str(atm.get("ticker") or "")) or atm_match
-    est = strike_match_to_index(frag)
-    if est is None:
-        return points
-    period_end = _open_period_month_end(atm)
-    if not period_end:
-        ct = atm.get("close_time") or atm.get("expected_expiration_time")
-        period_end = str(ct or "")[:10]
-    if len(period_end) != 10:
-        return points
-    points = [p for p in points if str(p["date"])[:10] != period_end]
-    points.append(
-        {
-            "date": period_end,
-            "value": round(est, 4),
-            "incomplete": True,
-            "source": "kalshi_consensus",
-        }
-    )
+    if atm is not None:
+        frag = infer_roll_match(series, str(atm.get("ticker") or "")) or atm_match
+        est = strike_match_to_index(frag)
+        period_end = _open_period_month_end(atm) if est is not None else None
+        if est is not None and not period_end:
+            ct = atm.get("close_time") or atm.get("expected_expiration_time")
+            period_end = str(ct or "")[:10]
+        if est is not None and len(str(period_end or "")) == 10:
+            points = [p for p in points if str(p["date"])[:10] != period_end]
+            points.append(
+                {
+                    "date": period_end,
+                    "value": round(est, 4),
+                    "incomplete": True,
+                    "source": "kalshi_consensus",
+                }
+            )
     points.sort(key=lambda p: str(p["date"]))
     if prisms and company_name and metric:
         carbon = prisms.hist_yoy_points(company_name, metric)

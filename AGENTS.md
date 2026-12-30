@@ -268,6 +268,7 @@ Never use GCS for these objects. Env: `R2_*`, `MOSAIC_THEMES_BUCKET`, pack API k
 5. Register pack in **update_schedule.json** (hosts + cadence).
 6. Update **schema** if payload shape changes.
 7. Web sync reads published JSON — no new live API calls in the site.
+8. Check **Kalshi / Carbon Arc** (`config/kalshi_company_kpi_catalog.json` and existing Kalshi series in `datasets.json`). Wire a series onto the theme only when it is useful for that theme story **and** the merchant, brand, or market belongs there (theme member, or a private on-theme proxy). Keep company charts on the listed ticker page either way. Score only under the Kalshi scoring rules below.
 
 ## Forum sidecar packs (pattern)
 
@@ -316,6 +317,8 @@ A future “add forum pack” agent/LLM should be able to fill: theme + subreddi
 **Single writer:** `jobs/kalshi_company_kpi.py` only. Kalshi API + Carbon Prisms merge → `*_cc_monthly` / `*_ft_monthly` / `*_pos_monthly` / `*_app_monthly` (+ `kpi_view` on `company_dashboard`). Editorial maps: `config/kalshi_{cc,ft,pos,app}_theme_map.json` → `scripts/apply_kalshi_carbon_metric_maps.py` + `patch_kalshi_carbon_metric_boards.py`. Weekly schedule; publish to `themedata/kalshi_company_kpi/` on R2.
 
 **Production consumer:** **paid stockthemes** reads R2 themedata at build/sync (not a standalone themedata host). Theme/ticker Kalshi charts = attachments + boards; scores from `themedata/scores/`.
+
+**New theme / pack builds:** after the domain sources are in place, scan the Kalshi company KPI catalog (card spend, foot traffic, POS scans, app downloads) and any other published Kalshi series. Add a theme chart when the alt data is a useful read on that theme **and** it makes sense for the members or private proxies. Skip series that only exist because a map needed a home. Company alt data still belongs on the ticker page even when it stays off the theme.
 
 **Dev-only (no public deploy):** `mosaicbot_themedata_web` (chart preview), `mosaicbot_kpi_predictions_web` (internal KPI dashboard).
 

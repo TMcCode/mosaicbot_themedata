@@ -20,3 +20,14 @@ def test_suppress_bad_guess():
 
 def test_passthrough_good_guess():
     assert resolve_company_tickers("starbucks", "Starbucks", ["SBUX"]) == ["SBUX"]
+
+
+def test_parent_equity_for_brand_apps_and_restaurants():
+    assert resolve_company_tickers(
+        "hulu-stream-shows-movies", "Hulu: Stream shows & movies", ["HULU"]
+    ) == ["DIS"]
+    assert resolve_company_tickers("kfc", "KFC", ["KFC"]) == ["YUM"]
+    assert resolve_company_tickers("uber-eats", "Uber Eats", ["UBERE"]) == ["UBER"]
+    assert resolve_company_tickers("ihop", "IHOP", ["IHOP"]) == ["DIN"]
+    assert resolve_company_tickers("sprite", "Sprite", []) == ["KO"]
+    assert resolve_company_tickers("rockstar-energy", "Rockstar Energy", []) == ["PEP"]

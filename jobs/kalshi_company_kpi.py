@@ -161,8 +161,12 @@ def build_pack(
             lat = series_out[key]["raw"]["latest"]
             if lat and lat.get("date"):
                 latest_date = max(latest_date, str(lat["date"]))
+        except Exception as e:
+            errors.append(f"{key}: {e}")
 
-            if metric_supports_monthly_index(meta.get("kalshi_carbon_metric")):
+        # Keep monthly history even when the open ATM ladder has rolled off.
+        if metric_supports_monthly_index(meta.get("kalshi_carbon_metric")):
+            try:
                 mon_meta = monthly_catalog_meta(meta)
                 mon_key = mon_meta["key"]
                 if mon_key not in catalog_keys:
@@ -185,8 +189,8 @@ def build_pack(
                         f"incomplete_tail={mon_pts[-1].get('incomplete')}"
                     )
                     latest_date = max(latest_date, str(mon_pts[-1]["date"]))
-        except Exception as e:
-            errors.append(f"{key}: {e}")
+            except Exception as e:
+                errors.append(f"{key} monthly: {e}")
 
     catalog_out["series"] = catalog_series
     dashboard = _company_dashboard_from_catalog(catalog_out, fetched_at)

@@ -29776,6 +29776,29 @@
       "serial_series_n": 1
     },
     {
+      "id": "ulta_revenue",
+      "license": "api",
+      "status": "pull",
+      "access": "api",
+      "cadence": "quarterly",
+      "sector": "beauty",
+      "data_type": "themedata",
+      "region": "US",
+      "description": "FMP ULTA revenue",
+      "source": "fmp",
+      "pack": "beauty_prestige",
+      "series_keys": [
+        "ulta_revenue"
+      ],
+      "as_of_semantics": "period_end",
+      "name": "FMP ULTA revenue",
+      "serial": "fmp-revenue-0961-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 961,
+      "serial_series_n": 1
+    },
+    {
       "id": "lvmh_revenue",
       "license": "api",
       "status": "pull",
