@@ -38,6 +38,10 @@ data/**/.*chrome_profile/
 data/**/*.xlsm
 data/**/anp_bulletin_cache/
 
+# fetch_provider_logos.py review artifacts (regenerated locally)
+data/provider_logos_fetch_sheet.png
+data/provider_logos_fetch_report.json
+
 # Local scratch / ops helpers (may embed host paths or keys)
 .tmp_*.sh
 scripts/_tmp_*.sh
