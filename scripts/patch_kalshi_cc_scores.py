@@ -7,6 +7,9 @@ Editorial (backdrop chip):
   component weight per theme).
 - Prefer *_cc_index + optional *_cc_atm in scores; *_cc_monthly is for charts.
 - Foot / POS / app: boards first; score only with explicit low weights.
+- Do **not** weight public-ticker CC when the theme has no FMP member-revenue
+  stack and macro/traffic already cover demand (e.g. value sit-down — chart only).
+- Prefer CC for private names or as a thin overlay **after** reported revenue.
 
 Audit: python3 scripts/patch_kalshi_cc_scores.py
 Apply:  python3 scripts/patch_kalshi_cc_scores.py --write
@@ -126,19 +129,15 @@ def _atm(series_key: str, weight: float, rationale: str) -> dict:
 
 # Settled index + light ATM odds (forward period) per anchor name.
 _ADDITIONS: dict[str, list[dict]] = {
-    "return-to-office-24-downtown-lunch-coffee": [
-        _idx("kalshi_sbuxcc_cc_index", 0.06, "Starbucks settled card index → commute coffee spend."),
-        _atm("kalshi_sbuxcc_cc_atm", 0.04, "Starbucks ATM card odds → next period spend momentum."),
-        _idx("kalshi_cmgcc_cc_index", 0.06, "Chipotle settled card index → fast-casual lunch spend."),
-        _atm("kalshi_cmgcc_cc_atm", 0.04, "Chipotle ATM card odds → next period spend momentum."),
-    ],
+    # downtown lunch: Kalshi chart-only (SBUX beverage + CAVA/SG FMP in chip; no CMG FMP).
     "restaurant-inputs-26-chicken-buyers": [
-        _idx("kalshi_mcdcc_cc_index", 0.05, "McDonald's settled card index → QSR traffic."),
-        _idx("kalshi_wencc_cc_index", 0.05, "Wendy's settled card index → QSR traffic."),
+        _idx(
+            "kalshi_cfilcc_cc_index",
+            0.06,
+            "Chick-fil-A settled card index → private chicken-QSR demand (public comps in revenue stack).",
+        ),
     ],
-    "restaurants-26-value-sit-down": [
-        _idx("kalshi_cbrlcc_cc_index", 0.06, "Cracker Barrel settled card index → value sit-down demand."),
-    ],
+    # value sit-down: Kalshi on board only (no FMP revenue in score recipe).
     "payments-24-integrated-pos": [
         _idx("kalshi_wmtcc_cc_index", 0.05, "Walmart settled card index → mass retail volume."),
         _idx("kalshi_tgtcc_cc_index", 0.05, "Target settled card index → general merchandise spend."),
@@ -169,10 +168,7 @@ _ADDITIONS: dict[str, list[dict]] = {
         _idx("kalshi_fivecc_cc_index", 0.05, "Five Below settled card index → value novelty retail."),
         _idx("kalshi_asocc_cc_index", 0.04, "Academy settled card index → hobby/outdoor retail."),
     ],
-    "consumer-trends-25-experience-economy": [
-        _idx("kalshi_dalcc_cc_index", 0.05, "Delta settled card index → airline spend."),
-        _idx("kalshi_aalcc_cc_index", 0.04, "American settled card index → airline spend."),
-    ],
+    # experience economy: Kalshi airline card chart-only (no airline FMP in score).
 }
 
 

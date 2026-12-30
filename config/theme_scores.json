@@ -590,6 +590,7 @@
           "weight": 0.3,
           "polarity": -1.0,
           "enabled": true,
+          "min_history_points": 53,
           "rationale": "Rising AMS whole-wing \u00a2/lb \u2192 Wingstop-relevant COGS headwind (Urner Barry free proxy)."
         },
         {
@@ -633,29 +634,18 @@
           "rationale": "Theme-member restaurant revenue growth \u2192 chicken-channel demand."
         },
         {
-          "series_key": "kalshi_mcdcc_cc_index",
+          "series_key": "kalshi_cfilcc_cc_index",
           "metric": "raw",
-          "weight": 0.05,
+          "weight": 0.06,
           "polarity": 1.0,
           "enabled": true,
           "source_pack": "kalshi_company_kpi",
           "signal_map": "carbon_index",
           "min_history_points": 1,
-          "rationale": "McDonald's settled card index \u2192 QSR traffic."
-        },
-        {
-          "series_key": "kalshi_wencc_cc_index",
-          "metric": "raw",
-          "weight": 0.05,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Wendy's settled card index \u2192 QSR traffic."
+          "rationale": "Chick-fil-A settled card index \u2192 private chicken-QSR demand (public comps already in revenue stack)."
         }
       ],
-      "notes": "v2: +USDA AMS whole wings weekly. Forums not in score. YoY on wings needs ~52w history; until then component may be missing."
+      "notes": "v2: +USDA AMS whole wings weekly. Forums not in score. Kalshi: CFA card only (no MCD/WEN in chip). YoY on wings needs ~52w history; until then component may be missing."
     },
     {
       "theme": "Genomics '25: Sequencing Platforms & Instruments",
@@ -993,20 +983,9 @@
           "polarity": -1.0,
           "enabled": true,
           "rationale": "Rising menu CPI \u2192 value / traffic risk if promotions deepen."
-        },
-        {
-          "series_key": "kalshi_cbrlcc_cc_index",
-          "metric": "raw",
-          "weight": 0.06,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Cracker Barrel settled card index \u2192 value sit-down demand."
         }
       ],
-      "notes": "v7: OpenTable score uses wma4 (not raw weekly spikes); OT weight 0.25; menu CPI 0.15. Cutout wma4_yoy latest. PPI chart-only."
+      "notes": "v7: OpenTable score uses wma4 (not raw weekly spikes); OT weight 0.25; menu CPI 0.15. Cutout wma4_yoy latest. PPI chart-only. Kalshi card spend on board only (no FMP member-revenue stack in pack; avoid public CBRL card as sole name read)."
     },
     {
       "theme": "Romantic Gifts '25: Greeting Cards & Personalized Gifts",
@@ -6508,53 +6487,9 @@
           "weight": 0.05,
           "polarity": 1.0,
           "rationale": "Doutor+Hidakaya rising \u2192 Tokyo urban cafe/lunch."
-        },
-        {
-          "series_key": "kalshi_sbuxcc_cc_index",
-          "metric": "raw",
-          "weight": 0.06,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Starbucks settled card index \u2192 commute coffee spend."
-        },
-        {
-          "series_key": "kalshi_sbuxcc_cc_atm",
-          "metric": "raw",
-          "weight": 0.04,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "probability_centered",
-          "min_history_points": 3,
-          "rationale": "Starbucks ATM card odds \u2192 next period spend momentum."
-        },
-        {
-          "series_key": "kalshi_cmgcc_cc_index",
-          "metric": "raw",
-          "weight": 0.06,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Chipotle settled card index \u2192 fast-casual lunch spend."
-        },
-        {
-          "series_key": "kalshi_cmgcc_cc_atm",
-          "metric": "raw",
-          "weight": 0.04,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "probability_centered",
-          "min_history_points": 3,
-          "rationale": "Chipotle ATM card odds \u2192 next period spend momentum."
         }
       ],
-      "notes": "Kalshi + transcripts + forums + TWaT ratio + SBUX food + CPI/AHE/Indeed chart-only. Differs from chicken QSR and value sit-down.",
+      "notes": "Kalshi card on board only (SBUX beverage + CAVA/SG FMP in chip; no CMG FMP). Transcripts / forums / TWaT / SBUX food + CPI/AHE/Indeed chart-only.",
       "summary": "Blends NYC commute ridership, CAVA/Sweetgreen, Starbucks beverage, food-services sales, and soft OpenTable/JMKE/Greggs/JP cafe signals. Rising score = downtown weekday lunch & coffee demand accelerating."
     },
     {
@@ -7178,30 +7113,9 @@
           "weight": 0.1,
           "polarity": 1,
           "yoy_clip_pct": 30
-        },
-        {
-          "series_key": "kalshi_dalcc_cc_index",
-          "metric": "raw",
-          "weight": 0.05,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "Delta settled card index \u2192 airline spend."
-        },
-        {
-          "series_key": "kalshi_aalcc_cc_index",
-          "metric": "raw",
-          "weight": 0.04,
-          "polarity": 1.0,
-          "enabled": true,
-          "source_pack": "kalshi_company_kpi",
-          "signal_map": "carbon_index",
-          "min_history_points": 1,
-          "rationale": "American settled card index \u2192 airline spend."
         }
-      ]
+      ],
+      "notes": "Kalshi airline card on board only (no DAL/AAL FMP revenue in recipe; live-event FMP dominates chip)."
     },
     {
       "score_id": "music_labels_rights_backdrop",

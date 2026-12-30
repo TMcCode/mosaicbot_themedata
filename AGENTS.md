@@ -333,6 +333,8 @@ Operator flow: **`docs/kalshi_kpi_workflow.md`**.
 
 **Weight budget (enabled components):** Kalshi/Carbon (`source_pack: kalshi_company_kpi` or `kalshi_*` keys) should land in **~10–20%** of total component weight per theme — reported/structural inputs keep the rest. Typical per-series: index **0.03–0.06**, ATM **0.03–0.04**; do not stack duplicate merchants without a story (e.g. two anchors max per sub-theme).
 
+**Do not score public-ticker card** for a merchant that already has (or should have) **FMP revenue** on the chip, or when the theme has **no member-revenue stack** and macro/traffic already cover demand — keep those Kalshi series **board/chart-only** (e.g. value sit-down, downtown lunch SBUX/CMG, experience airlines). **Do** score thin card for **private** anchors when public comps are in a revenue stack (e.g. Chick-fil-A on chicken buyers).
+
 Seed / audit: `scripts/patch_kalshi_cc_scores.py` (`python3 scripts/patch_kalshi_cc_scores.py` audits; `--write` to append missing rows). UI: themedata_web treats `*_cc_monthly` as the same score-input family as `*_cc_index` for the “Backdrop score inputs” section.
 
 ## Related repos

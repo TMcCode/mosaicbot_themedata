@@ -79,6 +79,104 @@ def pack_series_get(
     return None
 
 
+_PACK_CATALOG_BY_KEY: dict[str, dict[str, dict[str, Any]]] = {}
+
+_KALSHI_MONTHLY_LABELS = {
+    "credit_card_spend": "card spend",
+    "foot_traffic": "foot traffic",
+    "point_of_sale": "point of sale",
+    "app_downloads": "app downloads",
+}
+
+
+def _pack_catalog_index(pack: str) -> dict[str, dict[str, Any]]:
+    safe = "".join(ch if ch.isalnum() or ch in "-_" else "" for ch in str(pack or ""))
+    if not safe:
+        return {}
+    cached = _PACK_CATALOG_BY_KEY.get(safe)
+    if cached is not None:
+        return cached
+    path = _ROOT / "config" / f"{safe}_catalog.json"
+    by_key: dict[str, dict[str, Any]] = {}
+    if path.exists():
+        try:
+            cat = json.loads(path.read_text(encoding="utf-8"))
+            for row in cat.get("series") or []:
+                if isinstance(row, dict) and row.get("key"):
+                    by_key[str(row["key"])] = row
+        except Exception:
+            pass
+    _PACK_CATALOG_BY_KEY[safe] = by_key
+    return by_key
+
+
+def _kalshi_index_display_from_catalog(series_key: str) -> str | None:
+    """Recipe uses ``*_cc_index``; catalog row is usually ``*_cc_atm``."""
+    if not series_key.startswith("kalshi_"):
+        return None
+    for suffix, label in (
+        ("_cc_index", "card spend"),
+        ("_ft_index", "foot traffic"),
+        ("_pos_index", "point of sale"),
+        ("_app_index", "app downloads"),
+    ):
+        if not series_key.endswith(suffix):
+            continue
+        atm_key = series_key[: -len(suffix)] + suffix.replace("_index", "_atm")
+        row = _pack_catalog_index("kalshi_company_kpi").get(atm_key)
+        if not row:
+            return None
+        company = row.get("kalshi_company_name") or row.get("short_name") or "Company"
+        metric = str(row.get("kalshi_carbon_metric") or "").replace("_monthly", "")
+        family = _KALSHI_MONTHLY_LABELS.get(metric, label)
+        return f"Kalshi: {company} — {family} index by month"
+    return None
+
+
+def series_display_name(
+    series_key: str,
+    ser: dict[str, Any] | None,
+    *,
+    theme_cfg: dict[str, Any],
+    comp: dict[str, Any],
+) -> str:
+    if ser:
+        for field in ("display_name", "short_name", "label"):
+            val = ser.get(field)
+            if val:
+                return str(val)
+    src_pack = str(component_source_pack(theme_cfg, comp) or theme_cfg.get("pack") or "")
+    for key in (series_key, score_series_alias_key(series_key)):
+        row = _pack_catalog_index(src_pack).get(key)
+        if row:
+            for field in ("display_name", "short_name", "label"):
+                val = row.get(field)
+                if val:
+                    return str(val)
+    alt = _kalshi_index_display_from_catalog(series_key)
+    if alt:
+        return alt
+    return series_key
+
+
+def _observation_within_score_cap(obs_date: str, cap: str | None) -> bool:
+    """True when ``obs_date`` is on/before the score month cap.
+
+    ``monthly_as_of_cap_iso()`` returns ``YYYY-MM-01`` for the last complete
+    calendar month. BLS/FRED often stamp ``YYYY-MM-01``; Kalshi/Carbon monthlies
+    use month-end (``YYYY-MM-30``). Compare by calendar month when cap is the 1st.
+    """
+    if not cap:
+        return True
+    od = str(obs_date or "")[:10]
+    cd = str(cap or "")[:10]
+    if len(od) != 10 or len(cd) != 10:
+        return od <= cd
+    if cd.endswith("-01"):
+        return od[:7] <= cd[:7]
+    return od <= cd
+
+
 def enrich_payload_series_for_theme(
     theme_cfg: dict[str, Any],
     pack_payload: dict[str, Any],
@@ -275,7 +373,11 @@ def _metric_latest(
 ) -> dict[str, Any] | None:
     points = _metric_points(series, metric)
     if max_as_of:
-        points = [p for p in points if str(p.get("date") or "") <= max_as_of]
+        points = [
+            p
+            for p in points
+            if _observation_within_score_cap(str(p.get("date") or ""), max_as_of)
+        ]
     if not points:
         return None
     points = sorted(points, key=lambda p: str(p.get("date") or ""))
@@ -441,7 +543,11 @@ def score_history(
         rows = _asof_lookup(_metric_points(ser, metric))
         comp_max = _component_max_as_of(comp, max_as_of, ser)
         if comp_max:
-            rows = [(d, v) for d, v in rows if d <= comp_max]
+            rows = [
+                (d, v)
+                for d, v in rows
+                if _observation_within_score_cap(d, comp_max)
+            ]
         if not rows:
             continue
         clip = float(
@@ -542,6 +648,9 @@ def score_theme(
             continue
 
         ser = pack_series_get(pack_series, key)
+        disp = series_display_name(
+            key, ser, theme_cfg=theme_cfg, comp=comp
+        )
         if not ser:
             missing.append(f"{key}:{metric}")
             components_out.append(
@@ -551,6 +660,7 @@ def score_theme(
                     "weight": peak_w,
                     "polarity": polarity,
                     "status": "missing_series",
+                    "display_name": disp,
                 }
             )
             continue
@@ -567,9 +677,7 @@ def score_theme(
                     "status": "waiting_history",
                     "history_points": have_n,
                     "min_history_points": need_n,
-                    "display_name": ser.get("display_name")
-                    or ser.get("short_name")
-                    or ser.get("label"),
+                    "display_name": disp,
                 }
             )
             continue
@@ -585,7 +693,7 @@ def score_theme(
                     "weight": peak_w,
                     "polarity": polarity,
                     "status": "missing_metric",
-                    "display_name": ser.get("display_name") or ser.get("label"),
+                    "display_name": disp,
                 }
             )
             continue
@@ -614,9 +722,7 @@ def score_theme(
         components_out.append(
             {
                 "series_key": key,
-                "display_name": ser.get("display_name")
-                or ser.get("short_name")
-                or ser.get("label"),
+                "display_name": disp,
                 "metric": metric,
                 "weight": round(weight, 4),
                 "polarity": polarity,

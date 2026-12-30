@@ -35,7 +35,7 @@ Optional: `KALSHI_SKIP_CARBON_PRISMS=1` to skip Prisms (settlements + consensus 
 
 Anchor components use settled index signal (`*_cc_index` / monthly tail); recompute via `lib.theme_score.recompute_and_publish` at end of pack run.
 
-**Editorial:** Reported metrics (FRED, FMP, MTA, …) **outweigh** alt data on the chip. Carbon **`_cc_index`** (+ light **`_cc_atm`**) is a **~10–20%** weight overlay per theme, not a second score. Foot / POS / app stay **board-only** until added to `theme_scores.json` at low weight. See `AGENTS.md` (Kalshi → Theme backdrop scores) and `scripts/patch_kalshi_cc_scores.py` (seed weights + audit).
+**Editorial:** Reported metrics (FRED, FMP, MTA, …) **outweigh** alt data on the chip. Carbon **`_cc_index`** (+ light **`_cc_atm`**) is a **~10–20%** weight overlay per theme when a **member-revenue stack** (or private-only story) supports it — not a substitute for missing FMP. **Chart-only** when the theme has no FMP revenue or the merchant already has reported revenue on the chip. Foot / POS / app stay **board-only** until explicitly scored at low weight. See `AGENTS.md` and `scripts/patch_kalshi_cc_scores.py` (seed + audit).
 
 ## Dev-only UIs (not product hosting)
 
