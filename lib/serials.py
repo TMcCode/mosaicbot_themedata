@@ -24,6 +24,7 @@ FAMILY_FLAT = "0000"
 SOURCE_FAMILY_RULES: dict[str, tuple[str, str | None]] = {
     "fmp_revenue": ("fmp", "revenue"),
     "fmp_revenue_ticker": ("fmp", "revenue"),
+    "fmp_hk_semiannual_revenue": ("fmp", "revenue"),
     "fmp_revenue_segment": ("fmp", "revenue"),
     "fmp_capex": ("fmp", "capex"),
     "fmp_capex_ticker": ("fmp", "capex"),

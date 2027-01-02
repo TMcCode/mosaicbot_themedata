@@ -38,6 +38,10 @@ data/**/.*chrome_profile/
 data/**/*.xlsm
 data/**/anp_bulletin_cache/
 
+# Local Reddit archive dumps (tens of GB; ingest scripts read these, jobs do not)
+data/reddit_dumps/
+data/reddit_dumps_more/
+
 # fetch_provider_logos.py review artifacts (regenerated locally)
 data/provider_logos_fetch_sheet.png
 data/provider_logos_fetch_report.json

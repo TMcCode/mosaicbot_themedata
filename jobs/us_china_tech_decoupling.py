@@ -3,10 +3,12 @@
 Theme slug: trump-policy-long-26-us-china-technology-decoupling.
 
 Domestic WFE / AI-CPU / Xinchuang SW / Empyrean revenue + WFE margin +
-NVDA China geo vacuum + TE IT/software GDP, capacity util, industrial profits,
-FDI, PPI + Wikipedia pageviews + Kalshi China EUV + Polymarket chip bills +
-LoongArch GitHub stars + BIS Entity List FR counts. Reuses chinese_foundries
-SMIC / US-tool / export series via attachments (not republished here).
+NVDA/SNPS/CDNS/ASML/AMD China geo vacuum + WFE and Xinchuang deferred revenue
++ TE IT/software GDP, capacity util, industrial profits, FDI, PPI, exports YoY
++ GACC HS 8542 / 854231 IC imports + Wikipedia pageviews + Kalshi China EUV
++ Polymarket chip bills + LoongArch GitHub stars + BIS Entity List FR counts.
+Reuses chinese_foundries SMIC / US-tool / export / IP / FAI series and
+chinese_ai_compute US→CN processor exports via attachments (not republished).
 """
 
 from __future__ import annotations
@@ -30,6 +32,7 @@ from lib import r2 as r2lib  # noqa: E402
 from lib import pack_series as ps  # noqa: E402
 from lib import fmp_pack as fmp_packlib  # noqa: E402
 from lib import tradingeconomics as teapi  # noqa: E402
+from lib import chinadata_trade as chinadata  # noqa: E402
 from lib import kalshi_pack  # noqa: E402
 from lib import polymarket as polymarketlib  # noqa: E402
 from lib import github_releases as ghlibrary  # noqa: E402
@@ -171,6 +174,17 @@ def build_pack(
                     f"{key}: TE {spec.get('symbol')} "
                     f"{spec.get('country')}/{spec.get('indicator')} n={len(pts)}"
                 )
+            elif src == "chinadata_trade":
+                hs = str(meta.get("hs") or "")
+                flow = str(meta.get("flow") or "import")
+                if not hs:
+                    raise RuntimeError("hs required")
+                pts = [
+                    p
+                    for p in chinadata.fetch_hs_monthly(hs, flow=flow)
+                    if p["date"] >= start
+                ]
+                notes.append(f"{key}: chinadata HS{hs} {flow} n={len(pts)}")
             elif src == "wikipedia_pageviews":
                 art = str(meta.get("wiki_article") or "")
                 pts = _wiki_monthly(art, start=start)
@@ -288,10 +302,11 @@ def build_pack(
         "schema_version": SCHEMA_VERSION,
         "pack": PACK,
         "source": (
-            "FMP domestic WFE/AI-CPU/Xinchuang/Empyrean + WFE margin + NVDA China "
-            "+ TE IT/SW GDP, capacity util, industrial profits, FDI, PPI + wiki "
-            "+ Kalshi China EUV + Polymarket chip bills + LoongArch GitHub stars "
-            "+ BIS Entity List FR counts"
+            "FMP domestic WFE/AI-CPU/Xinchuang/Empyrean + WFE margin + "
+            "NVDA/SNPS/CDNS/ASML/AMD China + deferred revenue + TE IT/SW GDP, "
+            "capacity util, industrial profits, FDI, PPI, exports YoY + GACC "
+            "IC imports + wiki + Kalshi China EUV + Polymarket chip bills + "
+            "LoongArch GitHub stars + BIS Entity List FR counts"
         ),
         "fetched_at": fetched_at,
         "as_of": latest_date,

@@ -3058,7 +3058,7 @@
         "as_of_field": "as_of",
         "local_relative": "data/us_china_tech_decoupling/latest.json"
       },
-      "description": "US-China tech decoupling \u2014 domestic WFE/AI/Xinchuang + NVDA China + TE IT/SW GDP. Soft-fail wiki/Kalshi OK."
+      "description": "US-China tech decoupling \u2014 domestic WFE/AI/Xinchuang + EDA/NVDA China vacuum + GACC IC imports. Soft-fail wiki/Kalshi OK."
     },
     {
       "id": "us_china_tech_decoupling_forums",
@@ -4399,6 +4399,50 @@
         "local_relative": "data/kalshi_company_kpi/latest.json"
       },
       "description": "Weekly Kalshi Carbon Arc company KPI odds (card/foot/POS/app + sector arrays). VPS only; Wednesday (staggered off heavy Tuesday). Mac Mini: change hosts when migrated."
+    },
+    {
+      "id": "dc_workforce",
+      "job": "jobs/dc_workforce.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Mon"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/dc_workforce/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/dc_workforce/latest.json"
+      },
+      "description": "DC workforce training \u2014 UTI/LINC starts and revenue, IPEDS/OEWS, China vocational, BLS MEP/trade schools, Indeed, FRED, Scorecard, grants, Wikipedia."
+    },
+    {
+      "id": "dc_workforce_forums",
+      "job": "jobs/dc_workforce_forums.py",
+      "enabled": true,
+      "hosts": [
+        "vps",
+        "any"
+      ],
+      "cadence": "weekly",
+      "due": {
+        "weekdays": [
+          "Sat"
+        ],
+        "max_age_days": 8
+      },
+      "freshness": {
+        "r2_key": "themedata/dc_workforce_forums/metrics_latest.json",
+        "as_of_field": "as_of",
+        "local_relative": "data/dc_workforce_forums/latest.json"
+      },
+      "description": "Weekly DC workforce forums (r/HVAC + r/electricians + r/datacenter)."
     }
   ]
 }

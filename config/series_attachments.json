@@ -43557,6 +43557,1089 @@
       "theme": null,
       "theme_slug": null,
       "ticker": "PEP"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "snps_china_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "cdns_china_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "eda_incumbent_china_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "asml_china_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "amd_china_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "naura_deferred_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "amec_deferred_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "piotech_deferred_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "hwatsing_deferred_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "china_wfe_deferred_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "kingsoft_office_deferred_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "kingdee_deferred_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "china_ic_imports",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "china_processor_imports",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "china_exports_yoy",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "china_semi_equip_imports",
+      "pack": "chinese_foundries"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "china_industrial_production_yoy",
+      "pack": "chinese_foundries"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "china_fixed_asset_investment_yoy",
+      "pack": "chinese_foundries"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "asml_nxe_revenue",
+      "pack": "chinese_foundries"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "asml_arf_immersion_revenue",
+      "pack": "chinese_foundries"
+    },
+    {
+      "scope": "theme",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": null,
+      "series_key": "us_processors_exports_to_china",
+      "pack": "chinese_ai_compute"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "002371.SHE",
+      "series_key": "naura_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "002371.SHE",
+      "series_key": "naura_deferred_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "688012.SHG",
+      "series_key": "amec_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "688012.SHG",
+      "series_key": "amec_deferred_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "688072.SHG",
+      "series_key": "piotech_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "688072.SHG",
+      "series_key": "piotech_deferred_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "688120.SHG",
+      "series_key": "hwatsing_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "688120.SHG",
+      "series_key": "hwatsing_deferred_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "688256.SHG",
+      "series_key": "cambricon_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "688041.SHG",
+      "series_key": "hygon_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "688047.SHG",
+      "series_key": "loongson_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "301269.SHE",
+      "series_key": "empyrean_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "0268.HK",
+      "series_key": "kingdee_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "0268.HK",
+      "series_key": "kingdee_deferred_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "688111.SHG",
+      "series_key": "kingsoft_office_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "688111.SHG",
+      "series_key": "kingsoft_office_deferred_revenue",
+      "pack": "us_china_tech_decoupling"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "0981.HK",
+      "series_key": "smic_revenue",
+      "pack": "chinese_foundries"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Trump Policy Long '26: US-China Technology Decoupling",
+      "theme_slug": "trump-policy-long-26-us-china-technology-decoupling",
+      "ticker": "688795.SHG",
+      "series_key": "ucd_moore_threads_mentions",
+      "pack": "us_china_tech_decoupling_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "uti_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "linc_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "us_trade_school_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "uti_deferred_tuition",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "linc_deferred_tuition",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "us_trade_school_deferred",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "uti_capex",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "linc_capex",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "us_trade_school_capex",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "china_east_edu_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "chuanzhi_edu_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "china_edu_group_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "china_kepei_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "south_china_voc_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "china_sci_edu_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "china_new_higher_edu_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "electrical_contractor_employment",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "electrical_contractor_ahe",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "hvac_contractor_employment",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "hvac_contractor_ahe",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "trade_school_employment",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "mep_contractor_employment",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "indeed_installation_maintenance_postings",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "indeed_construction_postings",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "indeed_education_instruction_postings",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "nonres_construction_spending",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "educational_construction_spending",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "electrical_equipment_ppi",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "wiki_uti_pageviews",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "wiki_lincoln_tech_pageviews",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "wiki_electrician_pageviews",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "wiki_hvac_pageviews",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "wiki_trade_school_pageviews",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "wiki_vocational_education_pageviews",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "dc_workforce_transcript_keywords",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "dcw_trade_brand_mentions",
+      "pack": "dc_workforce_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "dcw_skilled_trades_shortage_mentions",
+      "pack": "dc_workforce_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "dcw_sub_hvac_volume",
+      "pack": "dc_workforce_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "dcw_sub_electricians_volume",
+      "pack": "dc_workforce_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "dcw_sub_datacenter_volume",
+      "pack": "dc_workforce_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "dcw_skilled_trades_sentiment",
+      "pack": "dc_workforce_forums"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "census_private_dc_construction",
+      "pack": "dc_permitting",
+      "note": "US private data-center construction spending \u2014 demand for trained MEP labor."
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "construction_jolts_openings",
+      "pack": "aec_software",
+      "note": "Construction job openings \u2014 tightness in the trades that hire graduates."
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "construction_employment",
+      "pack": "data_center_buildout",
+      "note": "Broad US construction payrolls beside electrical and HVAC contractor employment."
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "construction_avg_hourly_earnings",
+      "pack": "data_center_buildout",
+      "note": "Construction wages versus instructor pay at trade schools."
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "fix_electrical_revenue",
+      "pack": "data_center_buildout",
+      "note": "Comfort Systems electrical revenue \u2014 contractor demand for licensed electricians."
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "eme_electrical_revenue",
+      "pack": "data_center_buildout",
+      "note": "EMCOR US electrical construction revenue \u2014 MEP labor pull-through."
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "us_dc_specialty_trade_revenue",
+      "pack": "data_center_buildout",
+      "note": "FIX+EME mechanical and electrical trade revenue stack."
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "vip_power",
+      "pack": "aec_software",
+      "note": "US power construction spending \u2014 grid work that needs electricians."
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "hs_capex_stack",
+      "pack": "hyperscalers",
+      "note": "Hyperscaler CapEx \u2014 upstream demand for data-center technicians."
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "UTI",
+      "series_key": "uti_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "UTI",
+      "series_key": "uti_deferred_tuition",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "UTI",
+      "series_key": "uti_capex",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "UTI",
+      "series_key": "wiki_uti_pageviews",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "LINC",
+      "series_key": "linc_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "LINC",
+      "series_key": "linc_deferred_tuition",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "LINC",
+      "series_key": "linc_capex",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "LINC",
+      "series_key": "wiki_lincoln_tech_pageviews",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "003032.SHE",
+      "series_key": "chuanzhi_edu_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "0667.HK",
+      "series_key": "china_east_edu_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "0839.HK",
+      "series_key": "china_edu_group_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "1756.HK",
+      "series_key": "china_sci_edu_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "1890.HK",
+      "series_key": "china_kepei_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "2001.HK",
+      "series_key": "china_new_higher_edu_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "6913.HK",
+      "series_key": "south_china_voc_revenue",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "hs_kalshi_dc_construction",
+      "pack": "hyperscalers",
+      "note": "Kalshi odds on US data-center construction spending."
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "hs_kalshi_americas_dc_capacity",
+      "pack": "hyperscalers",
+      "note": "Kalshi odds on Americas data-center capacity."
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "uti_student_starts",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "uti_avg_students",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "linc_student_starts",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "linc_student_start_growth",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "linc_avg_student_population_growth",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "ipeds_electrician_completions",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "ipeds_hvac_completions",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "ipeds_electrician_hvac_completions",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "oews_electrician_employment",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "oews_hvac_employment",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "oews_mep_occupation_employment",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "oews_electrician_annual_wage",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "oews_hvac_annual_wage",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "uti_employees",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "linc_employees",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "uti_scorecard_enrollment",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "linc_scorecard_enrollment",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "usaspending_perkins_obligations",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "series_key": "usaspending_apprenticeship_obligations",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "UTI",
+      "series_key": "uti_student_starts",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "UTI",
+      "series_key": "uti_avg_students",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "UTI",
+      "series_key": "uti_employees",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "UTI",
+      "series_key": "uti_scorecard_enrollment",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "LINC",
+      "series_key": "linc_student_starts",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "LINC",
+      "series_key": "linc_student_start_growth",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "LINC",
+      "series_key": "linc_avg_student_population_growth",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "LINC",
+      "series_key": "linc_employees",
+      "pack": "dc_workforce"
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "LINC",
+      "series_key": "linc_scorecard_enrollment",
+      "pack": "dc_workforce"
     }
   ]
 }

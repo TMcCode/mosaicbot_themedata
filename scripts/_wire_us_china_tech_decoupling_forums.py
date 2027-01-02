@@ -50,8 +50,8 @@ FORUM_RECIPES = [
         "sum_series_key": "ucd_named_product_mentions",
         "section": "forum",
         "why_it_matters": (
-            "Share of voice across domestic accelerators, CPUs, WFE, and "
-            "Xinchuang software — not SMIC/Hua Hong (those stay on foundries)."
+            "Share of voice across domestic accelerators, CPUs, wafer tools, "
+            "and enterprise software replacing foreign platforms."
         ),
     },
     {
@@ -65,8 +65,8 @@ FORUM_RECIPES = [
         "sum_series_key": "ucd_community_volume",
         "section": "forum",
         "why_it_matters": (
-            "Community volume on r/LocalLLaMA + r/hardware. Semiconductors "
-            "volume stays on chinese_foundries_forums."
+            "Community volume on r/LocalLLaMA and r/hardware around domestic "
+            "AI chips, CPUs, tools, and software substitution."
         ),
     },
     {

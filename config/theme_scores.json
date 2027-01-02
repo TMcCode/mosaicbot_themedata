@@ -5451,13 +5451,13 @@
         "yoy_clip_pct": 25.0,
         "exclude_incomplete_month": true,
         "history_smooth_months": 3,
-        "note": "Domestic WFE + AI/CPU + Xinchuang + Empyrean + inverted NVDA China + IT/SW GDP; SMIC via source_pack=chinese_foundries."
+        "note": "Domestic WFE + AI/CPU + Xinchuang + Empyrean + inverted NVDA and EDA China + IT/SW GDP; SMIC via source_pack=chinese_foundries."
       },
       "components": [
         {
           "series_key": "china_wfe_revenue",
           "metric": "yoy_pct",
-          "weight": 0.22,
+          "weight": 0.2,
           "polarity": 1.0,
           "enabled": true,
           "rationale": "Domestic WFE localization book."
@@ -5465,7 +5465,7 @@
         {
           "series_key": "china_ai_cpu_revenue",
           "metric": "yoy_pct",
-          "weight": 0.2,
+          "weight": 0.18,
           "polarity": 1.0,
           "enabled": true,
           "rationale": "Indigenous AI/CPU revenue."
@@ -5473,7 +5473,7 @@
         {
           "series_key": "xinchuang_software_revenue",
           "metric": "yoy_pct",
-          "weight": 0.15,
+          "weight": 0.14,
           "polarity": 1.0,
           "enabled": true,
           "rationale": "Xinchuang software swap."
@@ -5489,10 +5489,18 @@
         {
           "series_key": "nvda_china_revenue",
           "metric": "yoy_pct",
-          "weight": 0.12,
+          "weight": 0.1,
           "polarity": -1.0,
           "enabled": true,
           "rationale": "Falling NVDA China = larger domestic vacuum (inverted)."
+        },
+        {
+          "series_key": "eda_incumbent_china_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.07,
+          "polarity": -1.0,
+          "enabled": true,
+          "rationale": "Falling SNPS+CDNS China = EDA substitution vacuum (inverted)."
         },
         {
           "series_key": "china_it_software_gdp_growth",
@@ -5512,7 +5520,7 @@
           "rationale": "Reuse SMIC \u2014 foundry localization pulse."
         }
       ],
-      "notes": "Multi-pack: SMIC via chinese_foundries. Forums not in score. FDI/capacity util/PPI chart-only."
+      "notes": "Multi-pack: SMIC via chinese_foundries. Forums, GACC imports, deferred revenue, ASML/AMD China, and macro TE series chart-only."
     },
     {
       "theme": "AI '26: Data Sovereignty",
@@ -8014,6 +8022,127 @@
         }
       ],
       "notes": "Blends Western AAA, Japan Big-6, and European mid-tier PC publisher revenue growth, SteamCharts AAA & mid-tier PC concurrent player momentum, Take-Two deferred-revenue RCS backlog, US Census console hardware imports, Software Publishers PPI pricing power, and tentpole Wikipedia mindshare, offset by -1.0 polarity on AAA R&D intensity inflation."
+    },
+    {
+      "score_id": "dc_workforce_backdrop",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "pack": "dc_workforce",
+      "label": "Data center workforce training backdrop",
+      "status": "active",
+      "signal": {
+        "yoy_clip_pct": 35.0,
+        "exclude_incomplete_month": true,
+        "history_smooth_months": 3
+      },
+      "components": [
+        {
+          "series_key": "uti_student_starts",
+          "metric": "yoy_pct",
+          "weight": 1.2,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "UTI disclosed new-student starts \u2014 operator enrollment growth."
+        },
+        {
+          "series_key": "linc_student_start_growth",
+          "metric": "raw",
+          "weight": 0.9,
+          "polarity": 1.0,
+          "enabled": true,
+          "yoy_clip_pct": 35.0,
+          "rationale": "Lincoln disclosed quarterly student-start growth."
+        },
+        {
+          "series_key": "us_trade_school_revenue",
+          "metric": "yoy_pct",
+          "weight": 1.3,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "UTI + Lincoln reported tuition revenue \u2014 operator delivery against skilled-trades demand."
+        },
+        {
+          "series_key": "ipeds_electrician_hvac_completions",
+          "metric": "yoy_pct",
+          "weight": 0.4,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "IPEDS electrician and HVAC completions \u2014 graduate supply into the trades."
+        },
+        {
+          "series_key": "census_private_dc_construction",
+          "source_pack": "dc_permitting",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 1.0,
+          "polarity": 1.0,
+          "enabled": true,
+          "yoy_clip_pct": 60.0,
+          "rationale": "US private data-center construction spending \u2014 demand for trained MEP labor."
+        },
+        {
+          "series_key": "electrical_contractor_employment",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.7,
+          "polarity": 1.0,
+          "enabled": true,
+          "yoy_clip_pct": 12.0,
+          "rationale": "Electrical contractor payrolls \u2014 hiring demand for licensed electricians."
+        },
+        {
+          "series_key": "hvac_contractor_employment",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.55,
+          "polarity": 1.0,
+          "enabled": true,
+          "yoy_clip_pct": 12.0,
+          "rationale": "HVAC and plumbing contractor payrolls \u2014 cooling-plant and liquid-cooling labor demand."
+        },
+        {
+          "series_key": "trade_school_employment",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.5,
+          "polarity": 1.0,
+          "enabled": true,
+          "yoy_clip_pct": 15.0,
+          "rationale": "Technical and trade school employment \u2014 instructor and campus capacity."
+        },
+        {
+          "series_key": "indeed_installation_maintenance_postings",
+          "metric": "wma4_yoy_pct",
+          "weight": 0.4,
+          "polarity": 1.0,
+          "enabled": true,
+          "yoy_clip_pct": 25.0,
+          "rationale": "Indeed installation and maintenance job postings \u2014 technician hiring demand."
+        },
+        {
+          "series_key": "construction_jolts_openings",
+          "source_pack": "aec_software",
+          "metric": "m3_avg_yoy_pct",
+          "weight": 0.4,
+          "polarity": 1.0,
+          "enabled": true,
+          "yoy_clip_pct": 30.0,
+          "rationale": "Construction job openings \u2014 tightness in trades that hire vocational graduates."
+        },
+        {
+          "series_key": "us_trade_school_deferred",
+          "metric": "yoy_pct",
+          "weight": 0.35,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "Unearned tuition at UTI and Lincoln \u2014 enrolled-student pipeline."
+        },
+        {
+          "series_key": "china_east_edu_revenue",
+          "metric": "yoy_pct",
+          "weight": 0.3,
+          "polarity": 1.0,
+          "enabled": true,
+          "rationale": "China East Education vocational revenue \u2014 China digital-skills training foil."
+        }
+      ],
+      "notes": "UTI starts, Lincoln start growth, trade-school revenue, reused DC construction, IPEDS electrician and HVAC completions, electrical/HVAC contractor payrolls, trade-school employment, Indeed installation postings, reused construction JOLTS, deferred tuition, and China East Education drive the score. OEWS, Scorecard, grants, Kalshi, forums, Wikipedia, and campus CapEx are chart-only."
     }
   ],
   "scores": [

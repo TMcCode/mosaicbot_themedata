@@ -80,11 +80,10 @@ def _post(url: str, payload: dict[str, Any], *, timeout: int = 120) -> dict[str,
 
 
 def _fy_month_to_date(fiscal_year: str | int, month: str | int) -> str | None:
-    """Map USASpending over-time FY + calendar month → YYYY-MM-01.
+    """Map USASpending over-time FY + fiscal month → YYYY-MM-01.
 
-    ``month`` is the calendar month (1–12). ``fiscal_year`` is the federal FY
-    that contains that month (FY starts Oct 1), so Oct–Dec of FY *Y* are
-    calendar Oct–Dec of *Y-1*.
+    ``group=month`` returns the federal fiscal month (1 = October … 12 =
+    September), not the calendar month. FY *Y* month 1 is October of *Y-1*.
     """
     try:
         y = int(fiscal_year)
@@ -93,10 +92,10 @@ def _fy_month_to_date(fiscal_year: str | int, month: str | int) -> str | None:
         return None
     if m < 1 or m > 12:
         return None
-    # Oct–Dec sit in the prior calendar year of the federal FY label.
-    if m >= 10:
-        y -= 1
-    return f"{y:04d}-{m:02d}-01"
+    # Fiscal months 1–3 are Oct–Dec of the prior calendar year.
+    if m <= 3:
+        return f"{y - 1:04d}-{m + 9:02d}-01"
+    return f"{y:04d}-{m - 3:02d}-01"
 
 
 def fetch_monthly_obligations(

@@ -19218,101 +19218,70 @@
           "metric": "yoy_pct",
           "chart_type": "bar",
           "section": "primary",
-          "why_it_matters": "Domestic etch/dep/CMP tool revenue is the localization book chinese_foundries only sees via US OEM China sales."
+          "why_it_matters": "Domestic etch, deposition, and CMP tool revenue is the localization book as Chinese fabs qualify local process equipment."
         },
         {
           "series_key": "china_ai_cpu_revenue",
           "metric": "yoy_pct",
           "chart_type": "bar",
           "section": "primary",
-          "why_it_matters": "Cambricon + Hygon + Loongson \u2014 import-substitution compute filling the Nvidia / Intel vacuum."
+          "why_it_matters": "Cambricon, Hygon, and Loongson revenue tracks indigenous AI accelerators and CPUs filling restricted foreign supply."
         },
         {
           "series_key": "nvda_china_revenue",
           "metric": "yoy_pct",
           "chart_type": "bar",
           "section": "primary",
-          "why_it_matters": "NVIDIA China geo is the export-control vacuum \u2014 soft prints expand the addressable market for domestic AI accelerators."
+          "why_it_matters": "NVIDIA China revenue is the export-control vacuum \u2014 softer prints expand the addressable market for domestic AI accelerators."
         },
         {
           "series_key": "china_wfe_gross_margin",
           "metric": "raw",
           "chart_type": "line",
           "section": "primary",
-          "why_it_matters": "Localization volume with falling gross margin is the domestic price-war bear case."
+          "why_it_matters": "Localization volume with falling gross margin is the domestic tool price-war risk."
         },
         {
           "series_key": "xinchuang_software_revenue",
           "metric": "yoy_pct",
           "chart_type": "bar",
           "section": "primary",
-          "why_it_matters": "Combined Kingdee and Kingsoft Office revenue tracks domestic Chinese enterprise software replacement under SOE localization mandates."
-        },
-        {
-          "series_key": "china_it_software_gdp_growth",
-          "metric": "raw",
-          "chart_type": "line",
-          "section": "primary",
-          "why_it_matters": "TE IT & software services GDP growth \u2014 broad Xinchuang demand pulse."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Polymarket chip-export bill odds",
-          "series_keys": [
-            "pm_export_control_chip_security",
-            "pm_ai_chip_export_licensing",
-            "pm_match_act_by_2027"
-          ],
-          "section": "more",
-          "why_it_matters": "Policy trajectory \u2014 Chip Security / AI licensing / MATCH Act odds leading domestic substitution demand."
-        },
-        {
-          "chart_type": "multi_line",
-          "metric": "raw",
-          "display_name": "Jensen spy-scandal odds (Congress / Alice / BIS)",
-          "series_keys": [
-            "pm_jensen_congress_testify_2026",
-            "pm_alice_huang_charged_2026",
-            "pm_nvda_bis_penalty_2026"
-          ],
-          "section": "more",
-          "why_it_matters": "No 'sold state secrets' contract \u2014 closest live proxies: Jensen Congress testimony, Alice Huang federal charges, and an NVDA BIS export penalty."
-        },
-        {
-          "series_key": "pm_us_blocks_chinese_ai_model",
-          "metric": "raw",
-          "chart_type": "line",
-          "section": "more",
-          "why_it_matters": "Escalation odds that accelerate domestic AI accelerator demand."
-        },
-        {
-          "series_key": "bis_entity_list_rules",
-          "metric": "raw",
-          "chart_type": "bar",
-          "section": "more",
-          "why_it_matters": "Monthly BIS Entity List rule count \u2014 hard decoupling intensity."
-        },
-        {
-          "series_key": "kalshi_china_euv_2030",
-          "metric": "raw",
-          "chart_type": "line",
-          "section": "more",
-          "why_it_matters": "Odds China obtains EUV \u2014 advanced-node ceiling for the thesis."
-        },
-        {
-          "series_key": "github_stars_loongarch_ecosystem",
-          "metric": "raw",
-          "chart_type": "line",
-          "section": "more",
-          "why_it_matters": "LoongArch software-ecosystem heat \u2014 Xinchuang CPU moat proxy."
+          "why_it_matters": "Kingdee and Kingsoft Office revenue tracks enterprise software replacement under state localization mandates."
         },
         {
           "series_key": "empyrean_revenue",
           "metric": "yoy_pct",
           "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Domestic EDA revenue measures substitution for restricted foreign design-tool platforms."
+        },
+        {
+          "series_key": "eda_incumbent_china_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Synopsys and Cadence China revenue shows whether foreign EDA is still flowing or ceding share to domestic tools."
+        },
+        {
+          "series_key": "china_wfe_deferred_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
           "section": "more",
-          "why_it_matters": "Domestic EDA substituting Synopsys/Cadence under export limits."
+          "why_it_matters": "Deferred revenue at domestic toolmakers is a backlog and tender-visibility gauge for multi-year fab equipment orders."
+        },
+        {
+          "series_key": "asml_china_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "ASML China revenue tracks lithography still shipping into China, mostly DUV, even while EUV remains blocked."
+        },
+        {
+          "series_key": "amd_china_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "AMD China revenue is a second CPU/GPU check on how much foreign compute is still reaching Chinese customers."
         },
         {
           "chart_type": "stacked_bar",
@@ -19340,28 +19309,131 @@
           "metric": "yoy_pct",
           "chart_type": "bar",
           "section": "more",
-          "why_it_matters": "Combined AMAT, Lam Research, and KLA China revenue measures foreign semiconductor equipment still shipping into China versus domestic tool share."
+          "why_it_matters": "Combined AMAT, Lam Research, and KLA China revenue measures foreign semiconductor equipment still shipping into China."
+        },
+        {
+          "series_key": "china_ic_imports",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China integrated-circuit imports show whether the country is still buying foreign chips or substituting domestic supply."
+        },
+        {
+          "series_key": "china_processor_imports",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Processor and controller imports into China track remaining foreign CPU/GPU dependence after export controls."
+        },
+        {
+          "series_key": "us_processors_exports_to_china",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "US processor and controller exports to China are the outbound export-control fill rate."
+        },
+        {
+          "series_key": "china_it_software_gdp_growth",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "IT and software services GDP growth is the broad demand pulse for domestic enterprise software substitution."
+        },
+        {
+          "series_key": "kingsoft_office_deferred_revenue",
+          "metric": "yoy_pct",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Kingsoft Office deferred revenue tracks prepaid WPS subscriptions and switching stickiness after localization."
+        },
+        {
+          "series_key": "china_industrial_production_yoy",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Industrial production growth is the factory-activity backdrop for equipment, chips, and industrial software demand."
+        },
+        {
+          "series_key": "china_fixed_asset_investment_yoy",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Fixed-asset investment growth tracks fab and industrial capex that pulls domestic tools and chips."
+        },
+        {
+          "series_key": "china_exports_yoy",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Headline export growth is the cash-flow backdrop for Chinese tech capex even as the theme is a domestic-substitution story."
         },
         {
           "series_key": "china_capacity_utilization",
           "metric": "raw",
           "chart_type": "line",
           "section": "more",
-          "why_it_matters": "High utilization with soft profits = oversupply / price war."
+          "why_it_matters": "High utilization with soft profits points to oversupply and price competition among domestic suppliers."
         },
         {
           "series_key": "china_industrial_profits",
           "metric": "yoy_pct",
           "chart_type": "bar",
           "section": "more",
-          "why_it_matters": "Industrial profit YoY \u2014 margin backdrop for domestic suppliers."
+          "why_it_matters": "Industrial profit growth is the margin backdrop for domestic suppliers."
+        },
+        {
+          "series_key": "china_ppi_yoy",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Producer prices show factory-gate inflation or deflation that feeds through to domestic tool and chip pricing power."
         },
         {
           "series_key": "china_fdi_yoy",
           "metric": "raw",
           "chart_type": "line",
           "section": "more",
-          "why_it_matters": "Inbound FDI YoY \u2014 capital-side decoupling (sign ambiguous)."
+          "why_it_matters": "Inbound FDI growth is the capital-side read on whether foreign tech investment is still entering China."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "display_name": "Polymarket chip-export bill odds",
+          "series_keys": [
+            "pm_export_control_chip_security",
+            "pm_ai_chip_export_licensing",
+            "pm_match_act_by_2027"
+          ],
+          "section": "more",
+          "why_it_matters": "Odds on chip-security, AI licensing, and MATCH Act bills lead the policy path for domestic substitution demand."
+        },
+        {
+          "series_key": "pm_us_blocks_chinese_ai_model",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Odds the US restricts a major Chinese AI model capture escalation that would push domestic accelerator demand."
+        },
+        {
+          "series_key": "bis_entity_list_rules",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Monthly Entity List rule counts measure the intensity of US export-control enforcement."
+        },
+        {
+          "series_key": "kalshi_china_euv_2030",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Odds China obtains EUV mark the advanced-node ceiling for the self-sufficiency thesis."
+        },
+        {
+          "series_key": "github_stars_loongarch_ecosystem",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "LoongArch ecosystem GitHub stars proxy software-stack maturity around domestic CPUs."
         },
         {
           "chart_type": "multi_line",
@@ -19373,7 +19445,7 @@
             "wiki_wps_office_pageviews"
           ],
           "section": "more",
-          "why_it_matters": "Public attention without Google Trends."
+          "why_it_matters": "Wikipedia attention on domestic accelerators, CPUs, and office software is a public-interest pulse without search-trend data."
         },
         {
           "series_key": "ucd_cuda_port_mentions",
@@ -19405,7 +19477,7 @@
           ],
           "sum_series_key": "ucd_named_product_mentions",
           "section": "forum",
-          "why_it_matters": "Share of voice across domestic accelerators, CPUs, WFE, and Xinchuang software \u2014 not SMIC/Hua Hong (those stay on foundries)."
+          "why_it_matters": "Share of voice across domestic accelerators, CPUs, wafer tools, and enterprise software replacing foreign platforms."
         },
         {
           "chart_type": "stacked_bar",
@@ -19417,7 +19489,7 @@
           ],
           "sum_series_key": "ucd_community_volume",
           "section": "forum",
-          "why_it_matters": "Community volume on r/LocalLLaMA + r/hardware. Semiconductors volume stays on chinese_foundries_forums."
+          "why_it_matters": "Community volume on r/LocalLLaMA and r/hardware around domestic AI chips, CPUs, tools, and software substitution."
         },
         {
           "chart_type": "multi_line",
@@ -28950,6 +29022,3051 @@
           "metric": "raw",
           "chart_type": "line",
           "why_it_matters": "Monthly POS scan index: settled months plus open-month estimate (100 \u2248 flat YoY)."
+        }
+      ]
+    },
+    {
+      "scope": "theme",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": null,
+      "recipes": [
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_revenue",
+            "linc_revenue"
+          ],
+          "sum_series_key": "us_trade_school_revenue",
+          "display_name": "US trade-school operator revenue (UTI + Lincoln)",
+          "section": "primary",
+          "why_it_matters": "Reported tuition revenue at the two US listed trade-school operators training electricians, HVAC techs, and other skilled trades."
+        },
+        {
+          "series_key": "uti_student_starts",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Quarterly new-student starts disclosed by Universal Technical Institute \u2014 the operator print behind skilled-trades enrollment growth."
+        },
+        {
+          "series_key": "linc_student_start_growth",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Lincoln disclosed quarterly student-start growth \u2014 the operator print when start counts are not published."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "ipeds_electrician_completions",
+            "ipeds_hvac_completions"
+          ],
+          "sum_series_key": "ipeds_electrician_hvac_completions",
+          "display_name": "US electrician and HVAC program completions",
+          "section": "primary",
+          "why_it_matters": "National first-major awards from electrician and HVAC programs \u2014 graduate supply into the trades."
+        },
+        {
+          "series_key": "us_trade_school_deferred",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Unearned tuition on the balance sheet \u2014 a lead on enrolled students not yet recognized as revenue."
+        },
+        {
+          "series_key": "census_private_dc_construction",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "US private data-center construction spending \u2014 the build pipeline that pulls licensed electricians and HVAC technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_employment",
+            "hvac_contractor_employment"
+          ],
+          "sum_series_key": "mep_contractor_employment",
+          "display_name": "US electrical and HVAC contractor employment",
+          "section": "primary",
+          "why_it_matters": "Payroll jobs at electrical and HVAC/plumbing contractors that absorb trade-school graduates."
+        },
+        {
+          "series_key": "trade_school_employment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Employment at US technical and trade schools \u2014 instructor and campus staffing capacity."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "wma4",
+          "series_keys": [
+            "indeed_installation_maintenance_postings",
+            "indeed_construction_postings",
+            "indeed_education_instruction_postings"
+          ],
+          "display_name": "Indeed installation, construction, and instructor job postings (4W avg)",
+          "section": "primary",
+          "why_it_matters": "Hiring demand for technicians, construction trades, and the instructors who staff trade-school classrooms."
+        },
+        {
+          "series_key": "construction_jolts_openings",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Construction job openings \u2014 tightness in the trades that hire vocational graduates."
+        },
+        {
+          "series_key": "china_east_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "China vocational operator behind Xinhua Internet and Wisezone data-technology programs."
+        },
+        {
+          "series_key": "dcw_skilled_trades_shortage_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Weekly forum talk on electrician and HVAC shortages, apprenticeships, and data-center technician training."
+        },
+        {
+          "series_key": "dcw_trade_brand_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Forum mentions of trade-school brands and trade-school pathways."
+        },
+        {
+          "series_key": "dcw_skilled_trades_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Community tone on skilled-trades training, shortages, and apprenticeship posts."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "dcw_sub_hvac_volume",
+            "dcw_sub_electricians_volume",
+            "dcw_sub_datacenter_volume"
+          ],
+          "display_name": "Forum community volume (r/HVAC + r/electricians + r/datacenter)",
+          "section": "primary",
+          "why_it_matters": "Weekly post volume in the HVAC, electrician, and data-center communities."
+        },
+        {
+          "series_key": "uti_avg_students",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "UTI average full-time active students \u2014 the enrolled population that drives tuition revenue."
+        },
+        {
+          "series_key": "us_trade_school_capex",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Campus and lab capital spending that expands physical seat capacity for skilled-trades programs."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_ahe",
+            "hvac_contractor_ahe"
+          ],
+          "display_name": "Electrical vs HVAC contractor average hourly earnings",
+          "section": "more",
+          "why_it_matters": "Craft wages that compete with trade-school instructor pay and support graduate placement."
+        },
+        {
+          "series_key": "linc_avg_student_population_growth",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Lincoln disclosed growth in average student population."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_employment",
+            "oews_hvac_employment"
+          ],
+          "sum_series_key": "oews_mep_occupation_employment",
+          "display_name": "US electrician and HVAC occupation employment",
+          "section": "more",
+          "why_it_matters": "May occupation stock for electricians and HVAC technicians, beside monthly contractor payrolls."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_annual_wage",
+            "oews_hvac_annual_wage"
+          ],
+          "display_name": "Electrician vs HVAC annual mean wages",
+          "section": "more",
+          "why_it_matters": "National annual mean wages for electricians and HVAC technicians."
+        },
+        {
+          "series_key": "fix_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Comfort Systems electrical-segment revenue \u2014 contractor demand for licensed electricians."
+        },
+        {
+          "series_key": "eme_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "EMCOR US electrical construction revenue \u2014 MEP labor pull-through."
+        },
+        {
+          "series_key": "hs_capex_stack",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Hyperscaler capital spending \u2014 upstream demand for data-center technicians."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "hs_kalshi_dc_construction",
+            "hs_kalshi_americas_dc_capacity"
+          ],
+          "display_name": "Kalshi data-center construction and Americas capacity odds",
+          "section": "more",
+          "why_it_matters": "Prediction-market odds on data-center construction spend and Americas capacity \u2014 forward demand for trained technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_scorecard_enrollment",
+            "linc_scorecard_enrollment"
+          ],
+          "display_name": "UTI and Lincoln campus fall enrollment",
+          "section": "more",
+          "why_it_matters": "Fall undergraduate headcount at UTI and Lincoln campuses \u2014 an independent enrollment check beside operator prints."
+        },
+        {
+          "series_key": "educational_construction_spending",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Public educational construction \u2014 a capacity backdrop for vocational campuses."
+        },
+        {
+          "series_key": "usaspending_perkins_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Perkins grants for career and technical education \u2014 public funding beside operator enrollment."
+        },
+        {
+          "series_key": "usaspending_apprenticeship_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Registered Apprenticeship grants \u2014 public funding for earn-and-learn pathways."
+        },
+        {
+          "series_key": "chuanzhi_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Chuanzhi Education quarterly revenue from IT and digital-skills training."
+        },
+        {
+          "series_key": "china_edu_group_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Education Group half-year revenue from private higher and vocational campuses."
+        },
+        {
+          "series_key": "china_kepei_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Kepei half-year vocational-education revenue, including engineering majors."
+        },
+        {
+          "series_key": "china_new_higher_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China New Higher Education half-year revenue from private campuses."
+        },
+        {
+          "series_key": "south_china_voc_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "South China Vocational Education college revenue."
+        },
+        {
+          "series_key": "china_sci_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Science and Education applied-education revenue."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "UTI",
+      "recipes": [
+        {
+          "series_key": "uti_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Universal Technical Institute reported tuition revenue."
+        },
+        {
+          "series_key": "uti_student_starts",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Quarterly new-student starts disclosed by Universal Technical Institute."
+        },
+        {
+          "series_key": "uti_avg_students",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "UTI average full-time active students \u2014 the enrolled population behind tuition revenue."
+        },
+        {
+          "series_key": "uti_deferred_tuition",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "UTI unearned tuition \u2014 enrolled students not yet recognized as revenue."
+        },
+        {
+          "series_key": "uti_capex",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "UTI campus and lab capital spending that expands seat capacity."
+        },
+        {
+          "series_key": "uti_employees",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "UTI employee count from the annual filing \u2014 campus staffing capacity."
+        },
+        {
+          "series_key": "uti_scorecard_enrollment",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Fall undergraduate headcount at UTI-branded campuses."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_revenue",
+            "linc_revenue"
+          ],
+          "sum_series_key": "us_trade_school_revenue",
+          "display_name": "US trade-school operator revenue (UTI + Lincoln)",
+          "section": "primary",
+          "why_it_matters": "Reported tuition revenue at the two US listed trade-school operators training electricians, HVAC techs, and other skilled trades."
+        },
+        {
+          "series_key": "linc_student_start_growth",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Lincoln disclosed quarterly student-start growth \u2014 the operator print when start counts are not published."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "ipeds_electrician_completions",
+            "ipeds_hvac_completions"
+          ],
+          "sum_series_key": "ipeds_electrician_hvac_completions",
+          "display_name": "US electrician and HVAC program completions",
+          "section": "primary",
+          "why_it_matters": "National first-major awards from electrician and HVAC programs \u2014 graduate supply into the trades."
+        },
+        {
+          "series_key": "us_trade_school_deferred",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Unearned tuition on the balance sheet \u2014 a lead on enrolled students not yet recognized as revenue."
+        },
+        {
+          "series_key": "census_private_dc_construction",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "US private data-center construction spending \u2014 the build pipeline that pulls licensed electricians and HVAC technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_employment",
+            "hvac_contractor_employment"
+          ],
+          "sum_series_key": "mep_contractor_employment",
+          "display_name": "US electrical and HVAC contractor employment",
+          "section": "primary",
+          "why_it_matters": "Payroll jobs at electrical and HVAC/plumbing contractors that absorb trade-school graduates."
+        },
+        {
+          "series_key": "trade_school_employment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Employment at US technical and trade schools \u2014 instructor and campus staffing capacity."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "wma4",
+          "series_keys": [
+            "indeed_installation_maintenance_postings",
+            "indeed_construction_postings",
+            "indeed_education_instruction_postings"
+          ],
+          "display_name": "Indeed installation, construction, and instructor job postings (4W avg)",
+          "section": "primary",
+          "why_it_matters": "Hiring demand for technicians, construction trades, and the instructors who staff trade-school classrooms."
+        },
+        {
+          "series_key": "construction_jolts_openings",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Construction job openings \u2014 tightness in the trades that hire vocational graduates."
+        },
+        {
+          "series_key": "china_east_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "China vocational operator behind Xinhua Internet and Wisezone data-technology programs."
+        },
+        {
+          "series_key": "dcw_skilled_trades_shortage_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Weekly forum talk on electrician and HVAC shortages, apprenticeships, and data-center technician training."
+        },
+        {
+          "series_key": "dcw_trade_brand_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Forum mentions of trade-school brands and trade-school pathways."
+        },
+        {
+          "series_key": "dcw_skilled_trades_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Community tone on skilled-trades training, shortages, and apprenticeship posts."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "dcw_sub_hvac_volume",
+            "dcw_sub_electricians_volume",
+            "dcw_sub_datacenter_volume"
+          ],
+          "display_name": "Forum community volume (r/HVAC + r/electricians + r/datacenter)",
+          "section": "primary",
+          "why_it_matters": "Weekly post volume in the HVAC, electrician, and data-center communities."
+        },
+        {
+          "series_key": "us_trade_school_capex",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Campus and lab capital spending that expands physical seat capacity for skilled-trades programs."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_ahe",
+            "hvac_contractor_ahe"
+          ],
+          "display_name": "Electrical vs HVAC contractor average hourly earnings",
+          "section": "more",
+          "why_it_matters": "Craft wages that compete with trade-school instructor pay and support graduate placement."
+        },
+        {
+          "series_key": "linc_avg_student_population_growth",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Lincoln disclosed growth in average student population."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_employment",
+            "oews_hvac_employment"
+          ],
+          "sum_series_key": "oews_mep_occupation_employment",
+          "display_name": "US electrician and HVAC occupation employment",
+          "section": "more",
+          "why_it_matters": "May occupation stock for electricians and HVAC technicians, beside monthly contractor payrolls."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_annual_wage",
+            "oews_hvac_annual_wage"
+          ],
+          "display_name": "Electrician vs HVAC annual mean wages",
+          "section": "more",
+          "why_it_matters": "National annual mean wages for electricians and HVAC technicians."
+        },
+        {
+          "series_key": "fix_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Comfort Systems electrical-segment revenue \u2014 contractor demand for licensed electricians."
+        },
+        {
+          "series_key": "eme_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "EMCOR US electrical construction revenue \u2014 MEP labor pull-through."
+        },
+        {
+          "series_key": "hs_capex_stack",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Hyperscaler capital spending \u2014 upstream demand for data-center technicians."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "hs_kalshi_dc_construction",
+            "hs_kalshi_americas_dc_capacity"
+          ],
+          "display_name": "Kalshi data-center construction and Americas capacity odds",
+          "section": "more",
+          "why_it_matters": "Prediction-market odds on data-center construction spend and Americas capacity \u2014 forward demand for trained technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_scorecard_enrollment",
+            "linc_scorecard_enrollment"
+          ],
+          "display_name": "UTI and Lincoln campus fall enrollment",
+          "section": "more",
+          "why_it_matters": "Fall undergraduate headcount at UTI and Lincoln campuses \u2014 an independent enrollment check beside operator prints."
+        },
+        {
+          "series_key": "educational_construction_spending",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Public educational construction \u2014 a capacity backdrop for vocational campuses."
+        },
+        {
+          "series_key": "usaspending_perkins_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Perkins grants for career and technical education \u2014 public funding beside operator enrollment."
+        },
+        {
+          "series_key": "usaspending_apprenticeship_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Registered Apprenticeship grants \u2014 public funding for earn-and-learn pathways."
+        },
+        {
+          "series_key": "chuanzhi_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Chuanzhi Education quarterly revenue from IT and digital-skills training."
+        },
+        {
+          "series_key": "china_edu_group_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Education Group half-year revenue from private higher and vocational campuses."
+        },
+        {
+          "series_key": "china_kepei_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Kepei half-year vocational-education revenue, including engineering majors."
+        },
+        {
+          "series_key": "china_new_higher_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China New Higher Education half-year revenue from private campuses."
+        },
+        {
+          "series_key": "south_china_voc_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "South China Vocational Education college revenue."
+        },
+        {
+          "series_key": "china_sci_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Science and Education applied-education revenue."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "LINC",
+      "recipes": [
+        {
+          "series_key": "linc_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Lincoln Educational Services reported tuition revenue."
+        },
+        {
+          "series_key": "linc_student_starts",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Lincoln quarterly start counts in the quarters when management prints a number."
+        },
+        {
+          "series_key": "linc_student_start_growth",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Lincoln disclosed quarterly student-start growth."
+        },
+        {
+          "series_key": "linc_avg_student_population_growth",
+          "metric": "raw",
+          "chart_type": "line",
+          "why_it_matters": "Lincoln disclosed growth in average student population."
+        },
+        {
+          "series_key": "linc_deferred_tuition",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Lincoln unearned tuition \u2014 enrolled students not yet recognized as revenue."
+        },
+        {
+          "series_key": "linc_capex",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Lincoln campus and lab capital spending that expands seat capacity."
+        },
+        {
+          "series_key": "linc_employees",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Lincoln employee count from the annual filing \u2014 campus staffing capacity."
+        },
+        {
+          "series_key": "linc_scorecard_enrollment",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Fall undergraduate headcount at Lincoln Technical Institute and Lincoln College of Technology campuses."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_revenue",
+            "linc_revenue"
+          ],
+          "sum_series_key": "us_trade_school_revenue",
+          "display_name": "US trade-school operator revenue (UTI + Lincoln)",
+          "section": "primary",
+          "why_it_matters": "Reported tuition revenue at the two US listed trade-school operators training electricians, HVAC techs, and other skilled trades."
+        },
+        {
+          "series_key": "uti_student_starts",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Quarterly new-student starts disclosed by Universal Technical Institute \u2014 the operator print behind skilled-trades enrollment growth."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "ipeds_electrician_completions",
+            "ipeds_hvac_completions"
+          ],
+          "sum_series_key": "ipeds_electrician_hvac_completions",
+          "display_name": "US electrician and HVAC program completions",
+          "section": "primary",
+          "why_it_matters": "National first-major awards from electrician and HVAC programs \u2014 graduate supply into the trades."
+        },
+        {
+          "series_key": "us_trade_school_deferred",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Unearned tuition on the balance sheet \u2014 a lead on enrolled students not yet recognized as revenue."
+        },
+        {
+          "series_key": "census_private_dc_construction",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "US private data-center construction spending \u2014 the build pipeline that pulls licensed electricians and HVAC technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_employment",
+            "hvac_contractor_employment"
+          ],
+          "sum_series_key": "mep_contractor_employment",
+          "display_name": "US electrical and HVAC contractor employment",
+          "section": "primary",
+          "why_it_matters": "Payroll jobs at electrical and HVAC/plumbing contractors that absorb trade-school graduates."
+        },
+        {
+          "series_key": "trade_school_employment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Employment at US technical and trade schools \u2014 instructor and campus staffing capacity."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "wma4",
+          "series_keys": [
+            "indeed_installation_maintenance_postings",
+            "indeed_construction_postings",
+            "indeed_education_instruction_postings"
+          ],
+          "display_name": "Indeed installation, construction, and instructor job postings (4W avg)",
+          "section": "primary",
+          "why_it_matters": "Hiring demand for technicians, construction trades, and the instructors who staff trade-school classrooms."
+        },
+        {
+          "series_key": "construction_jolts_openings",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Construction job openings \u2014 tightness in the trades that hire vocational graduates."
+        },
+        {
+          "series_key": "china_east_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "China vocational operator behind Xinhua Internet and Wisezone data-technology programs."
+        },
+        {
+          "series_key": "dcw_skilled_trades_shortage_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Weekly forum talk on electrician and HVAC shortages, apprenticeships, and data-center technician training."
+        },
+        {
+          "series_key": "dcw_trade_brand_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Forum mentions of trade-school brands and trade-school pathways."
+        },
+        {
+          "series_key": "dcw_skilled_trades_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Community tone on skilled-trades training, shortages, and apprenticeship posts."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "dcw_sub_hvac_volume",
+            "dcw_sub_electricians_volume",
+            "dcw_sub_datacenter_volume"
+          ],
+          "display_name": "Forum community volume (r/HVAC + r/electricians + r/datacenter)",
+          "section": "primary",
+          "why_it_matters": "Weekly post volume in the HVAC, electrician, and data-center communities."
+        },
+        {
+          "series_key": "uti_avg_students",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "UTI average full-time active students \u2014 the enrolled population that drives tuition revenue."
+        },
+        {
+          "series_key": "us_trade_school_capex",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Campus and lab capital spending that expands physical seat capacity for skilled-trades programs."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_ahe",
+            "hvac_contractor_ahe"
+          ],
+          "display_name": "Electrical vs HVAC contractor average hourly earnings",
+          "section": "more",
+          "why_it_matters": "Craft wages that compete with trade-school instructor pay and support graduate placement."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_employment",
+            "oews_hvac_employment"
+          ],
+          "sum_series_key": "oews_mep_occupation_employment",
+          "display_name": "US electrician and HVAC occupation employment",
+          "section": "more",
+          "why_it_matters": "May occupation stock for electricians and HVAC technicians, beside monthly contractor payrolls."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_annual_wage",
+            "oews_hvac_annual_wage"
+          ],
+          "display_name": "Electrician vs HVAC annual mean wages",
+          "section": "more",
+          "why_it_matters": "National annual mean wages for electricians and HVAC technicians."
+        },
+        {
+          "series_key": "fix_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Comfort Systems electrical-segment revenue \u2014 contractor demand for licensed electricians."
+        },
+        {
+          "series_key": "eme_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "EMCOR US electrical construction revenue \u2014 MEP labor pull-through."
+        },
+        {
+          "series_key": "hs_capex_stack",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Hyperscaler capital spending \u2014 upstream demand for data-center technicians."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "hs_kalshi_dc_construction",
+            "hs_kalshi_americas_dc_capacity"
+          ],
+          "display_name": "Kalshi data-center construction and Americas capacity odds",
+          "section": "more",
+          "why_it_matters": "Prediction-market odds on data-center construction spend and Americas capacity \u2014 forward demand for trained technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_scorecard_enrollment",
+            "linc_scorecard_enrollment"
+          ],
+          "display_name": "UTI and Lincoln campus fall enrollment",
+          "section": "more",
+          "why_it_matters": "Fall undergraduate headcount at UTI and Lincoln campuses \u2014 an independent enrollment check beside operator prints."
+        },
+        {
+          "series_key": "educational_construction_spending",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Public educational construction \u2014 a capacity backdrop for vocational campuses."
+        },
+        {
+          "series_key": "usaspending_perkins_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Perkins grants for career and technical education \u2014 public funding beside operator enrollment."
+        },
+        {
+          "series_key": "usaspending_apprenticeship_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Registered Apprenticeship grants \u2014 public funding for earn-and-learn pathways."
+        },
+        {
+          "series_key": "chuanzhi_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Chuanzhi Education quarterly revenue from IT and digital-skills training."
+        },
+        {
+          "series_key": "china_edu_group_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Education Group half-year revenue from private higher and vocational campuses."
+        },
+        {
+          "series_key": "china_kepei_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Kepei half-year vocational-education revenue, including engineering majors."
+        },
+        {
+          "series_key": "china_new_higher_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China New Higher Education half-year revenue from private campuses."
+        },
+        {
+          "series_key": "south_china_voc_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "South China Vocational Education college revenue."
+        },
+        {
+          "series_key": "china_sci_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Science and Education applied-education revenue."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "003032.SHE",
+      "recipes": [
+        {
+          "series_key": "chuanzhi_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "Chuanzhi Education quarterly revenue from IT and digital-skills training."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_revenue",
+            "linc_revenue"
+          ],
+          "sum_series_key": "us_trade_school_revenue",
+          "display_name": "US trade-school operator revenue (UTI + Lincoln)",
+          "section": "primary",
+          "why_it_matters": "Reported tuition revenue at the two US listed trade-school operators training electricians, HVAC techs, and other skilled trades."
+        },
+        {
+          "series_key": "uti_student_starts",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Quarterly new-student starts disclosed by Universal Technical Institute \u2014 the operator print behind skilled-trades enrollment growth."
+        },
+        {
+          "series_key": "linc_student_start_growth",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Lincoln disclosed quarterly student-start growth \u2014 the operator print when start counts are not published."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "ipeds_electrician_completions",
+            "ipeds_hvac_completions"
+          ],
+          "sum_series_key": "ipeds_electrician_hvac_completions",
+          "display_name": "US electrician and HVAC program completions",
+          "section": "primary",
+          "why_it_matters": "National first-major awards from electrician and HVAC programs \u2014 graduate supply into the trades."
+        },
+        {
+          "series_key": "us_trade_school_deferred",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Unearned tuition on the balance sheet \u2014 a lead on enrolled students not yet recognized as revenue."
+        },
+        {
+          "series_key": "census_private_dc_construction",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "US private data-center construction spending \u2014 the build pipeline that pulls licensed electricians and HVAC technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_employment",
+            "hvac_contractor_employment"
+          ],
+          "sum_series_key": "mep_contractor_employment",
+          "display_name": "US electrical and HVAC contractor employment",
+          "section": "primary",
+          "why_it_matters": "Payroll jobs at electrical and HVAC/plumbing contractors that absorb trade-school graduates."
+        },
+        {
+          "series_key": "trade_school_employment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Employment at US technical and trade schools \u2014 instructor and campus staffing capacity."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "wma4",
+          "series_keys": [
+            "indeed_installation_maintenance_postings",
+            "indeed_construction_postings",
+            "indeed_education_instruction_postings"
+          ],
+          "display_name": "Indeed installation, construction, and instructor job postings (4W avg)",
+          "section": "primary",
+          "why_it_matters": "Hiring demand for technicians, construction trades, and the instructors who staff trade-school classrooms."
+        },
+        {
+          "series_key": "construction_jolts_openings",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Construction job openings \u2014 tightness in the trades that hire vocational graduates."
+        },
+        {
+          "series_key": "china_east_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "China vocational operator behind Xinhua Internet and Wisezone data-technology programs."
+        },
+        {
+          "series_key": "dcw_skilled_trades_shortage_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Weekly forum talk on electrician and HVAC shortages, apprenticeships, and data-center technician training."
+        },
+        {
+          "series_key": "dcw_trade_brand_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Forum mentions of trade-school brands and trade-school pathways."
+        },
+        {
+          "series_key": "dcw_skilled_trades_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Community tone on skilled-trades training, shortages, and apprenticeship posts."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "dcw_sub_hvac_volume",
+            "dcw_sub_electricians_volume",
+            "dcw_sub_datacenter_volume"
+          ],
+          "display_name": "Forum community volume (r/HVAC + r/electricians + r/datacenter)",
+          "section": "primary",
+          "why_it_matters": "Weekly post volume in the HVAC, electrician, and data-center communities."
+        },
+        {
+          "series_key": "uti_avg_students",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "UTI average full-time active students \u2014 the enrolled population that drives tuition revenue."
+        },
+        {
+          "series_key": "us_trade_school_capex",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Campus and lab capital spending that expands physical seat capacity for skilled-trades programs."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_ahe",
+            "hvac_contractor_ahe"
+          ],
+          "display_name": "Electrical vs HVAC contractor average hourly earnings",
+          "section": "more",
+          "why_it_matters": "Craft wages that compete with trade-school instructor pay and support graduate placement."
+        },
+        {
+          "series_key": "linc_avg_student_population_growth",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Lincoln disclosed growth in average student population."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_employment",
+            "oews_hvac_employment"
+          ],
+          "sum_series_key": "oews_mep_occupation_employment",
+          "display_name": "US electrician and HVAC occupation employment",
+          "section": "more",
+          "why_it_matters": "May occupation stock for electricians and HVAC technicians, beside monthly contractor payrolls."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_annual_wage",
+            "oews_hvac_annual_wage"
+          ],
+          "display_name": "Electrician vs HVAC annual mean wages",
+          "section": "more",
+          "why_it_matters": "National annual mean wages for electricians and HVAC technicians."
+        },
+        {
+          "series_key": "fix_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Comfort Systems electrical-segment revenue \u2014 contractor demand for licensed electricians."
+        },
+        {
+          "series_key": "eme_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "EMCOR US electrical construction revenue \u2014 MEP labor pull-through."
+        },
+        {
+          "series_key": "hs_capex_stack",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Hyperscaler capital spending \u2014 upstream demand for data-center technicians."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "hs_kalshi_dc_construction",
+            "hs_kalshi_americas_dc_capacity"
+          ],
+          "display_name": "Kalshi data-center construction and Americas capacity odds",
+          "section": "more",
+          "why_it_matters": "Prediction-market odds on data-center construction spend and Americas capacity \u2014 forward demand for trained technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_scorecard_enrollment",
+            "linc_scorecard_enrollment"
+          ],
+          "display_name": "UTI and Lincoln campus fall enrollment",
+          "section": "more",
+          "why_it_matters": "Fall undergraduate headcount at UTI and Lincoln campuses \u2014 an independent enrollment check beside operator prints."
+        },
+        {
+          "series_key": "educational_construction_spending",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Public educational construction \u2014 a capacity backdrop for vocational campuses."
+        },
+        {
+          "series_key": "usaspending_perkins_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Perkins grants for career and technical education \u2014 public funding beside operator enrollment."
+        },
+        {
+          "series_key": "usaspending_apprenticeship_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Registered Apprenticeship grants \u2014 public funding for earn-and-learn pathways."
+        },
+        {
+          "series_key": "china_edu_group_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Education Group half-year revenue from private higher and vocational campuses."
+        },
+        {
+          "series_key": "china_kepei_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Kepei half-year vocational-education revenue, including engineering majors."
+        },
+        {
+          "series_key": "china_new_higher_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China New Higher Education half-year revenue from private campuses."
+        },
+        {
+          "series_key": "south_china_voc_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "South China Vocational Education college revenue."
+        },
+        {
+          "series_key": "china_sci_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Science and Education applied-education revenue."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "0667.HK",
+      "recipes": [
+        {
+          "series_key": "china_east_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "China East Education vocational revenue, including digital-skills programs."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_revenue",
+            "linc_revenue"
+          ],
+          "sum_series_key": "us_trade_school_revenue",
+          "display_name": "US trade-school operator revenue (UTI + Lincoln)",
+          "section": "primary",
+          "why_it_matters": "Reported tuition revenue at the two US listed trade-school operators training electricians, HVAC techs, and other skilled trades."
+        },
+        {
+          "series_key": "uti_student_starts",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Quarterly new-student starts disclosed by Universal Technical Institute \u2014 the operator print behind skilled-trades enrollment growth."
+        },
+        {
+          "series_key": "linc_student_start_growth",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Lincoln disclosed quarterly student-start growth \u2014 the operator print when start counts are not published."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "ipeds_electrician_completions",
+            "ipeds_hvac_completions"
+          ],
+          "sum_series_key": "ipeds_electrician_hvac_completions",
+          "display_name": "US electrician and HVAC program completions",
+          "section": "primary",
+          "why_it_matters": "National first-major awards from electrician and HVAC programs \u2014 graduate supply into the trades."
+        },
+        {
+          "series_key": "us_trade_school_deferred",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Unearned tuition on the balance sheet \u2014 a lead on enrolled students not yet recognized as revenue."
+        },
+        {
+          "series_key": "census_private_dc_construction",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "US private data-center construction spending \u2014 the build pipeline that pulls licensed electricians and HVAC technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_employment",
+            "hvac_contractor_employment"
+          ],
+          "sum_series_key": "mep_contractor_employment",
+          "display_name": "US electrical and HVAC contractor employment",
+          "section": "primary",
+          "why_it_matters": "Payroll jobs at electrical and HVAC/plumbing contractors that absorb trade-school graduates."
+        },
+        {
+          "series_key": "trade_school_employment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Employment at US technical and trade schools \u2014 instructor and campus staffing capacity."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "wma4",
+          "series_keys": [
+            "indeed_installation_maintenance_postings",
+            "indeed_construction_postings",
+            "indeed_education_instruction_postings"
+          ],
+          "display_name": "Indeed installation, construction, and instructor job postings (4W avg)",
+          "section": "primary",
+          "why_it_matters": "Hiring demand for technicians, construction trades, and the instructors who staff trade-school classrooms."
+        },
+        {
+          "series_key": "construction_jolts_openings",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Construction job openings \u2014 tightness in the trades that hire vocational graduates."
+        },
+        {
+          "series_key": "dcw_skilled_trades_shortage_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Weekly forum talk on electrician and HVAC shortages, apprenticeships, and data-center technician training."
+        },
+        {
+          "series_key": "dcw_trade_brand_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Forum mentions of trade-school brands and trade-school pathways."
+        },
+        {
+          "series_key": "dcw_skilled_trades_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Community tone on skilled-trades training, shortages, and apprenticeship posts."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "dcw_sub_hvac_volume",
+            "dcw_sub_electricians_volume",
+            "dcw_sub_datacenter_volume"
+          ],
+          "display_name": "Forum community volume (r/HVAC + r/electricians + r/datacenter)",
+          "section": "primary",
+          "why_it_matters": "Weekly post volume in the HVAC, electrician, and data-center communities."
+        },
+        {
+          "series_key": "uti_avg_students",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "UTI average full-time active students \u2014 the enrolled population that drives tuition revenue."
+        },
+        {
+          "series_key": "us_trade_school_capex",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Campus and lab capital spending that expands physical seat capacity for skilled-trades programs."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_ahe",
+            "hvac_contractor_ahe"
+          ],
+          "display_name": "Electrical vs HVAC contractor average hourly earnings",
+          "section": "more",
+          "why_it_matters": "Craft wages that compete with trade-school instructor pay and support graduate placement."
+        },
+        {
+          "series_key": "linc_avg_student_population_growth",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Lincoln disclosed growth in average student population."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_employment",
+            "oews_hvac_employment"
+          ],
+          "sum_series_key": "oews_mep_occupation_employment",
+          "display_name": "US electrician and HVAC occupation employment",
+          "section": "more",
+          "why_it_matters": "May occupation stock for electricians and HVAC technicians, beside monthly contractor payrolls."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_annual_wage",
+            "oews_hvac_annual_wage"
+          ],
+          "display_name": "Electrician vs HVAC annual mean wages",
+          "section": "more",
+          "why_it_matters": "National annual mean wages for electricians and HVAC technicians."
+        },
+        {
+          "series_key": "fix_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Comfort Systems electrical-segment revenue \u2014 contractor demand for licensed electricians."
+        },
+        {
+          "series_key": "eme_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "EMCOR US electrical construction revenue \u2014 MEP labor pull-through."
+        },
+        {
+          "series_key": "hs_capex_stack",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Hyperscaler capital spending \u2014 upstream demand for data-center technicians."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "hs_kalshi_dc_construction",
+            "hs_kalshi_americas_dc_capacity"
+          ],
+          "display_name": "Kalshi data-center construction and Americas capacity odds",
+          "section": "more",
+          "why_it_matters": "Prediction-market odds on data-center construction spend and Americas capacity \u2014 forward demand for trained technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_scorecard_enrollment",
+            "linc_scorecard_enrollment"
+          ],
+          "display_name": "UTI and Lincoln campus fall enrollment",
+          "section": "more",
+          "why_it_matters": "Fall undergraduate headcount at UTI and Lincoln campuses \u2014 an independent enrollment check beside operator prints."
+        },
+        {
+          "series_key": "educational_construction_spending",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Public educational construction \u2014 a capacity backdrop for vocational campuses."
+        },
+        {
+          "series_key": "usaspending_perkins_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Perkins grants for career and technical education \u2014 public funding beside operator enrollment."
+        },
+        {
+          "series_key": "usaspending_apprenticeship_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Registered Apprenticeship grants \u2014 public funding for earn-and-learn pathways."
+        },
+        {
+          "series_key": "chuanzhi_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Chuanzhi Education quarterly revenue from IT and digital-skills training."
+        },
+        {
+          "series_key": "china_edu_group_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Education Group half-year revenue from private higher and vocational campuses."
+        },
+        {
+          "series_key": "china_kepei_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Kepei half-year vocational-education revenue, including engineering majors."
+        },
+        {
+          "series_key": "china_new_higher_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China New Higher Education half-year revenue from private campuses."
+        },
+        {
+          "series_key": "south_china_voc_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "South China Vocational Education college revenue."
+        },
+        {
+          "series_key": "china_sci_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Science and Education applied-education revenue."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "0839.HK",
+      "recipes": [
+        {
+          "series_key": "china_edu_group_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "China Education Group half-year revenue from private higher and vocational campuses."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_revenue",
+            "linc_revenue"
+          ],
+          "sum_series_key": "us_trade_school_revenue",
+          "display_name": "US trade-school operator revenue (UTI + Lincoln)",
+          "section": "primary",
+          "why_it_matters": "Reported tuition revenue at the two US listed trade-school operators training electricians, HVAC techs, and other skilled trades."
+        },
+        {
+          "series_key": "uti_student_starts",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Quarterly new-student starts disclosed by Universal Technical Institute \u2014 the operator print behind skilled-trades enrollment growth."
+        },
+        {
+          "series_key": "linc_student_start_growth",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Lincoln disclosed quarterly student-start growth \u2014 the operator print when start counts are not published."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "ipeds_electrician_completions",
+            "ipeds_hvac_completions"
+          ],
+          "sum_series_key": "ipeds_electrician_hvac_completions",
+          "display_name": "US electrician and HVAC program completions",
+          "section": "primary",
+          "why_it_matters": "National first-major awards from electrician and HVAC programs \u2014 graduate supply into the trades."
+        },
+        {
+          "series_key": "us_trade_school_deferred",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Unearned tuition on the balance sheet \u2014 a lead on enrolled students not yet recognized as revenue."
+        },
+        {
+          "series_key": "census_private_dc_construction",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "US private data-center construction spending \u2014 the build pipeline that pulls licensed electricians and HVAC technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_employment",
+            "hvac_contractor_employment"
+          ],
+          "sum_series_key": "mep_contractor_employment",
+          "display_name": "US electrical and HVAC contractor employment",
+          "section": "primary",
+          "why_it_matters": "Payroll jobs at electrical and HVAC/plumbing contractors that absorb trade-school graduates."
+        },
+        {
+          "series_key": "trade_school_employment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Employment at US technical and trade schools \u2014 instructor and campus staffing capacity."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "wma4",
+          "series_keys": [
+            "indeed_installation_maintenance_postings",
+            "indeed_construction_postings",
+            "indeed_education_instruction_postings"
+          ],
+          "display_name": "Indeed installation, construction, and instructor job postings (4W avg)",
+          "section": "primary",
+          "why_it_matters": "Hiring demand for technicians, construction trades, and the instructors who staff trade-school classrooms."
+        },
+        {
+          "series_key": "construction_jolts_openings",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Construction job openings \u2014 tightness in the trades that hire vocational graduates."
+        },
+        {
+          "series_key": "china_east_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "China vocational operator behind Xinhua Internet and Wisezone data-technology programs."
+        },
+        {
+          "series_key": "dcw_skilled_trades_shortage_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Weekly forum talk on electrician and HVAC shortages, apprenticeships, and data-center technician training."
+        },
+        {
+          "series_key": "dcw_trade_brand_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Forum mentions of trade-school brands and trade-school pathways."
+        },
+        {
+          "series_key": "dcw_skilled_trades_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Community tone on skilled-trades training, shortages, and apprenticeship posts."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "dcw_sub_hvac_volume",
+            "dcw_sub_electricians_volume",
+            "dcw_sub_datacenter_volume"
+          ],
+          "display_name": "Forum community volume (r/HVAC + r/electricians + r/datacenter)",
+          "section": "primary",
+          "why_it_matters": "Weekly post volume in the HVAC, electrician, and data-center communities."
+        },
+        {
+          "series_key": "uti_avg_students",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "UTI average full-time active students \u2014 the enrolled population that drives tuition revenue."
+        },
+        {
+          "series_key": "us_trade_school_capex",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Campus and lab capital spending that expands physical seat capacity for skilled-trades programs."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_ahe",
+            "hvac_contractor_ahe"
+          ],
+          "display_name": "Electrical vs HVAC contractor average hourly earnings",
+          "section": "more",
+          "why_it_matters": "Craft wages that compete with trade-school instructor pay and support graduate placement."
+        },
+        {
+          "series_key": "linc_avg_student_population_growth",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Lincoln disclosed growth in average student population."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_employment",
+            "oews_hvac_employment"
+          ],
+          "sum_series_key": "oews_mep_occupation_employment",
+          "display_name": "US electrician and HVAC occupation employment",
+          "section": "more",
+          "why_it_matters": "May occupation stock for electricians and HVAC technicians, beside monthly contractor payrolls."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_annual_wage",
+            "oews_hvac_annual_wage"
+          ],
+          "display_name": "Electrician vs HVAC annual mean wages",
+          "section": "more",
+          "why_it_matters": "National annual mean wages for electricians and HVAC technicians."
+        },
+        {
+          "series_key": "fix_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Comfort Systems electrical-segment revenue \u2014 contractor demand for licensed electricians."
+        },
+        {
+          "series_key": "eme_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "EMCOR US electrical construction revenue \u2014 MEP labor pull-through."
+        },
+        {
+          "series_key": "hs_capex_stack",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Hyperscaler capital spending \u2014 upstream demand for data-center technicians."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "hs_kalshi_dc_construction",
+            "hs_kalshi_americas_dc_capacity"
+          ],
+          "display_name": "Kalshi data-center construction and Americas capacity odds",
+          "section": "more",
+          "why_it_matters": "Prediction-market odds on data-center construction spend and Americas capacity \u2014 forward demand for trained technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_scorecard_enrollment",
+            "linc_scorecard_enrollment"
+          ],
+          "display_name": "UTI and Lincoln campus fall enrollment",
+          "section": "more",
+          "why_it_matters": "Fall undergraduate headcount at UTI and Lincoln campuses \u2014 an independent enrollment check beside operator prints."
+        },
+        {
+          "series_key": "educational_construction_spending",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Public educational construction \u2014 a capacity backdrop for vocational campuses."
+        },
+        {
+          "series_key": "usaspending_perkins_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Perkins grants for career and technical education \u2014 public funding beside operator enrollment."
+        },
+        {
+          "series_key": "usaspending_apprenticeship_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Registered Apprenticeship grants \u2014 public funding for earn-and-learn pathways."
+        },
+        {
+          "series_key": "chuanzhi_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Chuanzhi Education quarterly revenue from IT and digital-skills training."
+        },
+        {
+          "series_key": "china_kepei_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Kepei half-year vocational-education revenue, including engineering majors."
+        },
+        {
+          "series_key": "china_new_higher_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China New Higher Education half-year revenue from private campuses."
+        },
+        {
+          "series_key": "south_china_voc_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "South China Vocational Education college revenue."
+        },
+        {
+          "series_key": "china_sci_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Science and Education applied-education revenue."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "1756.HK",
+      "recipes": [
+        {
+          "series_key": "china_sci_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "China Science and Education applied-education revenue."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_revenue",
+            "linc_revenue"
+          ],
+          "sum_series_key": "us_trade_school_revenue",
+          "display_name": "US trade-school operator revenue (UTI + Lincoln)",
+          "section": "primary",
+          "why_it_matters": "Reported tuition revenue at the two US listed trade-school operators training electricians, HVAC techs, and other skilled trades."
+        },
+        {
+          "series_key": "uti_student_starts",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Quarterly new-student starts disclosed by Universal Technical Institute \u2014 the operator print behind skilled-trades enrollment growth."
+        },
+        {
+          "series_key": "linc_student_start_growth",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Lincoln disclosed quarterly student-start growth \u2014 the operator print when start counts are not published."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "ipeds_electrician_completions",
+            "ipeds_hvac_completions"
+          ],
+          "sum_series_key": "ipeds_electrician_hvac_completions",
+          "display_name": "US electrician and HVAC program completions",
+          "section": "primary",
+          "why_it_matters": "National first-major awards from electrician and HVAC programs \u2014 graduate supply into the trades."
+        },
+        {
+          "series_key": "us_trade_school_deferred",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Unearned tuition on the balance sheet \u2014 a lead on enrolled students not yet recognized as revenue."
+        },
+        {
+          "series_key": "census_private_dc_construction",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "US private data-center construction spending \u2014 the build pipeline that pulls licensed electricians and HVAC technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_employment",
+            "hvac_contractor_employment"
+          ],
+          "sum_series_key": "mep_contractor_employment",
+          "display_name": "US electrical and HVAC contractor employment",
+          "section": "primary",
+          "why_it_matters": "Payroll jobs at electrical and HVAC/plumbing contractors that absorb trade-school graduates."
+        },
+        {
+          "series_key": "trade_school_employment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Employment at US technical and trade schools \u2014 instructor and campus staffing capacity."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "wma4",
+          "series_keys": [
+            "indeed_installation_maintenance_postings",
+            "indeed_construction_postings",
+            "indeed_education_instruction_postings"
+          ],
+          "display_name": "Indeed installation, construction, and instructor job postings (4W avg)",
+          "section": "primary",
+          "why_it_matters": "Hiring demand for technicians, construction trades, and the instructors who staff trade-school classrooms."
+        },
+        {
+          "series_key": "construction_jolts_openings",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Construction job openings \u2014 tightness in the trades that hire vocational graduates."
+        },
+        {
+          "series_key": "china_east_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "China vocational operator behind Xinhua Internet and Wisezone data-technology programs."
+        },
+        {
+          "series_key": "dcw_skilled_trades_shortage_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Weekly forum talk on electrician and HVAC shortages, apprenticeships, and data-center technician training."
+        },
+        {
+          "series_key": "dcw_trade_brand_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Forum mentions of trade-school brands and trade-school pathways."
+        },
+        {
+          "series_key": "dcw_skilled_trades_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Community tone on skilled-trades training, shortages, and apprenticeship posts."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "dcw_sub_hvac_volume",
+            "dcw_sub_electricians_volume",
+            "dcw_sub_datacenter_volume"
+          ],
+          "display_name": "Forum community volume (r/HVAC + r/electricians + r/datacenter)",
+          "section": "primary",
+          "why_it_matters": "Weekly post volume in the HVAC, electrician, and data-center communities."
+        },
+        {
+          "series_key": "uti_avg_students",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "UTI average full-time active students \u2014 the enrolled population that drives tuition revenue."
+        },
+        {
+          "series_key": "us_trade_school_capex",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Campus and lab capital spending that expands physical seat capacity for skilled-trades programs."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_ahe",
+            "hvac_contractor_ahe"
+          ],
+          "display_name": "Electrical vs HVAC contractor average hourly earnings",
+          "section": "more",
+          "why_it_matters": "Craft wages that compete with trade-school instructor pay and support graduate placement."
+        },
+        {
+          "series_key": "linc_avg_student_population_growth",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Lincoln disclosed growth in average student population."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_employment",
+            "oews_hvac_employment"
+          ],
+          "sum_series_key": "oews_mep_occupation_employment",
+          "display_name": "US electrician and HVAC occupation employment",
+          "section": "more",
+          "why_it_matters": "May occupation stock for electricians and HVAC technicians, beside monthly contractor payrolls."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_annual_wage",
+            "oews_hvac_annual_wage"
+          ],
+          "display_name": "Electrician vs HVAC annual mean wages",
+          "section": "more",
+          "why_it_matters": "National annual mean wages for electricians and HVAC technicians."
+        },
+        {
+          "series_key": "fix_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Comfort Systems electrical-segment revenue \u2014 contractor demand for licensed electricians."
+        },
+        {
+          "series_key": "eme_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "EMCOR US electrical construction revenue \u2014 MEP labor pull-through."
+        },
+        {
+          "series_key": "hs_capex_stack",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Hyperscaler capital spending \u2014 upstream demand for data-center technicians."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "hs_kalshi_dc_construction",
+            "hs_kalshi_americas_dc_capacity"
+          ],
+          "display_name": "Kalshi data-center construction and Americas capacity odds",
+          "section": "more",
+          "why_it_matters": "Prediction-market odds on data-center construction spend and Americas capacity \u2014 forward demand for trained technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_scorecard_enrollment",
+            "linc_scorecard_enrollment"
+          ],
+          "display_name": "UTI and Lincoln campus fall enrollment",
+          "section": "more",
+          "why_it_matters": "Fall undergraduate headcount at UTI and Lincoln campuses \u2014 an independent enrollment check beside operator prints."
+        },
+        {
+          "series_key": "educational_construction_spending",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Public educational construction \u2014 a capacity backdrop for vocational campuses."
+        },
+        {
+          "series_key": "usaspending_perkins_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Perkins grants for career and technical education \u2014 public funding beside operator enrollment."
+        },
+        {
+          "series_key": "usaspending_apprenticeship_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Registered Apprenticeship grants \u2014 public funding for earn-and-learn pathways."
+        },
+        {
+          "series_key": "chuanzhi_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Chuanzhi Education quarterly revenue from IT and digital-skills training."
+        },
+        {
+          "series_key": "china_edu_group_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Education Group half-year revenue from private higher and vocational campuses."
+        },
+        {
+          "series_key": "china_kepei_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Kepei half-year vocational-education revenue, including engineering majors."
+        },
+        {
+          "series_key": "china_new_higher_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China New Higher Education half-year revenue from private campuses."
+        },
+        {
+          "series_key": "south_china_voc_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "South China Vocational Education college revenue."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "1890.HK",
+      "recipes": [
+        {
+          "series_key": "china_kepei_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "China Kepei half-year vocational-education revenue, including engineering majors."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_revenue",
+            "linc_revenue"
+          ],
+          "sum_series_key": "us_trade_school_revenue",
+          "display_name": "US trade-school operator revenue (UTI + Lincoln)",
+          "section": "primary",
+          "why_it_matters": "Reported tuition revenue at the two US listed trade-school operators training electricians, HVAC techs, and other skilled trades."
+        },
+        {
+          "series_key": "uti_student_starts",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Quarterly new-student starts disclosed by Universal Technical Institute \u2014 the operator print behind skilled-trades enrollment growth."
+        },
+        {
+          "series_key": "linc_student_start_growth",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Lincoln disclosed quarterly student-start growth \u2014 the operator print when start counts are not published."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "ipeds_electrician_completions",
+            "ipeds_hvac_completions"
+          ],
+          "sum_series_key": "ipeds_electrician_hvac_completions",
+          "display_name": "US electrician and HVAC program completions",
+          "section": "primary",
+          "why_it_matters": "National first-major awards from electrician and HVAC programs \u2014 graduate supply into the trades."
+        },
+        {
+          "series_key": "us_trade_school_deferred",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Unearned tuition on the balance sheet \u2014 a lead on enrolled students not yet recognized as revenue."
+        },
+        {
+          "series_key": "census_private_dc_construction",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "US private data-center construction spending \u2014 the build pipeline that pulls licensed electricians and HVAC technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_employment",
+            "hvac_contractor_employment"
+          ],
+          "sum_series_key": "mep_contractor_employment",
+          "display_name": "US electrical and HVAC contractor employment",
+          "section": "primary",
+          "why_it_matters": "Payroll jobs at electrical and HVAC/plumbing contractors that absorb trade-school graduates."
+        },
+        {
+          "series_key": "trade_school_employment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Employment at US technical and trade schools \u2014 instructor and campus staffing capacity."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "wma4",
+          "series_keys": [
+            "indeed_installation_maintenance_postings",
+            "indeed_construction_postings",
+            "indeed_education_instruction_postings"
+          ],
+          "display_name": "Indeed installation, construction, and instructor job postings (4W avg)",
+          "section": "primary",
+          "why_it_matters": "Hiring demand for technicians, construction trades, and the instructors who staff trade-school classrooms."
+        },
+        {
+          "series_key": "construction_jolts_openings",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Construction job openings \u2014 tightness in the trades that hire vocational graduates."
+        },
+        {
+          "series_key": "china_east_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "China vocational operator behind Xinhua Internet and Wisezone data-technology programs."
+        },
+        {
+          "series_key": "dcw_skilled_trades_shortage_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Weekly forum talk on electrician and HVAC shortages, apprenticeships, and data-center technician training."
+        },
+        {
+          "series_key": "dcw_trade_brand_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Forum mentions of trade-school brands and trade-school pathways."
+        },
+        {
+          "series_key": "dcw_skilled_trades_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Community tone on skilled-trades training, shortages, and apprenticeship posts."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "dcw_sub_hvac_volume",
+            "dcw_sub_electricians_volume",
+            "dcw_sub_datacenter_volume"
+          ],
+          "display_name": "Forum community volume (r/HVAC + r/electricians + r/datacenter)",
+          "section": "primary",
+          "why_it_matters": "Weekly post volume in the HVAC, electrician, and data-center communities."
+        },
+        {
+          "series_key": "uti_avg_students",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "UTI average full-time active students \u2014 the enrolled population that drives tuition revenue."
+        },
+        {
+          "series_key": "us_trade_school_capex",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Campus and lab capital spending that expands physical seat capacity for skilled-trades programs."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_ahe",
+            "hvac_contractor_ahe"
+          ],
+          "display_name": "Electrical vs HVAC contractor average hourly earnings",
+          "section": "more",
+          "why_it_matters": "Craft wages that compete with trade-school instructor pay and support graduate placement."
+        },
+        {
+          "series_key": "linc_avg_student_population_growth",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Lincoln disclosed growth in average student population."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_employment",
+            "oews_hvac_employment"
+          ],
+          "sum_series_key": "oews_mep_occupation_employment",
+          "display_name": "US electrician and HVAC occupation employment",
+          "section": "more",
+          "why_it_matters": "May occupation stock for electricians and HVAC technicians, beside monthly contractor payrolls."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_annual_wage",
+            "oews_hvac_annual_wage"
+          ],
+          "display_name": "Electrician vs HVAC annual mean wages",
+          "section": "more",
+          "why_it_matters": "National annual mean wages for electricians and HVAC technicians."
+        },
+        {
+          "series_key": "fix_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Comfort Systems electrical-segment revenue \u2014 contractor demand for licensed electricians."
+        },
+        {
+          "series_key": "eme_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "EMCOR US electrical construction revenue \u2014 MEP labor pull-through."
+        },
+        {
+          "series_key": "hs_capex_stack",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Hyperscaler capital spending \u2014 upstream demand for data-center technicians."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "hs_kalshi_dc_construction",
+            "hs_kalshi_americas_dc_capacity"
+          ],
+          "display_name": "Kalshi data-center construction and Americas capacity odds",
+          "section": "more",
+          "why_it_matters": "Prediction-market odds on data-center construction spend and Americas capacity \u2014 forward demand for trained technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_scorecard_enrollment",
+            "linc_scorecard_enrollment"
+          ],
+          "display_name": "UTI and Lincoln campus fall enrollment",
+          "section": "more",
+          "why_it_matters": "Fall undergraduate headcount at UTI and Lincoln campuses \u2014 an independent enrollment check beside operator prints."
+        },
+        {
+          "series_key": "educational_construction_spending",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Public educational construction \u2014 a capacity backdrop for vocational campuses."
+        },
+        {
+          "series_key": "usaspending_perkins_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Perkins grants for career and technical education \u2014 public funding beside operator enrollment."
+        },
+        {
+          "series_key": "usaspending_apprenticeship_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Registered Apprenticeship grants \u2014 public funding for earn-and-learn pathways."
+        },
+        {
+          "series_key": "chuanzhi_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Chuanzhi Education quarterly revenue from IT and digital-skills training."
+        },
+        {
+          "series_key": "china_edu_group_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Education Group half-year revenue from private higher and vocational campuses."
+        },
+        {
+          "series_key": "china_new_higher_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China New Higher Education half-year revenue from private campuses."
+        },
+        {
+          "series_key": "south_china_voc_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "South China Vocational Education college revenue."
+        },
+        {
+          "series_key": "china_sci_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Science and Education applied-education revenue."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "2001.HK",
+      "recipes": [
+        {
+          "series_key": "china_new_higher_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "China New Higher Education half-year revenue from private campuses."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_revenue",
+            "linc_revenue"
+          ],
+          "sum_series_key": "us_trade_school_revenue",
+          "display_name": "US trade-school operator revenue (UTI + Lincoln)",
+          "section": "primary",
+          "why_it_matters": "Reported tuition revenue at the two US listed trade-school operators training electricians, HVAC techs, and other skilled trades."
+        },
+        {
+          "series_key": "uti_student_starts",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Quarterly new-student starts disclosed by Universal Technical Institute \u2014 the operator print behind skilled-trades enrollment growth."
+        },
+        {
+          "series_key": "linc_student_start_growth",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Lincoln disclosed quarterly student-start growth \u2014 the operator print when start counts are not published."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "ipeds_electrician_completions",
+            "ipeds_hvac_completions"
+          ],
+          "sum_series_key": "ipeds_electrician_hvac_completions",
+          "display_name": "US electrician and HVAC program completions",
+          "section": "primary",
+          "why_it_matters": "National first-major awards from electrician and HVAC programs \u2014 graduate supply into the trades."
+        },
+        {
+          "series_key": "us_trade_school_deferred",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Unearned tuition on the balance sheet \u2014 a lead on enrolled students not yet recognized as revenue."
+        },
+        {
+          "series_key": "census_private_dc_construction",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "US private data-center construction spending \u2014 the build pipeline that pulls licensed electricians and HVAC technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_employment",
+            "hvac_contractor_employment"
+          ],
+          "sum_series_key": "mep_contractor_employment",
+          "display_name": "US electrical and HVAC contractor employment",
+          "section": "primary",
+          "why_it_matters": "Payroll jobs at electrical and HVAC/plumbing contractors that absorb trade-school graduates."
+        },
+        {
+          "series_key": "trade_school_employment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Employment at US technical and trade schools \u2014 instructor and campus staffing capacity."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "wma4",
+          "series_keys": [
+            "indeed_installation_maintenance_postings",
+            "indeed_construction_postings",
+            "indeed_education_instruction_postings"
+          ],
+          "display_name": "Indeed installation, construction, and instructor job postings (4W avg)",
+          "section": "primary",
+          "why_it_matters": "Hiring demand for technicians, construction trades, and the instructors who staff trade-school classrooms."
+        },
+        {
+          "series_key": "construction_jolts_openings",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Construction job openings \u2014 tightness in the trades that hire vocational graduates."
+        },
+        {
+          "series_key": "china_east_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "China vocational operator behind Xinhua Internet and Wisezone data-technology programs."
+        },
+        {
+          "series_key": "dcw_skilled_trades_shortage_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Weekly forum talk on electrician and HVAC shortages, apprenticeships, and data-center technician training."
+        },
+        {
+          "series_key": "dcw_trade_brand_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Forum mentions of trade-school brands and trade-school pathways."
+        },
+        {
+          "series_key": "dcw_skilled_trades_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Community tone on skilled-trades training, shortages, and apprenticeship posts."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "dcw_sub_hvac_volume",
+            "dcw_sub_electricians_volume",
+            "dcw_sub_datacenter_volume"
+          ],
+          "display_name": "Forum community volume (r/HVAC + r/electricians + r/datacenter)",
+          "section": "primary",
+          "why_it_matters": "Weekly post volume in the HVAC, electrician, and data-center communities."
+        },
+        {
+          "series_key": "uti_avg_students",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "UTI average full-time active students \u2014 the enrolled population that drives tuition revenue."
+        },
+        {
+          "series_key": "us_trade_school_capex",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Campus and lab capital spending that expands physical seat capacity for skilled-trades programs."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_ahe",
+            "hvac_contractor_ahe"
+          ],
+          "display_name": "Electrical vs HVAC contractor average hourly earnings",
+          "section": "more",
+          "why_it_matters": "Craft wages that compete with trade-school instructor pay and support graduate placement."
+        },
+        {
+          "series_key": "linc_avg_student_population_growth",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Lincoln disclosed growth in average student population."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_employment",
+            "oews_hvac_employment"
+          ],
+          "sum_series_key": "oews_mep_occupation_employment",
+          "display_name": "US electrician and HVAC occupation employment",
+          "section": "more",
+          "why_it_matters": "May occupation stock for electricians and HVAC technicians, beside monthly contractor payrolls."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_annual_wage",
+            "oews_hvac_annual_wage"
+          ],
+          "display_name": "Electrician vs HVAC annual mean wages",
+          "section": "more",
+          "why_it_matters": "National annual mean wages for electricians and HVAC technicians."
+        },
+        {
+          "series_key": "fix_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Comfort Systems electrical-segment revenue \u2014 contractor demand for licensed electricians."
+        },
+        {
+          "series_key": "eme_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "EMCOR US electrical construction revenue \u2014 MEP labor pull-through."
+        },
+        {
+          "series_key": "hs_capex_stack",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Hyperscaler capital spending \u2014 upstream demand for data-center technicians."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "hs_kalshi_dc_construction",
+            "hs_kalshi_americas_dc_capacity"
+          ],
+          "display_name": "Kalshi data-center construction and Americas capacity odds",
+          "section": "more",
+          "why_it_matters": "Prediction-market odds on data-center construction spend and Americas capacity \u2014 forward demand for trained technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_scorecard_enrollment",
+            "linc_scorecard_enrollment"
+          ],
+          "display_name": "UTI and Lincoln campus fall enrollment",
+          "section": "more",
+          "why_it_matters": "Fall undergraduate headcount at UTI and Lincoln campuses \u2014 an independent enrollment check beside operator prints."
+        },
+        {
+          "series_key": "educational_construction_spending",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Public educational construction \u2014 a capacity backdrop for vocational campuses."
+        },
+        {
+          "series_key": "usaspending_perkins_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Perkins grants for career and technical education \u2014 public funding beside operator enrollment."
+        },
+        {
+          "series_key": "usaspending_apprenticeship_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Registered Apprenticeship grants \u2014 public funding for earn-and-learn pathways."
+        },
+        {
+          "series_key": "chuanzhi_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Chuanzhi Education quarterly revenue from IT and digital-skills training."
+        },
+        {
+          "series_key": "china_edu_group_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Education Group half-year revenue from private higher and vocational campuses."
+        },
+        {
+          "series_key": "china_kepei_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Kepei half-year vocational-education revenue, including engineering majors."
+        },
+        {
+          "series_key": "south_china_voc_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "South China Vocational Education college revenue."
+        },
+        {
+          "series_key": "china_sci_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Science and Education applied-education revenue."
+        }
+      ]
+    },
+    {
+      "scope": "ticker",
+      "theme": "Data Centers '26: Data Center Workforce Training",
+      "theme_slug": "data-centers-26-data-center-workforce-training",
+      "ticker": "6913.HK",
+      "recipes": [
+        {
+          "series_key": "south_china_voc_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "why_it_matters": "South China Vocational Education college revenue."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_revenue",
+            "linc_revenue"
+          ],
+          "sum_series_key": "us_trade_school_revenue",
+          "display_name": "US trade-school operator revenue (UTI + Lincoln)",
+          "section": "primary",
+          "why_it_matters": "Reported tuition revenue at the two US listed trade-school operators training electricians, HVAC techs, and other skilled trades."
+        },
+        {
+          "series_key": "uti_student_starts",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Quarterly new-student starts disclosed by Universal Technical Institute \u2014 the operator print behind skilled-trades enrollment growth."
+        },
+        {
+          "series_key": "linc_student_start_growth",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Lincoln disclosed quarterly student-start growth \u2014 the operator print when start counts are not published."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "ipeds_electrician_completions",
+            "ipeds_hvac_completions"
+          ],
+          "sum_series_key": "ipeds_electrician_hvac_completions",
+          "display_name": "US electrician and HVAC program completions",
+          "section": "primary",
+          "why_it_matters": "National first-major awards from electrician and HVAC programs \u2014 graduate supply into the trades."
+        },
+        {
+          "series_key": "us_trade_school_deferred",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Unearned tuition on the balance sheet \u2014 a lead on enrolled students not yet recognized as revenue."
+        },
+        {
+          "series_key": "census_private_dc_construction",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "US private data-center construction spending \u2014 the build pipeline that pulls licensed electricians and HVAC technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_employment",
+            "hvac_contractor_employment"
+          ],
+          "sum_series_key": "mep_contractor_employment",
+          "display_name": "US electrical and HVAC contractor employment",
+          "section": "primary",
+          "why_it_matters": "Payroll jobs at electrical and HVAC/plumbing contractors that absorb trade-school graduates."
+        },
+        {
+          "series_key": "trade_school_employment",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Employment at US technical and trade schools \u2014 instructor and campus staffing capacity."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "wma4",
+          "series_keys": [
+            "indeed_installation_maintenance_postings",
+            "indeed_construction_postings",
+            "indeed_education_instruction_postings"
+          ],
+          "display_name": "Indeed installation, construction, and instructor job postings (4W avg)",
+          "section": "primary",
+          "why_it_matters": "Hiring demand for technicians, construction trades, and the instructors who staff trade-school classrooms."
+        },
+        {
+          "series_key": "construction_jolts_openings",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Construction job openings \u2014 tightness in the trades that hire vocational graduates."
+        },
+        {
+          "series_key": "china_east_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "China vocational operator behind Xinhua Internet and Wisezone data-technology programs."
+        },
+        {
+          "series_key": "dcw_skilled_trades_shortage_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Weekly forum talk on electrician and HVAC shortages, apprenticeships, and data-center technician training."
+        },
+        {
+          "series_key": "dcw_trade_brand_mentions",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "primary",
+          "why_it_matters": "Forum mentions of trade-school brands and trade-school pathways."
+        },
+        {
+          "series_key": "dcw_skilled_trades_sentiment",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "primary",
+          "why_it_matters": "Community tone on skilled-trades training, shortages, and apprenticeship posts."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "dcw_sub_hvac_volume",
+            "dcw_sub_electricians_volume",
+            "dcw_sub_datacenter_volume"
+          ],
+          "display_name": "Forum community volume (r/HVAC + r/electricians + r/datacenter)",
+          "section": "primary",
+          "why_it_matters": "Weekly post volume in the HVAC, electrician, and data-center communities."
+        },
+        {
+          "series_key": "uti_avg_students",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "UTI average full-time active students \u2014 the enrolled population that drives tuition revenue."
+        },
+        {
+          "series_key": "us_trade_school_capex",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Campus and lab capital spending that expands physical seat capacity for skilled-trades programs."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "electrical_contractor_ahe",
+            "hvac_contractor_ahe"
+          ],
+          "display_name": "Electrical vs HVAC contractor average hourly earnings",
+          "section": "more",
+          "why_it_matters": "Craft wages that compete with trade-school instructor pay and support graduate placement."
+        },
+        {
+          "series_key": "linc_avg_student_population_growth",
+          "metric": "raw",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Lincoln disclosed growth in average student population."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_employment",
+            "oews_hvac_employment"
+          ],
+          "sum_series_key": "oews_mep_occupation_employment",
+          "display_name": "US electrician and HVAC occupation employment",
+          "section": "more",
+          "why_it_matters": "May occupation stock for electricians and HVAC technicians, beside monthly contractor payrolls."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "oews_electrician_annual_wage",
+            "oews_hvac_annual_wage"
+          ],
+          "display_name": "Electrician vs HVAC annual mean wages",
+          "section": "more",
+          "why_it_matters": "National annual mean wages for electricians and HVAC technicians."
+        },
+        {
+          "series_key": "fix_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Comfort Systems electrical-segment revenue \u2014 contractor demand for licensed electricians."
+        },
+        {
+          "series_key": "eme_electrical_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "EMCOR US electrical construction revenue \u2014 MEP labor pull-through."
+        },
+        {
+          "series_key": "hs_capex_stack",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Hyperscaler capital spending \u2014 upstream demand for data-center technicians."
+        },
+        {
+          "chart_type": "multi_line",
+          "metric": "raw",
+          "series_keys": [
+            "hs_kalshi_dc_construction",
+            "hs_kalshi_americas_dc_capacity"
+          ],
+          "display_name": "Kalshi data-center construction and Americas capacity odds",
+          "section": "more",
+          "why_it_matters": "Prediction-market odds on data-center construction spend and Americas capacity \u2014 forward demand for trained technicians."
+        },
+        {
+          "chart_type": "stacked_bar",
+          "metric": "raw",
+          "series_keys": [
+            "uti_scorecard_enrollment",
+            "linc_scorecard_enrollment"
+          ],
+          "display_name": "UTI and Lincoln campus fall enrollment",
+          "section": "more",
+          "why_it_matters": "Fall undergraduate headcount at UTI and Lincoln campuses \u2014 an independent enrollment check beside operator prints."
+        },
+        {
+          "series_key": "educational_construction_spending",
+          "metric": "m3_avg_yoy_pct",
+          "chart_type": "line",
+          "section": "more",
+          "why_it_matters": "Public educational construction \u2014 a capacity backdrop for vocational campuses."
+        },
+        {
+          "series_key": "usaspending_perkins_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Perkins grants for career and technical education \u2014 public funding beside operator enrollment."
+        },
+        {
+          "series_key": "usaspending_apprenticeship_obligations",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Federal Registered Apprenticeship grants \u2014 public funding for earn-and-learn pathways."
+        },
+        {
+          "series_key": "chuanzhi_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "Chuanzhi Education quarterly revenue from IT and digital-skills training."
+        },
+        {
+          "series_key": "china_edu_group_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Education Group half-year revenue from private higher and vocational campuses."
+        },
+        {
+          "series_key": "china_kepei_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Kepei half-year vocational-education revenue, including engineering majors."
+        },
+        {
+          "series_key": "china_new_higher_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China New Higher Education half-year revenue from private campuses."
+        },
+        {
+          "series_key": "china_sci_edu_revenue",
+          "metric": "raw",
+          "chart_type": "bar",
+          "section": "more",
+          "why_it_matters": "China Science and Education applied-education revenue."
         }
       ]
     }

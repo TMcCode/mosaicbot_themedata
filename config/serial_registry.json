@@ -24,6 +24,10 @@
       "source": "fmp",
       "family": "employees"
     },
+    "fmp_hk_semiannual_revenue": {
+      "source": "fmp",
+      "family": "revenue"
+    },
     "fmp_income_field": {
       "source": "fmp",
       "family": "income"
@@ -88,7 +92,7 @@
     "anp_santos_bulletin|0000": 1,
     "apptopia|0000": 3,
     "arctic_shift_reddit|0000": 5,
-    "arctic_shift|0000": 946,
+    "arctic_shift|0000": 952,
     "argus_information_advisory|0000": 3,
     "argus_media|0000": 1,
     "artemis_public|0000": 5,
@@ -107,7 +111,7 @@
     "bloomberg_second_measure|0000": 2,
     "bloomberg|0000": 2,
     "bls_qcew_open|0000": 4,
-    "bls|0000": 25,
+    "bls|0000": 30,
     "bts_border|0000": 2,
     "c_r_research|0000": 3,
     "ca_ag_breaches|0000": 1,
@@ -126,7 +130,7 @@
     "centercheck|0000": 3,
     "cftc|0000": 2,
     "chartic|0000": 2,
-    "chinadata_trade|0000": 2,
+    "chinadata_trade|0000": 4,
     "chinadata|0000": 2,
     "cignal_ai|0000": 2,
     "circana|0000": 3,
@@ -169,7 +173,7 @@
     "dell_oro_group|0000": 2,
     "derived|ratio": 36,
     "derived|spread": 2,
-    "derived|sum": 173,
+    "derived|sum": 181,
     "descartes_datamyne|0000": 3,
     "descartes_labs|0000": 2,
     "dramexchange|0000": 9,
@@ -205,26 +209,27 @@
     "fetch|0000": 3,
     "firstparty|0000": 1,
     "flightradar24|0000": 2,
-    "fmp|balance_field_ticker": 15,
-    "fmp|capex": 58,
+    "fmp|balance_field_ticker": 23,
+    "fmp|capex": 60,
     "fmp|cashflow_field_ticker": 14,
     "fmp|deferred_revenue": 1,
-    "fmp|employees": 5,
+    "fmp|employees": 7,
     "fmp|eod_monthly": 1,
     "fmp|gross_margin": 12,
     "fmp|income": 12,
     "fmp|inv_to_sales": 3,
     "fmp|operating_margin": 1,
-    "fmp|revenue": 961,
+    "fmp|revenue": 974,
     "fmp|revenue_per_employee": 5,
     "fmp|segment_share": 2,
-    "fmp|transcript": 70,
+    "fmp|transcript": 71,
     "fmp|transcript_keywords_ticker": 3,
+    "fmp|transcript_metric": 5,
     "forrester|0000": 3,
     "forwardkeys_amadeus|0000": 2,
     "forwardkeys|0000": 4,
     "foursquare|0000": 3,
-    "fred|0000": 189,
+    "fred|0000": 192,
     "freightos|0000": 2,
     "freightwaves_sonar|0000": 3,
     "freightwaves|0000": 3,
@@ -261,9 +266,10 @@
     "idem_est_research_advisory|0000": 4,
     "importgenius|0000": 2,
     "indagari|0000": 2,
-    "indeed_hiring_lab|0000": 13,
+    "indeed_hiring_lab|0000": 16,
     "industrial_info_resources|0000": 2,
     "insight_strategy_group_marketcas|0000": 3,
+    "ipeds_completions|0000": 2,
     "iqvia|0000": 5,
     "iri|0000": 2,
     "itunes_ratings|0000": 2,
@@ -331,6 +337,7 @@
     "numerator|0000": 3,
     "nvd_cve|0000": 1,
     "oag|0000": 3,
+    "oews|0000": 4,
     "ons_revolut|0000": 1,
     "ons|0000": 7,
     "openfda_510k|0000": 1,
@@ -392,6 +399,7 @@
     "safegraph|0000": 2,
     "sandalwood_advisors|0000": 3,
     "schoen_cooperman_research|0000": 3,
+    "scorecard_enrollment|0000": 2,
     "scryfall|0000": 2,
     "sec_edgar|0000": 2,
     "sec_efts_compliance|0000": 1,
@@ -435,7 +443,7 @@
     "tickertrends|0000": 2,
     "tonies_catalog|0000": 2,
     "trading_economics|0000": 74,
-    "trading_economics|indicator": 16,
+    "trading_economics|indicator": 17,
     "trendforce|0000": 3,
     "trilliant_health|0000": 2,
     "truveta|0000": 3,
@@ -447,7 +455,7 @@
     "umbra|0000": 2,
     "ursa_space_systems|0000": 3,
     "us_courts_bankruptcy|0000": 2,
-    "usaspending|0000": 54,
+    "usaspending|0000": 56,
     "usda_ams|0000": 2,
     "usdm|0000": 1,
     "usgs_mcs|0000": 1,
@@ -465,7 +473,7 @@
     "weatheroptics|0000": 2,
     "wikimedia|0000": 1,
     "wikipedia_pageviews_basket|0000": 1,
-    "wikipedia_pageviews|0000": 113,
+    "wikipedia_pageviews|0000": 119,
     "wsl_strategic_retail|0000": 3,
     "xeneta|0000": 3,
     "xmap|0000": 3,
@@ -3482,6 +3490,38 @@
         }
       ]
     },
+    "amd_china_revenue": {
+      "serial": "fmp-revenue-0962-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 962,
+      "series_keys": [
+        "amd_china_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "amd_china_revenue",
+          "serial": "fmp-revenue-0962-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "amec_deferred_revenue": {
+      "serial": "fmp-balance_field_ticker-0016-0001",
+      "source": "fmp",
+      "family": "balance_field_ticker",
+      "dataset_n": 16,
+      "series_keys": [
+        "amec_deferred_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "amec_deferred_revenue",
+          "serial": "fmp-balance_field_ticker-0016-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "amec_revenue": {
       "serial": "fmp-revenue-0592-0001",
       "source": "fmp",
@@ -4678,6 +4718,22 @@
         {
           "series_key": "asml_arf_immersion_revenue",
           "serial": "fmp-revenue-0031-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "asml_china_revenue": {
+      "serial": "fmp-revenue-0963-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 963,
+      "series_keys": [
+        "asml_china_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "asml_china_revenue",
+          "serial": "fmp-revenue-0963-0001",
           "series_n": 1
         }
       ]
@@ -8890,6 +8946,22 @@
         }
       ]
     },
+    "cdns_china_revenue": {
+      "serial": "fmp-revenue-0964-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 964,
+      "series_keys": [
+        "cdns_china_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "cdns_china_revenue",
+          "serial": "fmp-revenue-0964-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "cdns_revenue": {
       "serial": "fmp-revenue-0370-0001",
       "source": "fmp",
@@ -9842,6 +9914,54 @@
         }
       ]
     },
+    "china_east_edu_revenue": {
+      "serial": "fmp-revenue-0966-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 966,
+      "series_keys": [
+        "china_east_edu_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "china_east_edu_revenue",
+          "serial": "fmp-revenue-0966-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "china_edu_group_revenue": {
+      "serial": "fmp-revenue-0967-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 967,
+      "series_keys": [
+        "china_edu_group_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "china_edu_group_revenue",
+          "serial": "fmp-revenue-0967-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "china_exports_yoy": {
+      "serial": "trading_economics-indicator-0017-0001",
+      "source": "trading_economics",
+      "family": "indicator",
+      "dataset_n": 17,
+      "series_keys": [
+        "china_exports_yoy"
+      ],
+      "series": [
+        {
+          "series_key": "china_exports_yoy",
+          "serial": "trading_economics-indicator-0017-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "china_fdi_yoy": {
       "serial": "trading_economics-indicator-0013-0001",
       "source": "trading_economics",
@@ -9870,6 +9990,22 @@
         {
           "series_key": "china_fixed_asset_investment_yoy",
           "serial": "trading_economics-indicator-0003-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "china_ic_imports": {
+      "serial": "chinadata_trade-0000-0003-0001",
+      "source": "chinadata_trade",
+      "family": "0000",
+      "dataset_n": 3,
+      "series_keys": [
+        "china_ic_imports"
+      ],
+      "series": [
+        {
+          "series_key": "china_ic_imports",
+          "serial": "chinadata_trade-0000-0003-0001",
           "series_n": 1
         }
       ]
@@ -9922,6 +10058,22 @@
         }
       ]
     },
+    "china_kepei_revenue": {
+      "serial": "fmp-revenue-0968-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 968,
+      "series_keys": [
+        "china_kepei_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "china_kepei_revenue",
+          "serial": "fmp-revenue-0968-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "china_lpr_5y": {
       "serial": "trading_economics-indicator-0005-0001",
       "source": "trading_economics",
@@ -9934,6 +10086,22 @@
         {
           "series_key": "china_lpr_5y",
           "serial": "trading_economics-indicator-0005-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "china_new_higher_edu_revenue": {
+      "serial": "fmp-revenue-0969-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 969,
+      "series_keys": [
+        "china_new_higher_edu_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "china_new_higher_edu_revenue",
+          "serial": "fmp-revenue-0969-0001",
           "series_n": 1
         }
       ]
@@ -9970,6 +10138,22 @@
         }
       ]
     },
+    "china_processor_imports": {
+      "serial": "chinadata_trade-0000-0004-0001",
+      "source": "chinadata_trade",
+      "family": "0000",
+      "dataset_n": 4,
+      "series_keys": [
+        "china_processor_imports"
+      ],
+      "series": [
+        {
+          "series_key": "china_processor_imports",
+          "serial": "chinadata_trade-0000-0004-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "china_retail_sales_yoy": {
       "serial": "trading_economics-0000-0001-0001",
       "source": "trading_economics",
@@ -9982,6 +10166,22 @@
         {
           "series_key": "china_retail_sales_yoy",
           "serial": "trading_economics-0000-0001-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "china_sci_edu_revenue": {
+      "serial": "fmp-revenue-0970-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 970,
+      "series_keys": [
+        "china_sci_edu_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "china_sci_edu_revenue",
+          "serial": "fmp-revenue-0970-0001",
           "series_n": 1
         }
       ]
@@ -10014,6 +10214,22 @@
         {
           "series_key": "china_semiconductor_exports",
           "serial": "trading_economics-indicator-0006-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "china_wfe_deferred_revenue": {
+      "serial": "derived-sum-0174-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 174,
+      "series_keys": [
+        "china_wfe_deferred_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "china_wfe_deferred_revenue",
+          "serial": "derived-sum-0174-0001",
           "series_n": 1
         }
       ]
@@ -10190,6 +10406,22 @@
         {
           "series_key": "chrt_revenue",
           "serial": "fmp-revenue-0925-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "chuanzhi_edu_revenue": {
+      "serial": "fmp-revenue-0971-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 971,
+      "series_keys": [
+        "chuanzhi_edu_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "chuanzhi_edu_revenue",
+          "serial": "fmp-revenue-0971-0001",
           "series_n": 1
         }
       ]
@@ -14610,6 +14842,22 @@
         }
       ]
     },
+    "dc_workforce_transcript_keywords": {
+      "serial": "fmp-transcript-0071-0001",
+      "source": "fmp",
+      "family": "transcript",
+      "dataset_n": 71,
+      "series_keys": [
+        "dc_workforce_transcript_keywords"
+      ],
+      "series": [
+        {
+          "series_key": "dc_workforce_transcript_keywords",
+          "serial": "fmp-transcript-0071-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "dcb_bottleneck_category_posts": {
       "serial": "arctic_shift-0000-0752-0001",
       "source": "arctic_shift",
@@ -14926,6 +15174,102 @@
         {
           "series_key": "dcp_sub_envsci_volume",
           "serial": "arctic_shift-0000-0925-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dcw_skilled_trades_sentiment": {
+      "serial": "arctic_shift-0000-0947-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 947,
+      "series_keys": [
+        "dcw_skilled_trades_sentiment"
+      ],
+      "series": [
+        {
+          "series_key": "dcw_skilled_trades_sentiment",
+          "serial": "arctic_shift-0000-0947-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dcw_skilled_trades_shortage_mentions": {
+      "serial": "arctic_shift-0000-0948-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 948,
+      "series_keys": [
+        "dcw_skilled_trades_shortage_mentions"
+      ],
+      "series": [
+        {
+          "series_key": "dcw_skilled_trades_shortage_mentions",
+          "serial": "arctic_shift-0000-0948-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dcw_sub_datacenter_volume": {
+      "serial": "arctic_shift-0000-0949-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 949,
+      "series_keys": [
+        "dcw_sub_datacenter_volume"
+      ],
+      "series": [
+        {
+          "series_key": "dcw_sub_datacenter_volume",
+          "serial": "arctic_shift-0000-0949-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dcw_sub_electricians_volume": {
+      "serial": "arctic_shift-0000-0950-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 950,
+      "series_keys": [
+        "dcw_sub_electricians_volume"
+      ],
+      "series": [
+        {
+          "series_key": "dcw_sub_electricians_volume",
+          "serial": "arctic_shift-0000-0950-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dcw_sub_hvac_volume": {
+      "serial": "arctic_shift-0000-0951-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 951,
+      "series_keys": [
+        "dcw_sub_hvac_volume"
+      ],
+      "series": [
+        {
+          "series_key": "dcw_sub_hvac_volume",
+          "serial": "arctic_shift-0000-0951-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "dcw_trade_brand_mentions": {
+      "serial": "arctic_shift-0000-0952-0001",
+      "source": "arctic_shift",
+      "family": "0000",
+      "dataset_n": 952,
+      "series_keys": [
+        "dcw_trade_brand_mentions"
+      ],
+      "series": [
+        {
+          "series_key": "dcw_trade_brand_mentions",
+          "serial": "arctic_shift-0000-0952-0001",
           "series_n": 1
         }
       ]
@@ -18418,6 +18762,22 @@
         }
       ]
     },
+    "eda_incumbent_china_revenue": {
+      "serial": "derived-sum-0175-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 175,
+      "series_keys": [
+        "eda_incumbent_china_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "eda_incumbent_china_revenue",
+          "serial": "derived-sum-0175-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "edgar_trump_dilution_filings": {
       "serial": "sec_edgar-0000-0001-0001",
       "source": "sec_edgar",
@@ -18446,6 +18806,22 @@
         {
           "series_key": "edge_platform_revenue",
           "serial": "fmp-revenue-0102-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "educational_construction_spending": {
+      "serial": "fred-0000-0190-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 190,
+      "series_keys": [
+        "educational_construction_spending"
+      ],
+      "series": [
+        {
+          "series_key": "educational_construction_spending",
+          "serial": "fred-0000-0190-0001",
           "series_n": 1
         }
       ]
@@ -18910,6 +19286,54 @@
         {
           "series_key": "elder_care_transcript_keywords",
           "serial": "fmp-transcript-0054-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "electrical_contractor_ahe": {
+      "serial": "bls-0000-0026-0001",
+      "source": "bls",
+      "family": "0000",
+      "dataset_n": 26,
+      "series_keys": [
+        "electrical_contractor_ahe"
+      ],
+      "series": [
+        {
+          "series_key": "electrical_contractor_ahe",
+          "serial": "bls-0000-0026-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "electrical_contractor_employment": {
+      "serial": "bls-0000-0027-0001",
+      "source": "bls",
+      "family": "0000",
+      "dataset_n": 27,
+      "series_keys": [
+        "electrical_contractor_employment"
+      ],
+      "series": [
+        {
+          "series_key": "electrical_contractor_employment",
+          "serial": "bls-0000-0027-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "electrical_equipment_ppi": {
+      "serial": "fred-0000-0191-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 191,
+      "series_keys": [
+        "electrical_equipment_ppi"
+      ],
+      "series": [
+        {
+          "series_key": "electrical_equipment_ppi",
+          "serial": "fred-0000-0191-0001",
           "series_n": 1
         }
       ]
@@ -30068,6 +30492,54 @@
         }
       ]
     },
+    "hvac_contractor_ahe": {
+      "serial": "bls-0000-0028-0001",
+      "source": "bls",
+      "family": "0000",
+      "dataset_n": 28,
+      "series_keys": [
+        "hvac_contractor_ahe"
+      ],
+      "series": [
+        {
+          "series_key": "hvac_contractor_ahe",
+          "serial": "bls-0000-0028-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "hvac_contractor_employment": {
+      "serial": "bls-0000-0029-0001",
+      "source": "bls",
+      "family": "0000",
+      "dataset_n": 29,
+      "series_keys": [
+        "hvac_contractor_employment"
+      ],
+      "series": [
+        {
+          "series_key": "hvac_contractor_employment",
+          "serial": "bls-0000-0029-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "hwatsing_deferred_revenue": {
+      "serial": "fmp-balance_field_ticker-0017-0001",
+      "source": "fmp",
+      "family": "balance_field_ticker",
+      "dataset_n": 17,
+      "series_keys": [
+        "hwatsing_deferred_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "hwatsing_deferred_revenue",
+          "serial": "fmp-balance_field_ticker-0017-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "hwatsing_revenue": {
       "serial": "fmp-revenue-0597-0001",
       "source": "fmp",
@@ -30964,6 +31436,22 @@
         }
       ]
     },
+    "indeed_construction_postings": {
+      "serial": "indeed_hiring_lab-0000-0014-0001",
+      "source": "indeed_hiring_lab",
+      "family": "0000",
+      "dataset_n": 14,
+      "series_keys": [
+        "indeed_construction_postings"
+      ],
+      "series": [
+        {
+          "series_key": "indeed_construction_postings",
+          "serial": "indeed_hiring_lab-0000-0014-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "indeed_de_chem_eng_postings": {
       "serial": "indeed_hiring_lab-0000-0009-0001",
       "source": "indeed_hiring_lab",
@@ -31008,6 +31496,22 @@
         {
           "series_key": "indeed_de_prod_mfg_postings",
           "serial": "indeed_hiring_lab-0000-0011-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "indeed_education_instruction_postings": {
+      "serial": "indeed_hiring_lab-0000-0015-0001",
+      "source": "indeed_hiring_lab",
+      "family": "0000",
+      "dataset_n": 15,
+      "series_keys": [
+        "indeed_education_instruction_postings"
+      ],
+      "series": [
+        {
+          "series_key": "indeed_education_instruction_postings",
+          "serial": "indeed_hiring_lab-0000-0015-0001",
           "series_n": 1
         }
       ]
@@ -31088,6 +31592,22 @@
         {
           "series_key": "indeed_ind_eng_postings",
           "serial": "indeed_hiring_lab-0000-0007-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "indeed_installation_maintenance_postings": {
+      "serial": "indeed_hiring_lab-0000-0016-0001",
+      "source": "indeed_hiring_lab",
+      "family": "0000",
+      "dataset_n": 16,
+      "series_keys": [
+        "indeed_installation_maintenance_postings"
+      ],
+      "series": [
+        {
+          "series_key": "indeed_installation_maintenance_postings",
+          "serial": "indeed_hiring_lab-0000-0016-0001",
           "series_n": 1
         }
       ]
@@ -31648,6 +32168,54 @@
         {
           "series_key": "ipar_revenue",
           "serial": "fmp-revenue-0400-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "ipeds_electrician_completions": {
+      "serial": "ipeds_completions-0000-0001-0001",
+      "source": "ipeds_completions",
+      "family": "0000",
+      "dataset_n": 1,
+      "series_keys": [
+        "ipeds_electrician_completions"
+      ],
+      "series": [
+        {
+          "series_key": "ipeds_electrician_completions",
+          "serial": "ipeds_completions-0000-0001-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "ipeds_electrician_hvac_completions": {
+      "serial": "derived-sum-0180-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 180,
+      "series_keys": [
+        "ipeds_electrician_hvac_completions"
+      ],
+      "series": [
+        {
+          "series_key": "ipeds_electrician_hvac_completions",
+          "serial": "derived-sum-0180-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "ipeds_hvac_completions": {
+      "serial": "ipeds_completions-0000-0002-0001",
+      "source": "ipeds_completions",
+      "family": "0000",
+      "dataset_n": 2,
+      "series_keys": [
+        "ipeds_hvac_completions"
+      ],
+      "series": [
+        {
+          "series_key": "ipeds_hvac_completions",
+          "serial": "ipeds_completions-0000-0002-0001",
           "series_n": 1
         }
       ]
@@ -33796,6 +34364,22 @@
         }
       ]
     },
+    "kingdee_deferred_revenue": {
+      "serial": "fmp-balance_field_ticker-0018-0001",
+      "source": "fmp",
+      "family": "balance_field_ticker",
+      "dataset_n": 18,
+      "series_keys": [
+        "kingdee_deferred_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "kingdee_deferred_revenue",
+          "serial": "fmp-balance_field_ticker-0018-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "kingdee_revenue": {
       "serial": "fmp-revenue-0599-0001",
       "source": "fmp",
@@ -33808,6 +34392,22 @@
         {
           "series_key": "kingdee_revenue",
           "serial": "fmp-revenue-0599-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "kingsoft_office_deferred_revenue": {
+      "serial": "fmp-balance_field_ticker-0019-0001",
+      "source": "fmp",
+      "family": "balance_field_ticker",
+      "dataset_n": 19,
+      "series_keys": [
+        "kingsoft_office_deferred_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "kingsoft_office_deferred_revenue",
+          "serial": "fmp-balance_field_ticker-0019-0001",
           "series_n": 1
         }
       ]
@@ -35552,6 +36152,134 @@
         {
           "series_key": "lightspeed_mentions",
           "serial": "arctic_shift-0000-0313-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "linc_avg_student_population_growth": {
+      "serial": "fmp-transcript_metric-0001-0001",
+      "source": "fmp",
+      "family": "transcript_metric",
+      "dataset_n": 1,
+      "series_keys": [
+        "linc_avg_student_population_growth"
+      ],
+      "series": [
+        {
+          "series_key": "linc_avg_student_population_growth",
+          "serial": "fmp-transcript_metric-0001-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "linc_capex": {
+      "serial": "fmp-capex-0059-0001",
+      "source": "fmp",
+      "family": "capex",
+      "dataset_n": 59,
+      "series_keys": [
+        "linc_capex"
+      ],
+      "series": [
+        {
+          "series_key": "linc_capex",
+          "serial": "fmp-capex-0059-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "linc_deferred_tuition": {
+      "serial": "fmp-balance_field_ticker-0022-0001",
+      "source": "fmp",
+      "family": "balance_field_ticker",
+      "dataset_n": 22,
+      "series_keys": [
+        "linc_deferred_tuition"
+      ],
+      "series": [
+        {
+          "series_key": "linc_deferred_tuition",
+          "serial": "fmp-balance_field_ticker-0022-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "linc_employees": {
+      "serial": "fmp-employees-0006-0001",
+      "source": "fmp",
+      "family": "employees",
+      "dataset_n": 6,
+      "series_keys": [
+        "linc_employees"
+      ],
+      "series": [
+        {
+          "series_key": "linc_employees",
+          "serial": "fmp-employees-0006-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "linc_revenue": {
+      "serial": "fmp-revenue-0972-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 972,
+      "series_keys": [
+        "linc_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "linc_revenue",
+          "serial": "fmp-revenue-0972-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "linc_scorecard_enrollment": {
+      "serial": "scorecard_enrollment-0000-0001-0001",
+      "source": "scorecard_enrollment",
+      "family": "0000",
+      "dataset_n": 1,
+      "series_keys": [
+        "linc_scorecard_enrollment"
+      ],
+      "series": [
+        {
+          "series_key": "linc_scorecard_enrollment",
+          "serial": "scorecard_enrollment-0000-0001-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "linc_student_start_growth": {
+      "serial": "fmp-transcript_metric-0002-0001",
+      "source": "fmp",
+      "family": "transcript_metric",
+      "dataset_n": 2,
+      "series_keys": [
+        "linc_student_start_growth"
+      ],
+      "series": [
+        {
+          "series_key": "linc_student_start_growth",
+          "serial": "fmp-transcript_metric-0002-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "linc_student_starts": {
+      "serial": "fmp-transcript_metric-0003-0001",
+      "source": "fmp",
+      "family": "transcript_metric",
+      "dataset_n": 3,
+      "series_keys": [
+        "linc_student_starts"
+      ],
+      "series": [
+        {
+          "series_key": "linc_student_starts",
+          "serial": "fmp-transcript_metric-0003-0001",
           "series_n": 1
         }
       ]
@@ -37984,6 +38712,22 @@
         {
           "series_key": "menu_grocery_yoy_spread",
           "serial": "fred-0000-0063-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "mep_contractor_employment": {
+      "serial": "derived-sum-0176-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 176,
+      "series_keys": [
+        "mep_contractor_employment"
+      ],
+      "series": [
+        {
+          "series_key": "mep_contractor_employment",
+          "serial": "derived-sum-0176-0001",
           "series_n": 1
         }
       ]
@@ -40628,6 +41372,22 @@
         }
       ]
     },
+    "naura_deferred_revenue": {
+      "serial": "fmp-balance_field_ticker-0020-0001",
+      "source": "fmp",
+      "family": "balance_field_ticker",
+      "dataset_n": 20,
+      "series_keys": [
+        "naura_deferred_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "naura_deferred_revenue",
+          "serial": "fmp-balance_field_ticker-0020-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "naura_revenue": {
       "serial": "fmp-revenue-0603-0001",
       "source": "fmp",
@@ -41844,6 +42604,22 @@
         }
       ]
     },
+    "nonres_construction_spending": {
+      "serial": "fred-0000-0192-0001",
+      "source": "fred",
+      "family": "0000",
+      "dataset_n": 192,
+      "series_keys": [
+        "nonres_construction_spending"
+      ],
+      "series": [
+        {
+          "series_key": "nonres_construction_spending",
+          "serial": "fred-0000-0192-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "norstella_clinical_trials_catalysts": {
       "serial": "norstella-0000-0001-0001",
       "source": "norstella",
@@ -42512,6 +43288,86 @@
         {
           "series_key": "observability_revenue",
           "serial": "fmp-revenue-0203-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "oews_electrician_annual_wage": {
+      "serial": "oews-0000-0001-0001",
+      "source": "oews",
+      "family": "0000",
+      "dataset_n": 1,
+      "series_keys": [
+        "oews_electrician_annual_wage"
+      ],
+      "series": [
+        {
+          "series_key": "oews_electrician_annual_wage",
+          "serial": "oews-0000-0001-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "oews_electrician_employment": {
+      "serial": "oews-0000-0002-0001",
+      "source": "oews",
+      "family": "0000",
+      "dataset_n": 2,
+      "series_keys": [
+        "oews_electrician_employment"
+      ],
+      "series": [
+        {
+          "series_key": "oews_electrician_employment",
+          "serial": "oews-0000-0002-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "oews_hvac_annual_wage": {
+      "serial": "oews-0000-0003-0001",
+      "source": "oews",
+      "family": "0000",
+      "dataset_n": 3,
+      "series_keys": [
+        "oews_hvac_annual_wage"
+      ],
+      "series": [
+        {
+          "series_key": "oews_hvac_annual_wage",
+          "serial": "oews-0000-0003-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "oews_hvac_employment": {
+      "serial": "oews-0000-0004-0001",
+      "source": "oews",
+      "family": "0000",
+      "dataset_n": 4,
+      "series_keys": [
+        "oews_hvac_employment"
+      ],
+      "series": [
+        {
+          "series_key": "oews_hvac_employment",
+          "serial": "oews-0000-0004-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "oews_mep_occupation_employment": {
+      "serial": "derived-sum-0181-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 181,
+      "series_keys": [
+        "oews_mep_occupation_employment"
+      ],
+      "series": [
+        {
+          "series_key": "oews_mep_occupation_employment",
+          "serial": "derived-sum-0181-0001",
           "series_n": 1
         }
       ]
@@ -45396,6 +46252,22 @@
         {
           "series_key": "physicians_services_cpi",
           "serial": "fred-0000-0126-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "piotech_deferred_revenue": {
+      "serial": "fmp-balance_field_ticker-0021-0001",
+      "source": "fmp",
+      "family": "balance_field_ticker",
+      "dataset_n": 21,
+      "series_keys": [
+        "piotech_deferred_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "piotech_deferred_revenue",
+          "serial": "fmp-balance_field_ticker-0021-0001",
           "series_n": 1
         }
       ]
@@ -53084,6 +53956,22 @@
         }
       ]
     },
+    "snps_china_revenue": {
+      "serial": "fmp-revenue-0965-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 965,
+      "series_keys": [
+        "snps_china_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "snps_china_revenue",
+          "serial": "fmp-revenue-0965-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "so_amplitude_questions": {
       "serial": "stackexchange-0000-0008-0001",
       "source": "stackexchange",
@@ -53464,6 +54352,22 @@
         {
           "series_key": "sourceability_component_pricing_lead_times_telecom_semiconductors",
           "serial": "sourceability-0000-0004-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "south_china_voc_revenue": {
+      "serial": "fmp-revenue-0973-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 973,
+      "series_keys": [
+        "south_china_voc_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "south_china_voc_revenue",
+          "serial": "fmp-revenue-0973-0001",
           "series_n": 1
         }
       ]
@@ -56226,6 +57130,22 @@
         {
           "series_key": "trad_toys_member_revenue",
           "serial": "fmp-revenue-0273-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "trade_school_employment": {
+      "serial": "bls-0000-0030-0001",
+      "source": "bls",
+      "family": "0000",
+      "dataset_n": 30,
+      "series_keys": [
+        "trade_school_employment"
+      ],
+      "series": [
+        {
+          "series_key": "trade_school_employment",
+          "serial": "bls-0000-0030-0001",
           "series_n": 1
         }
       ]
@@ -59686,6 +60606,70 @@
         }
       ]
     },
+    "us_trade_school_capex": {
+      "serial": "derived-sum-0177-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 177,
+      "series_keys": [
+        "us_trade_school_capex"
+      ],
+      "series": [
+        {
+          "series_key": "us_trade_school_capex",
+          "serial": "derived-sum-0177-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "us_trade_school_deferred": {
+      "serial": "derived-sum-0178-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 178,
+      "series_keys": [
+        "us_trade_school_deferred"
+      ],
+      "series": [
+        {
+          "series_key": "us_trade_school_deferred",
+          "serial": "derived-sum-0178-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "us_trade_school_revenue": {
+      "serial": "derived-sum-0179-0001",
+      "source": "derived",
+      "family": "sum",
+      "dataset_n": 179,
+      "series_keys": [
+        "us_trade_school_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "us_trade_school_revenue",
+          "serial": "derived-sum-0179-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "usaspending_apprenticeship_obligations": {
+      "serial": "usaspending-0000-0055-0001",
+      "source": "usaspending",
+      "family": "0000",
+      "dataset_n": 55,
+      "series_keys": [
+        "usaspending_apprenticeship_obligations"
+      ],
+      "series": [
+        {
+          "series_key": "usaspending_apprenticeship_obligations",
+          "serial": "usaspending-0000-0055-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "usaspending_atlassian_awards": {
       "serial": "usaspending-0000-0003-0001",
       "source": "usaspending",
@@ -60262,6 +61246,22 @@
         }
       ]
     },
+    "usaspending_perkins_obligations": {
+      "serial": "usaspending-0000-0056-0001",
+      "source": "usaspending",
+      "family": "0000",
+      "dataset_n": 56,
+      "series_keys": [
+        "usaspending_perkins_obligations"
+      ],
+      "series": [
+        {
+          "series_key": "usaspending_perkins_obligations",
+          "serial": "usaspending-0000-0056-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "usaspending_pl_awards": {
       "serial": "usaspending-0000-0027-0001",
       "source": "usaspending",
@@ -60530,6 +61530,118 @@
         {
           "series_key": "usdc_mentions",
           "serial": "arctic_shift-0000-0530-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "uti_avg_students": {
+      "serial": "fmp-transcript_metric-0004-0001",
+      "source": "fmp",
+      "family": "transcript_metric",
+      "dataset_n": 4,
+      "series_keys": [
+        "uti_avg_students"
+      ],
+      "series": [
+        {
+          "series_key": "uti_avg_students",
+          "serial": "fmp-transcript_metric-0004-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "uti_capex": {
+      "serial": "fmp-capex-0060-0001",
+      "source": "fmp",
+      "family": "capex",
+      "dataset_n": 60,
+      "series_keys": [
+        "uti_capex"
+      ],
+      "series": [
+        {
+          "series_key": "uti_capex",
+          "serial": "fmp-capex-0060-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "uti_deferred_tuition": {
+      "serial": "fmp-balance_field_ticker-0023-0001",
+      "source": "fmp",
+      "family": "balance_field_ticker",
+      "dataset_n": 23,
+      "series_keys": [
+        "uti_deferred_tuition"
+      ],
+      "series": [
+        {
+          "series_key": "uti_deferred_tuition",
+          "serial": "fmp-balance_field_ticker-0023-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "uti_employees": {
+      "serial": "fmp-employees-0007-0001",
+      "source": "fmp",
+      "family": "employees",
+      "dataset_n": 7,
+      "series_keys": [
+        "uti_employees"
+      ],
+      "series": [
+        {
+          "series_key": "uti_employees",
+          "serial": "fmp-employees-0007-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "uti_revenue": {
+      "serial": "fmp-revenue-0974-0001",
+      "source": "fmp",
+      "family": "revenue",
+      "dataset_n": 974,
+      "series_keys": [
+        "uti_revenue"
+      ],
+      "series": [
+        {
+          "series_key": "uti_revenue",
+          "serial": "fmp-revenue-0974-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "uti_scorecard_enrollment": {
+      "serial": "scorecard_enrollment-0000-0002-0001",
+      "source": "scorecard_enrollment",
+      "family": "0000",
+      "dataset_n": 2,
+      "series_keys": [
+        "uti_scorecard_enrollment"
+      ],
+      "series": [
+        {
+          "series_key": "uti_scorecard_enrollment",
+          "serial": "scorecard_enrollment-0000-0002-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "uti_student_starts": {
+      "serial": "fmp-transcript_metric-0005-0001",
+      "source": "fmp",
+      "family": "transcript_metric",
+      "dataset_n": 5,
+      "series_keys": [
+        "uti_student_starts"
+      ],
+      "series": [
+        {
+          "series_key": "uti_student_starts",
+          "serial": "fmp-transcript_metric-0005-0001",
           "series_n": 1
         }
       ]
@@ -62718,6 +63830,22 @@
         }
       ]
     },
+    "wiki_electrician_pageviews": {
+      "serial": "wikipedia_pageviews-0000-0114-0001",
+      "source": "wikipedia_pageviews",
+      "family": "0000",
+      "dataset_n": 114,
+      "series_keys": [
+        "wiki_electrician_pageviews"
+      ],
+      "series": [
+        {
+          "series_key": "wiki_electrician_pageviews",
+          "serial": "wikipedia_pageviews-0000-0114-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "wiki_epidiolex_pageviews": {
       "serial": "wikipedia_pageviews-0000-0014-0001",
       "source": "wikipedia_pageviews",
@@ -62958,6 +64086,22 @@
         }
       ]
     },
+    "wiki_hvac_pageviews": {
+      "serial": "wikipedia_pageviews-0000-0115-0001",
+      "source": "wikipedia_pageviews",
+      "family": "0000",
+      "dataset_n": 115,
+      "series_keys": [
+        "wiki_hvac_pageviews"
+      ],
+      "series": [
+        {
+          "series_key": "wiki_hvac_pageviews",
+          "serial": "wikipedia_pageviews-0000-0115-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "wiki_izakaya_pageviews": {
       "serial": "wikipedia_pageviews-0000-0004-0001",
       "source": "wikipedia_pageviews",
@@ -63018,6 +64162,22 @@
         {
           "series_key": "wiki_large_language_model",
           "serial": "wikipedia_pageviews-0000-0045-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "wiki_lincoln_tech_pageviews": {
+      "serial": "wikipedia_pageviews-0000-0116-0001",
+      "source": "wikipedia_pageviews",
+      "family": "0000",
+      "dataset_n": 116,
+      "series_keys": [
+        "wiki_lincoln_tech_pageviews"
+      ],
+      "series": [
+        {
+          "series_key": "wiki_lincoln_tech_pageviews",
+          "serial": "wikipedia_pageviews-0000-0116-0001",
           "series_n": 1
         }
       ]
@@ -63694,6 +64854,22 @@
         }
       ]
     },
+    "wiki_trade_school_pageviews": {
+      "serial": "wikipedia_pageviews-0000-0117-0001",
+      "source": "wikipedia_pageviews",
+      "family": "0000",
+      "dataset_n": 117,
+      "series_keys": [
+        "wiki_trade_school_pageviews"
+      ],
+      "series": [
+        {
+          "series_key": "wiki_trade_school_pageviews",
+          "serial": "wikipedia_pageviews-0000-0117-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "wiki_trump_ecosystem_basket": {
       "serial": "wikipedia_pageviews-0000-0087-0001",
       "source": "wikipedia_pageviews",
@@ -63726,6 +64902,22 @@
         }
       ]
     },
+    "wiki_uti_pageviews": {
+      "serial": "wikipedia_pageviews-0000-0118-0001",
+      "source": "wikipedia_pageviews",
+      "family": "0000",
+      "dataset_n": 118,
+      "series_keys": [
+        "wiki_uti_pageviews"
+      ],
+      "series": [
+        {
+          "series_key": "wiki_uti_pageviews",
+          "serial": "wikipedia_pageviews-0000-0118-0001",
+          "series_n": 1
+        }
+      ]
+    },
     "wiki_vlcc_pageviews": {
       "serial": "wikipedia_pageviews-0000-0012-0001",
       "source": "wikipedia_pageviews",
@@ -63738,6 +64930,22 @@
         {
           "series_key": "wiki_vlcc_pageviews",
           "serial": "wikipedia_pageviews-0000-0012-0001",
+          "series_n": 1
+        }
+      ]
+    },
+    "wiki_vocational_education_pageviews": {
+      "serial": "wikipedia_pageviews-0000-0119-0001",
+      "source": "wikipedia_pageviews",
+      "family": "0000",
+      "dataset_n": 119,
+      "series_keys": [
+        "wiki_vocational_education_pageviews"
+      ],
+      "series": [
+        {
+          "series_key": "wiki_vocational_education_pageviews",
+          "serial": "wikipedia_pageviews-0000-0119-0001",
           "series_n": 1
         }
       ]
@@ -65112,6 +66320,8 @@
     "amat_hbm_revenue": "fmp-revenue-0361-0001",
     "amazon_toys_brand_presence": "amazon_bestsellers-0000-0001-0001",
     "ambea_revenue": "fmp-revenue-0888-0001",
+    "amd_china_revenue": "fmp-revenue-0962-0001",
+    "amec_deferred_revenue": "fmp-balance_field_ticker-0016-0001",
     "amec_revenue": "fmp-revenue-0592-0001",
     "amgn_revenue": "fmp-revenue-0710-0001",
     "amkr_revenue": "fmp-revenue-0362-0001",
@@ -65164,6 +66374,7 @@
     "asianbeauty_community_posts": "arctic_shift-0000-0046-0001",
     "asics_mentions": "arctic_shift-0000-0047-0001",
     "asml_arf_immersion_revenue": "fmp-revenue-0031-0001",
+    "asml_china_revenue": "fmp-revenue-0963-0001",
     "asml_nxe_revenue": "fmp-revenue-0032-0001",
     "asmodee_revenue": "fmp-revenue-0691-0001",
     "aso_anesthesiology_posts": "arctic_shift-0000-0649-0001",
@@ -65438,6 +66649,7 @@
     "cdc_nis_rsv_coverage": "cdc_nis_frvm-0000-0004-0001",
     "cdc_overdose_deaths": "cdc_overdose-0000-0001-0001",
     "cdna_service_revenue": "fmp-revenue-0051-0001",
+    "cdns_china_revenue": "fmp-revenue-0964-0001",
     "cdns_revenue": "fmp-revenue-0370-0001",
     "cdprojekt_deferred_revenue": "fmp-deferred_revenue-0001-0003",
     "cdprojekt_operating_margin": "fmp-operating_margin-0001-0003",
@@ -65498,17 +66710,26 @@
     "china_beauty_import_value": "chinadata-0000-0002-0001",
     "china_capacity_utilization": "trading_economics-indicator-0012-0001",
     "china_crude_imports": "trading_economics-indicator-0002-0001",
+    "china_east_edu_revenue": "fmp-revenue-0966-0001",
+    "china_edu_group_revenue": "fmp-revenue-0967-0001",
+    "china_exports_yoy": "trading_economics-indicator-0017-0001",
     "china_fdi_yoy": "trading_economics-indicator-0013-0001",
     "china_fixed_asset_investment_yoy": "trading_economics-indicator-0003-0001",
+    "china_ic_imports": "chinadata_trade-0000-0003-0001",
     "china_industrial_production_yoy": "trading_economics-indicator-0004-0001",
     "china_industrial_profits": "trading_economics-indicator-0014-0001",
     "china_it_software_gdp_growth": "trading_economics-indicator-0015-0001",
+    "china_kepei_revenue": "fmp-revenue-0968-0001",
     "china_lpr_5y": "trading_economics-indicator-0005-0001",
+    "china_new_higher_edu_revenue": "fmp-revenue-0969-0001",
     "china_optical_transceiver_imports": "chinadata_trade-0000-0002-0001",
     "china_ppi_yoy": "trading_economics-indicator-0016-0001",
+    "china_processor_imports": "chinadata_trade-0000-0004-0001",
     "china_retail_sales_yoy": "trading_economics-0000-0001-0001",
+    "china_sci_edu_revenue": "fmp-revenue-0970-0001",
     "china_semi_equip_imports": "chinadata_trade-0000-0001-0001",
     "china_semiconductor_exports": "trading_economics-indicator-0006-0001",
+    "china_wfe_deferred_revenue": "derived-sum-0174-0001",
     "china_wfe_gross_margin": "derived-ratio-0024-0001",
     "china_wfe_gross_profit": "fmp-income-0011-0001",
     "china_wfe_revenue": "fmp-revenue-0595-0001",
@@ -65520,6 +66741,7 @@
     "chipdesign_community_posts": "arctic_shift-0000-0111-0001",
     "chkp_revenue": "fmp-revenue-0055-0001",
     "chrt_revenue": "fmp-revenue-0925-0001",
+    "chuanzhi_edu_revenue": "fmp-revenue-0971-0001",
     "ci_games_revenue": "fmp-revenue-0959-0018",
     "cien_revenue": "fmp-revenue-0372-0001",
     "cignal_ai_optical_market_forecasts": "cignal_ai-0000-0001-0001",
@@ -65800,6 +67022,7 @@
     "dc_env_consultancy_stack": "derived-sum-0151-0001",
     "dc_env_fr_permitting_docs": "federal_register-0000-0003-0001",
     "dc_permitting_transcript_keywords": "fmp-transcript-0066-0001",
+    "dc_workforce_transcript_keywords": "fmp-transcript-0071-0001",
     "dcb_bottleneck_category_posts": "arctic_shift-0000-0752-0001",
     "dcb_cdu_mentions": "arctic_shift-0000-0753-0001",
     "dcb_community_posts": "derived-sum-0090-0001",
@@ -65820,6 +67043,12 @@
     "dcp_sub_civileng_volume": "arctic_shift-0000-0923-0001",
     "dcp_sub_datacenter_volume": "arctic_shift-0000-0924-0001",
     "dcp_sub_envsci_volume": "arctic_shift-0000-0925-0001",
+    "dcw_skilled_trades_sentiment": "arctic_shift-0000-0947-0001",
+    "dcw_skilled_trades_shortage_mentions": "arctic_shift-0000-0948-0001",
+    "dcw_sub_datacenter_volume": "arctic_shift-0000-0949-0001",
+    "dcw_sub_electricians_volume": "arctic_shift-0000-0950-0001",
+    "dcw_sub_hvac_volume": "arctic_shift-0000-0951-0001",
+    "dcw_trade_brand_mentions": "arctic_shift-0000-0952-0001",
     "dd_electronics_industrial_revenue": "fmp-revenue-0516-0001",
     "ddog_revenue": "fmp-revenue-0085-0001",
     "ddr4_16gb_die_spot": "dramexchange-0000-0001-0001",
@@ -66011,9 +67240,11 @@
     "ecommerce_mail_order_sales": "fred-0000-0035-0001",
     "ecommerce_retail_sales": "fred-0000-0036-0001",
     "ecommerce_sales_share": "fred-0000-0037-0001",
+    "eda_incumbent_china_revenue": "derived-sum-0175-0001",
     "edgar_nvda_complex_8k_101": "sec_edgar-0000-0002-0001",
     "edgar_trump_dilution_filings": "sec_edgar-0000-0001-0001",
     "edge_platform_revenue": "fmp-revenue-0102-0001",
+    "educational_construction_spending": "fred-0000-0190-0001",
     "eduvantis_benchmarking_enrollment_analytics": "eduvantis-0000-0001-0001",
     "eduvantis_higher_education_market_research": "eduvantis-0000-0002-0001",
     "eduvantis_student_prospect_surveys": "eduvantis-0000-0003-0001",
@@ -66043,6 +67274,9 @@
     "el_pollo_loco_mentions": "arctic_shift-0000-0196-0001",
     "el_revenue": "fmp-revenue-0383-0001",
     "elder_care_transcript_keywords": "fmp-transcript-0054-0001",
+    "electrical_contractor_ahe": "bls-0000-0026-0001",
+    "electrical_contractor_employment": "bls-0000-0027-0001",
+    "electrical_equipment_ppi": "fred-0000-0191-0001",
     "electron_mentions": "arctic_shift-0000-0197-0001",
     "eleven_bit_revenue": "fmp-revenue-0959-0016",
     "elite_material_2383_revenue": "fmp-revenue-0504-0001",
@@ -66638,6 +67872,9 @@
     "hut_hpc_cloud_revenue": "fmp-revenue-0464-0001",
     "hut_revenue": "fmp-revenue-0773-0001",
     "hvac_community_posts": "arctic_shift-0000-0261-0001",
+    "hvac_contractor_ahe": "bls-0000-0028-0001",
+    "hvac_contractor_employment": "bls-0000-0029-0001",
+    "hwatsing_deferred_revenue": "fmp-balance_field_ticker-0017-0001",
     "hwatsing_revenue": "fmp-revenue-0597-0001",
     "hybe_revenue": "fmp-revenue-0794-0001",
     "hygon_revenue": "fmp-revenue-0598-0001",
@@ -66696,14 +67933,17 @@
     "indagari_consumer_card_transactions": "indagari-0000-0001-0001",
     "indagari_merchant_category_spending_analytics": "indagari-0000-0002-0001",
     "indeed_civil_engineering_postings": "indeed_hiring_lab-0000-0005-0001",
+    "indeed_construction_postings": "indeed_hiring_lab-0000-0014-0001",
     "indeed_de_chem_eng_postings": "indeed_hiring_lab-0000-0009-0001",
     "indeed_de_elec_eng_postings": "indeed_hiring_lab-0000-0010-0001",
     "indeed_de_prod_mfg_postings": "indeed_hiring_lab-0000-0011-0001",
+    "indeed_education_instruction_postings": "indeed_hiring_lab-0000-0015-0001",
     "indeed_electrical_engineering_postings": "indeed_hiring_lab-0000-0006-0001",
     "indeed_food_service_postings": "indeed_hiring_lab-0000-0001-0001",
     "indeed_fr_prod_mfg_postings": "indeed_hiring_lab-0000-0012-0001",
     "indeed_gb_prod_mfg_postings": "indeed_hiring_lab-0000-0013-0001",
     "indeed_ind_eng_postings": "indeed_hiring_lab-0000-0007-0001",
+    "indeed_installation_maintenance_postings": "indeed_hiring_lab-0000-0016-0001",
     "indeed_legal_postings": "indeed_hiring_lab-0000-0002-0001",
     "indeed_maint_postings": "indeed_hiring_lab-0000-0008-0001",
     "indeed_management_postings": "indeed_hiring_lab-0000-0003-0001",
@@ -66741,6 +67981,9 @@
     "intu_revenue": "fmp-revenue-0399-0001",
     "intuit_mentions": "arctic_shift-0000-0272-0001",
     "ipar_revenue": "fmp-revenue-0400-0001",
+    "ipeds_electrician_completions": "ipeds_completions-0000-0001-0001",
+    "ipeds_electrician_hvac_completions": "derived-sum-0180-0001",
+    "ipeds_hvac_completions": "ipeds_completions-0000-0002-0001",
     "ipgp_dew_revenue": "fmp-revenue-0401-0001",
     "ipsos_mentions": "arctic_shift-0000-0273-0001",
     "iqe_revenue": "fmp-revenue-0326-0001",
@@ -66882,7 +68125,9 @@
     "kidult_pureplay_quarterly_stack": "derived-sum-0168-0001",
     "kidult_semiannual_stack": "derived-sum-0169-0001",
     "kidult_transcript_keywords": "fmp-transcript-0069-0001",
+    "kingdee_deferred_revenue": "fmp-balance_field_ticker-0018-0001",
     "kingdee_revenue": "fmp-revenue-0599-0001",
+    "kingsoft_office_deferred_revenue": "fmp-balance_field_ticker-0019-0001",
     "kingsoft_office_revenue": "fmp-revenue-0600-0001",
     "kinsus_revenue": "fmp-revenue-0160-0001",
     "kioxia_mentions": "arctic_shift-0000-0278-0001",
@@ -66998,6 +68243,14 @@
     "lightcounting_datacenter_networking_forecasts": "lightcounting-0000-0001-0001",
     "lightcounting_optical_component_shipments_market_share": "lightcounting-0000-0002-0001",
     "lightspeed_mentions": "arctic_shift-0000-0313-0001",
+    "linc_avg_student_population_growth": "fmp-transcript_metric-0001-0001",
+    "linc_capex": "fmp-capex-0059-0001",
+    "linc_deferred_tuition": "fmp-balance_field_ticker-0022-0001",
+    "linc_employees": "fmp-employees-0006-0001",
+    "linc_revenue": "fmp-revenue-0972-0001",
+    "linc_scorecard_enrollment": "scorecard_enrollment-0000-0001-0001",
+    "linc_student_start_growth": "fmp-transcript_metric-0002-0001",
+    "linc_student_starts": "fmp-transcript_metric-0003-0001",
     "lind_revenue": "fmp-revenue-0165-0001",
     "lindblad_mentions": "arctic_shift-0000-0314-0001",
     "linerlytica_container_vessel_fleet_data": "linerlytica-0000-0001-0001",
@@ -67155,6 +68408,7 @@
     "meg_revenue": "fmp-revenue-0897-0001",
     "memory_ic_import_value": "census_trade-0000-0011-0001",
     "menu_grocery_yoy_spread": "fred-0000-0063-0001",
+    "mep_contractor_employment": "derived-sum-0176-0001",
     "mergermarket_m_a_deals_transactions": "mergermarket-0000-0001-0001",
     "mergermarket_potential_deals_event_intelligence": "mergermarket-0000-0002-0001",
     "merics_china_economic_industry_research": "merics-0000-0001-0001",
@@ -67334,6 +68588,7 @@
     "nat_revenue": "fmp-revenue-0330-0001",
     "nat_spot_revenue": "fmp-revenue-0331-0001",
     "nat_time_revenue": "fmp-revenue-0332-0001",
+    "naura_deferred_revenue": "fmp-balance_field_ticker-0020-0001",
     "naura_revenue": "fmp-revenue-0603-0001",
     "nbis_capex": "fmp-capex-0029-0001",
     "nbis_revenue": "fmp-revenue-0467-0001",
@@ -67416,6 +68671,7 @@
     "nondefense_capex_new_orders": "fred-0000-0070-0001",
     "nonfarm_payrolls": "fred-0000-0071-0001",
     "nonfarm_productivity": "fred-0000-0072-0001",
+    "nonres_construction_spending": "fred-0000-0192-0001",
     "norstella_clinical_trials_catalysts": "norstella-0000-0001-0001",
     "norstella_drug_forecasts_commercial_intelligence": "norstella-0000-0002-0001",
     "norstella_drug_pipeline_asset_intelligence": "norstella-0000-0003-0001",
@@ -67476,6 +68732,11 @@
     "oag_bookings_travel_demand": "oag-0000-0003-0001",
     "oats_ppi": "fred-0000-0075-0001",
     "observability_revenue": "fmp-revenue-0203-0001",
+    "oews_electrician_annual_wage": "oews-0000-0001-0001",
+    "oews_electrician_employment": "oews-0000-0002-0001",
+    "oews_hvac_annual_wage": "oews-0000-0003-0001",
+    "oews_hvac_employment": "oews-0000-0004-0001",
+    "oews_mep_occupation_employment": "derived-sum-0181-0001",
     "ofv_shipping_posts": "arctic_shift-0000-0350-0001",
     "ofv_vitards_posts": "arctic_shift-0000-0351-0001",
     "ofv_vlcc_talk_mentions": "arctic_shift-0000-0352-0001",
@@ -67662,6 +68923,7 @@
     "photonics_materials_pureplay_revenue": "fmp-revenue-0334-0001",
     "physician_offices_employment": "fred-0000-0080-0001",
     "physicians_services_cpi": "fred-0000-0126-0001",
+    "piotech_deferred_revenue": "fmp-balance_field_ticker-0021-0001",
     "piotech_revenue": "fmp-revenue-0605-0001",
     "pjm_bra_rto_clearing_price": "pjm-0000-0001-0001",
     "pl_defense_capex_eur_b": "eurostat-0000-0018-0001",
@@ -68173,6 +69435,7 @@
     "snf_ppi": "fred-0000-0151-0001",
     "snow_product_revenue": "fmp-revenue-0256-0001",
     "snow_revenue": "fmp-revenue-0017-0001",
+    "snps_china_revenue": "fmp-revenue-0965-0001",
     "so_amplitude_questions": "stackexchange-0000-0008-0001",
     "so_bi_tag_stack": "derived-sum-0051-0001",
     "so_microsoft_fabric_questions": "stackexchange-0000-0011-0001",
@@ -68198,6 +69461,7 @@
     "sourceability_component_pricing_lead_times_3": "sourceability-0000-0002-0001",
     "sourceability_component_pricing_lead_times_4": "sourceability-0000-0003-0001",
     "sourceability_component_pricing_lead_times_telecom_semiconductors": "sourceability-0000-0004-0001",
+    "south_china_voc_revenue": "fmp-revenue-0973-0001",
     "soy_price": "fred-0000-0096-0001",
     "soybean_price_usd": "fred-0000-0097-0001",
     "space_launch_brand_sentiment": "arctic_shift-0000-0487-0001",
@@ -68393,6 +69657,7 @@
     "tpr_coach": "fmp-revenue-0756-0001",
     "tractor_supply_mentions": "arctic_shift-0000-0511-0001",
     "trad_toys_member_revenue": "fmp-revenue-0273-0001",
+    "trade_school_employment": "bls-0000-0030-0001",
     "trading_economics": "trading_economics-0000-0072-0001",
     "trading_economics_agriculture": "trading_economics-0000-0005-0001",
     "trading_economics_agriculture_biofuels": "trading_economics-0000-0006-0001",
@@ -68635,7 +69900,11 @@
     "us_recreation_services_pce": "fred-0000-0189-0002",
     "us_semi_equip_exports_to_china": "census_exports-0000-0001-0001",
     "us_software_publishers_ppi": "fred-0000-0189-0001",
+    "us_trade_school_capex": "derived-sum-0177-0001",
+    "us_trade_school_deferred": "derived-sum-0178-0001",
+    "us_trade_school_revenue": "derived-sum-0179-0001",
     "us_video_audio_cpi": "fred-0000-0189-0003",
+    "usaspending_apprenticeship_obligations": "usaspending-0000-0055-0001",
     "usaspending_atlassian_awards": "usaspending-0000-0003-0001",
     "usaspending_avio_awards": "usaspending-0000-0004-0001",
     "usaspending_bksy_awards": "usaspending-0000-0005-0001",
@@ -68672,6 +69941,7 @@
     "usaspending_opensource_redhat": "usaspending-0000-0025-0001",
     "usaspending_pacb_awards": "usaspending-0000-0026-0001",
     "usaspending_palantir_analytics": "usaspending-0000-0039-0001",
+    "usaspending_perkins_obligations": "usaspending-0000-0056-0001",
     "usaspending_pl_awards": "usaspending-0000-0027-0001",
     "usaspending_platform_zt": "usaspending-0000-0028-0001",
     "usaspending_rklb_awards": "usaspending-0000-0029-0001",
@@ -68689,6 +69959,13 @@
     "usda_precision_ag_obligations": "usaspending-0000-0035-0001",
     "usdc_circulating": "defillama-0000-0005-0001",
     "usdc_mentions": "arctic_shift-0000-0530-0001",
+    "uti_avg_students": "fmp-transcript_metric-0004-0001",
+    "uti_capex": "fmp-capex-0060-0001",
+    "uti_deferred_tuition": "fmp-balance_field_ticker-0023-0001",
+    "uti_employees": "fmp-employees-0007-0001",
+    "uti_revenue": "fmp-revenue-0974-0001",
+    "uti_scorecard_enrollment": "scorecard_enrollment-0000-0002-0001",
+    "uti_student_starts": "fmp-transcript_metric-0005-0001",
     "uwmc_revenue": "fmp-revenue-0824-0001",
     "uxc_conversion_enrichment": "uxc-0000-0001-0001",
     "uxc_uranium_long_term_price": "uxc-0000-0002-0001",
@@ -68828,6 +70105,7 @@
     "wiki_digital_realty_pageviews": "wikipedia_pageviews-0000-0050-0001",
     "wiki_dnd_pageviews": "wikipedia_pageviews-0000-0058-0001",
     "wiki_elder_care_basket": "wikipedia_pageviews-0000-0086-0001",
+    "wiki_electrician_pageviews": "wikipedia_pageviews-0000-0114-0001",
     "wiki_epidiolex_pageviews": "wikipedia_pageviews-0000-0014-0001",
     "wiki_equinix_pageviews": "wikipedia_pageviews-0000-0051-0001",
     "wiki_eurofins_pageviews": "wikipedia_pageviews-0000-0036-0001",
@@ -68845,10 +70123,12 @@
     "wiki_hot_wheels_pageviews": "wikipedia_pageviews-0000-0003-0001",
     "wiki_hp_pageviews": "wikipedia_pageviews-0000-0017-0001",
     "wiki_huawei_ascend_pageviews": "wikipedia_pageviews-0000-0047-0001",
+    "wiki_hvac_pageviews": "wikipedia_pageviews-0000-0115-0001",
     "wiki_izakaya_pageviews": "wikipedia_pageviews-0000-0004-0001",
     "wiki_kidult_ip_basket": "wikipedia_pageviews-0000-0108-0001",
     "wiki_labubu_pageviews": "wikipedia_pageviews-0000-0005-0001",
     "wiki_large_language_model": "wikipedia_pageviews-0000-0045-0001",
+    "wiki_lincoln_tech_pageviews": "wikipedia_pageviews-0000-0116-0001",
     "wiki_loongson_pageviews": "wikipedia_pageviews-0000-0039-0001",
     "wiki_lorcana_pageviews": "wikipedia_pageviews-0000-0061-0001",
     "wiki_mfa_pageviews": "wikipedia_pageviews-0000-0027-0001",
@@ -68896,9 +70176,12 @@
     "wiki_tentpole_basket": "wikimedia-0000-0001-0001",
     "wiki_tonies_pageviews": "wikipedia_pageviews-0000-0009-0001",
     "wiki_toy_brand_pageviews": "wikipedia_pageviews-0000-0010-0001",
+    "wiki_trade_school_pageviews": "wikipedia_pageviews-0000-0117-0001",
     "wiki_trump_ecosystem_basket": "wikipedia_pageviews-0000-0087-0001",
     "wiki_upwork_pageviews": "wikipedia_pageviews-0000-0069-0001",
+    "wiki_uti_pageviews": "wikipedia_pageviews-0000-0118-0001",
     "wiki_vlcc_pageviews": "wikipedia_pageviews-0000-0012-0001",
+    "wiki_vocational_education_pageviews": "wikipedia_pageviews-0000-0119-0001",
     "wiki_warhammer_pageviews": "wikipedia_pageviews-0000-0060-0001",
     "wiki_wegovy_pageviews": "wikipedia_pageviews-0000-0074-0001",
     "wiki_wetherspoons_pageviews": "wikipedia_pageviews-0000-0011-0001",

@@ -89368,6 +89368,1476 @@
       "serial_family": "0000",
       "serial_dataset_n": 8,
       "serial_series_n": 1
+    },
+    {
+      "id": "snps_china_revenue",
+      "label": "Synopsys China revenue",
+      "name": "Synopsys China revenue",
+      "description": "FMP geographic segment \u2014 SNPS China",
+      "status": "pull",
+      "license": "free",
+      "provider": "fmp_revenue_segment",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "us_china_tech_decoupling",
+      "series_keys": [
+        "snps_china_revenue"
+      ],
+      "source": "fmp_revenue_segment",
+      "serial": "fmp-revenue-0965-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 965,
+      "serial_series_n": 1
+    },
+    {
+      "id": "cdns_china_revenue",
+      "label": "Cadence China revenue",
+      "name": "Cadence China revenue",
+      "description": "FMP geographic segment \u2014 CDNS China",
+      "status": "pull",
+      "license": "free",
+      "provider": "fmp_revenue_segment",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "us_china_tech_decoupling",
+      "series_keys": [
+        "cdns_china_revenue"
+      ],
+      "source": "fmp_revenue_segment",
+      "serial": "fmp-revenue-0964-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 964,
+      "serial_series_n": 1
+    },
+    {
+      "id": "eda_incumbent_china_revenue",
+      "label": "Synopsys + Cadence China revenue",
+      "name": "Synopsys + Cadence China revenue",
+      "description": "Derived sum \u2014 SNPS China + CDNS China",
+      "status": "pull",
+      "license": "free",
+      "provider": "derived_sum",
+      "access": "derived",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "us_china_tech_decoupling",
+      "series_keys": [
+        "eda_incumbent_china_revenue"
+      ],
+      "source": "derived_sum",
+      "serial": "derived-sum-0175-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 175,
+      "serial_series_n": 1
+    },
+    {
+      "id": "asml_china_revenue",
+      "label": "ASML China revenue (annual)",
+      "name": "ASML China revenue (annual)",
+      "description": "FMP geographic segment \u2014 ASML China annual @ latest FX\u2192USD",
+      "status": "pull",
+      "license": "free",
+      "provider": "fmp_revenue_segment",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "us_china_tech_decoupling",
+      "series_keys": [
+        "asml_china_revenue"
+      ],
+      "source": "fmp_revenue_segment",
+      "serial": "fmp-revenue-0963-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 963,
+      "serial_series_n": 1
+    },
+    {
+      "id": "amd_china_revenue",
+      "label": "AMD China revenue (annual)",
+      "name": "AMD China revenue (annual)",
+      "description": "FMP geographic segment \u2014 AMD China annual",
+      "status": "pull",
+      "license": "free",
+      "provider": "fmp_revenue_segment",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "us_china_tech_decoupling",
+      "series_keys": [
+        "amd_china_revenue"
+      ],
+      "source": "fmp_revenue_segment",
+      "serial": "fmp-revenue-0962-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 962,
+      "serial_series_n": 1
+    },
+    {
+      "id": "naura_deferred_revenue",
+      "label": "NAURA deferred revenue (USD)",
+      "name": "NAURA deferred revenue (USD)",
+      "description": "FMP balance sheet \u2014 002371.SZ deferredRevenue @ latest FX\u2192USD",
+      "status": "pull",
+      "license": "free",
+      "provider": "fmp_balance_field_ticker",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "us_china_tech_decoupling",
+      "series_keys": [
+        "naura_deferred_revenue"
+      ],
+      "source": "fmp_balance_field_ticker",
+      "serial": "fmp-balance_field_ticker-0020-0001",
+      "serial_source": "fmp",
+      "serial_family": "balance_field_ticker",
+      "serial_dataset_n": 20,
+      "serial_series_n": 1
+    },
+    {
+      "id": "amec_deferred_revenue",
+      "label": "AMEC deferred revenue (USD)",
+      "name": "AMEC deferred revenue (USD)",
+      "description": "FMP balance sheet \u2014 688012.SS deferredRevenue @ latest FX\u2192USD",
+      "status": "pull",
+      "license": "free",
+      "provider": "fmp_balance_field_ticker",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "us_china_tech_decoupling",
+      "series_keys": [
+        "amec_deferred_revenue"
+      ],
+      "source": "fmp_balance_field_ticker",
+      "serial": "fmp-balance_field_ticker-0016-0001",
+      "serial_source": "fmp",
+      "serial_family": "balance_field_ticker",
+      "serial_dataset_n": 16,
+      "serial_series_n": 1
+    },
+    {
+      "id": "piotech_deferred_revenue",
+      "label": "Piotech deferred revenue (USD)",
+      "name": "Piotech deferred revenue (USD)",
+      "description": "FMP balance sheet \u2014 688072.SS deferredRevenue @ latest FX\u2192USD",
+      "status": "pull",
+      "license": "free",
+      "provider": "fmp_balance_field_ticker",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "us_china_tech_decoupling",
+      "series_keys": [
+        "piotech_deferred_revenue"
+      ],
+      "source": "fmp_balance_field_ticker",
+      "serial": "fmp-balance_field_ticker-0021-0001",
+      "serial_source": "fmp",
+      "serial_family": "balance_field_ticker",
+      "serial_dataset_n": 21,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hwatsing_deferred_revenue",
+      "label": "Hwatsing deferred revenue (USD)",
+      "name": "Hwatsing deferred revenue (USD)",
+      "description": "FMP balance sheet \u2014 688120.SS deferredRevenue @ latest FX\u2192USD",
+      "status": "pull",
+      "license": "free",
+      "provider": "fmp_balance_field_ticker",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "us_china_tech_decoupling",
+      "series_keys": [
+        "hwatsing_deferred_revenue"
+      ],
+      "source": "fmp_balance_field_ticker",
+      "serial": "fmp-balance_field_ticker-0017-0001",
+      "serial_source": "fmp",
+      "serial_family": "balance_field_ticker",
+      "serial_dataset_n": 17,
+      "serial_series_n": 1
+    },
+    {
+      "id": "china_wfe_deferred_revenue",
+      "label": "China domestic WFE deferred revenue",
+      "name": "China domestic WFE deferred revenue",
+      "description": "Derived sum \u2014 NAURA+AMEC+Piotech+Hwatsing deferredRevenue",
+      "status": "pull",
+      "license": "free",
+      "provider": "derived_sum",
+      "access": "derived",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "us_china_tech_decoupling",
+      "series_keys": [
+        "china_wfe_deferred_revenue"
+      ],
+      "source": "derived_sum",
+      "serial": "derived-sum-0174-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 174,
+      "serial_series_n": 1
+    },
+    {
+      "id": "kingsoft_office_deferred_revenue",
+      "label": "Kingsoft Office deferred revenue (USD)",
+      "name": "Kingsoft Office deferred revenue (USD)",
+      "description": "FMP balance sheet \u2014 688111.SS deferredRevenue @ latest FX\u2192USD",
+      "status": "pull",
+      "license": "free",
+      "provider": "fmp_balance_field_ticker",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "us_china_tech_decoupling",
+      "series_keys": [
+        "kingsoft_office_deferred_revenue"
+      ],
+      "source": "fmp_balance_field_ticker",
+      "serial": "fmp-balance_field_ticker-0019-0001",
+      "serial_source": "fmp",
+      "serial_family": "balance_field_ticker",
+      "serial_dataset_n": 19,
+      "serial_series_n": 1
+    },
+    {
+      "id": "kingdee_deferred_revenue",
+      "label": "Kingdee deferred revenue (USD)",
+      "name": "Kingdee deferred revenue (USD)",
+      "description": "FMP balance sheet \u2014 0268.HK deferredRevenue @ latest FX\u2192USD",
+      "status": "pull",
+      "license": "free",
+      "provider": "fmp_balance_field_ticker",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "us_china_tech_decoupling",
+      "series_keys": [
+        "kingdee_deferred_revenue"
+      ],
+      "source": "fmp_balance_field_ticker",
+      "serial": "fmp-balance_field_ticker-0018-0001",
+      "serial_source": "fmp",
+      "serial_family": "balance_field_ticker",
+      "serial_dataset_n": 18,
+      "serial_series_n": 1
+    },
+    {
+      "id": "china_ic_imports",
+      "label": "China integrated-circuit imports (HS 8542)",
+      "name": "China integrated-circuit imports (HS 8542)",
+      "description": "GACC HS 8542 \u2014 Electronic integrated circuits \u2014 China imports",
+      "status": "pull",
+      "license": "free",
+      "provider": "chinadata_trade",
+      "access": "scrape",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "us_china_tech_decoupling",
+      "series_keys": [
+        "china_ic_imports"
+      ],
+      "source": "chinadata_trade",
+      "serial": "chinadata_trade-0000-0003-0001",
+      "serial_source": "chinadata_trade",
+      "serial_family": "0000",
+      "serial_dataset_n": 3,
+      "serial_series_n": 1
+    },
+    {
+      "id": "china_processor_imports",
+      "label": "China processor/controller imports (HS 854231)",
+      "name": "China processor/controller imports (HS 854231)",
+      "description": "GACC HS 854231 \u2014 Processors and controllers \u2014 China imports",
+      "status": "pull",
+      "license": "free",
+      "provider": "chinadata_trade",
+      "access": "scrape",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "us_china_tech_decoupling",
+      "series_keys": [
+        "china_processor_imports"
+      ],
+      "source": "chinadata_trade",
+      "serial": "chinadata_trade-0000-0004-0001",
+      "serial_source": "chinadata_trade",
+      "serial_family": "0000",
+      "serial_dataset_n": 4,
+      "serial_series_n": 1
+    },
+    {
+      "id": "china_exports_yoy",
+      "label": "China exports YoY",
+      "name": "China exports YoY",
+      "description": "Trading Economics \u2014 China exports YoY",
+      "status": "pull",
+      "license": "free",
+      "provider": "te_indicator",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "us_china_tech_decoupling",
+      "series_keys": [
+        "china_exports_yoy"
+      ],
+      "source": "te_indicator",
+      "serial": "trading_economics-indicator-0017-0001",
+      "serial_source": "trading_economics",
+      "serial_family": "indicator",
+      "serial_dataset_n": 17,
+      "serial_series_n": 1
+    },
+    {
+      "id": "uti_revenue",
+      "name": "Universal Technical Institute revenue",
+      "source": "fmp_revenue_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "uti_revenue"
+      ],
+      "serial": "fmp-revenue-0974-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 974,
+      "serial_series_n": 1
+    },
+    {
+      "id": "linc_revenue",
+      "name": "Lincoln Educational Services revenue",
+      "source": "fmp_revenue_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "linc_revenue"
+      ],
+      "serial": "fmp-revenue-0972-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 972,
+      "serial_series_n": 1
+    },
+    {
+      "id": "us_trade_school_revenue",
+      "name": "US trade-school operator revenue (UTI + Lincoln)",
+      "source": "derived_sum",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "us_trade_school_revenue"
+      ],
+      "serial": "derived-sum-0179-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 179,
+      "serial_series_n": 1
+    },
+    {
+      "id": "uti_deferred_tuition",
+      "name": "UTI deferred tuition revenue",
+      "source": "fmp_balance_field_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "uti_deferred_tuition"
+      ],
+      "serial": "fmp-balance_field_ticker-0023-0001",
+      "serial_source": "fmp",
+      "serial_family": "balance_field_ticker",
+      "serial_dataset_n": 23,
+      "serial_series_n": 1
+    },
+    {
+      "id": "linc_deferred_tuition",
+      "name": "Lincoln deferred tuition revenue",
+      "source": "fmp_balance_field_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "linc_deferred_tuition"
+      ],
+      "serial": "fmp-balance_field_ticker-0022-0001",
+      "serial_source": "fmp",
+      "serial_family": "balance_field_ticker",
+      "serial_dataset_n": 22,
+      "serial_series_n": 1
+    },
+    {
+      "id": "us_trade_school_deferred",
+      "name": "US trade-school deferred tuition (UTI + Lincoln)",
+      "source": "derived_sum",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "us_trade_school_deferred"
+      ],
+      "serial": "derived-sum-0178-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 178,
+      "serial_series_n": 1
+    },
+    {
+      "id": "uti_capex",
+      "name": "UTI campus and lab capital spending",
+      "source": "fmp_capex_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "uti_capex"
+      ],
+      "serial": "fmp-capex-0060-0001",
+      "serial_source": "fmp",
+      "serial_family": "capex",
+      "serial_dataset_n": 60,
+      "serial_series_n": 1
+    },
+    {
+      "id": "linc_capex",
+      "name": "Lincoln campus and lab capital spending",
+      "source": "fmp_capex_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "linc_capex"
+      ],
+      "serial": "fmp-capex-0059-0001",
+      "serial_source": "fmp",
+      "serial_family": "capex",
+      "serial_dataset_n": 59,
+      "serial_series_n": 1
+    },
+    {
+      "id": "us_trade_school_capex",
+      "name": "US trade-school campus CapEx (UTI + Lincoln)",
+      "source": "derived_sum",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "us_trade_school_capex"
+      ],
+      "serial": "derived-sum-0177-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 177,
+      "serial_series_n": 1
+    },
+    {
+      "id": "china_east_edu_revenue",
+      "name": "China East Education revenue",
+      "source": "fmp_revenue_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "china_east_edu_revenue"
+      ],
+      "serial": "fmp-revenue-0966-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 966,
+      "serial_series_n": 1
+    },
+    {
+      "id": "chuanzhi_edu_revenue",
+      "name": "Chuanzhi Education revenue",
+      "source": "fmp_revenue_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "chuanzhi_edu_revenue"
+      ],
+      "serial": "fmp-revenue-0971-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 971,
+      "serial_series_n": 1
+    },
+    {
+      "id": "china_edu_group_revenue",
+      "name": "China Education Group revenue",
+      "source": "fmp_hk_semiannual_revenue",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "china_edu_group_revenue"
+      ],
+      "serial": "fmp-revenue-0967-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 967,
+      "serial_series_n": 1
+    },
+    {
+      "id": "china_kepei_revenue",
+      "name": "China Kepei Education revenue",
+      "source": "fmp_hk_semiannual_revenue",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "china_kepei_revenue"
+      ],
+      "serial": "fmp-revenue-0968-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 968,
+      "serial_series_n": 1
+    },
+    {
+      "id": "south_china_voc_revenue",
+      "name": "South China Vocational Education revenue",
+      "source": "fmp_revenue_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "south_china_voc_revenue"
+      ],
+      "serial": "fmp-revenue-0973-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 973,
+      "serial_series_n": 1
+    },
+    {
+      "id": "china_sci_edu_revenue",
+      "name": "China Science and Education revenue",
+      "source": "fmp_revenue_ticker",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "china_sci_edu_revenue"
+      ],
+      "serial": "fmp-revenue-0970-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 970,
+      "serial_series_n": 1
+    },
+    {
+      "id": "china_new_higher_edu_revenue",
+      "name": "China New Higher Education revenue",
+      "source": "fmp_hk_semiannual_revenue",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "china_new_higher_edu_revenue"
+      ],
+      "serial": "fmp-revenue-0969-0001",
+      "serial_source": "fmp",
+      "serial_family": "revenue",
+      "serial_dataset_n": 969,
+      "serial_series_n": 1
+    },
+    {
+      "id": "electrical_contractor_employment",
+      "name": "US electrical contractor employment",
+      "source": "bls",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "electrical_contractor_employment"
+      ],
+      "serial": "bls-0000-0027-0001",
+      "serial_source": "bls",
+      "serial_family": "0000",
+      "serial_dataset_n": 27,
+      "serial_series_n": 1
+    },
+    {
+      "id": "electrical_contractor_ahe",
+      "name": "US electrical contractor average hourly earnings",
+      "source": "bls",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "electrical_contractor_ahe"
+      ],
+      "serial": "bls-0000-0026-0001",
+      "serial_source": "bls",
+      "serial_family": "0000",
+      "serial_dataset_n": 26,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hvac_contractor_employment",
+      "name": "US HVAC and plumbing contractor employment",
+      "source": "bls",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "hvac_contractor_employment"
+      ],
+      "serial": "bls-0000-0029-0001",
+      "serial_source": "bls",
+      "serial_family": "0000",
+      "serial_dataset_n": 29,
+      "serial_series_n": 1
+    },
+    {
+      "id": "hvac_contractor_ahe",
+      "name": "US HVAC contractor average hourly earnings",
+      "source": "bls",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "hvac_contractor_ahe"
+      ],
+      "serial": "bls-0000-0028-0001",
+      "serial_source": "bls",
+      "serial_family": "0000",
+      "serial_dataset_n": 28,
+      "serial_series_n": 1
+    },
+    {
+      "id": "trade_school_employment",
+      "name": "US technical and trade school employment",
+      "source": "bls",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "trade_school_employment"
+      ],
+      "serial": "bls-0000-0030-0001",
+      "serial_source": "bls",
+      "serial_family": "0000",
+      "serial_dataset_n": 30,
+      "serial_series_n": 1
+    },
+    {
+      "id": "mep_contractor_employment",
+      "name": "US electrical + HVAC contractor employment",
+      "source": "derived_sum",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "mep_contractor_employment"
+      ],
+      "serial": "derived-sum-0176-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 176,
+      "serial_series_n": 1
+    },
+    {
+      "id": "indeed_installation_maintenance_postings",
+      "name": "Indeed installation and maintenance job postings",
+      "source": "indeed_hiring_lab",
+      "license": "free",
+      "status": "active",
+      "access": "file",
+      "cadence": "weekly",
+      "as_of_semantics": "vendor_as_of",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "indeed_installation_maintenance_postings"
+      ],
+      "serial": "indeed_hiring_lab-0000-0016-0001",
+      "serial_source": "indeed_hiring_lab",
+      "serial_family": "0000",
+      "serial_dataset_n": 16,
+      "serial_series_n": 1
+    },
+    {
+      "id": "indeed_construction_postings",
+      "name": "Indeed construction job postings",
+      "source": "indeed_hiring_lab",
+      "license": "free",
+      "status": "active",
+      "access": "file",
+      "cadence": "weekly",
+      "as_of_semantics": "vendor_as_of",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "indeed_construction_postings"
+      ],
+      "serial": "indeed_hiring_lab-0000-0014-0001",
+      "serial_source": "indeed_hiring_lab",
+      "serial_family": "0000",
+      "serial_dataset_n": 14,
+      "serial_series_n": 1
+    },
+    {
+      "id": "indeed_education_instruction_postings",
+      "name": "Indeed education and instruction job postings",
+      "source": "indeed_hiring_lab",
+      "license": "free",
+      "status": "active",
+      "access": "file",
+      "cadence": "weekly",
+      "as_of_semantics": "vendor_as_of",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "indeed_education_instruction_postings"
+      ],
+      "serial": "indeed_hiring_lab-0000-0015-0001",
+      "serial_source": "indeed_hiring_lab",
+      "serial_family": "0000",
+      "serial_dataset_n": 15,
+      "serial_series_n": 1
+    },
+    {
+      "id": "nonres_construction_spending",
+      "name": "US nonresidential construction spending",
+      "source": "fred",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "nonres_construction_spending"
+      ],
+      "serial": "fred-0000-0192-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 192,
+      "serial_series_n": 1
+    },
+    {
+      "id": "educational_construction_spending",
+      "name": "US educational construction spending",
+      "source": "fred",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "educational_construction_spending"
+      ],
+      "serial": "fred-0000-0190-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 190,
+      "serial_series_n": 1
+    },
+    {
+      "id": "electrical_equipment_ppi",
+      "name": "Commercial electrical equipment prices",
+      "source": "fred",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "electrical_equipment_ppi"
+      ],
+      "serial": "fred-0000-0191-0001",
+      "serial_source": "fred",
+      "serial_family": "0000",
+      "serial_dataset_n": 191,
+      "serial_series_n": 1
+    },
+    {
+      "id": "wiki_uti_pageviews",
+      "name": "Universal Technical Institute Wikipedia pageviews",
+      "source": "wikipedia_pageviews",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "wiki_uti_pageviews"
+      ],
+      "serial": "wikipedia_pageviews-0000-0118-0001",
+      "serial_source": "wikipedia_pageviews",
+      "serial_family": "0000",
+      "serial_dataset_n": 118,
+      "serial_series_n": 1
+    },
+    {
+      "id": "wiki_lincoln_tech_pageviews",
+      "name": "Lincoln Tech Wikipedia pageviews",
+      "source": "wikipedia_pageviews",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "wiki_lincoln_tech_pageviews"
+      ],
+      "serial": "wikipedia_pageviews-0000-0116-0001",
+      "serial_source": "wikipedia_pageviews",
+      "serial_family": "0000",
+      "serial_dataset_n": 116,
+      "serial_series_n": 1
+    },
+    {
+      "id": "wiki_electrician_pageviews",
+      "name": "Electrician Wikipedia pageviews",
+      "source": "wikipedia_pageviews",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "wiki_electrician_pageviews"
+      ],
+      "serial": "wikipedia_pageviews-0000-0114-0001",
+      "serial_source": "wikipedia_pageviews",
+      "serial_family": "0000",
+      "serial_dataset_n": 114,
+      "serial_series_n": 1
+    },
+    {
+      "id": "wiki_hvac_pageviews",
+      "name": "HVAC Wikipedia pageviews",
+      "source": "wikipedia_pageviews",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "wiki_hvac_pageviews"
+      ],
+      "serial": "wikipedia_pageviews-0000-0115-0001",
+      "serial_source": "wikipedia_pageviews",
+      "serial_family": "0000",
+      "serial_dataset_n": 115,
+      "serial_series_n": 1
+    },
+    {
+      "id": "wiki_trade_school_pageviews",
+      "name": "Trade school Wikipedia pageviews",
+      "source": "wikipedia_pageviews",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "wiki_trade_school_pageviews"
+      ],
+      "serial": "wikipedia_pageviews-0000-0117-0001",
+      "serial_source": "wikipedia_pageviews",
+      "serial_family": "0000",
+      "serial_dataset_n": 117,
+      "serial_series_n": 1
+    },
+    {
+      "id": "wiki_vocational_education_pageviews",
+      "name": "Vocational education Wikipedia pageviews",
+      "source": "wikipedia_pageviews",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "wiki_vocational_education_pageviews"
+      ],
+      "serial": "wikipedia_pageviews-0000-0119-0001",
+      "serial_source": "wikipedia_pageviews",
+      "serial_family": "0000",
+      "serial_dataset_n": 119,
+      "serial_series_n": 1
+    },
+    {
+      "id": "dc_workforce_transcript_keywords",
+      "name": "Trade-school enrollment and skilled-trades mentions on earnings calls",
+      "source": "fmp_transcript_keywords",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "dc_workforce_transcript_keywords"
+      ],
+      "serial": "fmp-transcript-0071-0001",
+      "serial_source": "fmp",
+      "serial_family": "transcript",
+      "serial_dataset_n": 71,
+      "serial_series_n": 1
+    },
+    {
+      "id": "dcw_trade_brand_mentions",
+      "name": "Forum trade-school brand mentions",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "dc_workforce_forums",
+      "series_keys": [
+        "dcw_trade_brand_mentions"
+      ],
+      "serial": "arctic_shift-0000-0952-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 952,
+      "serial_series_n": 1
+    },
+    {
+      "id": "dcw_skilled_trades_shortage_mentions",
+      "name": "Forum electrician, HVAC, and apprenticeship shortage mentions",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "dc_workforce_forums",
+      "series_keys": [
+        "dcw_skilled_trades_shortage_mentions"
+      ],
+      "serial": "arctic_shift-0000-0948-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 948,
+      "serial_series_n": 1
+    },
+    {
+      "id": "dcw_sub_hvac_volume",
+      "name": "r/HVAC volume (weekly)",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "dc_workforce_forums",
+      "series_keys": [
+        "dcw_sub_hvac_volume"
+      ],
+      "serial": "arctic_shift-0000-0951-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 951,
+      "serial_series_n": 1
+    },
+    {
+      "id": "dcw_sub_electricians_volume",
+      "name": "r/electricians volume (weekly)",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "dc_workforce_forums",
+      "series_keys": [
+        "dcw_sub_electricians_volume"
+      ],
+      "serial": "arctic_shift-0000-0950-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 950,
+      "serial_series_n": 1
+    },
+    {
+      "id": "dcw_sub_datacenter_volume",
+      "name": "r/datacenter volume (weekly)",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "dc_workforce_forums",
+      "series_keys": [
+        "dcw_sub_datacenter_volume"
+      ],
+      "serial": "arctic_shift-0000-0949-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 949,
+      "serial_series_n": 1
+    },
+    {
+      "id": "dcw_skilled_trades_sentiment",
+      "name": "Forum skilled-trades training sentiment",
+      "source": "arctic_shift",
+      "license": "free",
+      "status": "active",
+      "access": "scrape",
+      "cadence": "weekly",
+      "as_of_semantics": "scrape_as_of",
+      "pack": "dc_workforce_forums",
+      "series_keys": [
+        "dcw_skilled_trades_sentiment"
+      ],
+      "serial": "arctic_shift-0000-0947-0001",
+      "serial_source": "arctic_shift",
+      "serial_family": "0000",
+      "serial_dataset_n": 947,
+      "serial_series_n": 1
+    },
+    {
+      "id": "uti_student_starts",
+      "name": "UTI new student starts",
+      "source": "fmp_transcript_metric",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "uti_student_starts"
+      ],
+      "serial": "fmp-transcript_metric-0005-0001",
+      "serial_source": "fmp",
+      "serial_family": "transcript_metric",
+      "serial_dataset_n": 5,
+      "serial_series_n": 1
+    },
+    {
+      "id": "uti_avg_students",
+      "name": "UTI average full-time active students",
+      "source": "fmp_transcript_metric",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "uti_avg_students"
+      ],
+      "serial": "fmp-transcript_metric-0004-0001",
+      "serial_source": "fmp",
+      "serial_family": "transcript_metric",
+      "serial_dataset_n": 4,
+      "serial_series_n": 1
+    },
+    {
+      "id": "linc_student_starts",
+      "name": "Lincoln new student starts",
+      "source": "fmp_transcript_metric",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "linc_student_starts"
+      ],
+      "serial": "fmp-transcript_metric-0003-0001",
+      "serial_source": "fmp",
+      "serial_family": "transcript_metric",
+      "serial_dataset_n": 3,
+      "serial_series_n": 1
+    },
+    {
+      "id": "linc_student_start_growth",
+      "name": "Lincoln student-start growth",
+      "source": "fmp_transcript_metric",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "linc_student_start_growth"
+      ],
+      "serial": "fmp-transcript_metric-0002-0001",
+      "serial_source": "fmp",
+      "serial_family": "transcript_metric",
+      "serial_dataset_n": 2,
+      "serial_series_n": 1
+    },
+    {
+      "id": "linc_avg_student_population_growth",
+      "name": "Lincoln average student population growth",
+      "source": "fmp_transcript_metric",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "linc_avg_student_population_growth"
+      ],
+      "serial": "fmp-transcript_metric-0001-0001",
+      "serial_source": "fmp",
+      "serial_family": "transcript_metric",
+      "serial_dataset_n": 1,
+      "serial_series_n": 1
+    },
+    {
+      "id": "ipeds_electrician_completions",
+      "name": "US electrician program completions",
+      "source": "ipeds_completions",
+      "license": "free",
+      "status": "active",
+      "access": "file",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "ipeds_electrician_completions"
+      ],
+      "serial": "ipeds_completions-0000-0001-0001",
+      "serial_source": "ipeds_completions",
+      "serial_family": "0000",
+      "serial_dataset_n": 1,
+      "serial_series_n": 1
+    },
+    {
+      "id": "ipeds_hvac_completions",
+      "name": "US HVAC program completions",
+      "source": "ipeds_completions",
+      "license": "free",
+      "status": "active",
+      "access": "file",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "ipeds_hvac_completions"
+      ],
+      "serial": "ipeds_completions-0000-0002-0001",
+      "serial_source": "ipeds_completions",
+      "serial_family": "0000",
+      "serial_dataset_n": 2,
+      "serial_series_n": 1
+    },
+    {
+      "id": "ipeds_electrician_hvac_completions",
+      "name": "US electrician and HVAC program completions",
+      "source": "derived_sum",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "ipeds_electrician_hvac_completions"
+      ],
+      "serial": "derived-sum-0180-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 180,
+      "serial_series_n": 1
+    },
+    {
+      "id": "oews_electrician_employment",
+      "name": "US electrician employment",
+      "source": "oews",
+      "license": "free",
+      "status": "active",
+      "access": "file",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "oews_electrician_employment"
+      ],
+      "serial": "oews-0000-0002-0001",
+      "serial_source": "oews",
+      "serial_family": "0000",
+      "serial_dataset_n": 2,
+      "serial_series_n": 1
+    },
+    {
+      "id": "oews_hvac_employment",
+      "name": "US HVAC technician employment",
+      "source": "oews",
+      "license": "free",
+      "status": "active",
+      "access": "file",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "oews_hvac_employment"
+      ],
+      "serial": "oews-0000-0004-0001",
+      "serial_source": "oews",
+      "serial_family": "0000",
+      "serial_dataset_n": 4,
+      "serial_series_n": 1
+    },
+    {
+      "id": "oews_mep_occupation_employment",
+      "name": "US electrician and HVAC occupation employment",
+      "source": "derived_sum",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "oews_mep_occupation_employment"
+      ],
+      "serial": "derived-sum-0181-0001",
+      "serial_source": "derived",
+      "serial_family": "sum",
+      "serial_dataset_n": 181,
+      "serial_series_n": 1
+    },
+    {
+      "id": "oews_electrician_annual_wage",
+      "name": "US electrician annual mean wage",
+      "source": "oews",
+      "license": "free",
+      "status": "active",
+      "access": "file",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "oews_electrician_annual_wage"
+      ],
+      "serial": "oews-0000-0001-0001",
+      "serial_source": "oews",
+      "serial_family": "0000",
+      "serial_dataset_n": 1,
+      "serial_series_n": 1
+    },
+    {
+      "id": "oews_hvac_annual_wage",
+      "name": "US HVAC technician annual mean wage",
+      "source": "oews",
+      "license": "free",
+      "status": "active",
+      "access": "file",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "oews_hvac_annual_wage"
+      ],
+      "serial": "oews-0000-0003-0001",
+      "serial_source": "oews",
+      "serial_family": "0000",
+      "serial_dataset_n": 3,
+      "serial_series_n": 1
+    },
+    {
+      "id": "uti_employees",
+      "name": "UTI employees",
+      "source": "fmp_employee_count",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "uti_employees"
+      ],
+      "serial": "fmp-employees-0007-0001",
+      "serial_source": "fmp",
+      "serial_family": "employees",
+      "serial_dataset_n": 7,
+      "serial_series_n": 1
+    },
+    {
+      "id": "linc_employees",
+      "name": "Lincoln Educational Services employees",
+      "source": "fmp_employee_count",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "linc_employees"
+      ],
+      "serial": "fmp-employees-0006-0001",
+      "serial_source": "fmp",
+      "serial_family": "employees",
+      "serial_dataset_n": 6,
+      "serial_series_n": 1
+    },
+    {
+      "id": "uti_scorecard_enrollment",
+      "name": "UTI campus fall enrollment",
+      "source": "scorecard_enrollment",
+      "license": "free",
+      "status": "active",
+      "access": "file",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "uti_scorecard_enrollment"
+      ],
+      "serial": "scorecard_enrollment-0000-0002-0001",
+      "serial_source": "scorecard_enrollment",
+      "serial_family": "0000",
+      "serial_dataset_n": 2,
+      "serial_series_n": 1
+    },
+    {
+      "id": "linc_scorecard_enrollment",
+      "name": "Lincoln campus fall enrollment",
+      "source": "scorecard_enrollment",
+      "license": "free",
+      "status": "active",
+      "access": "file",
+      "cadence": "monthly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "linc_scorecard_enrollment"
+      ],
+      "serial": "scorecard_enrollment-0000-0001-0001",
+      "serial_source": "scorecard_enrollment",
+      "serial_family": "0000",
+      "serial_dataset_n": 1,
+      "serial_series_n": 1
+    },
+    {
+      "id": "usaspending_perkins_obligations",
+      "name": "Perkins career and technical education grants",
+      "source": "usaspending",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "usaspending_perkins_obligations"
+      ],
+      "serial": "usaspending-0000-0056-0001",
+      "serial_source": "usaspending",
+      "serial_family": "0000",
+      "serial_dataset_n": 56,
+      "serial_series_n": 1
+    },
+    {
+      "id": "usaspending_apprenticeship_obligations",
+      "name": "Registered Apprenticeship grants",
+      "source": "usaspending",
+      "license": "free",
+      "status": "active",
+      "access": "api",
+      "cadence": "weekly",
+      "as_of_semantics": "period_end",
+      "pack": "dc_workforce",
+      "series_keys": [
+        "usaspending_apprenticeship_obligations"
+      ],
+      "serial": "usaspending-0000-0055-0001",
+      "serial_source": "usaspending",
+      "serial_family": "0000",
+      "serial_dataset_n": 55,
+      "serial_series_n": 1
     }
   ]
 }

@@ -340,6 +340,18 @@
       "pack": "us_china_tech_decoupling",
       "status": "pull",
       "notes": "Factory-gate PPI YoY."
+    },
+    "china_exports_yoy": {
+      "country": "china",
+      "indicator": "exports yoy",
+      "symbol": "CHNEXPYOY",
+      "name": "China Exports YoY",
+      "url": "/china/exports-yoy",
+      "unit": "pct",
+      "frequency": "monthly",
+      "pack": "us_china_tech_decoupling",
+      "status": "pull",
+      "notes": "Headline China export growth — capital/demand backdrop distinct from TE semiconductor exports on chinese_foundries."
     }
   }
 }
